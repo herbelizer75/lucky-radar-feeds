@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:13:24Z",
+ "updated": "2026-12-08T22:19:14Z",
  "keep_days": 21,
  "count": 179,
  "pages": 3,
@@ -216,11 +216,9 @@
    "source": "gewinnspielchecker.de",
    "first_seen": "2026-12-08T22:00:25Z",
    "deadline": "2026-12-20",
-   "excluded": null,
+   "excluded": "Social-Media-Teilnahme",
    "dup_of": null,
-   "flags": [
-    "social"
-   ]
+   "flags": []
   },
   {
    "title": "MORITZ: 2 x 2 Tickets SchwabenNacht Backnang (8.1.2027)",
@@ -350,11 +348,9 @@
    "source": "gewinnspielchecker.de",
    "first_seen": "2026-12-08T22:00:25Z",
    "deadline": "2026-12-24",
-   "excluded": null,
+   "excluded": "Social-Media-Teilnahme",
    "dup_of": null,
-   "flags": [
-    "social"
-   ]
+   "flags": []
   },
   {
    "title": "Strohhut-Welt Weihnachtszauber 2026: Gutscheine, Spielwaren, Plüschtiere, Mysteryboxen",
@@ -582,11 +578,9 @@
    "source": "gewinnspielchecker.de",
    "first_seen": "2026-12-08T22:00:25Z",
    "deadline": "2026-12-24",
-   "excluded": null,
+   "excluded": "Social-Media-Teilnahme",
    "dup_of": null,
-   "flags": [
-    "social"
-   ]
+   "flags": []
   },
   {
    "title": "Solakon Adventskalender 2026: Shop-Gutschein 100 Euro an Türchen 24",
@@ -728,11 +722,9 @@
    "source": "gewinnspielwelt.de",
    "first_seen": "2026-12-08T22:00:25Z",
    "deadline": "2026-12-30",
-   "excluded": null,
+   "excluded": "Social-Media-Teilnahme",
    "dup_of": null,
-   "flags": [
-    "social"
-   ]
+   "flags": []
   },
   {
    "title": "REWE Reisen Adventskalender 2026 – 1.000 € Reisegutschein gewinnen",
@@ -1248,7 +1240,7 @@
    "source": "mydealz Gruppe Gewinnspiele",
    "first_seen": "2026-12-08T22:00:25Z",
    "deadline": null,
-   "excluded": null,
+   "excluded": "Konto/Registrierung nötig",
    "dup_of": null,
    "flags": []
   },
@@ -1392,7 +1384,7 @@
    "source": "gewinnspiellotse.de",
    "first_seen": "2026-12-08T22:00:25Z",
    "deadline": "2026-12-24",
-   "excluded": null,
+   "excluded": "Konto/Registrierung nötig",
    "dup_of": null,
    "flags": []
   },
@@ -1606,9 +1598,7 @@
    "deadline": "2026-12-06",
    "excluded": "abgelaufen",
    "dup_of": null,
-   "flags": [
-    "social"
-   ]
+   "flags": []
   },
   {
    "title": "Licht & Klang",
@@ -1794,11 +1784,9 @@
    "source": "mydealz Gruppe Gewinnspiele",
    "first_seen": "2026-12-08T22:00:25Z",
    "deadline": null,
-   "excluded": null,
+   "excluded": "Social-Media-Teilnahme",
    "dup_of": null,
-   "flags": [
-    "social"
-   ]
+   "flags": []
   },
   {
    "title": "Hat jemand QR-Code für das Mediamarkt Puzzel Gewinnspiel?",
@@ -1820,7 +1808,7 @@
    "source": "mydealz Gruppe Gewinnspiele",
    "first_seen": "2026-12-08T22:00:25Z",
    "deadline": "2026-12-24",
-   "excluded": null,
+   "excluded": "Konto/Registrierung nötig",
    "dup_of": null,
    "flags": []
   },
@@ -1892,7 +1880,7 @@
    "source": "mydealz Gruppe Gewinnspiele",
    "first_seen": "2026-12-08T22:00:25Z",
    "deadline": null,
-   "excluded": null,
+   "excluded": "Konto/Registrierung nötig",
    "dup_of": null,
    "flags": []
   },
@@ -1916,7 +1904,7 @@
    "source": "mydealz Gruppe Gewinnspiele",
    "first_seen": "2026-12-08T22:00:25Z",
    "deadline": null,
-   "excluded": null,
+   "excluded": "Konto/Registrierung nötig",
    "dup_of": null,
    "flags": []
   },
@@ -2072,7 +2060,7 @@
    "source": "mydealz Gruppe Gewinnspiele",
    "first_seen": "2026-12-08T22:00:25Z",
    "deadline": null,
-   "excluded": null,
+   "excluded": "Konto/Registrierung nötig",
    "dup_of": null,
    "flags": []
   },
