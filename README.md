@@ -17,7 +17,8 @@ Quelle hinzufügen: Eintrag in `sources.json` (`name`, `url`, optional `"on": fa
 - Frist aus Titel/Kurztext erkennen (`deadline`); abgelaufene aussortieren
 - aussortieren: „nur Kunden/Mitglieder“, „nur Österreich/Schweiz“, Kauf/Kassenbon/Aktionscode, Lotterie/Hotline,
   Diskussionsbeiträge (Titel endet auf „?“), bei gemischten Feeds Beiträge ohne Gewinnspiel-Bezug
-- nur markieren (`flags`): social, newsletter, regional
+- aussortiert außerdem: Konto/Registrierung/App-Pflicht, Teilnahme über Social Media (Instagram, Facebook, TikTok …)
+- nur markieren (`flags`): newsletter, regional
 - Dubletten über alle Quellen zusammenfassen (`dup_of`, beim Original `also`)
 
 Aussortierte Einträge bleiben mit Grund (`excluded`) in `items.json`. Tests: `python -m unittest test_prefilter`.

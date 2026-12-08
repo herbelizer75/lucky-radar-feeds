@@ -32,6 +32,22 @@ class Vorfilter(unittest.TestCase):
         self.assertEqual(c["excluded"], "Kauf/Kassenbon nötig")
         self.assertIsNone(d["excluded"])
 
+    def test_konto_und_social(self):
+        a, b, c, d, e, f = self.run_one(
+            item("dm Adventskalender 2026", "Kostenlos mit dm-Konto bis 24.12. mitmachen."),
+            item("ROSSMANN App-Adventskalender", "ROSSMANN-App herunterladen, vollständig registrieren"),
+            item("Lufthansa City Center: Advents-Gewinnspiel auf Instagram"),
+            item("Bosch Hundefutter", "Auf der Facebook-Seite „Mein Chihuahua“ findet ein Gewinnspiel statt"),
+            item("GTA Keys Gewinnspiel", "Man muss sich nicht registrieren."),
+            item("COOPOP Gewinnspiel: E-Bike", "Nimm per Newsletter-Anmeldung teil."),
+        )
+        self.assertEqual(a["excluded"], "Konto/Registrierung nötig")
+        self.assertEqual(b["excluded"], "Konto/Registrierung nötig")
+        self.assertEqual(c["excluded"], "Social-Media-Teilnahme")
+        self.assertEqual(d["excluded"], "Social-Media-Teilnahme")
+        self.assertIsNone(e["excluded"])
+        self.assertIsNone(f["excluded"])
+
     def test_dubletten(self):
         a, b, c, d = self.run_one(
             item("Fressnapf Adventskalender Gewinnspiel 2026: 58 Sachpreise", link="a"),

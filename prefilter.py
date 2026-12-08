@@ -1,7 +1,8 @@
 """Vorfilter ohne KI: Frist erkennen, Offensichtliches aussortieren, Dubletten zusammenfassen.
 
 Bewusst vorsichtig: lieber ein Eintrag zu viel an die Recherche als ein gutes Gewinnspiel weg.
-Unklare Fälle (Region, Social Media, Newsletter) werden nur markiert, nicht aussortiert.
+Unklare Fälle (Region, Newsletter) werden nur markiert, nicht aussortiert.
+Konto/Registrierung/App-Pflicht und Teilnahme über Social Media werden aussortiert (Wunsch des Nutzers).
 """
 import re
 import unicodedata
@@ -23,6 +24,15 @@ EXCLUDE = [
         r"|beim kauf (?:eines|einer|von)|nach dem kauf|produktkauf", re.I)),
     ("Glücksspiel/Lotterie", re.compile(r"\blotterie|\blos(?:e)? kaufen|sportwette|casino|kostenpflichtige hotline|0137|mehrwertnummer", re.I)),
 ]
+# Wunsch des Nutzers: Aktionen mit Konto/Registrierung/App-Pflicht und Social-Media-Teilnahme gar nicht erst aufnehmen.
+EXCLUDE.append(("Konto/Registrierung nötig", re.compile(
+    r"(?<!ohne )(?<!nicht )(?<!keine )registrier|\bkonto\b|kundenkonto|einlogg|\blog-?in\b"
+    r"|app herunterladen|in der [\w-]*app\b|app-adventskalender|banking-app", re.I)))
+SOCIAL = re.compile(
+    r"\b(?:auf|über|via|bei) (?:instagram|facebook|tiktok|youtube|threads)|facebook-seite|instagram-(?:seite|account|profil|post|beitrag|kanal)"
+    r"|\bkommentier|\bliken?\b|folge(?:n|t)? (?:uns|dem|der)", re.I)
+SOCIAL_ALT = re.compile(r"auch ohne (?:instagram|facebook|social)|alternativ (?:per|über) (?:formular|e-?mail|website|post)", re.I)
+
 NOT_GIVEAWAY = [
     ("Diskussionsbeitrag", re.compile(r"\?\s*$")),
 ]
@@ -102,8 +112,6 @@ def apply(items, today=None):
         it["excluded"], it["dup_of"] = None, None
         it.pop("also", None)
         flags = []
-        if re.search(r"instagram|facebook|tiktok|kommentier|\bliken?\b|folge(?:n|t)? (?:uns|dem)", text, re.I):
-            flags.append("social")
         if re.search(r"newsletter", text, re.I):
             flags.append("newsletter")
         if re.search(r"nur für (?:bürger|einwohner|bewohner)|aus der region|abholung vor ort|vor ort abzuholen", text, re.I):
@@ -120,6 +128,8 @@ def apply(items, today=None):
                 if rx.search(text):
                     reason = name
                     break
+            if not reason and SOCIAL.search(text) and not SOCIAL_ALT.search(text):
+                reason = "Social-Media-Teilnahme"
         if reason:
             it["excluded"] = reason
             stats["excluded"][reason] = stats["excluded"].get(reason, 0) + 1
