@@ -5,9 +5,11 @@ Einträge und schreibt sie nach data/. Keine KI, keine personenbezogenen Daten,
 nur Python-Standardbibliothek.
 
 Ausgabe:
-  data/items.json        alle Einträge der letzten KEEP_DAYS Tage (maschinenlesbar)
+  data/items.json        alle Einträge der letzten KEEP_DAYS Tage, je mit deadline, excluded
+                         (Grund des Vorfilters oder null), dup_of, also, flags
+  data/candidates.json   nur die Einträge, die den Vorfilter bestehen (ohne Dubletten)
   data/status.json       Zustand je Quelle (ok/Fehler, Anzahl, letzter Erfolg)
-  data/pages/N.txt       dieselben Einträge als kompakte Textseiten (<= PAGE_BYTES),
+  data/pages/N.txt       die Kandidaten als kompakte Textseiten (<= PAGE_BYTES),
                          neueste zuerst – für Leser, die nur kleine Seiten verkraften
 """
 import email.utils
@@ -19,6 +21,9 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import prefilter  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
@@ -106,10 +111,12 @@ def write_pages(items):
     pages_dir.mkdir(parents=True, exist_ok=True)
     for old in pages_dir.glob("*.txt"):
         old.unlink()
-    header = "erstmals gesehen (UTC) | Quelle | Titel | Link | Kurztext\n"
+    header = "erstmals gesehen (UTC) | Quelle | Frist | Hinweise | Titel | Link | Kurztext\n"
     pages, cur = [], header
     for it in items:
-        line = " | ".join([it["first_seen"], it["source"], it["title"], it["link"], it["summary"]]) + "\n"
+        hints = ",".join(it.get("flags", []) + ([f"auch bei {len(it['also'])} weiteren"] if it.get("also") else []))
+        line = " | ".join([it["first_seen"], it["source"], it.get("deadline") or "-", hints or "-",
+                           it["title"], it["link"], it["summary"]]) + "\n"
         if len((cur + line).encode("utf-8")) > PAGE_BYTES and cur != header:
             pages.append(cur)
             cur = header
@@ -159,12 +166,17 @@ def main():
     cutoff = iso(started - timedelta(days=KEEP_DAYS))
     items = sorted((it for it in known.values() if it["first_seen"] >= cutoff),
                    key=lambda it: (it["first_seen"], it.get("published") or ""), reverse=True)
-    n_pages = write_pages(items)
+    stats = prefilter.apply(items, started.date())
+    cands = [it for it in items if not it["excluded"] and not it["dup_of"]]
+    n_pages = write_pages(cands)
     store = {"updated": stamp, "keep_days": KEEP_DAYS, "count": len(items), "pages": n_pages, "items": items}
     status["updated"] = stamp
+    status["prefilter"] = stats
+    (DATA / "candidates.json").write_text(json.dumps({"updated": stamp, "count": len(cands), "items": cands}, ensure_ascii=False, indent=1), encoding="utf-8")
     (DATA / "items.json").write_text(json.dumps(store, ensure_ascii=False, indent=1), encoding="utf-8")
     (DATA / "status.json").write_text(json.dumps(status, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"gesamt {len(items)} Einträge, {new_total} neu, {n_pages} Textseiten")
+    print(f"gesamt {len(items)} Einträge, {new_total} neu; Vorfilter: {stats['kept']} Kandidaten, "
+          f"{stats['duplicates']} Dubletten, aussortiert {stats['excluded']}; {n_pages} Textseiten")
 
 
 if __name__ == "__main__":
