@@ -1,9 +1,931 @@
 {
- "updated": "2026-12-09T11:16:42Z",
+ "updated": "2026-12-10T02:59:29Z",
  "keep_days": 21,
- "count": 231,
- "pages": 3,
+ "count": 307,
+ "pages": 4,
  "items": [
+  {
+   "title": "300€ Teppich.de-Gutschein beim Kostenlos.de-Adventskalender gewinnen",
+   "link": "https://www.kostenlos.de/adventskalender-tuerchen-10",
+   "published": "2026-12-09T23:01:37Z",
+   "summary": "Draußen wird es früher dunkel, drinnen machen wir es uns mit Kerzen, Tee und Kuscheldecke gemütlich . Was dabei noch fehlt? Ein schöner, weicher Teppich … weiterlesen>> Der Beitrag 300€ Teppich.de-Gutschein beim Kostenl…",
+   "source": "kostenlos.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": null,
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "HolidayCheck Adventskalender 2026 – 27 Traumreisen gewinnen",
+   "link": "https://www.gewinnspielwelt.de/gewinnspiel/holidaycheck-adventskalender-2026/",
+   "published": "2026-12-09T22:23:09Z",
+   "summary": "Beim HolidayCheck Adventskalender 2026 erwarten dich insgesamt 27 attraktive Reisegewinne. Öffne täglich ein neues Türchen, beantworte die Gewinnspielfrage und sichere dir die Chance auf einen Traumurlaub. Wer regelmäßi…",
+   "source": "gewinnspielwelt.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": null,
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "AUTO BILD Gewinnspiel – CUPRA Raval und smart #2 gewinnen",
+   "link": "https://www.gewinnspielwelt.de/gewinnspiel/auto-bild-gewinnspiel-cupra-raval-und-smart-2-gewinnen/",
+   "published": "2026-12-09T22:10:55Z",
+   "summary": "Beim großen AUTO BILD Gewinnspiel 2026/2027 kannst du eines von zwei neuen Elektroautos im Gesamtwert von 69.740 Euro gewinnen. Zur Verlosung stehen ein sportlicher CUPRA Raval VZ und ein kompakter smart #2. Bewerte die…",
+   "source": "gewinnspielwelt.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": null,
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "Ferrero und kinder Gewinnspiel mit REWE – VW T-Roc gewinnen",
+   "link": "https://gewinnspiellotse.de/ferrero-kinder-rewe-gewinnspiel-2026-vw-t-roc/",
+   "published": "2026-12-09T22:00:00Z",
+   "summary": "Beim Ferrero und kinder Gewinnspiel mit REWE warten ein VW T-Roc und 6.500 Schokopakete. Bis 27.12.2026 täglich kostenlos teilnehmen. Der Beitrag Ferrero und kinder Gewinnspiel mit REWE – VW T-Roc gewinnen erschien zuer…",
+   "source": "gewinnspiellotse.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-12-27",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "LECKER Gewinnspiel: Molinari-Kaffee-Sets mit Zubehör gewinnen",
+   "link": "https://www.4kleeblatt.de/lecker-gewinnspiel-kaffee-genuss-set-gewinnen/",
+   "published": "2026-12-09T20:26:41Z",
+   "summary": "Teilnahmeschluss 19.01.2027 · 2 × Kaffee-Genuss-Set (je 125 €).",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2027-01-19",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "Marie Claire Gewinnspiel: KitchenAid Kaffeevollautomat KF2 gewinnen",
+   "link": "https://www.4kleeblatt.de/marie-claire-gewinnspiel-kaffeevollautomat-gewinnen/",
+   "published": "2026-12-09T20:26:41Z",
+   "summary": "Teilnahmeschluss 31.12.2026 · 1 × KitchenAid KF2 (699 €).",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-12-31",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "LEONARDO Adventskalender 2026 – 4 attraktive Gewinnpakete gewinnen",
+   "link": "https://www.gewinnspielwelt.de/gewinnspiel/leonardo-adventskalender-2026/",
+   "published": "2026-12-09T19:00:26Z",
+   "summary": "Der LEONARDO Adventskalender 2026 überrascht dich an allen vier Adventssonntagen mit attraktiven Gewinnpaketen. Freu dich auf stilvolle Wohnaccessoires, funkelnden Schmuck und besondere Erlebnisse von LEONARDO und seine…",
+   "source": "gewinnspielwelt.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": null,
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "FUNKE FUN Gewinnspiel: Rote KitchenAid-Küchenmaschine gewinnen",
+   "link": "https://www.4kleeblatt.de/funke-fun-gewinnspiel-kitchenaid-gewinnen/",
+   "published": "2026-12-09T15:12:21Z",
+   "summary": "Teilnahmeschluss 27.01.2027 · 1 × KitchenAid Küchenmaschine (459 €).",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2027-01-27",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "FUNKE FUN Gewinnspiel: Tchibo-Kaffeeset mit Esperto mini in Lovely Red gewinnen",
+   "link": "https://www.4kleeblatt.de/funke-fun-gewinnspiel-espressomaschine-gewinnen/",
+   "published": "2026-12-09T15:12:21Z",
+   "summary": "Teilnahmeschluss 27.01.2027 · 1 × Tchibo Kaffeegenuss-Set (500 €).",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2027-01-27",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "FUNKE FUN Gewinnspiel: Elektrorasierer Braun NEVO Premium gewinnen",
+   "link": "https://www.4kleeblatt.de/funke-fun-gewinnspiel-braun-rasierer-gewinnen/",
+   "published": "2026-12-09T15:12:21Z",
+   "summary": "Teilnahmeschluss 27.01.2027 · 1 × Braun NEVO Premium (869,99 €).",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2027-01-27",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "FUNKE FUN Gewinnspiel: Fünf Router FRITZ!Box 5690 Pro gewinnen",
+   "link": "https://www.4kleeblatt.de/funke-fun-gewinnspiel-fritz-box-router-gewinnen/",
+   "published": "2026-12-09T15:12:20Z",
+   "summary": "Teilnahmeschluss 27.01.2027 · 5 × FRITZ!Box 5690 Pro (zusammen 2.395 €).",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2027-01-27",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "UNICUM Gewinnspiel: UNICUM-Adventskalender Türchen 19: 500 Extrapunkte bei horizoom",
+   "link": "https://www.4kleeblatt.de/unicum-gewinnspiel-horizoom-bonuspunkte-gewinnen/",
+   "published": "2026-12-09T15:12:20Z",
+   "summary": "Teilnahmeschluss 19.12.2026 · 500 horizoom-Extrapunkte.",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-12-19",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "DeichStube Gewinnspiel: DeichStube-Adventskalender: Werder-Preise für rund 10.000 Euro",
+   "link": "https://www.4kleeblatt.de/deichstube-gewinnspiel-werder-fanpreise-gewinnen/",
+   "published": "2026-12-09T15:12:20Z",
+   "summary": "Teilnahmeschluss 24.12.2026 · 24 Tagespreise, Gesamtwert ca. 10.000 €.",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-12-24",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "TouriSpo Gewinnspiel: Ski-Hoch-3-Skipässe für zwei Erwachsene in Imst gewinnen",
+   "link": "https://www.4kleeblatt.de/tourispo-gewinnspiel-skipaesse-fuer-zwei-gewinnen/",
+   "published": "2026-12-09T13:55:42Z",
+   "summary": "Teilnahmeschluss 31.12.2026 · 1 × Skipass-Paket für 2 (294 €).",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-12-31",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "TouriSpo Gewinnspiel: Skiurlaub im Ski Juwel Alpbachtal Wildschönau gewinnen",
+   "link": "https://www.4kleeblatt.de/tourispo-gewinnspiel-skiurlaub-in-tirol-gewinnen/",
+   "published": "2026-12-09T13:55:42Z",
+   "summary": "Teilnahmeschluss 31.12.2026 · 1 × 2 Nächte für 2 inkl. Skipässe.",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-12-31",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "Little John Bikes Gewinnspiel: Eines von 10 Cannondale Mavaro Neo SL 1 E-Bikes gewinnen",
+   "link": "https://www.4kleeblatt.de/little-john-bikes-gewinnspiel-cannondale-e-bike-gewinnen-2/",
+   "published": "2026-12-09T13:55:39Z",
+   "summary": "Teilnahmeschluss 31.12.2026 · 10 × Cannondale Mavaro Neo SL 1 (je 2.499 €).",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-12-31",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "KLETTERN Gewinnspiel: Sea to Summit Duffle 40 L im KLETTERN-Adventskalender",
+   "link": "https://www.4kleeblatt.de/klettern-gewinnspiel-duffle-reisetasche-gewinnen/",
+   "published": "2026-12-09T13:55:39Z",
+   "summary": "Teilnahmeschluss 24.12.2026 · 1 × Sea to Summit Meridian Duffle 40 L (140 €).",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-12-24",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "outdoor Gewinnspiel: Blackroll Recovery-Set im outdoor-Adventskalender",
+   "link": "https://www.4kleeblatt.de/outdoor-gewinnspiel-blackroll-set-gewinnen/",
+   "published": "2026-12-09T13:55:39Z",
+   "summary": "Teilnahmeschluss 24.12.2026 · 1 × Blackroll Recovery-Set (100 €).",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-12-24",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "outdoor Gewinnspiel: Mountain Equipment Intra Hooded Jacket im outdoor-Adventskalender",
+   "link": "https://www.4kleeblatt.de/outdoor-gewinnspiel-outdoor-jacke-gewinnen/",
+   "published": "2026-12-09T13:55:39Z",
+   "summary": "Teilnahmeschluss 24.12.2026 · 1 × Mountain Equipment Intra Hooded Jacket (220 €).",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-12-24",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "outdoor Gewinnspiel: Trangia Sturmkocher-Set im outdoor-Adventskalender",
+   "link": "https://www.4kleeblatt.de/outdoor-gewinnspiel-trangia-kocher-gewinnen/",
+   "published": "2026-12-09T13:55:39Z",
+   "summary": "Teilnahmeschluss 24.12.2026 · 1 × Trangia Sturmkocher 25-2 HA (205 €).",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-12-24",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "outdoor Gewinnspiel: Zwei Katadyn-Filterflaschen im outdoor-Adventskalender",
+   "link": "https://www.4kleeblatt.de/outdoor-gewinnspiel-filterflaschen-set-gewinnen/",
+   "published": "2026-12-09T13:55:39Z",
+   "summary": "Teilnahmeschluss 24.12.2026 · 1 × Set Katadyn Befree AC (100 €).",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-12-24",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "outdoor Gewinnspiel: Leichtwanderschuhe Bär Trail-Lite-Tex im outdoor-Adventskalender",
+   "link": "https://www.4kleeblatt.de/outdoor-gewinnspiel-wanderschuhe-gewinnen/",
+   "published": "2026-12-09T13:55:39Z",
+   "summary": "Teilnahmeschluss 24.12.2026 · 1 × Paar Bär Trail-Lite-Tex (249 €).",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-12-24",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "outdoor Gewinnspiel: Craghoppers NosiLife Pro Hemd oder Bluse im outdoor-Adventskalender",
+   "link": "https://www.4kleeblatt.de/outdoor-gewinnspiel-outdoor-hemd-gewinnen/",
+   "published": "2026-12-09T13:55:39Z",
+   "summary": "Teilnahmeschluss 24.12.2026 · 1 × Craghoppers NosiLife Pro Hemd oder Bluse (130 €).",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-12-24",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "outdoor Gewinnspiel: Kühlbox Igloo Trailmate 23 L im outdoor-Adventskalender",
+   "link": "https://www.4kleeblatt.de/outdoor-gewinnspiel-igloo-kuehlbox-gewinnen/",
+   "published": "2026-12-09T13:55:38Z",
+   "summary": "Teilnahmeschluss 24.12.2026 · 1 × Igloo Trailmate 23 L (140 €).",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-12-24",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "outdoor Gewinnspiel: Ortlieb-Rucksack Packman 23L im outdoor-Adventskalender",
+   "link": "https://www.4kleeblatt.de/outdoor-gewinnspiel-ortlieb-rucksack-gewinnen/",
+   "published": "2026-12-09T13:55:38Z",
+   "summary": "Teilnahmeschluss 24.12.2026 · 1 × Ortlieb Packman 23L (190 €).",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-12-24",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "LECKER Gewinnspiel: Tchibo-Gutschein über 100 Euro bei LECKER gewinnen",
+   "link": "https://www.4kleeblatt.de/lecker-gewinnspiel-tchibo-gutschein-gewinnen-4/",
+   "published": "2026-12-09T11:26:03Z",
+   "summary": "Teilnahmeschluss 14.12.2026 · 1 × Tchibo-Gutschein (100 €).",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-12-14",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "FUNKE Gewinnspiel: Tchibo-Gutschein für die Festtafel gewinnen",
+   "link": "https://www.4kleeblatt.de/funke-gewinnspiel-tchibo-gutschein-gewinnen-2/",
+   "published": "2026-12-09T11:26:03Z",
+   "summary": "Teilnahmeschluss 05.01.2027 · 1 × Tchibo-Gutschein (100 €).",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2027-01-05",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "3x2 Tageskarten Saunabereich GraftTherme, Delmenhorst (Stadtmagazin Bremen)",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/3x2-tageskarten-grafttherme-delmenhorst-5894/",
+   "published": "2026-12-08T23:00:00Z",
+   "summary": "3x2 Tageskarten Saunabereich GraftTherme, Delmenhorst (Stadtmagazin Bremen). Von Stadtmagazin Bremen (Magazinverlag Bremen), Teilnahme bis 10.12.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-12-10",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "3 Lonely-Planet-Bildbände (Kuriose Welt, Die Weltreise, Traumreiseziele in Europa) (Airport Nürnberg)",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/3-lonely-planet-bildbaende-5907/",
+   "published": "2026-12-08T23:00:00Z",
+   "summary": "3 Lonely-Planet-Bildbände (Kuriose Welt, Die Weltreise, Traumreiseziele in Europa) (Airport Nürnberg). Von Flughafen Nürnberg, Teilnahme bis 11.12.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-12-11",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "3x Leuchten-Set OSRAM DECOR Corolle im Wert von je ca. 200 Euro (LEDVANCE, BILD.de)",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/3x-leuchten-set-osram-decor-corolle-5913/",
+   "published": "2026-12-08T23:00:00Z",
+   "summary": "3x Leuchten-Set OSRAM DECOR Corolle im Wert von je ca. 200 Euro (LEDVANCE, BILD.de). Von LEDVANCE (BILD.de), Teilnahme bis 13.12.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-12-13",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "2 La Sportiva Lumina 200 Daunenjacken (Bergzeit Glückspilz)",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/2-la-sportiva-lumina-200-daunenjacken-5899/",
+   "published": "2026-12-08T23:00:00Z",
+   "summary": "2 La Sportiva Lumina 200 Daunenjacken (Bergzeit Glückspilz). Von Bergzeit, Teilnahme bis 14.12.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-12-14",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "1x Harley Benton Fusion-IV HSS RW OTC E-Gitarre (Bonedo)",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/harley-benton-fusion-iv-hss-rw-otc-5911/",
+   "published": "2026-12-08T23:00:00Z",
+   "summary": "1x Harley Benton Fusion-IV HSS RW OTC E-Gitarre (Bonedo). Von bonedo, Teilnahme bis 14.12.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-12-14",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "5 Creative Boxes „Happy Holidays“ oder „Frosty Winter“ (babyclub.de)",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/5-faber-castell-creative-boxes-5903/",
+   "published": "2026-12-08T23:00:00Z",
+   "summary": "5 Creative Boxes „Happy Holidays“ oder „Frosty Winter“ (babyclub.de). Von babyclub.de (Faber-Castell), Teilnahme bis 15.12.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-12-15",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "Tchibo Kaffeegenuss-Set (Rarität des Jahres, Handmühle, Waage, Zubereiter) im Wert von ca. 115 Euro",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/tchibo-kaffeegenuss-set-ca-115-euro-5909/",
+   "published": "2026-12-08T23:00:00Z",
+   "summary": "Tchibo Kaffeegenuss-Set (Rarität des Jahres, Handmühle, Waage, Zubereiter) im Wert von ca. 115 Euro. Von braut.de (mit Tchibo), Teilnahme bis 15.12.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-12-15",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "2 Kinotickets Best of Cinema „Carrie - Des Satan jüngste Tochter“ (05.01.), BLICK.de",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/2-tickets-carrie-best-of-cinema-5908/",
+   "published": "2026-12-08T23:00:00Z",
+   "summary": "2 Kinotickets Best of Cinema „Carrie - Des Satan jüngste Tochter“ (05.01.), BLICK.de. Von BLICK, Teilnahme bis 16.12.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-12-16",
+   "excluded": null,
+   "dup_of": "https://gewinnspielchecker.de/gewinnspiel/2-kinotickets-carrie-best-of-cinema-5884/",
+   "flags": []
+  },
+  {
+   "title": "3 DVDs „Bookish Staffel 2 – Ein Mord spricht Bände“ (Blick.de)",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/3-dvds-bookish-staffel-2-5902/",
+   "published": "2026-12-08T23:00:00Z",
+   "summary": "3 DVDs „Bookish Staffel 2 – Ein Mord spricht Bände“ (Blick.de). Von BLICK, Teilnahme bis 17.12.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-12-17",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "10x2 Ehrenkarten für die Silvesterparty des Tollwood-Festivals, München (Schrot&Korn)",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/tollwood-silvesterparty-10x2-ehrenkarten-5912/",
+   "published": "2026-12-08T23:00:00Z",
+   "summary": "10x2 Ehrenkarten für die Silvesterparty des Tollwood-Festivals, München (Schrot&Korn). Von Schrot&Korn (bio verlag), Teilnahme bis 17.12.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-12-17",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "1 DVD und 1 Blu-ray „House of Dragons – Die komplette dritte Staffel 3“ (BLICK.de)",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/dvd-blu-ray-house-of-dragons-staffel-3-5897/",
+   "published": "2026-12-08T23:00:00Z",
+   "summary": "1 DVD und 1 Blu-ray „House of Dragons – Die komplette dritte Staffel 3“ (BLICK.de). Von BLICK, Teilnahme bis 20.12.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-12-20",
+   "excluded": null,
+   "dup_of": null,
+   "flags": [],
+   "also": [
+    {
+     "source": "gewinnspielchecker.de",
+     "link": "https://gewinnspielchecker.de/gewinnspiel/dvd-und-blu-ray-wasteman-5910/"
+    }
+   ]
+  },
+  {
+   "title": "1 DVD und 1 Blu-ray \"Wasteman\" (BLICK.de)",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/dvd-und-blu-ray-wasteman-5910/",
+   "published": "2026-12-08T23:00:00Z",
+   "summary": "1 DVD und 1 Blu-ray \"Wasteman\" (BLICK.de). Von BLICK, Teilnahme bis 20.12.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-12-20",
+   "excluded": null,
+   "dup_of": "https://gewinnspielchecker.de/gewinnspiel/dvd-blu-ray-house-of-dragons-staffel-3-5897/",
+   "flags": []
+  },
+  {
+   "title": "2 Blu-rays „The Snoopy Show“ (BLICK.de)",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/2-blu-rays-the-snoopy-show-5895/",
+   "published": "2026-12-08T23:00:00Z",
+   "summary": "2 Blu-rays „The Snoopy Show“ (BLICK.de). Von BLICK, Teilnahme bis 22.12.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-12-22",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "PCGH Weihnachtsgewinnspiel 2026: täglich Technik-Preise (Gesamtwert ca. 12.000 Euro)",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/taeglich-hardware-tagespreise-5923/",
+   "published": "2026-12-08T23:00:00Z",
+   "summary": "PCGH Weihnachtsgewinnspiel 2026: täglich Technik-Preise (Gesamtwert ca. 12.000 Euro). Von PC Games Hardware, Teilnahme bis 24.12.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-12-24",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "AnimaniA-Adventskalender 2026: 24 Türchen mit Anime-/Manga-Gewinnen",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/24-tuerchen-mit-anime-manga-gewinnen-5924/",
+   "published": "2026-12-08T23:00:00Z",
+   "summary": "AnimaniA-Adventskalender 2026: 24 Türchen mit Anime-/Manga-Gewinnen. Von AnimaniA, Teilnahme bis 24.12.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-12-24",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "24 Sachpreise (u. a. Thermomix, Gartensauna, PlayStation) beim Antenne Glöckchenspiel",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/antenne-gloeckchenspiel-24-sachpreise-5905/",
+   "published": "2026-12-08T23:00:00Z",
+   "summary": "24 Sachpreise (u. a. Thermomix, Gartensauna, PlayStation) beim Antenne Glöckchenspiel. Von Antenne Brandenburg (rbb), Teilnahme bis 26.12.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-12-26",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "25-teiliger RUKO Spiralbohrer-Satz mit FLOWSTEP-Spitze (Werkzeugforum)",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/ruko-spiralbohrer-satz-25-teilig-5896/",
+   "published": "2026-12-08T23:00:00Z",
+   "summary": "25-teiliger RUKO Spiralbohrer-Satz mit FLOWSTEP-Spitze (Werkzeugforum). Von Werkzeugforum (Josef Schneider redaktion24), Teilnahme bis 31.12.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-12-31",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "Apple iPad 11 Zoll Gewinnspiel bei Stadtwerke Karlsruhe",
+   "link": "https://www.mydealz.de/diskussion/apple-ipad-11-zoll-gewinnspiel-bei-stadtwerke-karlsruhe-2891302?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=apple-ipad-11-zoll-gewinnspiel-bei-stadtwerke-karlsruhe-2891302",
+   "published": "2026-12-08T07:43:31Z",
+   "summary": "Die Stadtwerke Karlsruhe haben ein Gewinnspiel, das in Verbindung mit einem kleinen Browser-Spiel steht. Mitmachen kann jeder, auch wer kein Kunde dort ist. Einfach das Spiel kurz durchspielen (dauert 1-2 Minuten) und s…",
+   "source": "mydealz Gruppe Gewinnspiele",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": null,
+   "excluded": null,
+   "dup_of": "https://www.mydealz.de/diskussion/apple-ipad-11-zoll-gewinnspiel-bei-stadtwerke-karlsruhe-2891302",
+   "flags": []
+  },
+  {
+   "title": "BBBank Appvent: Chance auf bis zu 1.000 Euro sichern",
+   "link": "https://www.mydealz.de/diskussion/bbbank-appvent-chance-auf-bis-zu-1000-euro-sichern-2889881?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=bbbank-appvent-chance-auf-bis-zu-1000-euro-sichern-2889881",
+   "published": "2026-12-05T19:25:40Z",
+   "summary": "BBBank Appvent Einloggen, Los aktivieren und täglich Gewinne sichern! Im Dezember wird Banking zum Gewinnspiel. Mit dem BBBank Appvent belohnen wir Ihre Treue und laden Sie ein, unsere BBBank Banking-App noch besser ken…",
+   "source": "mydealz Gruppe Gewinnspiele",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": null,
+   "excluded": "Konto/Registrierung nötig",
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "Adventskalender Stadtwerke Bitterfeld-Wolfen",
+   "link": "https://www.mydealz.de/diskussion/adventskalender-stadtwerke-bitterfeld-wolfen-2888150?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=adventskalender-stadtwerke-bitterfeld-wolfen-2888150",
+   "published": "2026-12-03T07:06:53Z",
+   "summary": "Hallo Zusammen, die Stadtwerke Bitterfeld-Wolfen haben einen Adventskalender mit attraktiven Preisen veröffentlicht. Nur für Bürger der Region. Viel Spaß beim gewinnen.. Adventskalender Stadtwerke Bitterfeld-Wolfen",
+   "source": "mydealz Gruppe Gewinnspiele",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": null,
+   "excluded": null,
+   "dup_of": "https://www.mydealz.de/diskussion/adventskalender-stadtwerke-bitterfeld-wolfen-2888150",
+   "flags": [
+    "regional"
+   ]
+  },
+  {
+   "title": "An welchen Adventkalenderaktionen nimmst du teil?",
+   "link": "https://www.mydealz.de/diskussion/an-welchen-adventkalenderaktionen-nimmst-du-teil-2887204?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=an-welchen-adventkalenderaktionen-nimmst-du-teil-2887204",
+   "published": "2026-12-01T19:04:02Z",
+   "summary": "Hallo zusammen, sicherlich haben heute viele zu den digitalen und physischen Adventskalender gegriffen. An welchen digitalen Adventskalenderaktionen nimmt Ihr teil? Welche lohnen sich aus eurer Sicht am meisten?",
+   "source": "mydealz Gruppe Gewinnspiele",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": null,
+   "excluded": "Diskussionsbeitrag",
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "[Gewinnspiel] 10 × 2,5 kg bosch SOFT mini Hundefutter gewinnen – bis 06.12.2026",
+   "link": "https://www.mydealz.de/diskussion/gewinnspiel-10-25-kg-bosch-soft-mini-hundefutter-gewinnen-bis-06122026-2886958?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=gewinnspiel-10-25-kg-bosch-soft-mini-hundefutter-gewinnen-bis-06122026-2886958",
+   "published": "2026-12-01T13:23:18Z",
+   "summary": "Auf der Facebook-Seite „Mein Chihuahua“ findet aktuell ein Adventsgewinnspiel mit bosch Tiernahrung statt. Verlost werden insgesamt zehn Futtersäcke à 2,5 kg bosch SOFT mini Perlhuhn & Süßkartoffel. Teilnahme kostenlos…",
+   "source": "mydealz Gruppe Gewinnspiele",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-12-06",
+   "excluded": "abgelaufen",
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "Aral Adventskalender 2026 - Rabattcoupons und Gewinne",
+   "link": "https://www.mydealz.de/diskussion/aral-adventskalender-2026-rabattcoupons-und-gewinne-2886836?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=aral-adventskalender-2026-rabattcoupons-und-gewinne-2886836",
+   "published": "2026-12-01T10:40:43Z",
+   "summary": "Der Aral Adventskalender ist wieder da: Vom 1. bis 24. Dezember 2026 gibt es jeden Tag ein neues Türchen mit Tagesfrage und Tagespreis. Zusätzlich gibt es einen Hauptgewinn und einen Sondergewinn für Newsletter-Abonnent…",
+   "source": "mydealz Gruppe Gewinnspiele",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-12-24",
+   "excluded": null,
+   "dup_of": "https://www.mydealz.de/diskussion/aral-adventskalender-2026-rabattcoupons-und-gewinne-2886836",
+   "flags": [
+    "newsletter"
+   ]
+  },
+  {
+   "title": "BahnBonus Adventskalender 2026: Täglich bis 24.Dez ein Türchen in der BahnBonus App öffnen",
+   "link": "https://www.mydealz.de/diskussion/bahnbonus-adventskalender-2026-taglich-bis-24dez-ein-turchen-in-der-bahnbonus-app-offnen-2886571?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=bahnbonus-adventskalender-2026-taglich-bis-24dez-ein-turchen-in-der-bahnbonus-app-offnen-2886571",
+   "published": "2026-12-01T02:35:58Z",
+   "summary": "Weihnachten steht vor der Tür und die Deutsche Bahn hat auch dieses Jahr wieder einen Adventskalender für BahnBonus-Mitglieder am Start! Am besten täglich kurz in die BahnBonus-App schauen und kein Türchen verpassen. Te…",
+   "source": "mydealz Gruppe Gewinnspiele",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": null,
+   "excluded": null,
+   "dup_of": "https://www.mydealz.de/diskussion/bahnbonus-adventskalender-2026-taglich-bis-24dez-ein-turchen-in-der-bahnbonus-app-offnen-2886571",
+   "flags": []
+  },
+  {
+   "title": "Gewinnspiel im Wert von 88€ [Brettspiel]: Brettspiel Helden müssen draussen bleiben + Erweiterung",
+   "link": "https://www.mydealz.de/diskussion/gewinnpsiel-brettspiel-helden-mussen-draussen-bleiben-erweiterung-88eur-uvp-2886009?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=gewinnpsiel-brettspiel-helden-mussen-draussen-bleiben-erweiterung-88eur-uvp-2886009",
+   "published": "2026-11-30T11:01:09Z",
+   "summary": "Gewinnspiel für das Brettspiel Helden müssen draussen bleiben + Erweiterung von Brettabend auf Instagram https://brettabend.de/news/weihnachts-gewinnspiel So machst du auf Instagram mit Das Gewinnspiel läuft auf unserem…",
+   "source": "mydealz Gruppe Gewinnspiele",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": null,
+   "excluded": "Social-Media-Teilnahme",
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "Hat jemand QR-Code für das Mediamarkt Puzzel Gewinnspiel?",
+   "link": "https://www.mydealz.de/diskussion/hat-jemand-qr-code-fur-das-mediamarkt-puzzel-gewinnspiel-2885944?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=hat-jemand-qr-code-fur-das-mediamarkt-puzzel-gewinnspiel-2885944",
+   "published": "2026-11-30T09:54:20Z",
+   "summary": "War schön jemand beim Mediamarkt und hat den Qr um das Puzzel zu vervollständigen?",
+   "source": "mydealz Gruppe Gewinnspiele",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": null,
+   "excluded": "Diskussionsbeitrag",
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "ROSSMANN App-Adventskalender: Über 1 Mio. Gratisartikel gewinnen!",
+   "link": "https://www.mydealz.de/diskussion/rossmann-app-adventskalender-uber-1-mio-gratisartikel-gewinnen-2884845?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=rossmann-app-adventskalender-uber-1-mio-gratisartikel-gewinnen-2884845",
+   "published": "2026-11-28T15:06:00Z",
+   "summary": "Vom 01.12. bis 24.12.2026 gibt es in der ROSSMANN-App jeden Tag ein neues Türchen mit der Chance auf tolle Gratisartikel. So könnt ihr teilnehmen: ROSSMANN-App herunterladen Vollständig registrieren Täglich das jeweilig…",
+   "source": "mydealz Gruppe Gewinnspiele",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-12-24",
+   "excluded": "Konto/Registrierung nötig",
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "Joybuy Lokal Berlin Pop Up mit Gewinnspiel",
+   "link": "https://www.mydealz.de/diskussion/joybuy-lokal-berlin-pop-up-mit-gewinnspiel-2881871?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=joybuy-lokal-berlin-pop-up-mit-gewinnspiel-2881871",
+   "published": "2026-11-25T20:52:42Z",
+   "summary": "Hallo zusammen, gerade habe ich von folgendem Event in Berlin mitbekommen. Joybuy baut gerade seine Marktpräsenz in Deutschland aus. In diesem Anlass und aufgrund des Black Friday Sales haben sie ein Pop Up am Uberplatz…",
+   "source": "mydealz Gruppe Gewinnspiele",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": null,
+   "excluded": null,
+   "dup_of": "https://www.mydealz.de/diskussion/joybuy-lokal-berlin-pop-up-mit-gewinnspiel-2881871",
+   "flags": []
+  },
+  {
+   "title": "Anker SOLIX / SolarMars: Glücksrad vorzeitig beendet – bereits gewonnene Gutscheine plötzlich ungültig!",
+   "link": "https://www.mydealz.de/diskussion/anker-solix-solarmars-glucksrad-vorzeitig-beendet-bereits-gewonnene-gutscheine-plotzlich-ungultig-2879591?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=anker-solix-solarmars-glucksrad-vorzeitig-beendet-bereits-gewonnene-gutscheine-plotzlich-ungultig-2879591",
+   "published": "2026-11-23T13:17:50Z",
+   "summary": "Hallo zusammen, hat noch jemand von euch heute diese E-Mail von SolarMars zur Anker-SOLIX-Glücksrad-Aktion erhalten? Ursprünglich sollte das Glücksrad vom 03.11. bis zum 05.12.2026 laufen. Nun wurden die Teilnahmebeding…",
+   "source": "mydealz Gruppe Gewinnspiele",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-12-05",
+   "excluded": "abgelaufen",
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "Amazon Glückrad in Amazon App: Gutscheine auf Playmobil Boss Calvin Klein Joop Delonghi Philips Skechers Jack Jones Whiskas ESN More",
+   "link": "https://www.mydealz.de/diskussion/amazon-gluckrad-in-amazon-app-gutscheine-auf-playmobil-boss-delonghi-philips-2877960?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=amazon-gluckrad-in-amazon-app-gutscheine-auf-playmobil-boss-delonghi-philips-2877960",
+   "published": "2026-11-21T12:55:00Z",
+   "summary": "Aktion ist ausschließlich in der App verfügbar. https://www.amazon.de/b?_encoding=UTF8&node=216387986031 Ein Versuch pro Tag und Account. Das komplette Kleingedruckte: Geschäftsbedingungen Allgemeine Geschäftsbedingunge…",
+   "source": "mydealz Gruppe Gewinnspiele",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": null,
+   "excluded": "Konto/Registrierung nötig",
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "McCain Gewinnspiel - 5.000€ bar gewinnen",
+   "link": "https://www.mydealz.de/diskussion/mccain-gewinnspiel-5000eur-bar-gewinnen-2875742?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=mccain-gewinnspiel-5000eur-bar-gewinnen-2875742",
+   "published": "2026-11-19T09:59:42Z",
+   "summary": "Hey Leute, McCain veranstaltet aktuell ein Gewinnspiel, bei dem ihr 5.000 € Cash gewinnen könnt: Für die Teilnahme müsst ihr nur 2 Produkte kaufen, euren Bon hochladen und anschließend landet ihr im Lostopf. Darüber hin…",
+   "source": "mydealz Gruppe Gewinnspiele",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": null,
+   "excluded": null,
+   "dup_of": "https://www.mydealz.de/diskussion/mccain-gewinnspiel-5000eur-bar-gewinnen-2875742",
+   "flags": []
+  },
+  {
+   "title": "[Gewinnspiel] BIGbalance Health: Smartwatch + 10× BLACKROLL Nacken-Sets – kostenlos registrieren",
+   "link": "https://www.mydealz.de/diskussion/gewinnspiel-bigbalance-health-smartwatch-10-blackroll-nacken-sets-kostenlos-registrieren-2871829?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=gewinnspiel-bigbalance-health-smartwatch-10-blackroll-nacken-sets-kostenlos-registrieren-2871829",
+   "published": "2026-11-15T12:43:01Z",
+   "summary": "Ich habe letztes Jahr selbst beim BIGbalance-Gewinnspiel mitgemacht und teile es deshalb hier mit euch. Die BIG direkt gesund verlost über ihr Gesundheitsportal BIGbalance Health 11 Preise unter allen Neuregistrierungen…",
+   "source": "mydealz Gruppe Gewinnspiele",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": null,
+   "excluded": "Konto/Registrierung nötig",
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "Shoop Black-Friday Aktion mit gewinnen bis zu 55.555€ | Kostenlose Teilnahme mit beliebig vielen Tickets",
+   "link": "https://www.mydealz.de/diskussion/shoop-black-friday-aktion-mit-gewinnen-bis-zu-55555eur-kostenlose-teilnahme-mit-beliebig-vielen-tickets-2871400?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=shoop-black-friday-aktion-mit-gewinnen-bis-zu-55555eur-kostenlose-teilnahme-mit-beliebig-vielen-tickets-2871400",
+   "published": "2026-11-14T17:44:56Z",
+   "summary": "Shoop Black November 2026: Gewinne im Gesamtwert von 55.555 € gewinnen und Tickets sammeln Bei Shoop läuft aktuell die Black-Friday-Aktion vom 02.11. bis 06.12.2026. Insgesamt gibt es Preise im Wert von 55.555 € zu gewi…",
+   "source": "mydealz Gruppe Gewinnspiele",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-12-06",
+   "excluded": "abgelaufen",
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "GTA VI 10.000 Keys Gewinnspiel",
+   "link": "https://www.mydealz.de/diskussion/gta-vi-10000-keys-gewinnspiel-2870444?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=gta-vi-10000-keys-gewinnspiel-2870444",
+   "published": "2026-11-13T09:50:08Z",
+   "summary": "Hallo GTA VI Fans, durch Zufall bin ich auf kick.com gestossen. Dort werden 10.000 GTA VI Keys verschenkt. Man muss sicht nicht registrieren, ich habs trotzdem mal gemacht. Ist kein großes Ding. Das wollte ich Euch als…",
+   "source": "mydealz Gruppe Gewinnspiele",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": null,
+   "excluded": null,
+   "dup_of": "https://www.mydealz.de/diskussion/gta-vi-10000-keys-gewinnspiel-2870444",
+   "flags": []
+  },
+  {
+   "title": "Magenta Moments - Neu - Jeden Mittwoch Glücksrad - 18.11.2028 Domino‘s-Gutscheine 5€",
+   "link": "https://www.mydealz.de/diskussion/magenta-moments-neu-jeden-mittwoch-glucksrad-heute-nordsee-gutscheine-5eur-2869106?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=magenta-moments-neu-jeden-mittwoch-glucksrad-heute-nordsee-gutscheine-5eur-2869106",
+   "published": "2026-11-11T14:35:30Z",
+   "summary": "Neu: Am „Magenta Mittwoch“ gibt’s jede Woche Überraschungen Ab sofort liefert Magenta Moments jeden Mittwoch gute Gründe, in die MeinMagenta App zu schauen. Denn ab heute startet der „Magenta Mittwoch“ voller Aktionen,…",
+   "source": "mydealz Gruppe Gewinnspiele",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": null,
+   "excluded": null,
+   "dup_of": "https://www.mydealz.de/diskussion/magenta-moments-neu-jeden-mittwoch-glucksrad-heute-nordsee-gutscheine-5eur-2869106",
+   "flags": []
+  },
+  {
+   "title": "Cooles fritz-kola Gewinnspiel in der Gastro",
+   "link": "https://www.mydealz.de/diskussion/cooles-fritz-kola-gewinnspiel-in-der-gastro-2863920?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=cooles-fritz-kola-gewinnspiel-in-der-gastro-2863920",
+   "published": "2026-11-03T07:34:44Z",
+   "summary": "GRATIS Lunch gewinnen. https://fritz.win/ Lunch & fritz-kola kaufen, Bon hochladen und mit Glück das Essen bis zu 25€ bezahlt bekommen. Jede 5te gültige Teilnahme gewinnt. Aktion geht bis zum 15.12.2026 Im Büro sind ein…",
+   "source": "mydealz Gruppe Gewinnspiele",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-12-15",
+   "excluded": null,
+   "dup_of": "https://www.mydealz.de/diskussion/cooles-fritz-kola-gewinnspiel-in-der-gastro-2863920",
+   "flags": []
+  },
+  {
+   "title": "[Magenta Moments] Glücksrad mit 10.000x 5 € BON BON Restaurant-Gutscheinen",
+   "link": "https://www.mydealz.de/diskussion/magenta-moments-glucksrad-mit-10000x-5-eur-bon-bon-restaurant-gutscheinen-2860464?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=magenta-moments-glucksrad-mit-10000x-5-eur-bon-bon-restaurant-gutscheinen-2860464",
+   "published": "2026-10-28T09:21:20Z",
+   "summary": "Die Telekom feiert den 4. Geburtstag von Magenta Moments und hat zu diesem Anlass ein Geburtstags-Glücksrad gestartet. Insgesamt werden 10.000 BON BON Restaurant-Gutscheine im Wert von je 5 € verlost. Die Gutscheine sin…",
+   "source": "mydealz Gruppe Gewinnspiele",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": null,
+   "excluded": null,
+   "dup_of": "https://www.mydealz.de/diskussion/magenta-moments-glucksrad-mit-10000x-5-eur-bon-bon-restaurant-gutscheinen-2860464",
+   "flags": []
+  },
+  {
+   "title": "Kinder Pingui Sitzsack – Gewinnspiel",
+   "link": "https://www.mydealz.de/diskussion/kinder-pingui-sitzsack-gewinnspiel-2857193?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=kinder-pingui-sitzsack-gewinnspiel-2857193",
+   "published": "2026-10-21T16:21:06Z",
+   "summary": "https://www.kinder.com/de/de/xp/pingui-danke/ Kauft eine Aktionspackung, mit etwas Glück 1 von 10.000 Funzy Family Sitzsäcken gewinnen Teilnahmeschluss: 19.01.2027 Teilnahme ab 18 Jahren mit Wohnsitz in Deutschland",
+   "source": "mydealz Gruppe Gewinnspiele",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2027-01-19",
+   "excluded": null,
+   "dup_of": "https://www.mydealz.de/diskussion/kinder-pingui-sitzsack-gewinnspiel-2857193",
+   "flags": []
+  },
+  {
+   "title": "LVM Gaming Season 08 Gewinnspiel",
+   "link": "https://www.mydealz.de/diskussion/lvm-gaming-season-08-gewinnspiel-2846816?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=lvm-gaming-season-08-gewinnspiel-2846816",
+   "published": "2026-10-01T14:17:21Z",
+   "summary": "Es gibt von LVM Gaming eine neue Season, mit einem Gewinnspiel. Die Season ist heute (01.10.2026) gestartet und geht bis Ende des Jahres. Codes findet man in Streams, bei Insta, YT und Code. Gewinnen kann man einen Gami…",
+   "source": "mydealz Gruppe Gewinnspiele",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2026-10-01",
+   "excluded": "abgelaufen",
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "mydealz Inktober 2026: 31 Tage, 31 Begriffe - eure Kreativität ist gefragt!",
+   "link": "https://www.mydealz.de/diskussion/mydealz-inktober-2026-31-tage-31-begriffe-eure-kreativitat-ist-gefragt-2843262?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=mydealz-inktober-2026-31-tage-31-begriffe-eure-kreativitat-ist-gefragt-2843262",
+   "published": "2026-10-01T07:16:00Z",
+   "summary": "Der mydealz Inktober ist zurück! (party) <3 :p Der Oktober steht wieder vor der Tür. Die Tage werden kürzer, die Paketzusteller haben vor Black Friday noch einmal kurz Gelegenheit durchzuatmen und irgendwo beginnt berei…",
+   "source": "mydealz Gruppe Gewinnspiele",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": null,
+   "excluded": "kein Gewinnspiel",
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "Deutsch-Polnischer Freundschaftspass - 30.000 Gratis-Bahnpässe für Deutschland - 18-27 Jahre - Bewerbung bis 22.09.",
+   "link": "https://www.mydealz.de/diskussion/deutsch-polnischer-freundschaftspass-60000-gratis-bahnpasse-18-27-jahre-bewerbung-bis-2209-2841937?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=deutsch-polnischer-freundschaftspass-60000-gratis-bahnpasse-18-27-jahre-bewerbung-bis-2209-2841937",
+   "published": "2026-09-20T20:58:42Z",
+   "summary": "Zum 35. Jubiläum der deutsch-polnischen Freundschaft werden insgesamt 60.000 kostenlose Freundschaftspässe vergeben – davon 30.000 für Teilnehmer aus Deutschland. https://freundschaftspass.de Mit dem Pass könnt ihr an 7…",
+   "source": "mydealz Gruppe Gewinnspiele",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": "2027-09-22",
+   "excluded": "kein Gewinnspiel",
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "Gratis 1 Monat Bild Plus - endet automatisch | Bild+ umsonst - selbstendend | Verlosung - Gewinnspiel",
+   "link": "https://www.mydealz.de/diskussion/gratis-1-monat-bild-plus-endet-automatisch-bild-umsonst-selbstendend-verlosung-gewinnspiel-2841025?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=gratis-1-monat-bild-plus-endet-automatisch-bild-umsonst-selbstendend-verlosung-gewinnspiel-2841025",
+   "published": "2026-09-18T11:55:23Z",
+   "summary": "Ihr bekommt über den Link zum Oktoberfest 1 Monat Bild+ (BILD PLUS) Kostenlos. Es ENDET AUTOMATISCH - keine Kündigung notwendig. WIE GEHT‘S? -> 1. Deal-Link anklicken -> 2. Ganz runter scrollen -> 3. Unten rechts auf da…",
+   "source": "mydealz Gruppe Gewinnspiele",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": null,
+   "excluded": null,
+   "dup_of": "https://www.mydealz.de/diskussion/gratis-1-monat-bild-plus-endet-automatisch-bild-umsonst-selbstendend-verlosung-gewinnspiel-2841025",
+   "flags": []
+  },
+  {
+   "title": "Media Markt App Puzzle Teile Sammeln und Surface gewinnen",
+   "link": "https://www.mydealz.de/diskussion/media-markt-app-puzzle-teile-sammeln-und-surface-gewinnen-2840214?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=media-markt-app-puzzle-teile-sammeln-und-surface-gewinnen-2840214",
+   "published": "2026-09-16T17:52:46Z",
+   "summary": "Hi, grade in der App gesehen aber keine Ahnung wie man es lösen soll. Mir fehlen 3 Teile.",
+   "source": "mydealz Gruppe Gewinnspiele",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": null,
+   "excluded": "Konto/Registrierung nötig",
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "LaRoche Posay Routine Produktprobe (Gewinnspiel, Freebie)",
+   "link": "https://www.mydealz.de/diskussion/laroche-posay-routine-produktprobe-gewinnspiel-freebie-2838711?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=laroche-posay-routine-produktprobe-gewinnspiel-freebie-2838711",
+   "published": "2026-09-13T13:15:58Z",
+   "summary": "https://campaigns.larocheposay.de/quiz/1832775_1221/larocheposaygewinnspiel.html?fbclid=PAb21jcAUTgFdwZG9mAmV4dG4DYWVtATAAYWRpZAGrOvolvyoUc3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGnESaKyC5gFRpLVb4W_jzu5Gv7Yt5NNnBUAS6WbSnyV…",
+   "source": "mydealz Gruppe Gewinnspiele",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": null,
+   "excluded": null,
+   "dup_of": "https://www.mydealz.de/diskussion/laroche-posay-routine-produktprobe-gewinnspiel-freebie-2838711",
+   "flags": []
+  },
+  {
+   "title": "Kino Gratis - Film: Adams Acht | Preview 14.09.2026 - 10x Städte | Ticket kostenlos - u.a. Berlin, Dresden, Hamburg, Käln, München …",
+   "link": "https://www.mydealz.de/diskussion/kino-gratis-film-adams-acht-preview-14092026-10x-stadte-2835026?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=kino-gratis-film-adams-acht-preview-14092026-10x-stadte-2835026",
+   "published": "2026-09-04T13:33:21Z",
+   "summary": "Gratis Ticket über den Link sichern https://event.spiegel.de/Kino-10/5042919/ ADAMS ACHT Zum Trailer Ratzeburg, Ende der Fünfziger Jahre. Eine Kleinstadt an der Grenze zur DDR. Hier unterrichtet der Lehrer Karl Adam und…",
+   "source": "mydealz Gruppe Gewinnspiele",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": null,
+   "excluded": "kein Gewinnspiel",
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "Captcha chess",
+   "link": "https://www.mydealz.de/diskussion/captcha-chess-2831290?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=captcha-chess-2831290",
+   "published": "2026-08-27T12:34:24Z",
+   "summary": "Was soll das?? (lol) (lol)",
+   "source": "mydealz Gruppe Gewinnspiele",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": null,
+   "excluded": "kein Gewinnspiel",
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "Trader 2026 – Die mydealz-Spielgruppe",
+   "link": "https://www.mydealz.de/diskussion/trader26-die-mydealz-spielgruppe-2825271?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=trader26-die-mydealz-spielgruppe-2825271",
+   "published": "2026-08-15T10:36:39Z",
+   "summary": "Wer hat Lust, Trader 2026 dieses Jahr nicht einfach alleine zu spielen, sondern gemeinsam mit anderen mydealzern eine kleine Spielgruppe mit maximal 20 Teilnehmern zu starten? Die Idee: unterschiedliche Strategien auspr…",
+   "source": "mydealz Gruppe Gewinnspiele",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": null,
+   "excluded": "kein Gewinnspiel",
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "Ameropa Gewinnspiel: 2 Nächte im Hotel in Zermatt gewinnen",
+   "link": "https://www.kostenlos.de/ameropa-gewinnspiel",
+   "published": "2023-04-28T14:00:24Z",
+   "summary": "Beim Adventsgewinnspiel von Ameropa-Reisen gibt es jede Adventswoche einen neuen Preis. Zum 2. Advent verlost Ameropa einen Hotelgutschein für 2 Personen und 2 Nächte inklusive … weiterlesen>> Der Beitrag Ameropa Gewinn…",
+   "source": "kostenlos.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": null,
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "BookBeat 60 Tage gratis testen: ZEIT Verbrechen, QualityLand, Noah u.v.m.",
+   "link": "https://www.kostenlos.de/bookbeat-gratis-testen",
+   "published": "2020-12-21T09:00:00Z",
+   "summary": "Ihr seid auf der Suche nach einer Hörbuch-Flatrate , bei der ihr auch neue Titel unbegrenzt streamen könnt? Dann wird euch die Audible-Alternative „BookBeat“ mit … weiterlesen>> Der Beitrag BookBeat 60 Tage gratis teste…",
+   "source": "kostenlos.de",
+   "first_seen": "2026-12-10T02:59:29Z",
+   "deadline": null,
+   "excluded": "kein Gewinnspiel",
+   "dup_of": null,
+   "flags": []
+  },
   {
    "title": "Familyflair Gewinnspiel: Familyflair Adventskalender: Preise für die ganze Familie",
    "link": "https://www.4kleeblatt.de/familyflair-gewinnspiel-familienpreise-gewinnen/",
@@ -254,7 +1176,13 @@
    "deadline": "2026-12-16",
    "excluded": null,
    "dup_of": null,
-   "flags": []
+   "flags": [],
+   "also": [
+    {
+     "source": "gewinnspielchecker.de",
+     "link": "https://gewinnspielchecker.de/gewinnspiel/2-tickets-carrie-best-of-cinema-5908/"
+    }
+   ]
   },
   {
    "title": "Disney-Geschenke (Wunschgewinn), u. a. Stitch-Isolierbecher und Toy-Story-Paket",
@@ -746,7 +1674,13 @@
    "deadline": null,
    "excluded": null,
    "dup_of": null,
-   "flags": []
+   "flags": [],
+   "also": [
+    {
+     "source": "mydealz Gruppe Gewinnspiele",
+     "link": "https://www.mydealz.de/diskussion/apple-ipad-11-zoll-gewinnspiel-bei-stadtwerke-karlsruhe-2891302?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=apple-ipad-11-zoll-gewinnspiel-bei-stadtwerke-karlsruhe-2891302"
+    }
+   ]
   },
   {
    "title": "LED-Lichterpaket von Lepro beim Kostenlos.de-Adventskalender gewinnen",
@@ -768,7 +1702,7 @@
    "source": "gewinnspielchecker.de",
    "first_seen": "2026-12-08T22:00:25Z",
    "deadline": "2026-12-09",
-   "excluded": null,
+   "excluded": "abgelaufen",
    "dup_of": null,
    "flags": []
   },
@@ -780,7 +1714,7 @@
    "source": "gewinnspielchecker.de",
    "first_seen": "2026-12-08T22:00:25Z",
    "deadline": "2026-12-09",
-   "excluded": null,
+   "excluded": "abgelaufen",
    "dup_of": null,
    "flags": []
   },
@@ -2186,6 +3120,12 @@
    "dup_of": null,
    "flags": [
     "regional"
+   ],
+   "also": [
+    {
+     "source": "mydealz Gruppe Gewinnspiele",
+     "link": "https://www.mydealz.de/diskussion/adventskalender-stadtwerke-bitterfeld-wolfen-2888150?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=adventskalender-stadtwerke-bitterfeld-wolfen-2888150"
+    }
    ]
   },
   {
@@ -2386,6 +3326,12 @@
    "dup_of": null,
    "flags": [
     "newsletter"
+   ],
+   "also": [
+    {
+     "source": "mydealz Gruppe Gewinnspiele",
+     "link": "https://www.mydealz.de/diskussion/aral-adventskalender-2026-rabattcoupons-und-gewinne-2886836?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=aral-adventskalender-2026-rabattcoupons-und-gewinne-2886836"
+    }
    ]
   },
   {
@@ -2398,7 +3344,13 @@
    "deadline": null,
    "excluded": null,
    "dup_of": null,
-   "flags": []
+   "flags": [],
+   "also": [
+    {
+     "source": "mydealz Gruppe Gewinnspiele",
+     "link": "https://www.mydealz.de/diskussion/bahnbonus-adventskalender-2026-taglich-bis-24dez-ein-turchen-in-der-bahnbonus-app-offnen-2886571?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=bahnbonus-adventskalender-2026-taglich-bis-24dez-ein-turchen-in-der-bahnbonus-app-offnen-2886571"
+    }
+   ]
   },
   {
    "title": "Gewinnspiel im Wert von 88€ [Brettspiel]: Brettspiel Helden müssen draussen bleiben + Erweiterung",
@@ -2458,7 +3410,13 @@
    "deadline": null,
    "excluded": null,
    "dup_of": null,
-   "flags": []
+   "flags": [],
+   "also": [
+    {
+     "source": "mydealz Gruppe Gewinnspiele",
+     "link": "https://www.mydealz.de/diskussion/joybuy-lokal-berlin-pop-up-mit-gewinnspiel-2881871?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=joybuy-lokal-berlin-pop-up-mit-gewinnspiel-2881871"
+    }
+   ]
   },
   {
    "title": "Anker SOLIX / SolarMars: Glücksrad vorzeitig beendet – bereits gewonnene Gutscheine plötzlich ungültig!",
@@ -2518,7 +3476,13 @@
    "deadline": null,
    "excluded": null,
    "dup_of": null,
-   "flags": []
+   "flags": [],
+   "also": [
+    {
+     "source": "mydealz Gruppe Gewinnspiele",
+     "link": "https://www.mydealz.de/diskussion/mccain-gewinnspiel-5000eur-bar-gewinnen-2875742?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=mccain-gewinnspiel-5000eur-bar-gewinnen-2875742"
+    }
+   ]
   },
   {
    "title": "[Gewinnspiel] BIGbalance Health: Smartwatch + 10× BLACKROLL Nacken-Sets – kostenlos registrieren",
@@ -2554,7 +3518,13 @@
    "deadline": null,
    "excluded": null,
    "dup_of": null,
-   "flags": []
+   "flags": [],
+   "also": [
+    {
+     "source": "mydealz Gruppe Gewinnspiele",
+     "link": "https://www.mydealz.de/diskussion/gta-vi-10000-keys-gewinnspiel-2870444?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=gta-vi-10000-keys-gewinnspiel-2870444"
+    }
+   ]
   },
   {
    "title": "Magenta Moments - Neu - Jeden Mittwoch Glücksrad - 18.11.2028 Domino‘s-Gutscheine 5€",
@@ -2566,7 +3536,13 @@
    "deadline": null,
    "excluded": null,
    "dup_of": null,
-   "flags": []
+   "flags": [],
+   "also": [
+    {
+     "source": "mydealz Gruppe Gewinnspiele",
+     "link": "https://www.mydealz.de/diskussion/magenta-moments-neu-jeden-mittwoch-glucksrad-heute-nordsee-gutscheine-5eur-2869106?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=magenta-moments-neu-jeden-mittwoch-glucksrad-heute-nordsee-gutscheine-5eur-2869106"
+    }
+   ]
   },
   {
    "title": "Events in Mainz: BLUE HOUR – Movie Night",
@@ -2602,7 +3578,13 @@
    "deadline": "2026-12-15",
    "excluded": null,
    "dup_of": null,
-   "flags": []
+   "flags": [],
+   "also": [
+    {
+     "source": "mydealz Gruppe Gewinnspiele",
+     "link": "https://www.mydealz.de/diskussion/cooles-fritz-kola-gewinnspiel-in-der-gastro-2863920?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=cooles-fritz-kola-gewinnspiel-in-der-gastro-2863920"
+    }
+   ]
   },
   {
    "title": "[Magenta Moments] Glücksrad mit 10.000x 5 € BON BON Restaurant-Gutscheinen",
@@ -2614,7 +3596,13 @@
    "deadline": null,
    "excluded": null,
    "dup_of": null,
-   "flags": []
+   "flags": [],
+   "also": [
+    {
+     "source": "mydealz Gruppe Gewinnspiele",
+     "link": "https://www.mydealz.de/diskussion/magenta-moments-glucksrad-mit-10000x-5-eur-bon-bon-restaurant-gutscheinen-2860464?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=magenta-moments-glucksrad-mit-10000x-5-eur-bon-bon-restaurant-gutscheinen-2860464"
+    }
+   ]
   },
   {
    "title": "Kinder Pingui Sitzsack – Gewinnspiel",
@@ -2626,7 +3614,13 @@
    "deadline": "2027-01-19",
    "excluded": null,
    "dup_of": null,
-   "flags": []
+   "flags": [],
+   "also": [
+    {
+     "source": "mydealz Gruppe Gewinnspiele",
+     "link": "https://www.mydealz.de/diskussion/kinder-pingui-sitzsack-gewinnspiel-2857193?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=kinder-pingui-sitzsack-gewinnspiel-2857193"
+    }
+   ]
   },
   {
    "title": "LVM Gaming Season 08 Gewinnspiel",
@@ -2674,7 +3668,13 @@
    "deadline": null,
    "excluded": null,
    "dup_of": null,
-   "flags": []
+   "flags": [],
+   "also": [
+    {
+     "source": "mydealz Gruppe Gewinnspiele",
+     "link": "https://www.mydealz.de/diskussion/gratis-1-monat-bild-plus-endet-automatisch-bild-umsonst-selbstendend-verlosung-gewinnspiel-2841025?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=gratis-1-monat-bild-plus-endet-automatisch-bild-umsonst-selbstendend-verlosung-gewinnspiel-2841025"
+    }
+   ]
   },
   {
    "title": "Media Markt App Puzzle Teile Sammeln und Surface gewinnen",
@@ -2698,7 +3698,13 @@
    "deadline": null,
    "excluded": null,
    "dup_of": null,
-   "flags": []
+   "flags": [],
+   "also": [
+    {
+     "source": "mydealz Gruppe Gewinnspiele",
+     "link": "https://www.mydealz.de/diskussion/laroche-posay-routine-produktprobe-gewinnspiel-freebie-2838711?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=laroche-posay-routine-produktprobe-gewinnspiel-freebie-2838711"
+    }
+   ]
   },
   {
    "title": "Kino Gratis - Film: Adams Acht | Preview 14.09.2026 - 10x Städte | Ticket kostenlos - u.a. Berlin, Dresden, Hamburg, Käln, München …",
