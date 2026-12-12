@@ -4,52 +4,52 @@
    "url": "https://gewinnspielchecker.de/feed.xml",
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-12T02:30:22Z",
+   "last_ok": "2026-12-12T18:07:21Z",
    "in_feed": 50,
-   "new_last_run": 0,
+   "new_last_run": 47,
    "fails": 0
   },
   "4kleeblatt.de": {
    "url": "https://www.4kleeblatt.de/feed/",
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-12T02:30:22Z",
+   "last_ok": "2026-12-12T18:07:21Z",
    "in_feed": 30,
-   "new_last_run": 3,
+   "new_last_run": 19,
    "fails": 0
   },
   "gewinnspielwelt.de": {
    "url": "https://www.gewinnspielwelt.de/feed/",
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-12T02:30:22Z",
+   "last_ok": "2026-12-12T18:07:21Z",
    "in_feed": 20,
-   "new_last_run": 2,
+   "new_last_run": 0,
    "fails": 0
   },
   "gewinnspiellotse.de": {
    "url": "https://gewinnspiellotse.de/feed/",
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-12T02:30:22Z",
+   "last_ok": "2026-12-12T18:07:21Z",
    "in_feed": 10,
-   "new_last_run": 8,
+   "new_last_run": 0,
    "fails": 0
   },
   "gewinnguide Adventskalender": {
    "url": "https://gewinnguide.de/gewinnspielkategorie/adventskalender/feed/",
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-12T02:30:22Z",
+   "last_ok": "2026-12-12T18:07:21Z",
    "in_feed": 10,
-   "new_last_run": 1,
+   "new_last_run": 0,
    "fails": 0
   },
   "mydealz Gruppe Gewinnspiele": {
    "url": "https://www.mydealz.de/rss/gruppe/gewinnspiele",
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-12T02:30:22Z",
+   "last_ok": "2026-12-12T18:07:21Z",
    "in_feed": 30,
    "new_last_run": 0,
    "fails": 0
@@ -58,16 +58,16 @@
    "url": "https://www.kostenlos.de/feed",
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-12T02:30:22Z",
+   "last_ok": "2026-12-12T18:07:21Z",
    "in_feed": 9,
-   "new_last_run": 8,
+   "new_last_run": 3,
    "fails": 0
   },
   "Region: FRIZZ Verlosungen": {
    "url": "https://frizzgehtaus.de/verlosung/index.rss",
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-12T02:30:22Z",
+   "last_ok": "2026-12-12T18:07:21Z",
    "in_feed": 10,
    "new_last_run": 0,
    "fails": 0
@@ -76,23 +76,24 @@
    "url": "https://sensor-magazin.de/feed/",
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-12T02:30:22Z",
+   "last_ok": "2026-12-12T18:07:21Z",
    "in_feed": 10,
-   "new_last_run": 0,
+   "new_last_run": 1,
    "fails": 0
   }
  },
- "updated": "2026-12-12T02:30:22Z",
+ "updated": "2026-12-12T18:07:21Z",
  "prefilter": {
-  "kept": 313,
-  "duplicates": 22,
+  "kept": 376,
+  "duplicates": 24,
   "excluded": {
-   "Social-Media-Teilnahme": 6,
+   "Social-Media-Teilnahme": 7,
    "abgelaufen": 18,
    "nur Kunden/Mitglieder": 4,
-   "Konto/Registrierung nötig": 11,
-   "kein Gewinnspiel": 38,
-   "Diskussionsbeitrag": 4
+   "Konto/Registrierung nötig": 12,
+   "kein Gewinnspiel": 40,
+   "Diskussionsbeitrag": 4,
+   "Kauf/Kassenbon nötig": 1
   }
  }
 }
