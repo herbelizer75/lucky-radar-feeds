@@ -11,6 +11,9 @@ Ausgabe:
   data/status.json       Zustand je Quelle (ok/Fehler, Anzahl, letzter Erfolg)
   data/pages/N.txt       die Kandidaten als kompakte Textseiten (<= PAGE_BYTES),
                          neueste zuerst – für Leser, die nur kleine Seiten verkraften
+  data/details.json      Zwischenspeicher der Vorprüfung (enrich.py) je Link
+  data/cards.json        Steckbriefe aller Kandidaten mit Urteil ok/unklar/raus/offen
+  data/orgs.json         Gedächtnis je Veranstalter-Domain (wie oft gesehen, ok, raus)
 """
 import email.utils
 import html
@@ -23,11 +26,14 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import enrich  # noqa: E402
 import prefilter  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
 KEEP_DAYS = 21
+ENRICH_BUDGET = 300      # höchstens so viele neue Vorprüfungen je Lauf
+ENRICH_SECONDS = 14 * 60  # Zeitgrenze der Vorprüfung je Lauf
 SUMMARY_CHARS = 220
 PAGE_BYTES = 24000
 TIMEOUT = 30
@@ -169,6 +175,34 @@ def main():
     stats = prefilter.apply(items, started.date())
     cands = [it for it in items if not it["excluded"] and not it["dup_of"]]
     n_pages = write_pages(cands)
+
+    # Vorprüfung ohne KI: Detailseiten, Veranstalterseite, Teilnahmebedingungen
+    today = started.date()
+    cache = load_json(DATA / "details.json", {})
+    links = {it["link"] for it in items}
+    cache = {k: v for k, v in cache.items() if k in links}
+    live = [c for c in cands if not c.get("deadline") or c["deadline"] >= today.isoformat()]
+    done, todo = enrich.run(live, cache, today, ENRICH_BUDGET, started.timestamp() + ENRICH_SECONDS)
+    orgs = build_orgs(cands, cache, today)
+    cards = []
+    for c in cands:
+        if c["link"] in cache:
+            cd = enrich.card(c, cache[c["link"]], today)
+            o = orgs.get(cd["domain"] or "")
+            cd["org_memory"] = {"gesehen": o["seen"], "ok": o["ok"], "raus": o["raus"]} if o else None
+        else:
+            cd = {"link": c["link"], "source": c["source"], "first_seen": c["first_seen"], "title": c["title"],
+                  "summary": c.get("summary", "")[:220], "deadline": c.get("deadline"), "flags": c.get("flags", []),
+                  "also": [a["link"] for a in c.get("also", [])], "verdict": "offen", "why": ["noch nicht vorgeprüft"]}
+        cards.append(cd)
+    vstats = {}
+    for cd in cards:
+        vstats[cd["verdict"]] = vstats.get(cd["verdict"], 0) + 1
+    status["enrich"] = {"neu_geprueft": done, "geplant": todo, "urteile": vstats}
+    (DATA / "details.json").write_text(json.dumps(cache, ensure_ascii=False, indent=0), encoding="utf-8")
+    (DATA / "orgs.json").write_text(json.dumps({"updated": stamp, "orgs": orgs}, ensure_ascii=False, indent=1), encoding="utf-8")
+    (DATA / "cards.json").write_text(json.dumps({"updated": stamp, "count": len(cards), "urteile": vstats, "cards": cards},
+                                                ensure_ascii=False, indent=0), encoding="utf-8")
     store = {"updated": stamp, "keep_days": KEEP_DAYS, "count": len(items), "pages": n_pages, "items": items}
     status["updated"] = stamp
     status["prefilter"] = stats
@@ -176,7 +210,31 @@ def main():
     (DATA / "items.json").write_text(json.dumps(store, ensure_ascii=False, indent=1), encoding="utf-8")
     (DATA / "status.json").write_text(json.dumps(status, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"gesamt {len(items)} Einträge, {new_total} neu; Vorfilter: {stats['kept']} Kandidaten, "
-          f"{stats['duplicates']} Dubletten, aussortiert {stats['excluded']}; {n_pages} Textseiten")
+          f"{stats['duplicates']} Dubletten, aussortiert {stats['excluded']}; {n_pages} Textseiten; "
+          f"Vorprüfung: {done} neu geprüft, Urteile {vstats}")
+
+
+def build_orgs(cands, cache, today):
+    """Gedächtnis je Veranstalter-Domain aus allen vorgeprüften Kandidaten der letzten Wochen."""
+    orgs = {}
+    for c in cands:
+        d = cache.get(c["link"])
+        if not d or not d.get("org_url"):
+            continue
+        cd = enrich.card(c, d, today)
+        dom = cd["domain"]
+        o = orgs.setdefault(dom, {"name": cd["org"], "seen": 0, "ok": 0, "raus": 0, "gruende": {}, "terms": 0, "imprint": 0})
+        o["seen"] += 1
+        o["name"] = o["name"] or cd["org"]
+        o["terms"] += bool(cd["checks"]["terms"])
+        o["imprint"] += bool(cd["checks"]["imprint"])
+        if cd["verdict"] == "ok":
+            o["ok"] += 1
+        elif cd["verdict"] == "raus":
+            o["raus"] += 1
+            for w in cd["why"]:
+                o["gruende"][w] = o["gruende"].get(w, 0) + 1
+    return orgs
 
 
 if __name__ == "__main__":

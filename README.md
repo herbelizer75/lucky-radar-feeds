@@ -8,6 +8,9 @@ sorgt dafür, dass die wöchentliche Lucky-Radar-Recherche nichts verpasst.
 - `data/candidates.json` – nur die Einträge, die den Vorfilter bestehen, ohne Dubletten (das liest die Wochenrecherche)
 - `data/status.json` – Zustand je Quelle und Vorfilter-Statistik
 - `data/pages/N.txt` – die Kandidaten als kleine Textseiten, neueste zuerst
+- `data/cards.json` – Steckbrief je Kandidat mit Urteil `ok` / `unklar` / `raus` / `offen` (das liest die tägliche Recherche)
+- `data/details.json` – Zwischenspeicher der Vorprüfung (jede Aktion wird nur einmal geprüft)
+- `data/orgs.json` – Gedächtnis je Veranstalter-Domain (gesehen, ok, raus mit Gründen)
 
 Keine KI, keine personenbezogenen Daten, nur Python-Standardbibliothek. Lokal testen: `python collector.py`.
 Quelle hinzufügen: Eintrag in `sources.json` (`name`, `url`, optional `"on": false`).
@@ -22,3 +25,19 @@ Quelle hinzufügen: Eintrag in `sources.json` (`name`, `url`, optional `"on": fa
 - Dubletten über alle Quellen zusammenfassen (`dup_of`, beim Original `also`)
 
 Aussortierte Einträge bleiben mit Grund (`excluded`) in `items.json`. Tests: `python -m unittest test_prefilter`.
+
+## Vorprüfung (`enrich.py`, ohne KI)
+
+Für jeden Kandidaten genau einmal: Detailseite der Fundstelle lesen (bei gewinnspielchecker.de die strukturierten
+Angaben „Auf einen Blick“), dem Link zur Aktion folgen, die Teilnahmebedingungen lesen. Feste Regeln suchen in
+Bedingungen > Aktionsseite > Fundstelle nach Konto/Registrierung, Social Media, Kauf, Wohnsitz DE/AT/CH, Frist,
+„beendet“, Newsletter-/Telefonpflicht, Datenweitergabe, Impressum, Datenschutz – jeweils mit dem belegenden Satz.
+Verneinungen („keine Registrierung erforderlich“), bedingte Klauseln („im Falle eines Facebook-Gewinnspiels …“) und
+Teilen-Knöpfe zählen nicht. Harte Ausschlüsse nur mit Beleg aus Bedingungen oder Aktionsseite; ein Verdacht nur aus
+der Fundstelle führt zu `unklar`. Höchstens 300 neue Prüfungen bzw. 14 Minuten je Lauf, 6 parallel, 1 s Abstand je Host.
+Es werden nur öffentliche Seiten gelesen (GET), nie etwas ausgefüllt oder abgeschickt. Tests: `python -m unittest test_enrich`.
+
+## Übertragung ins Dashboard (`to_comps.py`)
+
+Läuft in der täglichen Cloud-Recherche: `prepare` wandelt neue Steckbriefe in Dashboard-Einträge um (ohne Netz, ohne
+Profil), `finish` arbeitet die Ortsprüfung des Hilfsagenten ein und erzeugt die Schreibaufträge (je 50 Dokumente).

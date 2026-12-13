@@ -1,0 +1,231 @@
+"""Steckbriefe -> Dashboard-Einträge (comps), ohne KI. Läuft in der Cloud-Recherche per Bash.
+
+Schritt 1 (vorbereiten):
+  python to_comps.py prepare --cards cards.json --settings settings.json --known known.json --seen seen.json \
+                             --today YYYY-MM-DD --out OUT
+    settings.json  Daten von config/settings (categories, regions, excludedOrgs; das Profil wird nicht gelesen)
+    known.json     Liste bekannter comps: [{"id","url","dir","domain","title"}]
+    seen.json      Liste bereits bewerteter Links (config/feedstate.seen)
+  schreibt OUT/docs/<id>.json, OUT/classify.txt (eine Zeile je Eintrag für die Orts-/Kategorie-Prüfung),
+  OUT/state.json (Zwischenstand)
+
+Schritt 2 (Ortsprüfung einarbeiten, Schreibaufträge bauen):
+  python to_comps.py finish --out OUT [--classified classified.json] [--url ARTEFAKT-URL]
+    classified.json  {"<n>": {"ort": "Hamburg"|null, "ortsgebunden": true|false, "cat": "<Kategorie>"}}
+  schreibt OUT/writes_1.json … (je höchstens 50 Dokumente, Format für ArtifactData batch),
+  OUT/summary.json (Zahlen fürs Protokoll, neue seen-Links)
+
+Nur Python-Standardbibliothek. Keine Netzabrufe, keine personenbezogenen Daten.
+"""
+import argparse
+import json
+import os
+import re
+import sys
+import unicodedata
+from pathlib import Path
+
+ESTABLISHED = {"bild.de", "funke.fun", "lidl.de", "rewe.de", "edeka.de", "kaufland.de", "aldi-sued.de", "aldi-nord.de", "dm.de",
+               "rossmann.de", "tchibo.de", "ikea.com", "mediamarkt.de", "saturn.de", "otto.de", "lecker.de", "brigitte.de",
+               "chip.de", "computerbild.de", "autobild.de", "autozeitung.de", "focus.de", "stern.de", "spiegel.de", "zeit.de",
+               "faz.net", "sueddeutsche.de", "welt.de", "marieclaire.de", "bunte.de", "gala.de", "freundin.de", "burda.de",
+               "swr3.de", "swr.de", "hr3.de", "ffh.de", "ndr.de", "wdr.de", "br.de", "radiohamburg.de", "antenne.de",
+               "adac.de", "bahn.de", "tui.com", "hapag-lloyd.com", "hl-cruises.de", "coca-cola.de", "krombacher.de",
+               "ferrero.de", "haribo.com", "milka.de", "lindt.de", "nivea.de", "douglas.de", "samsung.com", "bosch.de",
+               "philips.de", "volkswagen.de", "outdoor-magazin.com", "kino.de", "deutschlandfunk.de", "radiodrei.de"}
+
+
+def slug(text, n=60):
+    t = unicodedata.normalize("NFKD", (text or "").lower())
+    t = "".join(c for c in t if not unicodedata.combining(c))
+    return re.sub(r"[^a-z0-9]+", "-", t).strip("-")[:n].strip("-")
+
+
+def doc_id(card):
+    if card.get("org_url") and card.get("domain"):
+        path = re.sub(r"^https?://[^/]+", "", card["org_url"]).split("?")[0].split("#")[0]
+        s = card["domain"] + "--" + (slug(path, 100) or slug(card["title"]))
+    else:
+        s = "verz--" + slug(card["title"], 100)
+    s = re.sub(r"[^a-z0-9._-]", "-", s.lower())
+    return s[:120].strip("-")
+
+
+def norm(s):
+    return re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKD", (s or "").lower()).encode("ascii", "ignore").decode())
+
+
+def domain_matches(card):
+    org, dom = norm(card.get("org")), norm((card.get("domain") or "").split(".")[0])
+    return bool(org and dom and (dom in org or org[:6] in dom))
+
+
+def region_of(card, regions):
+    text = " ".join(str(card.get(k) or "") for k in ("title", "summary", "org", "page_title", "org_url"))
+    for r in regions:
+        key = r.split(" ")[0]  # "Frankfurt am Main" -> "Frankfurt"
+        if re.search(rf"\b{re.escape(key)}", text, re.I):
+            return r
+    return None
+
+
+def build_doc(card, today, cats, regions, mem):
+    pre = card["verdict"]  # ok | unklar
+    st_terms = card.get("checks", {}).get("terms")
+    verif = "voll" if card.get("org_url") and st_terms else "teilweise" if card.get("org_url") else "verzeichnis"
+    established = card.get("domain") in ESTABLISHED or bool(mem and mem.get("ok", 0) >= 3 and mem.get("raus", 0) == 0)
+    cat = card.get("cat") if card.get("cat") in cats else "Sonstiges"
+    hints = card.get("why", []) + card.get("warn", [])
+    org = card.get("org") or card.get("domain") or "unbekannt"
+    dl = card.get("deadline")
+    prize = (card.get("prize") or card["title"])[:200]
+    if pre == "ok":
+        pitch = f"{prize} bei {org}" + (f", Teilnahme bis {dl[8:10]}.{dl[5:7]}.{dl[:4]}" if dl else "") + "."
+    else:
+        pitch = "Automatisch vorgeprüft, bitte selbst prüfen: " + "; ".join(hints) + "."
+    url = card.get("org_url") if (card.get("org_url") or "").startswith("https://") else None
+    news = {"ja": "veranstalter", "nein": "nein"}.get(card.get("news"), "unbekannt")
+    return {
+        "title": card["title"][:200], "org": org, "domain": card.get("domain"), "url": url,
+        "terms": card.get("terms_url") if (card.get("terms_url") or "").startswith("https://") else None,
+        "dir": card["link"], "sources": card.get("read", [])[:6],
+        "prize": prize, "cat": cat, "count": card.get("count"), "value": card.get("value"),
+        "valueBasis": "geschätzt" if card.get("value") else "unbekannt",
+        "start": None, "deadline": dl, "active": "ja" if dl and dl >= today else "unbekannt",
+        "elig": "Teilnahme aus Deutschland belegt." if card.get("de") == "ja" else "Teilnahmeberechtigung nicht automatisch belegt.",
+        "eligDE": card.get("de", "unbekannt"), "minAge": card.get("minAge"),
+        "freq": "unbekannt", "freqNote": card.get("mehrfach"),
+        "method": card.get("method") or "sonstiges", "fields": [], "login": False,
+        "captcha": card.get("captcha", "unbekannt"), "social": False, "receiptPart": False,
+        "news": news, "newsNote": "Werbeeinwilligung evtl. Pflicht" if news == "veranstalter" else None,
+        "purchase": "nein" if card.get("kauf") == "nein" else "unbekannt",
+        "flags": {"third_party_marketing_consent": True} if "Datenweitergabe an Dritte zu Werbezwecken" in hints else {},
+        "auto": "unklar", "autoNote": None, "q": None, "a": None, "aConf": "keine_frage",
+        "ev": {"official_terms_found": bool(st_terms), "imprint_found": bool(card.get("checks", {}).get("imprint")),
+               "privacy_policy_found": bool(card.get("checks", {}).get("privacy")), "organizer_identified": bool(card.get("org")),
+               "domain_matches_organizer": domain_matches(card), "established_organization": established,
+               "https": bool(card.get("checks", {}).get("https")), "excessive_data_collection": False, "unclear_sponsors": False,
+               "fake_urgency_or_too_good": False, "lookalike_domain": False},
+        "intensity": "unbekannt", "intensityWhy": None,
+        "verif": verif, "verifiedAt": today,
+        "facts": {"deadline": "verifiziert" if dl else "unbekannt", "value": "geschätzt" if card.get("value") else "unbekannt",
+                  "eligibility": "verifiziert" if card.get("de") == "ja" else "unbekannt", "frequency": "unbekannt",
+                  "newsletter": "verifiziert" if card.get("news") in ("ja", "nein") else "unbekannt", "answer": "unbekannt"},
+        "regional": region_of(card, regions), "pitch": pitch[:300], "found": today,
+        "pre": pre, "preHints": hints[:6], "belege": card.get("belege", [])[:5], "source": card.get("source"),
+    }
+
+
+def prepare(a):
+    cards = json.loads(Path(a.cards).read_text(encoding="utf-8"))["cards"]
+    st = json.loads(Path(a.settings).read_text(encoding="utf-8"))
+    st = st.get("data", st)
+    known = json.loads(Path(a.known).read_text(encoding="utf-8")) if a.known else []
+    seen = set(json.loads(Path(a.seen).read_text(encoding="utf-8"))) if a.seen else set()
+    cats = {c["name"]: c for c in st.get("categories", [])}
+    regions = st.get("regions", [])
+    excl = set(st.get("excludedOrgs", []))
+    k_ids = {k.get("id") for k in known}
+    k_urls = {u for k in known for u in (k.get("url"), k.get("dir")) if u}
+    k_titles = {norm(k.get("title"))[:40] for k in known if k.get("title")}
+    orgs = {}
+    out = Path(a.out)
+    (out / "docs").mkdir(parents=True, exist_ok=True)
+    count = {"karten": len(cards), "offen": 0, "schon_bekannt": 0, "raus": {}, "eingetragen_ok": 0, "eingetragen_selbst_pruefen": 0}
+    new_seen, rows, ids = [], [], set()
+
+    def drop(card, why):
+        count["raus"][why] = count["raus"].get(why, 0) + 1
+        new_seen.append(card["link"])
+        new_seen.extend(card.get("also", []))
+
+    for c in cards:
+        if c["link"] in seen:
+            continue
+        if c["verdict"] == "offen":
+            count["offen"] += 1
+            continue
+        if c["verdict"] == "raus":
+            drop(c, ", ".join(c.get("why", [])) or "raus")
+            continue
+        if c.get("deadline") and c["deadline"] < a.today:
+            drop(c, "abgelaufen")
+            continue
+        if c.get("domain") in excl:
+            drop(c, "Veranstalter ausgeschlossen")
+            continue
+        if cats.get(c.get("cat"), {}).get("off"):
+            drop(c, "Kategorie ausgeschlossen")
+            continue
+        i = doc_id(c)
+        if i in k_ids or i in ids or (c.get("org_url") in k_urls) or c["link"] in k_urls or norm(c["title"])[:40] in k_titles:
+            count["schon_bekannt"] += 1
+            new_seen.append(c["link"])
+            continue
+        doc = build_doc(c, a.today, cats, regions, c.get("org_memory"))
+        ids.add(i)
+        (out / "docs" / f"{i}.json").write_text(json.dumps(doc, ensure_ascii=False), encoding="utf-8")
+        n = len(rows) + 1
+        rows.append({"n": n, "id": i, "link": c["link"], "also": c.get("also", []), "pre": c["verdict"]})
+        orgs[n] = f"{n} | {c['title'][:110]} | {(c.get('org') or c.get('domain') or '-')[:40]} | {doc['cat']}"
+    (out / "classify.txt").write_text("\n".join(orgs.values()) + "\n", encoding="utf-8")
+    (out / "state.json").write_text(json.dumps({"rows": rows, "count": count, "new_seen": new_seen, "regions": regions,
+                                                "cats": list(cats)}, ensure_ascii=False), encoding="utf-8")
+    print(json.dumps({"zu_klaeren": len(rows), **count}, ensure_ascii=False))
+
+
+def finish(a):
+    out = Path(a.out)
+    state = json.loads((out / "state.json").read_text(encoding="utf-8"))
+    cls = json.loads(Path(a.classified).read_text(encoding="utf-8")) if a.classified else {}
+    regions, cats, count, new_seen = state["regions"], set(state["cats"]), state["count"], state["new_seen"]
+    keys = [r.split(" ")[0].lower() for r in regions]
+    writes = []
+    for r in state["rows"]:
+        p = out / "docs" / f"{r['id']}.json"
+        doc = json.loads(p.read_text(encoding="utf-8"))
+        k = cls.get(str(r["n"])) or {}
+        ort = (k.get("ort") or "").strip()
+        local = ort and any(key in ort.lower() for key in keys)
+        if k.get("ortsgebunden") and ort and not local:
+            count["raus"]["ortsgebunden außerhalb der Region"] = count["raus"].get("ortsgebunden außerhalb der Region", 0) + 1
+            new_seen.append(r["link"])
+            new_seen.extend(r["also"])
+            continue
+        if local and not doc.get("regional"):
+            doc["regional"] = next(rg for rg in regions if rg.split(" ")[0].lower() in ort.lower())
+        if k.get("cat") in cats:
+            doc["cat"] = k["cat"]
+        p.write_text(json.dumps(doc, ensure_ascii=False), encoding="utf-8")
+        writes.append({"collection": "comps", "doc_id": r["id"], "file_path": os.path.abspath(p), "op": "set"})
+        count["eingetragen_ok" if r["pre"] == "ok" else "eingetragen_selbst_pruefen"] += 1
+        new_seen.append(r["link"])
+        new_seen.extend(r["also"])
+    files = []
+    for i in range(0, len(writes), 50):
+        f = out / f"writes_{i // 50 + 1}.json"
+        body = {"action": "batch", "writes": writes[i:i + 50]}
+        if a.url:
+            body["url"] = a.url
+        f.write_text(json.dumps(body, ensure_ascii=False), encoding="utf-8")
+        files.append(os.path.abspath(f))
+    summary = {"count": count, "write_files": files, "ids": [w["doc_id"] for w in writes], "new_seen": list(dict.fromkeys(new_seen))}
+    (out / "summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(json.dumps({"count": count, "write_files": files}, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
+    ap = argparse.ArgumentParser()
+    sp = ap.add_subparsers(dest="cmd", required=True)
+    p1 = sp.add_parser("prepare")
+    for k in ("cards", "settings", "out", "today"):
+        p1.add_argument("--" + k, required=True)
+    p1.add_argument("--known")
+    p1.add_argument("--seen")
+    p2 = sp.add_parser("finish")
+    p2.add_argument("--out", required=True)
+    p2.add_argument("--classified")
+    p2.add_argument("--url")
+    a = ap.parse_args()
+    prepare(a) if a.cmd == "prepare" else finish(a)

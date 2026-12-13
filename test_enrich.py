@@ -1,0 +1,131 @@
+"""Tests der Vorprüfung ohne Netz: Regeln, Urteil, Fundstellen-Parser."""
+import unittest
+from datetime import date
+
+import enrich
+
+TODAY = date(2026, 12, 13)
+ITEM = {"link": "https://example.org/a", "source": "test", "title": "Kaffeevollautomat im Wert von 899 € gewinnen",
+        "summary": "", "first_seen": "2026-12-12T10:00:00Z"}
+
+
+def details(terms="", action="", agg="", struct=None, org_url="https://marke.de/gewinnspiel"):
+    texts = [(lbl, t) for lbl, t in (("Bedingungen", terms), ("Aktionsseite", action), ("Fundstelle", agg)) if t]
+    ev = {}
+    for name in enrich.RULES:
+        hit = enrich.find_rule(name, texts)
+        if hit:
+            ev[name] = {"satz": hit[0], "aus": hit[1]}
+    return {"struct": struct or {}, "ev": ev, "org_url": org_url, "terms_url": "https://marke.de/tnb" if terms else None,
+            "deadline": "2026-12-31", "form": True}
+
+
+class Rules(unittest.TestCase):
+    def verdict(self, **kw):
+        return enrich.verdict(ITEM, details(**kw), TODAY)
+
+    def test_ok_with_terms(self):
+        v, why, warn = self.verdict(terms="Teilnahmeberechtigt sind Personen mit Wohnsitz in Deutschland. Die Teilnahme ist kostenlos und unabhängig von einem Kauf.")
+        self.assertEqual(v, "ok", (why, warn))
+
+    def test_account_required(self):
+        v, why, _ = self.verdict(terms="Wohnsitz in Deutschland. Für die Teilnahme ist eine Registrierung erforderlich.")
+        self.assertEqual((v, why), ("raus", ["Konto nötig"]))
+
+    def test_conditional_facebook_clause_is_not_exclusion(self):
+        v, why, _ = self.verdict(terms="Wohnsitz in Deutschland. Die Teilnahme ist kostenlos. Im Falle eines Facebook-Gewinnspiels ist für die Teilnahme zudem ein gültiger Facebook-Account erforderlich. Besonderheiten für Facebook-Gewinnspiele: Die Teilnahme an einem Facebook-Gewinnspiel erfolgt durch Kommentar unter dem Beitrag.")
+        self.assertEqual(v, "ok", why)
+
+    def test_share_buttons_are_not_social_entry(self):
+        v, why, _ = self.verdict(terms="Wohnsitz in Deutschland. Die Teilnahme ist kostenlos.", action="Artikel auf Facebook teilen. Beitrag teilen.")
+        self.assertEqual(v, "ok", why)
+
+    def test_instagram_comment_entry(self):
+        v, why, _ = self.verdict(terms="Die Teilnahme am Gewinnspiel erfolgt durch einen Kommentar unter dem Gewinnspiel-Post auf Instagram.")
+        self.assertIn("Social Media", why)
+
+    def test_negated_registration(self):
+        for t in ("Zur Teilnahme an der Aktion ist keine vorherige Registrierung erforderlich.", "Keine Anmeldung erforderlich!",
+                  "Voraussetzung ist die Anmeldung zum Newsletter.", "Für jedes Türchen ist eine neue Anmeldung erforderlich."):
+            v, why, _ = self.verdict(terms="Wohnsitz in Deutschland. Die Teilnahme ist kostenlos. " + t)
+            self.assertNotIn("Konto nötig", why, t)
+
+    def test_words_containing_folg_are_not_social(self):
+        v, why, _ = self.verdict(terms="Wohnsitz in Deutschland. Kostenlos. Der Versand erfolgt per Post durch einen beauftragten Dritten (Post, Spedition, Profil).")
+        self.assertNotIn("Social Media", why)
+
+    def test_instagram_in_title(self):
+        item = dict(ITEM, title="4 Trikots (OSMAB, Instagram)")
+        self.assertIn("Social Media", enrich.verdict(item, details(terms="Wohnsitz in Deutschland."), TODAY)[1])
+
+    def test_social_with_form_alternative(self):
+        for t in ("Die Teilnahme erfolgt über Instagram oder das Gewinnspiel-Formular im Magazin.",
+                  "Die Teilnahme erfolgt ausschließlich über das Formular, nicht über die Kommentarfunktion unter dem Beitrag.",
+                  "Es werden nur Einsendungen an die angegebene E-Mail Adresse sowie Kommentare auf unserer Facebook-Seite berücksichtigt.",
+                  "Folgen Sie uns auf Facebook und Instagram und bleiben Sie auf dem Laufenden.",
+                  "Bei einer Teilnahme an einem Gewinnspiel durch Nutzung der Kommentar-Funktion in Facebook wird der Name angezeigt."):
+            v, why, _ = self.verdict(terms="Wohnsitz in Deutschland. Die Teilnahme ist kostenlos. " + t)
+            self.assertNotIn("Social Media", why, t)
+
+    def test_receipt(self):
+        v, why, _ = self.verdict(terms="Wohnsitz in Deutschland. Zur Teilnahme den Kassenbon hochladen.")
+        self.assertIn("Kauf nötig", why)
+
+    def test_directory_text_only_warns(self):
+        v, why, warn = self.verdict(terms="Wohnsitz in Deutschland. Die Teilnahme ist kostenlos.", agg="Teilnahme nur mit Kundenkonto erforderlich.")
+        self.assertEqual((v, why), ("unklar", ["Hinweise prüfen"]))  # Verdacht nur aus der Fundstelle: selbst prüfen
+        self.assertIn("Fundstelle nennt evtl. Konto", warn)
+
+    def test_excluded_from_participation_is_not_ended(self):
+        v, why, _ = self.verdict(terms="Wohnsitz in Deutschland. Die Teilnahme ist kostenlos.", action="Mitarbeiter sind von der Teilnahme am Gewinnspiel ausgeschlossen.")
+        self.assertEqual(v, "ok", why)
+
+    def test_unclear_without_evidence(self):
+        v, why, _ = self.verdict(action="Jetzt mitmachen und gewinnen!")
+        self.assertEqual(v, "unklar")
+        self.assertIn("Kostenfreiheit nicht belegt", why)
+
+    def test_structured_checker_fields(self):
+        v, why, _ = self.verdict(struct={"de": "ja", "kauf": "Ohne Kauf bestätigt", "konto": "nein", "news": "nein", "weg": "Formular"})
+        self.assertEqual(v, "ok", why)
+        v, why, _ = self.verdict(struct={"de": "ja", "kauf": "Ohne Kauf bestätigt", "konto": "ja"})
+        self.assertEqual(why, ["Konto nötig"])
+
+    def test_expired(self):
+        d = details(terms="Wohnsitz in Deutschland. Kostenlos.")
+        d["deadline"] = "2026-12-01"
+        self.assertIn("abgelaufen", enrich.verdict(ITEM, d, TODAY)[1])
+
+
+class Parsing(unittest.TestCase):
+    def test_checker_block(self):
+        page = ('<script type="application/ld+json">{"mainEntity":{"@type":"Offer","name":"Gewinnspiel: 2 Tickets","price":0,'
+                '"validThrough":"2099-01-01T00:00:00.000Z","offeredBy":{"name":"Radio X"}}}</script>'
+                '<p data-vorbei-live hidden>Dieses Gewinnspiel ist gerade zu Ende gegangen.</p><a href="/go/123/">Zur Teilnahme</a>')
+        text = ("Auf einen Blick Preis 2 Tickets Teilnahme aus Deutschland ja · Österreich nein So machst du mit Formular "
+                "Kauf Ohne Kauf bestätigt Newsletter nötig nein Konto nötig nein Wer bekommt deine Daten? Ampel Grün: Grün Anzeige Werbung")
+        f = enrich.parse_checker(page, text)
+        self.assertEqual((f["de"], f["weg"], f["konto"], f["news"], f["org"]), ("ja", "Formular", "nein", "nein", "Radio X"))
+        self.assertTrue(f["kauf"].startswith("Ohne Kauf"))
+        self.assertFalse(f["ended"])
+        self.assertEqual(f["go"], "https://gewinnspielchecker.de/go/123/")
+
+    def test_hidden_text_removed(self):
+        self.assertNotIn("zu Ende", enrich.text_of('<p class="x" hidden>Dieses Gewinnspiel ist zu Ende gegangen.</p><p>Hallo Welt</p>'))
+
+    def test_action_link_prefers_button_text(self):
+        page = '<a href="https://facebook.com/x">Facebook</a><a href="https://www.marke.de/advent">Zum Gewinnspiel</a>'
+        self.assertEqual(enrich.action_link(page, "https://www.4kleeblatt.de/x/"), "https://www.marke.de/advent")
+
+    def test_terms_link_ignores_site_terms(self):
+        page = '<a href="/nutzungsbedingungen/">Nutzungsbedingungen</a><a href="/teilnahmebedingungen-advent">Teilnahmebedingungen</a>'
+        self.assertEqual(enrich.terms_link(page, "https://marke.de/a"), "https://marke.de/teilnahmebedingungen-advent")
+
+    def test_value_and_category(self):
+        self.assertEqual(enrich.money("Reisegutschein im Wert von 5.000 € gewinnen"), 5000)
+        self.assertEqual(enrich.category("2x2 Tickets für das Konzert"), "Kultur & Events")
+        self.assertEqual(enrich.category("Kreuzfahrt für zwei"), "Reisen, Urlaub & Hotel")
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -15,14 +15,14 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Vorfilter testen
-        run: python -m unittest test_prefilter
+        run: python -m unittest test_prefilter test_enrich
       - name: Feeds abholen
         run: python collector.py
       - name: Ergebnis speichern
