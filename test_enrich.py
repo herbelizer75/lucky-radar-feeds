@@ -126,6 +126,23 @@ class Parsing(unittest.TestCase):
         self.assertEqual(enrich.category("2x2 Tickets für das Konzert"), "Kultur & Events")
         self.assertEqual(enrich.category("Kreuzfahrt für zwei"), "Reisen, Urlaub & Hotel")
 
+    def test_prize_from_title_and_summary(self):
+        it = {"title": "outdoor Gewinnspiel: Daunenjacke Berghaus Theralite gewinnen",
+              "summary": "Teilnahmeschluss 24.12.2026 · 1 × Berghaus Theralite Down Jacket (350 €)."}
+        self.assertEqual(enrich.prize_of(it, {}), "Daunenjacke Berghaus Theralite – 1 × Berghaus Theralite Down Jacket (350 €)")
+        self.assertIsNone(enrich.about_of(it))
+        it2 = {"title": "HolidayCheck Adventskalender 2026 – 27 Traumreisen",
+               "summary": "Beim HolidayCheck Adventskalender erwarten dich insgesamt 27 Reisegewinne. Öffne täglich ein Türchen … weiterlesen>>"}
+        self.assertTrue(enrich.about_of(it2).startswith("Beim HolidayCheck"))
+        self.assertNotIn("weiterlesen", enrich.about_of(it2))
+        self.assertEqual(enrich.count_of(it2["title"]), 27)
+
+    def test_place_only_for_tickets(self):
+        self.assertEqual(enrich.place_of("10x4 Tickets für die Show in der Volksbühne Köln"), "Köln")
+        self.assertEqual(enrich.place_of("2x2 Karten für Unheilig am 06.01. in Köln"), "Köln")
+        self.assertIsNone(enrich.place_of("Reise nach Mallorca im Wert von 2.000 €"))
+        self.assertIsNone(enrich.place_of("Tickets im Wert von 100 € aus der Region"))
+
 
 if __name__ == "__main__":
     unittest.main()

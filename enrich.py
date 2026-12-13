@@ -237,12 +237,73 @@ def money(text):
     return best
 
 
+COUNT2 = re.compile(r"\b(\d{1,4})\s+(?:[\w-]+\s)?(?:gewinne|tagespreise|preise|reisegewinne|traumreisen|reisen|gewinnchancen|gutscheine|sachpreise)\b", re.I)
+
+
 def count_of(text):
-    m = COUNT.search(text or "")
+    m = COUNT.search(text or "") or COUNT2.search(text or "")
     if not m:
         return None
     n = int(m.group(1) or m.group(2))
     return n if 1 <= n <= 5000 else None
+
+
+# ---------- Gewinn lesbar machen (ohne KI) ----------
+TICKETS = re.compile(r"\b(?:tickets?|karten|freikarten|ehrenkarten|eintritt\w*|sitzplatzkarten|gästeliste|meet\s?&\s?greet|vip-tickets?)\b", re.I)
+CAP = r"[A-ZÄÖÜ][a-zäöüß]+(?:-[A-ZÄÖÜ]?[a-zäöüß]+)?"
+PLACE = re.compile(r"\b(?:in|im|aus|nach)\s+(?:der\s+|dem\s+|den\s+)?((?:Bad\s|St\.\s)?" + CAP + r"(?:\s(?:am|an der|im)\s" + CAP + r")?)(?:\s(" + CAP + r"))?")
+VENUE = re.compile(r"(?:halle|bühne|arena|theater|stadion|zentrum|haus|park|saal|kirche|oper|palast|forum|club|klub)$", re.I)
+NOT_PLACE = {"Wert", "Höhe", "Advent", "Adventskalender", "Dezember", "Januar", "Februar", "November", "Kalender", "Rahmen",
+             "Deutschland", "Österreich", "Europa", "Gold", "Silber", "Bar", "Form", "Summe", "Gesamtwert", "Türchen",
+             "Gewinnspiel", "Weihnachten", "Kino", "Kinos", "Kinosaal", "Stream", "Livestream", "Familie", "Folge", "Staffel",
+             "Hotel", "Urlaub", "Zeitraum", "Nikolaus", "Winter", "Sommer", "Frühjahr", "Herbst", "Kooperation", "Zusammenarbeit",
+             "Region", "Nähe", "Umgebung", "Innenstadt", "Stadt", "Rahmen", "Wert", "Rahmenprogramm"}
+
+
+def clean_title(t):
+    t = re.sub(r"^\[[^\]]{1,30}\]\s*", "", t or "")
+    t = re.sub(r"^[^:–]{2,45}?\bgewinnspiel(?:e)?\s*:\s*", "", t, flags=re.I)
+    t = re.sub(r"\s+(?:jetzt\s+)?gewinnen[!.]?$", "", t, flags=re.I)
+    return t.strip(" -–:") or (t or "")
+
+
+def about_of(item):
+    s = item.get("summary", "") or ""
+    s = re.sub(r"\s*(?:…|\.\.\.)?\s*weiterlesen\s*>*.*$", "", s, flags=re.I | re.S)
+    s = re.sub(r"\s*Der Beitrag .*$", "", s, flags=re.S)
+    s = re.sub(r"^Teilnahmeschluss\s+[\d.]+\s*·\s*", "", s)
+    s = re.sub(r"\s*Von [^.]{1,80}, Teilnahme bis [\d.]+\.?.*$", "", s, flags=re.S)
+    s = re.sub(r"\s+", " ", s).strip()
+    low, t = s.lower().rstrip(". "), clean_title(item.get("title", "")).lower()
+    if not s or low in t or low in prize_of(item, {}).lower() or (low.startswith(t[:40]) and len(s) < len(t) + 40):
+        return None
+    if len(s) > 240:
+        s = s[:240].rsplit(" ", 1)[0] + " …"
+    return s
+
+
+def prize_of(item, st):
+    if st.get("prize"):
+        return st["prize"]
+    base = clean_title(item.get("title", ""))
+    m = re.match(r"^Teilnahmeschluss\s+[\d.]+\s*·\s*(.+?)\.?$", (item.get("summary") or "").strip())
+    if m and m.group(1).lower()[:20] not in base.lower():
+        base = f"{base} – {m.group(1)}"
+    return base[:200]
+
+
+def place_of(text):
+    """Ort einer Veranstaltung, wenn der Gewinn Tickets/Eintritt sind; sonst None."""
+    if not TICKETS.search(text or ""):
+        return None
+    for m in PLACE.finditer(text):
+        w = m.group(1)
+        if VENUE.search(w) and m.group(2):
+            w = m.group(2)
+        if w.split()[0] not in NOT_PLACE and len(w) > 2:
+            return w
+    return None
+
 
 
 # ---------- Fundstellen-Parser ----------
@@ -467,7 +528,8 @@ def verdict(item, d, today):
 def card(item, d, today):
     v, why, warn = verdict(item, d, today)
     st = d.get("struct", {})
-    prize = st.get("prize") or item["title"]
+    prize = prize_of(item, st)
+    about = about_of(item)
     text = f"{item['title']} {item.get('summary', '')} {st.get('prize', '')}"
     ev = d.get("ev", {})
     method = {"Formular": "webformular", "Quiz": "webformular", "Mail": "email", "Post": "post", "Telefon": "telefon",
@@ -485,7 +547,8 @@ def card(item, d, today):
         "flags": item.get("flags", []), "verdict": v, "why": why, "warn": warn,
         "org": d.get("org_name"), "org_url": d.get("org_url"), "terms_url": d.get("terms_url"),
         "domain": regdomain(d["org_url"]) if d.get("org_url") else None, "page_title": d.get("title_org"),
-        "prize": prize, "cat": category(text), "value": money(text), "count": count_of(prize),
+        "prize": prize, "cat": category(text), "value": money(text), "count": count_of(prize) or count_of(f"{item['title']} {item.get('summary', '')}"),
+        "about": about, "ort": place_of(f"{item['title']} {item.get('summary', '')}"),
         "deadline": d.get("deadline"), "method": method, "minAge": age,
         "de": "ja" if (st.get("de") == "ja" or "de" in ev) else "nein" if st.get("de") == "nein" else "unbekannt",
         "kauf": "nein" if ((st.get("kauf") or "").lower().startswith("ohne") or "free" in ev or st.get("free")) else

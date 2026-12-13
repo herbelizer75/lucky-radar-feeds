@@ -111,6 +111,7 @@ def build_doc(card, today, cats, regions, mem):
         "facts": {"deadline": "verifiziert" if dl else "unbekannt", "value": "geschätzt" if card.get("value") else "unbekannt",
                   "eligibility": "verifiziert" if card.get("de") == "ja" else "unbekannt", "frequency": "unbekannt",
                   "newsletter": "verifiziert" if card.get("news") in ("ja", "nein") else "unbekannt", "answer": "unbekannt"},
+        "about": card.get("about"), "ortHint": card.get("ort"),
         "regional": region_of(card, regions), "pitch": pitch[:300], "found": today,
         "pre": pre, "preHints": hints[:6], "belege": card.get("belege", [])[:5], "source": card.get("source"),
     }
@@ -167,7 +168,8 @@ def prepare(a):
         (out / "docs" / f"{i}.json").write_text(json.dumps(doc, ensure_ascii=False), encoding="utf-8")
         n = len(rows) + 1
         rows.append({"n": n, "id": i, "link": c["link"], "also": c.get("also", []), "pre": c["verdict"]})
-        orgs[n] = f"{n} | {c['title'][:110]} | {(c.get('org') or c.get('domain') or '-')[:40]} | {doc['cat']}"
+        hint = " ".join(x for x in [(c.get("about") or "")[:90], f"[Ort: {c['ort']}]" if c.get("ort") else ""] if x)
+        orgs[n] = f"{n} | {c['title'][:110]}{(' – ' + hint) if hint else ''} | {(c.get('org') or c.get('domain') or '-')[:40]} | {doc['cat']}"
     (out / "classify.txt").write_text("\n".join(orgs.values()) + "\n", encoding="utf-8")
     (out / "state.json").write_text(json.dumps({"rows": rows, "count": count, "new_seen": new_seen, "regions": regions,
                                                 "cats": list(cats)}, ensure_ascii=False), encoding="utf-8")
