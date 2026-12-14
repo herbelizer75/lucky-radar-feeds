@@ -1,12 +1,915 @@
 {
-"updated": "2026-12-14T00:53:15Z",
-"count": 398,
+"updated": "2026-12-14T19:08:58Z",
+"count": 414,
 "urteile": {
-"unklar": 222,
-"ok": 119,
-"raus": 57
+"unklar": 228,
+"ok": 123,
+"raus": 63
 },
 "cards": [
+{
+"link": "https://www.kostenlos.de/millionaers-bar-payback",
+"source": "kostenlos.de",
+"first_seen": "2026-12-14T19:08:58Z",
+"title": "Millionärsschokolade bei Edeka und Netto: Gewinnspiel von Payback",
+"summary": "Schokolade essen und nebenbei Punktemillionär werden? Beim Millionärsschokolade-Gewinnspiel von EDEKA und PAYBACK geht es um 1 Million °Punkte . Die Aktionstafeln bekommt ihr bei Edeka, … weiterlesen>> Der Beitrag Milli…",
+"also": [],
+"flags": [],
+"verdict": "unklar",
+"why": [
+"Veranstalterseite nicht gelesen",
+"Teilnahme aus Deutschland nicht belegt",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [],
+"org": null,
+"org_url": null,
+"terms_url": null,
+"domain": null,
+"page_title": null,
+"prize": "Millionärsschokolade bei Edeka und Netto: Gewinnspiel von Payback",
+"cat": "Kulinarik & Restaurants",
+"value": null,
+"count": null,
+"about": "Schokolade essen und nebenbei Punktemillionär werden? Beim Millionärsschokolade-Gewinnspiel von EDEKA und PAYBACK geht es um 1 Million °Punkte . Die Aktionstafeln bekommt ihr bei Edeka,",
+"ort": null,
+"deadline": "2027-01-15",
+"method": null,
+"minAge": 18,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": false,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"belege": [
+"Frist: Teilnahmezeitraum: bis 15.01.2027."
+],
+"read": [
+"https://www.kostenlos.de/millionaers-bar-payback"
+],
+"errors": [],
+"checked": "2026-12-14T19:09Z",
+"org_memory": null
+},
+{
+"link": "https://www.4kleeblatt.de/funke-fun-gewinnspiel-dm-gutschein-und-zahnpflege-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-14T19:08:58Z",
+"title": "FUNKE FUN Gewinnspiel: PERLWEISS-Pakete und dm-Gutscheine für weiße Zähne gewinnen",
+"summary": "Teilnahmeschluss 05.02.2027 · 5 × dm-Gutschein (50 €) plus PERLWEISS-Paket.",
+"also": [],
+"flags": [],
+"verdict": "unklar",
+"why": [
+"Kostenfreiheit nicht belegt"
+],
+"warn": [],
+"org": null,
+"org_url": "https://www.funke.fun/gewinnspiele/detail-14",
+"terms_url": null,
+"domain": "funke.fun",
+"page_title": "Gewinnspiel: Deine Chance auf strahlend weiße Zähne – dein Leben lang! | FUNKE FUN",
+"prize": "PERLWEISS-Pakete und dm-Gutscheine für weiße Zähne – 5 × dm-Gutschein (50 €) plus PERLWEISS-Paket",
+"cat": "Einkaufsgutscheine",
+"value": 50,
+"count": 5,
+"about": null,
+"ort": null,
+"deadline": "2027-02-05",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"belege": [
+"Frist: Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 05.02.2027, 23:59 Uhr ."
+],
+"read": [
+"https://www.4kleeblatt.de/funke-fun-gewinnspiel-dm-gutschein-und-zahnpflege-gewinnen/",
+"https://www.funke.fun/gewinnspiele/detail-14"
+],
+"errors": [],
+"checked": "2026-12-14T19:09Z",
+"org_memory": {
+"gesehen": 19,
+"ok": 1,
+"raus": 0
+}
+},
+{
+"link": "https://www.gewinnspielwelt.de/gewinnspiel/qatar-airways-gewinnspiel-gewinne-eine-luxusreise-nach-bali-fuer-2-personen/",
+"source": "gewinnspielwelt.de",
+"first_seen": "2026-12-14T19:08:58Z",
+"title": "Qatar Airways Gewinnspiel – Gewinne eine Luxusreise nach Bali für 2 Personen",
+"summary": "Beim aktuellen Qatar Airways Gewinnspiel hast du die Chance, einen traumhaften Urlaub auf Bali für zwei Personen zu gewinnen. Neben den Flügen nach Indonesien erwarten dich fünf Nächte im luxuriösen Anantara Ubud Bali R…",
+"also": [],
+"flags": [],
+"verdict": "unklar",
+"why": [
+"Hinweise prüfen"
+],
+"warn": [
+"Telefonnummer evtl. Pflicht"
+],
+"org": null,
+"org_url": "https://www.qatarairways.com/de-de/offers/europe/bali-competition.html",
+"terms_url": "https://www.qatarairways.com/de-de/offers/europe/bali-competition.html",
+"domain": "qatarairways.com",
+"page_title": "Gewinnen Sie eine Traumreise nach Bali | Qatar Airways",
+"prize": "Qatar Airways Gewinnspiel – Gewinne eine Luxusreise nach Bali für 2 Personen",
+"cat": "Reisen, Urlaub & Hotel",
+"value": null,
+"count": null,
+"about": "Beim aktuellen Qatar Airways Gewinnspiel hast du die Chance, einen traumhaften Urlaub auf Bali für zwei Personen zu gewinnen. Neben den Flügen nach Indonesien erwarten dich fünf Nächte im luxuriösen Anantara Ubud Bali R…",
+"ort": null,
+"deadline": "2027-01-15",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"belege": [
+"purchase (Bedingungen): Aktionscode (optional) Aktionscode (optional) input background.",
+"Frist: Dezember 2026 | von: Gewinnspielwelt-Team | läuft bis 15.01.2027 | verfügbar."
+],
+"read": [
+"https://www.gewinnspielwelt.de/gewinnspiel/qatar-airways-gewinnspiel-gewinne-eine-luxusreise-nach-bali-fuer-2-personen/",
+"https://www.qatarairways.com/de-de/offers/europe/bali-competition.html"
+],
+"errors": [],
+"checked": "2026-12-14T19:09Z",
+"org_memory": {
+"gesehen": 1,
+"ok": 0,
+"raus": 0
+}
+},
+{
+"link": "https://www.4kleeblatt.de/gipfelfieber-gewinnspiel-outdoor-film-gutschein-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-14T19:08:58Z",
+"title": "Gipfelfieber Gewinnspiel: Gutschein für die European Outdoor Film Tour gewinnen",
+"summary": "Teilnahmeschluss 18.12.2026 · 1 × E.O.F.T.-Gutschein (50 €).",
+"also": [],
+"flags": [],
+"verdict": "ok",
+"why": [],
+"warn": [],
+"org": null,
+"org_url": "https://gipfelfieber.com/outdoor-adventskalender-2026-14/",
+"terms_url": "https://gipfelfieber.com/outdoor-adventskalender-teilnahmebedingungen/",
+"domain": "gipfelfieber.com",
+"page_title": "Outdoor Adventskalender 2026: EOFT-Gutschein gewinnen",
+"prize": "Gutschein für die European Outdoor Film Tour – 1 × E.O.F.T.-Gutschein (50 €)",
+"cat": "Einkaufsgutscheine",
+"value": 50,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2026-12-18",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"belege": [
+"Frist: Teilnahmeschluss ist am 18.12.2026, 23:59 Uhr."
+],
+"read": [
+"https://www.4kleeblatt.de/gipfelfieber-gewinnspiel-outdoor-film-gutschein-gewinnen/",
+"https://gipfelfieber.com/outdoor-adventskalender-2026-14/",
+"https://gipfelfieber.com/outdoor-adventskalender-teilnahmebedingungen/"
+],
+"errors": [],
+"checked": "2026-12-14T19:09Z",
+"org_memory": {
+"gesehen": 4,
+"ok": 4,
+"raus": 0
+}
+},
+{
+"link": "https://www.4kleeblatt.de/gipfelfieber-gewinnspiel-merino-shirt-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-14T19:08:58Z",
+"title": "Gipfelfieber Gewinnspiel: Kaipara Merino-Shirt-Gutschein über 100 Euro gewinnen",
+"summary": "Teilnahmeschluss 17.12.2026 · 1 × Kaipara-Gutschein (100 €).",
+"also": [],
+"flags": [],
+"verdict": "ok",
+"why": [],
+"warn": [],
+"org": null,
+"org_url": "https://gipfelfieber.com/outdoor-adventskalender-2026-13/",
+"terms_url": "https://gipfelfieber.com/outdoor-adventskalender-teilnahmebedingungen/",
+"domain": "gipfelfieber.com",
+"page_title": "Outdoor Adventskalender 2026: Merino-Gutschein von Kaipara",
+"prize": "Kaipara Merino-Shirt-Gutschein über 100 Euro – 1 × Kaipara-Gutschein (100 €)",
+"cat": "Einkaufsgutscheine",
+"value": 100,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2026-12-17",
+"method": null,
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"belege": [
+"Frist: Teilnahmeschluss ist am 17.12.2026, 23:59 Uhr."
+],
+"read": [
+"https://www.4kleeblatt.de/gipfelfieber-gewinnspiel-merino-shirt-gewinnen/",
+"https://gipfelfieber.com/outdoor-adventskalender-2026-13/",
+"https://gipfelfieber.com/outdoor-adventskalender-teilnahmebedingungen/"
+],
+"errors": [],
+"checked": "2026-12-14T19:09Z",
+"org_memory": {
+"gesehen": 4,
+"ok": 4,
+"raus": 0
+}
+},
+{
+"link": "https://www.4kleeblatt.de/gipfelfieber-gewinnspiel-thermowaesche-set-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-14T19:08:58Z",
+"title": "Gipfelfieber Gewinnspiel: Wunderfit-Thermoset mit Skisocken gewinnen",
+"summary": "Teilnahmeschluss 16.12.2026 · 1 × Thermoset + Skisocken (über 150 €).",
+"also": [],
+"flags": [],
+"verdict": "ok",
+"why": [],
+"warn": [],
+"org": null,
+"org_url": "https://gipfelfieber.com/outdoor-adventskalender-2026-12/",
+"terms_url": "https://gipfelfieber.com/outdoor-adventskalender-teilnahmebedingungen/",
+"domain": "gipfelfieber.com",
+"page_title": "Outdoor Adventskalender 2026: Merino-Paket von Wundersocks",
+"prize": "Wunderfit-Thermoset mit Skisocken – 1 × Thermoset + Skisocken (über 150 €)",
+"cat": "Familienerlebnisse",
+"value": 150,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2026-12-16",
+"method": null,
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"belege": [
+"Frist: Teilnahmeschluss ist am 16.12.2026, 23:59 Uhr."
+],
+"read": [
+"https://www.4kleeblatt.de/gipfelfieber-gewinnspiel-thermowaesche-set-gewinnen/",
+"https://gipfelfieber.com/outdoor-adventskalender-2026-12/",
+"https://gipfelfieber.com/outdoor-adventskalender-teilnahmebedingungen/"
+],
+"errors": [],
+"checked": "2026-12-14T19:09Z",
+"org_memory": {
+"gesehen": 4,
+"ok": 4,
+"raus": 0
+}
+},
+{
+"link": "https://www.4kleeblatt.de/gipfelfieber-gewinnspiel-hybridjacke-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-14T19:08:58Z",
+"title": "Gipfelfieber Gewinnspiel: Martini Hybridjacke YALCA FLEX IN gewinnen",
+"summary": "Teilnahmeschluss 15.12.2026 · 1 × Martini Hybridjacke (309,90 €).",
+"also": [],
+"flags": [],
+"verdict": "ok",
+"why": [],
+"warn": [],
+"org": null,
+"org_url": "https://gipfelfieber.com/outdoor-adventskalender-2026-11/",
+"terms_url": "https://gipfelfieber.com/outdoor-adventskalender-teilnahmebedingungen/",
+"domain": "gipfelfieber.com",
+"page_title": "Outdoor Adventskalender 2026: Martini Hybridjacke gewinnen",
+"prize": "Martini Hybridjacke YALCA FLEX IN – 1 × Martini Hybridjacke (309,90 €)",
+"cat": "Familienerlebnisse",
+"value": 309,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2026-12-15",
+"method": null,
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"belege": [
+"Frist: Teilnahmeschluss ist am 15.12.2026, 23:59 Uhr."
+],
+"read": [
+"https://www.4kleeblatt.de/gipfelfieber-gewinnspiel-hybridjacke-gewinnen/",
+"https://gipfelfieber.com/outdoor-adventskalender-2026-11/",
+"https://gipfelfieber.com/outdoor-adventskalender-teilnahmebedingungen/"
+],
+"errors": [],
+"checked": "2026-12-14T19:09Z",
+"org_memory": {
+"gesehen": 4,
+"ok": 4,
+"raus": 0
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/1-pflege-set-von-invisibobble-und-nkm-skincare-6735/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-14T19:08:58Z",
+"title": "Adventkalender-Türchen 14: Haar- und Hautpflege-Set von invisibobble und NKM Skincare (Instagram)",
+"summary": "Adventkalender-Türchen 14: Haar- und Hautpflege-Set von invisibobble und NKM Skincare (Instagram). Von invisibobble, Teilnahme bis 15.12.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"verdict": "raus",
+"why": [
+"Konto nötig",
+"Social Media"
+],
+"warn": [],
+"org": "invisibobble",
+"org_url": "https://www.instagram.com/reel/Dg6zzqwN9ru/",
+"terms_url": null,
+"domain": "instagram.com",
+"page_title": "Instagram",
+"prize": "1 Pflege-Set von invisibobble und NKM Skincare",
+"cat": "Outdoor & Wandern",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2026-12-15",
+"method": null,
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "ja",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Gelb",
+"mehrfach": null,
+"belege": [
+"Verzeichnis: Any data sharing necessary for prize delivery will be limited to what is required for this purpose.",
+"news_req (Fundstelle): Preis Adventkalender-Türchen 14: Haar- und Hautpflege-Set von invisibobble und NKM Skincare (Instagram) Wert Geschätzter Wert: 60 € Teilnahme aus Deutschland ja · Österreich ja · Schweiz nein So machst du mit Social Kau…"
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/1-pflege-set-von-invisibobble-und-nkm-skincare-6735/",
+"https://www.instagram.com/reel/Dg6zzqwN9ru/"
+],
+"errors": [],
+"checked": "2026-12-14T19:09Z",
+"org_memory": {
+"gesehen": 1,
+"ok": 0,
+"raus": 1
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/2-naechte-fuer-2-im-hotel-roesslhof-ramsau-6733/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-14T19:08:58Z",
+"title": "2 Nächte für 2 inkl. Frühstück im 4-Sterne-Superior Hotel Rösslhof, Ramsau am Dachstein",
+"summary": "2 Nächte für 2 inkl. Frühstück im 4-Sterne-Superior Hotel Rösslhof, Ramsau am Dachstein. Von BerBerSan, Teilnahme bis 23.12.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"verdict": "raus",
+"why": [
+"Konto nötig"
+],
+"warn": [],
+"org": "BerBerSan",
+"org_url": "https://www.facebook.com/berbersanaustria/posts/pfbid02rvArAAzZGLwCb69RC4zpjCrQrcvZ8wyz5tHfQHmdCMyuXS8sQ9iu6ZvPwaasqz8Ll",
+"terms_url": null,
+"domain": "facebook.com",
+"page_title": "BerBerSan - 🎁 4 Sterne Superior: 2 Nächte für 2 Personen...",
+"prize": "2 Nächte für 2 im Hotel Rösslhof, Ramsau",
+"cat": "Reisen, Urlaub & Hotel",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2026-12-23",
+"method": null,
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "nein",
+"konto": "ja",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": true,
+"terms": false
+},
+"ampel": "Gelb",
+"mehrfach": null,
+"belege": [
+"Verzeichnis: Der Name der Gewinnerin bzw. des Gewinners wird an das Hotel Rösslhof weitergegeben, damit der Gutschein eingelöst werden kann."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/2-naechte-fuer-2-im-hotel-roesslhof-ramsau-6733/",
+"https://www.facebook.com/berbersanaustria/posts/pfbid02rvArAAzZGLwCb69RC4zpjCrQrcvZ8wyz5tHfQHmdCMyuXS8sQ9iu6ZvPwaasqz8Ll"
+],
+"errors": [],
+"checked": "2026-12-14T19:09Z",
+"org_memory": {
+"gesehen": 1,
+"ok": 0,
+"raus": 1
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/1-syrax-fitnesstracker-leek-pulse-pro-6732/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-14T19:08:58Z",
+"title": "SYRAX Weihnachtsgewinnspiel 2026: 1x Fitnesstracker LEEK Pulse Pro (Instagram)",
+"summary": "SYRAX Weihnachtsgewinnspiel 2026: 1x Fitnesstracker LEEK Pulse Pro (Instagram). Von SYRAX, Teilnahme bis 26.12.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"verdict": "raus",
+"why": [
+"Konto nötig",
+"Social Media"
+],
+"warn": [],
+"org": "SYRAX",
+"org_url": "https://syrax.site/de/gewinnspiel-leek-pulse-pro",
+"terms_url": "https://syrax.site/de/gewinnspiel-leek-pulse-pro",
+"domain": "syrax.site",
+"page_title": "SYRAX Weihnachtsgewinnspiel 2026 – LEEK Pulse Pro gewinnen",
+"prize": "1 SYRAX-Fitnesstracker LEEK Pulse Pro",
+"cat": "Familienerlebnisse",
+"value": null,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2026-12-26",
+"method": null,
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "nein",
+"konto": "ja",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": "Gelb",
+"mehrfach": null,
+"belege": [
+"Verzeichnis: Name und Anschrift der ausgelosten Person werden an den beauftragten Versanddienstleister übermittelt, soweit das für den Versand nötig ist.",
+"social (Bedingungen): Zum Teilnehmen schreibst du deine Nummer als Kommentar unter das Gewinnspiel-Reel.",
+"Frist: Teilnahme bis 26.12.2026, 23:59 Uhr MEZ ."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/1-syrax-fitnesstracker-leek-pulse-pro-6732/",
+"https://syrax.site/de/gewinnspiel-leek-pulse-pro"
+],
+"errors": [],
+"checked": "2026-12-14T19:09Z",
+"org_memory": {
+"gesehen": 1,
+"ok": 0,
+"raus": 1
+}
+},
+{
+"link": "https://gewinnspiellotse.de/edeka-ferrero-gewinnspiel-reisegutscheine-kinder-2026/",
+"source": "gewinnspiellotse.de",
+"first_seen": "2026-12-14T19:08:58Z",
+"title": "EDEKA und Ferrero Gewinnspiel 2026: 22 Reisegutscheine zu je 5.000 € gewinnen",
+"summary": "Beim EDEKA Ferrero Gewinnspiel mit kinder warten 22 Reisegutscheine à 5.000 €. Spiele bis 24.12.2026 täglich online mit. Der Beitrag EDEKA und Ferrero Gewinnspiel 2026: 22 Reisegutscheine zu je 5.000 € gewinnen erschien…",
+"also": [],
+"flags": [],
+"verdict": "raus",
+"why": [
+"Konto nötig"
+],
+"warn": [
+"Newsletter/Werbeeinwilligung evtl. Pflicht"
+],
+"org": null,
+"org_url": "https://www.edeka-ferrero-gewinnspiel.de/",
+"terms_url": "https://www.edeka-ferrero-gewinnspiel.de/teilnahmebedingungen#sonderverlosung",
+"domain": "edeka-ferrero-gewinnspiel.de",
+"page_title": "Gewinnspiel von EDEKA & Ferrero",
+"prize": "EDEKA und Ferrero Gewinnspiel 2026: 22 Reisegutscheine zu je 5.000 €",
+"cat": "Reisen, Urlaub & Hotel",
+"value": 5000,
+"count": null,
+"about": "Beim EDEKA Ferrero Gewinnspiel mit kinder warten 22 Reisegutscheine à 5.000 €. Spiele bis 24.12.2026 täglich online mit.",
+"ort": null,
+"deadline": "2026-12-24",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "ja",
+"konto": "ja",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"belege": [
+"login (Aktionsseite): Wurde bei der Eingabe der E-Mail-Adresse ein Fehler gemacht, ist eine erneute Registrierung erforderlich.",
+"ended (Bedingungen): Nach diesem Zeitpunkt ist das Abschicken des elektronischen Teilnahmeformulars nicht mehr möglich.",
+"news_req (Bedingungen): Wegwerf-E-Mails oder Trashmails wird nicht berücksichtigt. b) Voraussetzung für die Teilnahme an der Sonderverlosung ist die Anmeldung zum Ferrero Newsletter.",
+"email (Aktionsseite): Bei Fragen zur Teilnahme ist eine Kontakt­aufnahme per Mail an service@edeka-ferrero-gewinnspiel.de oder telefonisch unter der.",
+"Frist: In diesen Fällen können auch nachträglich Gewinne aberkannt und zurückgefordert werden. b) Eine Person nimmt am Gewinnspiel teil, indem sie sich im Aktionszeitraum vom 19.11.2026 bis 24.12.2026, 23:59h, über die Aktions…"
+],
+"read": [
+"https://gewinnspiellotse.de/edeka-ferrero-gewinnspiel-reisegutscheine-kinder-2026/",
+"https://www.edeka-ferrero-gewinnspiel.de/",
+"https://www.edeka-ferrero-gewinnspiel.de/teilnahmebedingungen#sonderverlosung"
+],
+"errors": [],
+"checked": "2026-12-14T19:09Z",
+"org_memory": {
+"gesehen": 1,
+"ok": 0,
+"raus": 1
+}
+},
+{
+"link": "https://gewinnspiellotse.de/rewe-sprizzle-gewinnspiel-reisegutschein-2026/",
+"source": "gewinnspiellotse.de",
+"first_seen": "2026-12-14T19:08:58Z",
+"title": "REWE und SPRIZZLE Gewinnspiel: 5.000 € Reisegutschein gewinnen",
+"summary": "Beim REWE SPRIZZLE Gewinnspiel kannst du einen Reisegutschein über 5.000 € gewinnen. Kaufe Äpfel und lade bis 20.12.2026 den Bon hoch. Der Beitrag REWE und SPRIZZLE Gewinnspiel: 5.000 € Reisegutschein gewinnen erschien…",
+"also": [],
+"flags": [],
+"verdict": "raus",
+"why": [
+"Kauf nötig"
+],
+"warn": [],
+"org": null,
+"org_url": "https://bon-gewinnspiele.rewe.de/sprizzle",
+"terms_url": "https://bon-gewinnspiele.rewe.de/sprizzle?modal=terms",
+"domain": "rewe.de",
+"page_title": "REWE Kassenbon Gewinnspiel mit SPRIZZLE",
+"prize": "5.000 € Reisegutschein",
+"cat": "Reisen, Urlaub & Hotel",
+"value": 5000,
+"count": null,
+"about": "Beim REWE SPRIZZLE Gewinnspiel kannst du einen Reisegutschein über 5.000 € gewinnen. Kaufe Äpfel und lade bis 20.12.2026 den Bon hoch.",
+"ort": null,
+"deadline": "2026-12-20",
+"method": "post",
+"minAge": null,
+"de": "ja",
+"kauf": "ja",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"belege": [
+"purchase (Bedingungen): REWE Kassenbon Gewinnspiel mit SPRIZZLE .",
+"ended (Bedingungen): Löscht ein Teilnehmer sein Nutzerkonto während der Laufzeit des Gewinnspiels, wird seine Teilnahme am Gewinnspiel automatisch beendet und aus dem Gewinnspiel ausgeschlossen.",
+"post (Bedingungen): Die Gewinnübermittlung erfolgt nach der Gewinnbenachrichtigung per E-Mail an die im REWE-Kundenkonto registrierte E-Mail-Adresse oder per Post oder Kurierdienst an die angegeben Adresse des Gewinners.",
+"Frist: Das Gewinnspiel findet vom 20.11.2026 um 00:00 Uhr bis 20.12.2026 um 23:59 Uhr auf https://bon-gewinnspiele.rewe.de/sprizzle statt."
+],
+"read": [
+"https://gewinnspiellotse.de/rewe-sprizzle-gewinnspiel-reisegutschein-2026/",
+"https://bon-gewinnspiele.rewe.de/sprizzle",
+"https://bon-gewinnspiele.rewe.de/sprizzle?modal=terms"
+],
+"errors": [],
+"checked": "2026-12-14T19:09Z",
+"org_memory": {
+"gesehen": 1,
+"ok": 0,
+"raus": 1
+}
+},
+{
+"link": "https://gewinnspiellotse.de/canon-club-gewinnspiel-eos-r6-mark-iii-2026-2027/",
+"source": "gewinnspiellotse.de",
+"first_seen": "2026-12-14T19:08:58Z",
+"title": "Canon Club Gewinnspiel 2026: EOS R6 Mark III und weitere Preise gewinnen",
+"summary": "Beim Canon Club Gewinnspiel warten Kameras und Drucker im Wert von rund 4.860 €. Melde dich als Club-Mitglied bis 03.01.2027 an. Der Beitrag Canon Club Gewinnspiel 2026: EOS R6 Mark III und weitere Preise gewinnen ersch…",
+"also": [],
+"flags": [],
+"verdict": "unklar",
+"why": [
+"Teilnahme aus Deutschland nicht belegt",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [],
+"org": null,
+"org_url": "https://www.canon.de/gewinnspiele/canonclub-prizedraw-dec2026/terms-and-conditions/",
+"terms_url": "https://www.canon.de/gewinnspiele/canonclub-prizedraw-dec2026/terms-and-conditions/",
+"domain": "canon.de",
+"page_title": "Canon Club-Verlosung im Dezember 2026 - Canon Deutschland",
+"prize": "Canon Club Gewinnspiel 2026: EOS R6 Mark III und weitere Preise",
+"cat": "Reisen, Urlaub & Hotel",
+"value": 4860,
+"count": null,
+"about": "Beim Canon Club Gewinnspiel warten Kameras und Drucker im Wert von rund 4.860 €. Melde dich als Club-Mitglied bis 03.01.2027 an.",
+"ort": null,
+"deadline": "2027-01-03",
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"belege": [
+"Frist: Noch 20 Tage · Läuft bis 03.01.2027 ."
+],
+"read": [
+"https://gewinnspiellotse.de/canon-club-gewinnspiel-eos-r6-mark-iii-2026-2027/",
+"https://www.canon.de/gewinnspiele/canonclub-prizedraw-dec2026/terms-and-conditions/",
+"https://www.canon.de/gewinnspiele/canonclub-prizedraw-dec2026/terms-and-conditions/"
+],
+"errors": [],
+"checked": "2026-12-14T19:09Z",
+"org_memory": {
+"gesehen": 1,
+"ok": 0,
+"raus": 0
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/geschenkboxen-garten-beauty-betterlaend-6536/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-14T19:08:58Z",
+"title": "2x Geschenkbox (Garten ca. 60 Euro, Beauty ca. 85 Euro), nur Baden-Württemberg, 18–28 Jahre (THE betterLÄND)",
+"summary": "2x Geschenkbox (Garten ca. 60 Euro, Beauty ca. 85 Euro), nur Baden-Württemberg, 18–28 Jahre (THE betterLÄND). Von THE betterLÄND, Teilnahme bis 18.12.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"verdict": "raus",
+"why": [
+"Konto nötig"
+],
+"warn": [],
+"org": "THE betterLÄND",
+"org_url": "https://thebetterlaend.de/teilnahmebedingungen",
+"terms_url": "https://thebetterlaend.de/teilnahmebedingungen",
+"domain": "thebetterlaend.de",
+"page_title": "Teilnahmebedingungen | Junge Ideen für eine bessere Zukunft",
+"prize": "Geschenkboxen Garten & Beauty (betterLÄND)",
+"cat": "Haus & Garten",
+"value": 85,
+"count": 2,
+"about": null,
+"ort": null,
+"deadline": "2026-12-18",
+"method": "email",
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "nein",
+"konto": "ja",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": "Gelb",
+"mehrfach": null,
+"belege": [
+"Verzeichnis: Zum Versand werden Name und Anschrift an den Versanddienstleister DHL weitergegeben.",
+"login (Bedingungen): Zur Teilnahme ist ein Instagram-Account erforderlich.",
+"email (Bedingungen): Der oder die Gewinner*in ist anschließend verpflichtet, den eigenen vollen Namen, das Geburtsdatum sowie die Adresse per E-Mail an sussmann@kommunikationsbuero.com zu übermitteln, um einen Anspruch auf den Gewinn gelten…",
+"Frist: Gewinnspiel 1: Beitrag vom 14.12.2026, Teilnahme bis 18.12.2026, 23:59 Uhr."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/geschenkboxen-garten-beauty-betterlaend-6536/",
+"https://thebetterlaend.de/teilnahmebedingungen",
+"https://thebetterlaend.de/teilnahmebedingungen"
+],
+"errors": [],
+"checked": "2026-12-14T19:09Z",
+"org_memory": {
+"gesehen": 1,
+"ok": 0,
+"raus": 1
+}
+},
+{
+"link": "https://www.kostenlos.de/zaphira-games-adventskalender",
+"source": "kostenlos.de",
+"first_seen": "2026-12-14T19:08:58Z",
+"title": "Zaphira Games Adventskalender 2026: 5.000€ Bargeld von ATU & vieles mehr gewinnen",
+"summary": "Ganz ohne Einsatz um 5.000€ in bar spielen: Das geht im Online-Adventskalender von Zaphira Games . Dazu kommen jeden Tag neue Preise, insgesamt stecken 21.000€ … weiterlesen>> Der Beitrag Zaphira Games Adventskalender 2…",
+"also": [],
+"flags": [],
+"verdict": "unklar",
+"why": [
+"Teilnahme aus Deutschland nicht belegt",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [
+"Fundstelle nennt evtl. Kauf"
+],
+"org": null,
+"org_url": "https://zaphira.games/adventskalender/?utm_source=kostenlos_de&utm_medium=list_item&utm_campaign=adventskalender_toplistpages",
+"terms_url": null,
+"domain": "zaphira.games",
+"page_title": "Adventskalender Gewinnspiel 2026 online | ZAPHIRA GAMES",
+"prize": "Zaphira Games Adventskalender 2026: 5.000€ Bargeld von ATU & vieles mehr",
+"cat": "Bargeld",
+"value": 21000,
+"count": null,
+"about": "Ganz ohne Einsatz um 5.000€ in bar spielen: Das geht im Online-Adventskalender von Zaphira Games . Dazu kommen jeden Tag neue Preise, insgesamt stecken 21.000€",
+"ort": null,
+"deadline": "2027-01-03",
+"method": "webformular",
+"minAge": 18,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"belege": [
+"purchase (Fundstelle): Kassenbon-Gewinnspiele .",
+"Frist: Mit dem Los-Paket hast du die Chance auf ein Traumhaus am Tegernsee im Wert von 2,8 Mio. €: 310 m², Bergblick, Sauna und Badefass – plus 50.000 € in bar. * Der Rabatt gilt bis 03.01.2027, 23:59 Uhr, nur für Neukunden un…"
+],
+"read": [
+"https://www.kostenlos.de/zaphira-games-adventskalender",
+"https://zaphira.games/adventskalender/?utm_source=kostenlos_de&utm_medium=list_item&utm_campaign=adventskalender_toplistpages"
+],
+"errors": [],
+"checked": "2026-12-14T19:09Z",
+"org_memory": {
+"gesehen": 1,
+"ok": 0,
+"raus": 0
+}
+},
+{
+"link": "https://www.kostenlos.de/familienurlaub-gewinnen",
+"source": "kostenlos.de",
+"first_seen": "2026-12-14T19:08:58Z",
+"title": "Familienurlaub gewinnen – alle aktuellen Verlosungen",
+"summary": "Ihr wollt einen Familienurlaub gewinnen , um mit euren Lieben am Strand zu entspannen oder eine unvergessliche Auszeit auf dem Bauernhof zu erleben? Dann nutzt … weiterlesen>> Der Beitrag Familienurlaub gewinnen – alle…",
+"also": [],
+"flags": [],
+"verdict": "unklar",
+"why": [
+"Kostenfreiheit nicht belegt"
+],
+"warn": [],
+"org": null,
+"org_url": "https://adventskalender.bahnland-bayern.de/",
+"terms_url": "https://adventskalender.bahnland-bayern.de/teilnahmebedingungen",
+"domain": "bahnland-bayern.de",
+"page_title": "Bahnland Bayern Adventskalender 2026 - BEG Adventskalender 2026",
+"prize": "Familienurlaub gewinnen – alle aktuellen Verlosungen",
+"cat": "Reisen, Urlaub & Hotel",
+"value": null,
+"count": null,
+"about": "Ihr wollt einen Familienurlaub gewinnen , um mit euren Lieben am Strand zu entspannen oder eine unvergessliche Auszeit auf dem Bauernhof zu erleben? Dann nutzt",
+"ort": null,
+"deadline": "2026-12-24",
+"method": null,
+"minAge": 14,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"belege": [
+"Frist: Bahnland Bayern . bis 24.12.2026. *NEU* ."
+],
+"read": [
+"https://www.kostenlos.de/familienurlaub-gewinnen",
+"https://adventskalender.bahnland-bayern.de/",
+"https://adventskalender.bahnland-bayern.de/teilnahmebedingungen"
+],
+"errors": [],
+"checked": "2026-12-14T19:09Z",
+"org_memory": {
+"gesehen": 1,
+"ok": 0,
+"raus": 0
+}
+},
 {
 "link": "https://www.kostenlos.de/adventskalender-tuerchen-14",
 "source": "kostenlos.de",
@@ -386,7 +1289,7 @@
 "errors": [],
 "checked": "2026-12-14T00:53Z",
 "org_memory": {
-"gesehen": 18,
+"gesehen": 19,
 "ok": 1,
 "raus": 0
 }
@@ -3814,7 +4717,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 18,
+"gesehen": 19,
 "ok": 1,
 "raus": 0
 }
@@ -3870,7 +4773,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 18,
+"gesehen": 19,
 "ok": 1,
 "raus": 0
 }
@@ -3926,7 +4829,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 18,
+"gesehen": 19,
 "ok": 1,
 "raus": 0
 }
@@ -3982,7 +4885,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 18,
+"gesehen": 19,
 "ok": 1,
 "raus": 0
 }
@@ -5913,7 +6816,7 @@
 "errors": [],
 "checked": "2026-12-13T11:00Z",
 "org_memory": {
-"gesehen": 18,
+"gesehen": 19,
 "ok": 1,
 "raus": 0
 }
@@ -7451,7 +8354,7 @@
 "errors": [],
 "checked": "2026-12-13T11:00Z",
 "org_memory": {
-"gesehen": 18,
+"gesehen": 19,
 "ok": 1,
 "raus": 0
 }
@@ -10829,7 +11732,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 18,
+"gesehen": 19,
 "ok": 1,
 "raus": 0
 }
@@ -10884,7 +11787,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 18,
+"gesehen": 19,
 "ok": 1,
 "raus": 0
 }
@@ -10939,7 +11842,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 18,
+"gesehen": 19,
 "ok": 1,
 "raus": 0
 }
@@ -10994,7 +11897,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 18,
+"gesehen": 19,
 "ok": 1,
 "raus": 0
 }
@@ -11889,7 +12792,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 18,
+"gesehen": 19,
 "ok": 1,
 "raus": 0
 }
@@ -17788,7 +18691,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 18,
+"gesehen": 19,
 "ok": 1,
 "raus": 0
 }
@@ -17843,7 +18746,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 18,
+"gesehen": 19,
 "ok": 1,
 "raus": 0
 }
@@ -17898,7 +18801,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 18,
+"gesehen": 19,
 "ok": 1,
 "raus": 0
 }
@@ -17953,7 +18856,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 18,
+"gesehen": 19,
 "ok": 1,
 "raus": 0
 }
@@ -18008,7 +18911,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 18,
+"gesehen": 19,
 "ok": 1,
 "raus": 0
 }
@@ -18063,7 +18966,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 18,
+"gesehen": 19,
 "ok": 1,
 "raus": 0
 }
