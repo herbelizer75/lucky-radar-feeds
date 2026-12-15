@@ -1,14 +1,241 @@
 {
- "updated": "2026-12-14T19:08:58Z",
+ "updated": "2026-12-15T15:25:31Z",
  "orgs": {
-  "funke.fun": {
-   "name": "futurezone",
-   "seen": 19,
+  "t-online.de": {
+   "name": null,
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "chip.de": {
+   "name": null,
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "heide-kurier-print.de": {
+   "name": "Heide Kurier",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 0
+  },
+  "hamburg-magazin.de": {
+   "name": "hamburg-magazin.de",
+   "seen": 7,
+   "ok": 7,
+   "raus": 0,
+   "gruende": {},
+   "terms": 7,
+   "imprint": 7
+  },
+  "braut.de": {
+   "name": "braut.de",
+   "seen": 3,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 3
+  },
+  "gitarrebass.de": {
+   "name": "GITARRE & BASS",
+   "seen": 1,
    "ok": 1,
    "raus": 0,
    "gruende": {},
    "terms": 0,
-   "imprint": 19
+   "imprint": 1
+  },
+  "honbergapotheken.de": {
+   "name": "Honberg Apotheke",
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "rosenheimer-schaufenster.de": {
+   "name": "Rosenheimer Schaufenster",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "aerointernational.de": {
+   "name": "AERO INTERNATIONAL",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "rcrmagazin.de": {
+   "name": "RCRmagazin",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "genussmaenner.de": {
+   "name": "Genussmänner",
+   "seen": 8,
+   "ok": 8,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 8
+  },
+  "playboy.de": {
+   "name": "PLAYBOY",
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "monolith-grill.de": {
+   "name": "MONOLITH",
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "aquaroemerquelle.de": {
+   "name": "aquaRömer",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "stadtwerke-nortorf.de": {
+   "name": "Stadtwerke Nortorf",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "klambt.services": {
+   "name": "Für Sie",
+   "seen": 4,
+   "ok": 4,
+   "raus": 0,
+   "gruende": {},
+   "terms": 4,
+   "imprint": 0
+  },
+  "hitchecker.de": {
+   "name": "hitchecker",
+   "seen": 6,
+   "ok": 6,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 6
+  },
+  "funke.fun": {
+   "name": "FUNKE FUN",
+   "seen": 26,
+   "ok": 2,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 26
+  },
+  "tvmovie.de": {
+   "name": "TV Movie",
+   "seen": 2,
+   "ok": 2,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 0
+  },
+  "cosmopolitan.de": {
+   "name": "COSMOPOLITAN",
+   "seen": 2,
+   "ok": 2,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 0
+  },
+  "homeplaza.de": {
+   "name": "homeplaza",
+   "seen": 2,
+   "ok": 1,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
+   "terms": 0,
+   "imprint": 2
+  },
+  "boe-international.de": {
+   "name": "boe international",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "ondemand.com": {
+   "name": "mömax",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "trigema.de": {
+   "name": "trigema",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "outdoor-magazin.com": {
+   "name": null,
+   "seen": 28,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 28
+  },
+  "einfach-sparsam.de": {
+   "name": null,
+   "seen": 14,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 14,
+   "imprint": 14
   },
   "qatarairways.com": {
    "name": null,
@@ -134,21 +361,12 @@
   },
   "lecker.de": {
    "name": null,
-   "seen": 10,
+   "seen": 9,
    "ok": 0,
    "raus": 0,
    "gruende": {},
    "terms": 0,
    "imprint": 0
-  },
-  "outdoor-magazin.com": {
-   "name": null,
-   "seen": 18,
-   "ok": 0,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 18
   },
   "wellnessfinder.com": {
    "name": null,
@@ -167,46 +385,6 @@
    "gruende": {},
    "terms": 2,
    "imprint": 2
-  },
-  "moritz.de": {
-   "name": "MORITZ Stadtmagazin",
-   "seen": 8,
-   "ok": 0,
-   "raus": 0,
-   "gruende": {},
-   "terms": 8,
-   "imprint": 8
-  },
-  "mopo.de": {
-   "name": "MOPO",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 1
-  },
-  "prinz.de": {
-   "name": "PRINZ",
-   "seen": 4,
-   "ok": 0,
-   "raus": 4,
-   "gruende": {
-    "Konto nötig": 4
-   },
-   "terms": 0,
-   "imprint": 4
-  },
-  "buechertreff.de": {
-   "name": "BücherTreff.de",
-   "seen": 1,
-   "ok": 0,
-   "raus": 1,
-   "gruende": {
-    "Konto nötig": 1
-   },
-   "terms": 0,
-   "imprint": 1
   },
   "viba-sweets.de": {
    "name": "Viba sweets GmbH",
@@ -325,14 +503,14 @@
    "terms": 1,
    "imprint": 1
   },
-  "klambt.services": {
-   "name": "Für Sie",
-   "seen": 1,
-   "ok": 1,
+  "moritz.de": {
+   "name": "MORITZ Stadtmagazin",
+   "seen": 6,
+   "ok": 0,
    "raus": 0,
    "gruende": {},
-   "terms": 1,
-   "imprint": 0
+   "terms": 6,
+   "imprint": 6
   },
   "rockhard.de": {
    "name": "Rock Hard",
@@ -345,12 +523,12 @@
   },
   "bonedo.de": {
    "name": "bonedo",
-   "seen": 2,
-   "ok": 2,
+   "seen": 1,
+   "ok": 1,
    "raus": 0,
    "gruende": {},
    "terms": 0,
-   "imprint": 2
+   "imprint": 1
   },
   "mybrands24.de": {
    "name": "MyBrands24",
@@ -393,6 +571,17 @@
    },
    "terms": 1,
    "imprint": 1
+  },
+  "prinz.de": {
+   "name": "PRINZ",
+   "seen": 3,
+   "ok": 0,
+   "raus": 3,
+   "gruende": {
+    "Konto nötig": 3
+   },
+   "terms": 0,
+   "imprint": 3
   },
   "express.de": {
    "name": "EXPRESS",
@@ -474,27 +663,6 @@
    "terms": 1,
    "imprint": 0
   },
-  "queer.de": {
-   "name": "queer.de",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 1
-  },
-  "osmab.de": {
-   "name": "OSMAB Holding",
-   "seen": 1,
-   "ok": 0,
-   "raus": 1,
-   "gruende": {
-    "Konto nötig": 1,
-    "Social Media": 1
-   },
-   "terms": 1,
-   "imprint": 1
-  },
   "lzo.com": {
    "name": null,
    "seen": 2,
@@ -520,78 +688,6 @@
    "raus": 0,
    "gruende": {},
    "terms": 1,
-   "imprint": 1
-  },
-  "radiohamburg.de": {
-   "name": "Radio Hamburg",
-   "seen": 2,
-   "ok": 2,
-   "raus": 0,
-   "gruende": {},
-   "terms": 2,
-   "imprint": 2
-  },
-  "in-muenchen.de": {
-   "name": "IN München",
-   "seen": 2,
-   "ok": 2,
-   "raus": 0,
-   "gruende": {},
-   "terms": 2,
-   "imprint": 2
-  },
-  "nordische-esskultur.de": {
-   "name": "Nordische Esskultur",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 1
-  },
-  "astrowoche.de": {
-   "name": "Astrowoche",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 0
-  },
-  "campus.de": {
-   "name": "Campus Verlag",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 1
-  },
-  "radiogong.de": {
-   "name": "Radio Gong 96.3",
-   "seen": 1,
-   "ok": 0,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 1
-  },
-  "soester-anzeiger.de": {
-   "name": "Soester Anzeiger",
-   "seen": 1,
-   "ok": 0,
-   "raus": 0,
-   "gruende": {},
-   "terms": 1,
-   "imprint": 1
-  },
-  "nextgengamersnet.com": {
-   "name": "Nextgengamersnet",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
    "imprint": 1
   },
   "gearnews.de": {
@@ -630,15 +726,6 @@
    "terms": 2,
    "imprint": 2
   },
-  "genussmaenner.de": {
-   "name": "Genussmänner",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 1
-  },
   "lamapoll.de": {
    "name": "August-Wilhelm Scheer Institut",
    "seen": 1,
@@ -673,6 +760,15 @@
    "raus": 0,
    "gruende": {},
    "terms": 0,
+   "imprint": 1
+  },
+  "in-muenchen.de": {
+   "name": "IN München",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
    "imprint": 1
   },
   "blick.de": {
@@ -810,17 +906,6 @@
    "raus": 0,
    "gruende": {},
    "terms": 1,
-   "imprint": 1
-  },
-  "homeplaza.de": {
-   "name": null,
-   "seen": 1,
-   "ok": 0,
-   "raus": 1,
-   "gruende": {
-    "abgelaufen": 1
-   },
-   "terms": 0,
    "imprint": 1
   },
   "hl-cruises.de": {
@@ -1228,15 +1313,6 @@
    "terms": 1,
    "imprint": 1
   },
-  "bergzeit.de": {
-   "name": "Bergzeit",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 1,
-   "imprint": 1
-  },
   "babyclub.de": {
    "name": "babyclub.de (Faber-Castell)",
    "seen": 1,
@@ -1247,15 +1323,6 @@
    },
    "terms": 0,
    "imprint": 1
-  },
-  "braut.de": {
-   "name": "braut.de (mit Tchibo)",
-   "seen": 2,
-   "ok": 0,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 2
   },
   "schrotundkorn.de": {
    "name": "Schrot&Korn (bio verlag)",
@@ -1470,18 +1537,6 @@
    "raus": 0,
    "gruende": {},
    "terms": 1,
-   "imprint": 1
-  },
-  "jugendinformation-augsburg.de": {
-   "name": "tip Jugendinformation Augsburg",
-   "seen": 1,
-   "ok": 0,
-   "raus": 1,
-   "gruende": {
-    "Konto nötig": 1,
-    "Social Media": 1
-   },
-   "terms": 0,
    "imprint": 1
   },
   "vw-rudolph.com": {
@@ -1866,15 +1921,6 @@
    "gruende": {},
    "terms": 0,
    "imprint": 0
-  },
-  "einfach-sparsam.de": {
-   "name": null,
-   "seen": 8,
-   "ok": 0,
-   "raus": 0,
-   "gruende": {},
-   "terms": 8,
-   "imprint": 8
   },
   "game7days.de": {
    "name": null,
