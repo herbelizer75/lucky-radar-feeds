@@ -37,6 +37,15 @@ Teilen-Knöpfe zählen nicht. Harte Ausschlüsse nur mit Beleg aus Bedingungen o
 der Fundstelle führt zu `unklar`. Höchstens 300 neue Prüfungen bzw. 14 Minuten je Lauf, 6 parallel, 1 s Abstand je Host.
 Es werden nur öffentliche Seiten gelesen (GET), nie etwas ausgefüllt oder abgeschickt. Tests: `python -m unittest test_enrich`.
 
+## Regelwerk (`rules.json`, `rules_corpus.json`)
+
+Alle Muster der Vorprüfung (Konto, Social Media, Kauf, Wohnsitz, beendet, Newsletter, Telefon …, dazu Kategorien) stehen in
+`rules.json`; `skip` nennt je Regel Satzmuster, die nie zählen (nur aus echten Fehltreffern). `rules_corpus.json` sammelt echte
+Belegsätze: `match` muss die Regel treffen, `nomatch` darf sie nicht treffen. `python -m unittest test_rules` prüft beides.
+
+Bei einem falschen Urteil: Satz mit `python rules_check.py add REGEL nomatch "Satz"` eintragen (Test schlägt fehl), dann Muster oder
+`skip` in `rules.json` ändern, `python -m unittest test_prefilter test_enrich test_rules` und `python rules_check.py impact` ansehen.
+
 ## Übertragung ins Dashboard (`to_comps.py`)
 
 Läuft in der täglichen Cloud-Recherche: `prepare` wandelt neue Steckbriefe in Dashboard-Einträge um (ohne Netz, ohne

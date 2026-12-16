@@ -1,0 +1,86 @@
+{
+ "rules": {
+  "login": "\\b(?:registrierung|kundenkonto|nutzerkonto|benutzerkonto|account|kundenkarte|mitgliedschaft|log-?in|registrieren)\\b[^.]{0,60}\\b(?:erforderlich|notwendig|voraussetzung|vorausgesetzt|benötigt|pflicht)\\b|(?:nur|ausschließlich) (?:für )?(?:registrierte|eingeloggte) (?:nutzer|mitglieder|kunden|teilnehmer)|voraussetzung (?:für die teilnahme |zur teilnahme )?ist (?:eine|die|ein) (?:registrierung|(?:kunden|nutzer)?konto|mitgliedschaft)|(?:logge dich ein|einloggen|registriere dich)[^.]{0,30}(?:um|und) (?:teilzunehmen|mitzumachen|mitspielen)|teilnahme (?:ist )?(?:nur |ausschließlich )?(?:über|in|mit|via) (?:die|der|unsere[rnm]?) [\\w-]{0,20}app\\b",
+  "social": "\\b(?:kommentar\\w*|kommentier\\w*|folge[nt]?|abonnier\\w*|markier\\w*)\\b[^.]{0,50}\\b(?:instagram|facebook|tiktok|youtube|threads|reel|gewinnspiel-?post|kanal|profil|account)|teilnahme (?:erfolgt )?(?:ausschließlich |nur )?(?:über|via|auf|bei) (?:instagram|facebook|tiktok|youtube)|kommentar\\w* unter[^.]{0,40}(?:beitrag|post|video|reel)",
+  "social_alt": "(?:auch|alternativ) (?:ohne|per|über) (?:instagram|facebook|social|formular|e-?mail|post)|oder (?:über |per )?(?:das|ein|unser|dem|im)? ?[\\w-]*formular|oder per e-?mail|e-?mail[- ]?adresse sowie|einsendungen an die[^.]{0,30}e-?mail",
+  "purchase": "kassenbon|kaufbeleg|kaufnachweis|aktionscode|rechnungs?-?upload|mindesteinkauf|mindestbestellwert|mindestumsatz|(?:voraussetzung|bedingung) (?:für die teilnahme )?ist (?:der|ein) (?:kauf|erwerb|einkauf)|teilnahme (?:nur |ist nur )?(?:mit|nach|durch) (?:dem |einem )?(?:kauf|erwerb|einkauf)",
+  "free": "(?:kein|ohne|nicht von einem) (?:kauf|warenerwerb|einkauf|erwerb)|unabhängig von (?:einem|dem) (?:kauf|erwerb|einkauf)|teilnahme ist kostenlos|kostenlose teilnahme|kostenfrei|gebührenfrei|nicht vom erwerb",
+  "de": "(?:wohnsitz|hauptwohnsitz|wohnhaft|ansässig|aufenthalt)[^.]{0,40}(?:in |der )?(?:deutschland|bundesrepublik)|(?:deutschland|bundesrepublik)[^.]{0,30}(?:wohnsitz|wohnhaft|ansässig)|teilnahmeberechtigt sind[^.]{0,80}deutschland",
+  "atch_only": "(?:nur|ausschließlich)[^.]{0,40}(?:wohnsitz|wohnhaft|aufenthalt)[^.]{0,20}in (?:österreich|der schweiz|liechtenstein)|(?:wohnsitz|wohnhaft) (?:in|im) (?:österreich|der schweiz)(?![^.]{0,40}deutschland)",
+  "ended": "(?:gewinnspiel|aktion|verlosung|teilnahme)[^.]{0,30}(?:ist |sind )?(?:leider |bereits )?\\b(?:beendet|abgelaufen|vorbei|geschlossen)\\b|zu ende gegangen|teilnahmeschluss ist (?:verstrichen|abgelaufen)|nicht mehr (?:möglich|teilnehmen)",
+  "phone_req": "telefonnummer[^.]{0,40}(?:pflicht|erforderlich|zwingend|anzugeben)|(?:pflichtangaben|pflichtfelder|anzugeben sind)[^.]{0,120}telefon",
+  "news_req": "(?:teilnahme|voraussetzung)[^.]{0,60}(?:setzt|erfordert|nur mit|nur bei|ist)[^.]{0,40}(?:newsletter|werbeeinwilligung|werbe-?einwilligung)|(?:newsletter|werbeeinwilligung)[^.]{0,40}(?:voraussetzung|pflicht|erforderlich)",
+  "third": "(?:weitergabe|übermittl|weitergeleitet)[^.]{0,60}(?:an )?(?:dritte|partner|sponsoren)[^.]{0,40}(?:werbe|marketing|zwecke der werbung)",
+  "phone_call": "(?:\\brufen sie|\\bruf\\b|\\banrufen|wählen sie)[^.]{0,40}(?:\\d{3,}|hotline|telefonnummer)|teilnahme (?:nur )?(?:per|über) telefon",
+  "post": "(?:postkarte|per post|ausreichend frankiert)",
+  "email": "(?:e-?mail|mail) (?:mit dem (?:betreff|stichwort|kennwort)|an [\\w.+-]+@)|schickt? (?:uns )?eine (?:e-?mail|mail)",
+  "captcha": "captcha|recaptcha|hcaptcha|friendly-?captcha",
+  "age": "(?:vollendete[ns]?|mindestens|ab|das) (\\d{2})\\.? ?(?:lebensjahr|jahre)|volljährig"
+ },
+ "cond": "im falle|sofern|falls\\b|soweit|bei gewinnspielen (?:auf|über|in)|(?:auf|über) (?:facebook|instagram)[^.]{0,30}veranstaltet|gelten (?:auch )?für[^.]{0,80}(?:facebook|instagram)|teilen-?menü|beitrag teilen|artikel (?:auf|teilen)|besonderheiten|bei einer teilnahme an einem|auf dem laufenden|keine [\\w ]{0,20}(?:zu )?verpassen|folge uns auf:|(?:einem|jeweiligen|den|die) (?:facebook|instagram|tiktok|social[- ]media)[\\w-]*(?:gewinnspiel|aktion|verlosung)",
+ "neg": "\\b(?:keine?[rn]?|nicht|ohne)\\b[^.]{0,40}(?:registrier|konto|account|login|anmeld)|(?:registrier|konto|account|login|anmeld)\\w*[^.]{0,30}\\b(?:nicht|kein)\\w* (?:erforderlich|notwendig|nötig)|newsletter",
+ "social_title": "(?:instagram|facebook|tiktok)[- ]?(?:gewinnspiel|verlosung|adventskalender|aktion)|\\((?:[^)]*, )?instagram\\)|per instagram",
+ "categories": [
+  [
+   "Bargeld",
+   "\\bbargeld|in bar\\b|\\bcash\\b|geldgewinn|euro in bar|€ bar|geldpreis|überweisung"
+  ],
+  [
+   "Reisen, Urlaub & Hotel",
+   "reise|urlaub|hotel|kreuzfahrt|wellness|therme|übernachtung|städtetrip|wochenende in|flug|ferien"
+  ],
+  [
+   "Auto & Mobilität",
+   "\\bauto\\b|e-?bike|fahrrad|\\bvw\\b|bmw|audi|mercedes|opel|renault|fiat|hyundai|kia|skoda|toyota|tesla|cupra|testfahrt|elektroauto|roller|t-?roc|tiguan|id\\.?\\s?buzz"
+  ],
+  [
+   "Technik & Elektronik",
+   "iphone|smartphone|handy|samsung|pixel|fernseher|\\btv\\b|laptop|notebook|tablet|ipad|kamera|konsole|playstation|nintendo|xbox|kopfhörer|lautsprecher|soundbar|ssd|festplatte|fritz|drucker|smartwatch|beamer|staubsauger-roboter|tablet"
+  ],
+  [
+   "Einkaufsgutscheine",
+   "gutschein|einkaufsgutschein|shopping|wertgutschein|geschenkkarte"
+  ],
+  [
+   "Kulinarik & Restaurants",
+   "kaffee|restaurant|wein|sekt|bier|kochen|thermomix|küchenmaschine|kitchenaid|lebensmittel|schokolade|genuss|grillkurs|jahresvorrat|getränk"
+  ],
+  [
+   "Haus & Garten",
+   "garten|grill|möbel|haushalt|staubsauger|sauna|matratze|bett|küche|werkzeug|heimwerk|deko|lampe|dyson"
+  ],
+  [
+   "Kultur & Events",
+   "ticket|konzert|freikarte|eintrittskarte|karten für|theater|kino|festival|musical|show|meet ?& ?greet|lesung|ausstellung|oper"
+  ],
+  [
+   "Familienerlebnisse",
+   "familie|kinder|freizeitpark|zoo|lego|spielzeug|playmobil|tierpark|erlebnisbad|spiel\\b|brettspiel"
+  ],
+  [
+   "Bücher & Medien",
+   "\\bbuch|bücher|dvd|blu-?ray|\\bcd\\b|hörbuch|vinyl|zeitschrift|roman|abo\\b|album"
+  ],
+  [
+   "Mode & Lifestyle",
+   "mode|jacke|schuhe|sneaker|uhr\\b|schmuck|tasche|kleidung|outfit|sonnenbrille"
+  ],
+  [
+   "Outdoor & Wandern",
+   "outdoor|wandern|daunen|camping|\\bski|rucksack|zelt|berg|klettern|schneeschuh"
+  ],
+  [
+   "Kosmetik & Pflege",
+   "kosmetik|pflege|parfum|parfüm|beauty|make-?up|haar|creme|duft"
+  ]
+ ],
+ "skip": {
+  "login": "zeitspanne|erneute registrierung|fehler gemacht",
+  "social": "mehrfachteilnahme|mehrere kommentare|nicht an meta|haftet nicht|\\d+ folgen diesem|einladungslink|nichts zu verpassen|fristwahrung",
+  "purchase": "gutschein ein mindestbestellwert|mängelansprüche|zählen nicht zum mindest|einlösung ist an|\\(optional\\)|nicht an einen kauf|kein(?:e|en)? (?:mindest|kauf)",
+  "atch_only": "sofern du|unberührt|findest du",
+  "third": "\\bnicht\\b|\\bkeine?\\b",
+  "ended": "\\b(?:wird|werden|kann|können|darf|dürfen|sofern|sobald|falls|wenn|im falle|zeitpunkt)\\b|verpasse|betrieb",
+  "phone_call": "rufnummernmitnahme|gerne unter|jetzt anrufen|kundenservice|kostenlos"
+ }
+}

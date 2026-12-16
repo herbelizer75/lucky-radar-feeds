@@ -1,0 +1,201 @@
+{
+ "_hinweis": "match: Satz muss die Regel treffen; nomatch: darf sie nicht treffen. Aus echten Belegsätzen (Sammler, 2026-12-16). Neue Fehlurteile hier eintragen (rules_check.py add), dann Regel in rules.json ändern.",
+ "login": {
+  "match": [
+   "Voraussetzung ist ein Kundenkonto (siehe § 3), in dem Sie dafür angemeldet sind.",
+   "Registrierung beim Ausrichter der Aktion erforderlich.",
+   "Für die Zustimmung und die Teilnahme ist ein angemeldetes Kundenkonto erforderlich.",
+   "Zur Teilnahme ist ein Instagram-Account erforderlich."
+  ],
+  "nomatch": [
+   "Zeitspanne wählen: (nur für registrierte Mitglieder).",
+   "Wurde bei der Eingabe der E-Mail-Adresse ein Fehler gemacht, ist eine erneute Registrierung erforderlich."
+  ]
+ },
+ "social": {
+  "match": [
+   "Bei Instagram: Abonniere @aktiengram und schreibe einen Kommentar unter den Beitrag zur Verlosung.",
+   "Die Teilnahme erfolgt ausschließlich über Instagram auf dem Account des Veranstalters:. @osmabholdingag.",
+   "Die Teilnahme am Gewinnspiel erfolgt durch einen Kommentar unter dem Gewinnspiel-Post auf Instagram oder TikTok bis zum 13.12.2026 um 23:59:59 Uhr, sowie durch ein Like des Gewinnspiel-Post und das Abonnieren unserer Ac…",
+   "Schreibt die richtige Anzahl als Kommentar unter den entsprechenden Facebook-Beitrag. 🍀 Mitmachen und gewinnen!.",
+   "Zum Teilnehmen schreibst du deine Nummer als Kommentar unter das Gewinnspiel-Reel.",
+   "Mittels Kommentar im oben angehängten Youtube Short nehmt ihr am Gewinnspiel teil.",
+   "Teilnahme über Instagram.",
+   "Kommentieren: Schreib unter unseren Türchen-Post auf Instagram, Facebook oder TikTok, warum genau du gewinnen solltest."
+  ],
+  "nomatch": [
+   "Zur Überprüfung der Fristwahrung dient der elektronisch protokollierte Eingang der E-Mail bei filmspleen und/oder der für Kommentare regulär verwendete Zeitstempel bei Facebook, Instagram, YouTube oder TikTok unter der…",
+   "Mehrfachteilnahmen, etwa durch unterschiedliche Kommentare oder Accounts, sind nicht gestattet und führen zum Ausschluss vom Gewinnspiel.",
+   "Mehrere Kommentare oder die Teilnahme über mehrere Accounts führen. nicht zu zusätzlichen Losen.",
+   "Sämtliche Fragen, Kommentare oder Beschwerden zur Aktion sind nicht an Meta (Facebook und Instagram) zu richten, sondern an Mondelez Deutschland GmbH unter verbraucherservice@mdlz.com.",
+   "MUCKE UND MEHR haftet nicht für etwaige Rechtsverstöße in Kommentaren auf unserer Facebook-Seite.",
+   "5 folgen diesem Profil.",
+   "47 folgen diesem Profil.",
+   "3 Lose für jede Person, die sich über euren persönlichen Einladungslink erstmals mit ihrer E-Mail-Adresse einträgt; höchstens 10 Einladungen zählen,. je 1 Los einmalig für das Eintragen der E-Mail-Adresse, das Folgen au…",
+   "Folge jetzt Funkelfaden, um nichts zu verpassen – Wenn du nichts verpassen möchtest, folge Funkelfaden: Instagram , Facebook, Pinterest , YouTube , Newsletter und auf dem WhatsApp-Kanal ."
+  ]
+ },
+ "purchase": {
+  "match": [
+   "Teilnahme bis 19.12.2026 mit Kaufbeleg.",
+   "Einfach Schneider Produkt kaufen, Formular ausfüllen und Kaufbeleg hochladen.",
+   "Um an dieser Sonderverlosung teilzunehmen, benötigst du einen aktuellen Kassenbon von ALDI Nord.",
+   "Bon aufheben: Filiale und Bon-Nr. auf deinem Kassenbon sind dein Los."
+  ],
+  "nomatch": [
+   "Sofern für einen Gutschein ein Mindestbestellwert festgelegt wurde, ist dieser bei der Einlösung zu beachten.",
+   "Evernest tritt hiermit ihre Mängelansprüche gegen Händler und Hersteller an die Gewinnerin oder den Gewinner ab und stellt auf Anfrage eine Kopie des Kaufbelegs zur Verfügung.",
+   "Reduzierte Ware, Premium-Artikel, Limited Edition, Schmuck-Neuheiten und Gutscheine zählen nicht zum Mindesteinkaufswert.",
+   "Die Einlösung ist an einen entsprechenden Mindestbestellwert gebunden.",
+   "Aktionscode (optional) Aktionscode (optional) input background."
+  ]
+ },
+ "atch_only": {
+  "match": [],
+  "nomatch": [
+   "Sofern du deinen Wohnsitz in der Schweiz hast, findest du die für dich gültigen Informationen zur Datenverarbeitung hier. § 7 Haftung.",
+   "Für Teilnehmende mit Wohnsitz in Österreich bleiben die zwingenden Verbraucherschutzvorschriften ihres Wohnsitzstaats unberührt."
+  ]
+ },
+ "third": {
+  "match": [],
+  "nomatch": [
+   "Eine darüber hinausgehende Weitergabe an Dritte zu Werbezwecken erfolgt nicht.",
+   "Eine Weitergabe der Daten an Dritte zu Werbezwecken erfolgt ebenfalls nicht.",
+   "Eine Weitergabe an Gewinnsponsoren zu Werbezwecken findet nicht statt."
+  ]
+ },
+ "ended": {
+  "match": [
+   "Update Diese Aktion ist leider abgelaufen.",
+   "Das Gewinnspiel wurde erfolgreich beendet.",
+   "Die Teilnahme ist leider beendet.",
+   "Die Verlosung ist beendet.",
+   "Türchen 13 Gewinnspiel beendet ."
+  ],
+  "nomatch": [
+   "Ein zuverlässiger und wirtschaftlicher Betrieb ist deshalb künftig nicht mehr möglich.",
+   "Verpasse keine Aktion und schau regelmäßig bei uns vorbei.",
+   "Aus wichtigem Grund, etwa wenn die Durchführung technisch oder rechtlich nicht mehr möglich ist, dürfen wir einzelne Türchen oder den Adventskalender ändern, unterbrechen oder beenden.",
+   "Nach diesem Zeitpunkt ist das Abschicken des elektronischen Teilnahmeformulars nicht mehr möglich.",
+   "Der Gewinnspielaufruf ist beendet, sobald ein Mitspieler On-Air zu hören ist, oder im Vorfeld anders lautende Informationen kommuniziert wurden.",
+   "Wir dürfen die Verlosung nur vorzeitig beenden, wenn eine ordnungsgemäße Durchführung aus technischen oder rechtlichen Gründen nicht mehr möglich ist, zum Beispiel bei einer Manipulation, die sich nicht anders beheben l…",
+   "Im Falle eines Widerspruchs werden Ihre personenbezogenen Daten selbstverständlich gelöscht, jedoch ist eine weitere Teilnahme am Gewinnspiel nicht mehr möglich.",
+   "Löscht ein Teilnehmer sein Nutzerkonto während der Laufzeit des Gewinnspiels, wird seine Teilnahme am Gewinnspiel automatisch beendet und aus dem Gewinnspiel ausgeschlossen.",
+   "Aus zwingenden technischen oder rechtlichen Gründen kann das Gewinnspiel geändert oder beendet werden."
+  ]
+ },
+ "phone_call": {
+  "match": [
+   "Wenn Sie mitspielen möchten, rufen Sie uns zu den Spielrunden unter 0331 70 98 100 an.",
+   "Teilnahme per Telefon ."
+  ],
+  "nomatch": [
+   "Obendrauf gibt es 150€ Cashback und bei Rufnummernmitnahme zusätzlich 150€ Wechselbonus .",
+   "Dann rufe mich gerne unter 040-209 19 617 an oder klicke hier.",
+   "Jetzt anrufen: +49 791 202 387 16.",
+   "Bitte wenden Sie sich an unseren Kundenservice unter vertrieb@faz.de oder rufen Sie an unter (069) 75 91-1000.",
+   "Sperr-Notruf 116 116.",
+   "Über 5.000 Unternehmen setzen bereits auf Berufsbekleidung von trigema – 100 % gefertigt in Deutschland.",
+   "Anrufe unter der Vorwahl 0800 sind aus allen Telefonnetzen der Bundesrepublik Deutschland kostenlos."
+  ]
+ },
+ "captcha": {
+  "match": [
+   "Diese Seite wird geschützt durch reCAPTCHA Enterprise.",
+   "CAPTCHA Neues Captcha erzeugen."
+  ],
+  "nomatch": []
+ },
+ "free": {
+  "match": [
+   "Kostenfreie Hotline:.",
+   "Kostenlose Teilnahme.",
+   "Versandkostenfrei ab 50 €.",
+   "Kostenlos, kein Kauf nötig.",
+   "Die Teilnahme ist kostenlos.",
+   "Versandkostenfrei ab 50 € inkl.",
+   "Kostenfreie Infoveranstaltungen .",
+   "Kein Kauf und keine Teilnahmegebühr."
+  ],
+  "nomatch": []
+ },
+ "de": {
+  "match": [
+   "Wohnsitz Deutschland .",
+   "Nur Wohnsitz Deutschland, ab 18.",
+   "Wohnsitz Deutschland, Österreich und Schweiz .",
+   "Teilnahme ab 18 Jahren mit Wohnsitz in Deutschland.",
+   "Teilnahme: ab 18 Jahren mit Wohnsitz in Deutschland.",
+   "Ab 18 Jahren mit Wohnsitz in Deutschland oder Österreich.",
+   "Die teilnehmer müssen ihren Wohnsitz in Deutschland haben.",
+   "Lebensjahr und Wohnsitz in der Bundesrepublik Deutschland."
+  ],
+  "nomatch": []
+ },
+ "age": {
+  "match": [
+   "Teilnahme ab 18 Jahren.",
+   "Teil­nahme ab 18 Jahren.",
+   "FSK: jeweils ab 12 Jahren.",
+   "Teilnahme ab 18 Jahren.* .",
+   "Ich bin mindestens 18 Jahre alt.",
+   "Mitmachen darf jeder ab 18 Jahren.",
+   "Ich bin mindestens 18 Jahre alt. *.",
+   "Mitmachen können alle ab 18 Jahren."
+  ],
+  "nomatch": []
+ },
+ "news_req": {
+  "match": [
+   "Newsletter-Anmeldung Pflicht .",
+   "Eine Anmeldung zum Newsletter ist erforderlich.",
+   "Eine Newsletter-Anmeldung ist nicht erforderlich.",
+   "Die Teilnahme ist über den NDR Kultur Newsletter möglich.",
+   "Eine erneute Newsletter-Anmeldung ist nicht erforderlich.",
+   "Die Teilnahme ist kostenlos und hat nichts mit dem Newsletter zu tun.",
+   "Teilnahmezeitraum : bis 31.12.2026. ⚠️ Werbeeinwilligung erforderlich.",
+   "Die bestätigte Newsletter-Anmeldung ist Voraussetzung für die Teilnahme."
+  ],
+  "nomatch": []
+ },
+ "email": {
+  "match": [
+   "Mail an verlosung@frizzgehtaus.de.",
+   "Schicken Sie uns bis zum 13.12.2026 eine Mail mit dem Betreff: .",
+   "Hierzu genügt eine formlose E-Mail an verbraucherservice@mdlz.com.",
+   "Dezember eine Mail mit dem Betreff \"Burning Ambition\" an verlosungen(at)rockhard.de.",
+   "Sie können Ihre Teilnahme jederzeit per E-Mail an hallo@edv-buchversand.de zurücknehmen.",
+   "Schickt uns die richtige Antwort mit dem Stichwort OH LA LA per Mail an gewinnspiel@rcrmagazin.de.",
+   "Januar 2027, um 23:00 Uhr , eine E-Mail mit dem Betreff \"Krimi\" an: gewinnspiel@hamburg-magazin.de .",
+   "Änderungswünsche können per E-Mail an doppelte-freude@ferrero-rewe-gewinnspiel.de übermittelt werden."
+  ],
+  "nomatch": []
+ },
+ "social_alt": {
+  "match": [
+   "Kontakt auch ohne Social Media Button.",
+   "Zählen meine Lose auch ohne E-Mail-Adresse?",
+   "Alternativ kann die Teilnahme auch per E-Mail erfolgen.",
+   "Die Gewinner werden schriftlich oder per E-Mail benachrichtigt.",
+   "Alle Gewinner werden per Post und/oder per E-Mail benachrichtigt. d.",
+   "Sie können den Widerruf auch per E-Mail senden an: widerruf@rh.aok.de.",
+   "KG telefonisch unter 07903 91990 oder per E-Mail: marketing@aquaroemer.de.",
+   "Du nimmst über das Formular teil oder alternativ über Instagram bei @marieclaire_de."
+  ],
+  "nomatch": []
+ },
+ "post": {
+  "match": [
+   "Der Gewinn wird per Post zugeschickt.",
+   "Die Gewinne werden per Post zugestellt.",
+   "Der Gewinn wird nicht per Post versendet.",
+   "Gar nicht per Mail, die Box kommt direkt per Post zu euch.",
+   "Versand/Übergabe: Der Fotodrucker wird per Post versendet.",
+   "Ein Versand der Gewinne per Post erfolgt ausdrücklich nicht.",
+   "Die Gewinner erfahren es zuerst per E-Mail und danach per Post.",
+   "Alle Gewinner werden per Post und/oder per E-Mail benachrichtigt. d."
+  ],
+  "nomatch": []
+ }
+}

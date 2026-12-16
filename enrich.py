@@ -127,78 +127,34 @@ def snip(s):
 
 
 # ---------- Regeln (Belegsatz wird mitgeliefert) ----------
-R = lambda p: re.compile(p, re.I)  # noqa: E731
-RULES = {
-    "login": R(r"\b(?:registrierung|kundenkonto|nutzerkonto|benutzerkonto|account|kundenkarte|mitgliedschaft|log-?in|registrieren)\b[^.]{0,60}"
-               r"\b(?:erforderlich|notwendig|voraussetzung|vorausgesetzt|benötigt|pflicht)\b"
-               r"|(?:nur|ausschließlich) (?:für )?(?:registrierte|eingeloggte) (?:nutzer|mitglieder|kunden|teilnehmer)"
-               r"|voraussetzung (?:für die teilnahme |zur teilnahme )?ist (?:eine|die|ein) (?:registrierung|(?:kunden|nutzer)?konto|mitgliedschaft)"
-               r"|(?:logge dich ein|einloggen|registriere dich)[^.]{0,30}(?:um|und) (?:teilzunehmen|mitzumachen|mitspielen)"
-               r"|teilnahme (?:ist )?(?:nur |ausschließlich )?(?:über|in|mit|via) (?:die|der|unsere[rnm]?) [\w-]{0,20}app\b"),
-    "social": R(r"\b(?:kommentar\w*|kommentier\w*|folge[nt]?|abonnier\w*|markier\w*)\b[^.]{0,50}\b(?:instagram|facebook|tiktok|youtube|threads|reel|gewinnspiel-?post|kanal|profil|account)"
-                r"|teilnahme (?:erfolgt )?(?:ausschließlich |nur )?(?:über|via|auf|bei) (?:instagram|facebook|tiktok|youtube)"
-                r"|kommentar\w* unter[^.]{0,40}(?:beitrag|post|video|reel)"),
-    "social_alt": R(r"(?:auch|alternativ) (?:ohne|per|über) (?:instagram|facebook|social|formular|e-?mail|post)"
-                    r"|oder (?:über |per )?(?:das|ein|unser|dem|im)? ?[\w-]*formular|oder per e-?mail|e-?mail[- ]?adresse sowie|einsendungen an die[^.]{0,30}e-?mail"),
-    "purchase": R(r"kassenbon|kaufbeleg|kaufnachweis|aktionscode|rechnungs?-?upload|mindesteinkauf|mindestbestellwert|mindestumsatz"
-                  r"|(?:voraussetzung|bedingung) (?:für die teilnahme )?ist (?:der|ein) (?:kauf|erwerb|einkauf)"
-                  r"|teilnahme (?:nur |ist nur )?(?:mit|nach|durch) (?:dem |einem )?(?:kauf|erwerb|einkauf)"),
-    "free": R(r"(?:kein|ohne|nicht von einem) (?:kauf|warenerwerb|einkauf|erwerb)|unabhängig von (?:einem|dem) (?:kauf|erwerb|einkauf)"
-              r"|teilnahme ist kostenlos|kostenlose teilnahme|kostenfrei|gebührenfrei|nicht vom erwerb"),
-    "de": R(r"(?:wohnsitz|hauptwohnsitz|wohnhaft|ansässig|aufenthalt)[^.]{0,40}(?:in |der )?(?:deutschland|bundesrepublik)"
-            r"|(?:deutschland|bundesrepublik)[^.]{0,30}(?:wohnsitz|wohnhaft|ansässig)|teilnahmeberechtigt sind[^.]{0,80}deutschland"),
-    "atch_only": R(r"(?:nur|ausschließlich)[^.]{0,40}(?:wohnsitz|wohnhaft|aufenthalt)[^.]{0,20}in (?:österreich|der schweiz|liechtenstein)"
-                   r"|(?:wohnsitz|wohnhaft) (?:in|im) (?:österreich|der schweiz)(?![^.]{0,40}deutschland)"),
-    "ended": R(r"(?:gewinnspiel|aktion|verlosung|teilnahme)[^.]{0,30}(?:ist |sind )?(?:leider |bereits )?\b(?:beendet|abgelaufen|vorbei|geschlossen)\b"
-               r"|zu ende gegangen|teilnahmeschluss ist (?:verstrichen|abgelaufen)|nicht mehr (?:möglich|teilnehmen)"),
-    "phone_req": R(r"telefonnummer[^.]{0,40}(?:pflicht|erforderlich|zwingend|anzugeben)|(?:pflichtangaben|pflichtfelder|anzugeben sind)[^.]{0,120}telefon"),
-    "news_req": R(r"(?:teilnahme|voraussetzung)[^.]{0,60}(?:setzt|erfordert|nur mit|nur bei|ist)[^.]{0,40}(?:newsletter|werbeeinwilligung|werbe-?einwilligung)"
-                  r"|(?:newsletter|werbeeinwilligung)[^.]{0,40}(?:voraussetzung|pflicht|erforderlich)"),
-    "third": R(r"(?:weitergabe|übermittl|weitergeleitet)[^.]{0,60}(?:an )?(?:dritte|partner|sponsoren)[^.]{0,40}(?:werbe|marketing|zwecke der werbung)"),
-    "phone_call": R(r"(?:rufen sie|ruf|anrufen|wählen sie)[^.]{0,40}(?:\d{3,}|hotline|telefonnummer)|teilnahme (?:nur )?(?:per|über) telefon"),
-    "post": R(r"(?:postkarte|per post|ausreichend frankiert)"),
-    "email": R(r"(?:e-?mail|mail) (?:mit dem (?:betreff|stichwort|kennwort)|an [\w.+-]+@)|schickt? (?:uns )?eine (?:e-?mail|mail)"),
-    "captcha": R(r"captcha|recaptcha|hcaptcha|friendly-?captcha"),
-    "age": R(r"(?:vollendete[ns]?|mindestens|ab|das) (\d{2})\.? ?(?:lebensjahr|jahre)|volljährig"),
-}
+# Die Muster stehen in rules.json. Änderungen dort; Beispiele und Gegenbeispiele stehen in rules_corpus.json
+# (Test: test_rules.py, Hilfsskript: rules_check.py). Alle Muster sind unabhängig von Groß-/Kleinschreibung.
+RULES_FILE = Path(__file__).resolve().parent / "rules.json"
+
+
+def load_rules(path=RULES_FILE):
+    data = json.loads(Path(path).read_text(encoding="utf-8"))
+    rx = lambda p: re.compile(p, re.I)  # noqa: E731
+    skip = {k: rx(v) for k, v in data.get("skip", {}).items()}  # Sätze, die für diese Regel nie zählen (nur aus echten Fehltreffern)
+    return ({k: rx(v) for k, v in data["rules"].items()}, rx(data["cond"]), rx(data["neg"]), rx(data["social_title"]),
+            [(n, p) for n, p in data["categories"]], skip)
+
+
+RULES, COND, NEG, SOCIAL_TITLE, CATS, SKIP = load_rules()
 ORG = re.compile(r"(?:veranstalter|ausrichter|anbieter|durchgeführt von|verantwortlich)[^.:]{0,60}?(?:ist|sind|:)\s*(?:die |der |das )?"
                  r"([A-ZÄÖÜ0-9][\w&.,'’\- ]{1,80}?(?:GmbH(?: & Co\.? KG)?|AG|KGaA|KG|SE|e\.\s?V\.|UG(?: \(haftungsbeschränkt\))?|Ltd\.?|GbR|OHG|mbH|S\.A\.|B\.V\.))")
 VALUE = re.compile(r"(?:im wert von|wert:?|gesamtwert von|à|je|über)?\s*(\d{1,3}(?:[.\s]\d{3})+|\d{2,6})(?:,\d{2})?\s?(?:€|euro\b|eur\b)", re.I)
 COUNT = re.compile(r"\b(\d{1,4})\s?(?:x|×)\s?(?:\d\s?x\s?)?|\b(\d{1,4}) (?:mal|stück|exemplare|pakete|gutscheine|tickets|karten|sets|preise|gewinner)\b", re.I)
 
-CATS = [
-    ("Bargeld", r"\bbargeld|in bar\b|\bcash\b|geldgewinn|euro in bar|€ bar|geldpreis|überweisung"),
-    ("Reisen, Urlaub & Hotel", r"reise|urlaub|hotel|kreuzfahrt|wellness|therme|übernachtung|städtetrip|wochenende in|flug|ferien"),
-    ("Auto & Mobilität", r"\bauto\b|e-?bike|fahrrad|\bvw\b|bmw|audi|mercedes|opel|renault|fiat|hyundai|kia|skoda|toyota|tesla|cupra|testfahrt|elektroauto|roller|t-?roc|tiguan|id\.?\s?buzz"),
-    ("Technik & Elektronik", r"iphone|smartphone|handy|samsung|pixel|fernseher|\btv\b|laptop|notebook|tablet|ipad|kamera|konsole|playstation|nintendo|xbox|kopfhörer|lautsprecher|soundbar|ssd|festplatte|fritz|drucker|smartwatch|beamer|staubsauger-roboter|tablet"),
-    ("Einkaufsgutscheine", r"gutschein|einkaufsgutschein|shopping|wertgutschein|geschenkkarte"),
-    ("Kulinarik & Restaurants", r"kaffee|restaurant|wein|sekt|bier|kochen|thermomix|küchenmaschine|kitchenaid|lebensmittel|schokolade|genuss|grillkurs|jahresvorrat|getränk"),
-    ("Haus & Garten", r"garten|grill|möbel|haushalt|staubsauger|sauna|matratze|bett|küche|werkzeug|heimwerk|deko|lampe|dyson"),
-    ("Kultur & Events", r"ticket|konzert|freikarte|eintrittskarte|karten für|theater|kino|festival|musical|show|meet ?& ?greet|lesung|ausstellung|oper"),
-    ("Familienerlebnisse", r"familie|kinder|freizeitpark|zoo|lego|spielzeug|playmobil|tierpark|erlebnisbad|spiel\b|brettspiel"),
-    ("Bücher & Medien", r"\bbuch|bücher|dvd|blu-?ray|\bcd\b|hörbuch|vinyl|zeitschrift|roman|abo\b|album"),
-    ("Mode & Lifestyle", r"mode|jacke|schuhe|sneaker|uhr\b|schmuck|tasche|kleidung|outfit|sonnenbrille"),
-    ("Outdoor & Wandern", r"outdoor|wandern|daunen|camping|\bski|rucksack|zelt|berg|klettern|schneeschuh"),
-    ("Kosmetik & Pflege", r"kosmetik|pflege|parfum|parfüm|beauty|make-?up|haar|creme|duft"),
-]
-
-
-COND = re.compile(r"im falle|sofern|falls\b|soweit|bei gewinnspielen (?:auf|über|in)|(?:auf|über) (?:facebook|instagram)[^.]{0,30}veranstaltet|"
-                  r"gelten (?:auch )?für[^.]{0,80}(?:facebook|instagram)|teilen-?menü|beitrag teilen|artikel (?:auf|teilen)|besonderheiten|bei einer teilnahme an einem|auf dem laufenden|keine [\w ]{0,20}(?:zu )?verpassen|folge uns auf:|"
-                  r"(?:einem|jeweiligen|den|die) (?:facebook|instagram|tiktok|social[- ]media)[\w-]*(?:gewinnspiel|aktion|verlosung)", re.I)
-
-
-NEG = re.compile(r"\b(?:keine?[rn]?|nicht|ohne)\b[^.]{0,40}(?:registrier|konto|account|login|anmeld)|"
-                 r"(?:registrier|konto|account|login|anmeld)\w*[^.]{0,30}\b(?:nicht|kein)\w* (?:erforderlich|notwendig|nötig)|newsletter", re.I)
-SOCIAL_TITLE = re.compile(r"(?:instagram|facebook|tiktok)[- ]?(?:gewinnspiel|verlosung|adventskalender|aktion)|\((?:[^)]*, )?instagram\)|per instagram", re.I)
-
-
 def find_rule(name, texts):
     """Erster Treffer einer Regel in den Texten (Bedingungen zuerst). Rückgabe (Belegsatz, Quelle) oder None.
     Bedingte Klauseln („im Falle eines Facebook-Gewinnspiels …“) und Teilen-Knöpfe zählen für Konto/Social nicht."""
     rx = RULES[name]
+    skip = SKIP.get(name)
     for label, text in texts:
         for s in sentences(text):
+            if skip and skip.search(s):
+                continue
             if name in ("login", "social") and COND.search(s):
                 continue
             if name == "login" and NEG.search(s):
