@@ -20,6 +20,7 @@ import html
 import json
 import re
 import sys
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -75,9 +76,19 @@ def parse_date(value):
 
 
 def fetch(url):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, */*"})
-    with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
-        return resp.read()
+    # Manche Server (z. B. gewinnguide) antworten zeitweise mit 415/406, wenn der Accept-Header zu speziell ist:
+    # dann einmal mit allgemeinem Accept wiederholen.
+    last = None
+    for accept in ("application/rss+xml, application/atom+xml, application/xml, text/xml, */*", "*/*"):
+        req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": accept})
+        try:
+            with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
+                return resp.read()
+        except urllib.error.HTTPError as exc:
+            last = exc
+            if exc.code not in (406, 415):
+                raise
+    raise last
 
 
 def parse_feed(raw):
@@ -103,6 +114,59 @@ def parse_feed(raw):
             "summary": clean(it.findtext(ATOM + "summary") or it.findtext(ATOM + "content"), SUMMARY_CHARS),
         })
     return [x for x in out if x["link"].startswith("http") and x["title"]]
+
+
+def parse_list_page(page, base, link_re, require_text=None):
+    """Einträge aus einer Listenseite (HTML): Links, die auf link_re passen. Der Titel kommt aus dem Link-Text:
+    bevorzugt „★ Titel bis 31.12. · Veranstalter“ (gewinnspielchecker), sonst der längste Link-Text. Mit require_text
+    zählen nur Links, zu denen es auf der Seite auch einen Link mit diesem Text gibt (z. B. „weiterlesen“)."""
+    rx = re.compile(link_re)
+    texts = {}
+    for href, txt in enrich.links_of(page, base):
+        href = href.split("#")[0].split("?")[0]
+        if rx.search(href):
+            texts.setdefault(href, []).append(txt)
+    out = []
+    for href, ts in texts.items():
+        if require_text and not any(require_text in t.lower() for t in ts):
+            continue
+        star = next((t for t in ts if t.startswith("★")), None)
+        title, summary = "", ""
+        if star:
+            body = star.lstrip("★ ").strip()
+            body, _, org = body.partition(" · ")
+            m = re.search(r"\s+bis (\d{1,2}\.\d{1,2}\.)\s*$", body)
+            if m:
+                body, summary = body[: m.start()], f"Teilnahme bis {m.group(1)}"
+            title = body
+            summary = " ".join(x for x in (f"Von {org}." if org else "", summary) if x)
+        else:
+            cand = [t for t in ts if len(t) >= 12 and "weiterlesen" not in t.lower() and not t.lower().startswith("zum angebot")]
+            title = max(cand, key=len) if cand else ""
+        title = clean(title)
+        if title:
+            out.append({"title": title, "link": href, "published": None, "summary": clean(summary, SUMMARY_CHARS)})
+    return out
+
+
+def fetch_list(src):
+    """Alle Seiten einer Listenquelle holen. src: pages (feste URLs) oder page_url mit {n} und pages_n; link_re; require_text."""
+    urls = list(src.get("pages") or [])
+    if src.get("page_url"):
+        urls += [src["page_url"].format(n=n) for n in range(1, int(src.get("pages_n", 3)) + 1)]
+    entries, errors, seen = [], [], set()
+    for u in urls:
+        final, page = enrich.get(u)
+        if not final:
+            errors.append(f"{u}: {page}")
+            continue
+        for e in parse_list_page(page, final, src["link_re"], src.get("require_text")):
+            if e["link"] not in seen:
+                seen.add(e["link"])
+                entries.append(e)
+    if not entries and errors:
+        raise RuntimeError("; ".join(errors)[:160])
+    return entries
 
 
 def load_json(path, default):
@@ -146,15 +210,17 @@ def main():
     for src in sources:
         if not src.get("on", True):
             continue
-        name, url = src["name"], src["url"]
+        name, url = src["name"], src.get("url") or (src.get("pages") or [src.get("page_url", "")])[0]
         st = status["sources"].setdefault(name, {"url": url})
         st["url"] = url
         try:
-            entries = parse_feed(fetch(url))
+            entries = fetch_list(src) if src.get("type") == "list" else parse_feed(fetch(url))
             new = 0
             for e in entries:
                 if e["link"] in known:
                     continue
+                if src.get("max_new") and new >= src["max_new"]:
+                    break  # Listenquellen laufen gestaffelt ein: der Rest kommt im nächsten Lauf
                 e["source"] = name
                 e["first_seen"] = stamp
                 known[e["link"]] = e
@@ -199,6 +265,7 @@ def main():
     for cd in cards:
         vstats[cd["verdict"]] = vstats.get(cd["verdict"], 0) + 1
     status["enrich"] = {"neu_geprueft": done, "geplant": todo, "urteile": vstats}
+    source_report(status, cards)
     (DATA / "details.json").write_text(json.dumps(cache, ensure_ascii=False, indent=0), encoding="utf-8")
     (DATA / "orgs.json").write_text(json.dumps({"updated": stamp, "orgs": orgs}, ensure_ascii=False, indent=1), encoding="utf-8")
     (DATA / "cards.json").write_text(json.dumps({"updated": stamp, "count": len(cards), "urteile": vstats, "cards": cards},
@@ -212,6 +279,28 @@ def main():
     print(f"gesamt {len(items)} Einträge, {new_total} neu; Vorfilter: {stats['kept']} Kandidaten, "
           f"{stats['duplicates']} Dubletten, aussortiert {stats['excluded']}; {n_pages} Textseiten; "
           f"Vorprüfung: {done} neu geprüft, Urteile {vstats}")
+
+
+ALERT_FAILS = 3  # so viele Fehlläufe in Folge, bis eine Quelle als Warnung erscheint
+
+
+def source_report(status, cards):
+    """Ergiebigkeit je Quelle (Urteile der aktuellen Kandidaten) und Warnliste für kaputte Quellen."""
+    per = {}
+    for cd in cards:
+        u = per.setdefault(cd["source"], {})
+        u[cd["verdict"]] = u.get(cd["verdict"], 0) + 1
+    alerts = []
+    for name, st in status["sources"].items():
+        u = per.get(name, {})
+        st["urteile"] = u
+        total = sum(u.values())
+        st["ok_anteil"] = round(u.get("ok", 0) / total, 2) if total else None
+        if st.get("fails", 0) >= ALERT_FAILS:
+            alerts.append(f"{name}: {st['fails']} Fehlläufe in Folge ({st.get('error')})")
+        elif st.get("ok") and total == 0 and st.get("in_feed", 0) > 0:
+            alerts.append(f"{name}: liefert Einträge, aber keiner besteht den Vorfilter")
+    status["alerts"] = alerts
 
 
 def build_orgs(cands, cache, today):
@@ -228,7 +317,7 @@ def build_orgs(cands, cache, today):
         o["name"] = o["name"] or cd["org"]
         o["terms"] += bool(cd["checks"]["terms"])
         o["imprint"] += bool(cd["checks"]["imprint"])
-        if cd["verdict"] == "ok":
+        if cd["verdict"] == "ok" and not cd.get("schwach"):  # nur eindeutig belegte „ok“ machen einen Veranstalter „etabliert“
             o["ok"] += 1
         elif cd["verdict"] == "raus":
             o["raus"] += 1

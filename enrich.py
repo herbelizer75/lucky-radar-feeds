@@ -473,6 +473,20 @@ def check(item, today):
     return res
 
 
+WEAK_NOTE = "Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+
+
+def weak_ok(d, ev, st, warn, de_ok, free_ok):
+    """„ok (schwach)“: Veranstalterseite gelesen, https, Impressum, Teilnahme aus Deutschland belegt oder .de-Domain,
+    kein Warnsignal und nirgends ein Hinweis auf Kauf, Konto, Social Media oder Telefon. Nur die ausdrückliche
+    Kostenfreiheit fehlt (vereinbart 2026-12-16: mutiger vorgehen, damit „unklar“ kleiner wird)."""
+    if free_ok or warn or not (d.get("org_url") and d.get("https") and d.get("imprint")):
+        return False
+    if st.get("konto") == "unklar" or any(k in ev for k in ("purchase", "login", "social", "phone_call", "phone_req", "news_req", "third")):
+        return False
+    return de_ok or regdomain(d["org_url"]).endswith(".de")
+
+
 def verdict(item, d, today):
     """Urteil nach festen Regeln. Harte Ausschlüsse nur mit Beleg."""
     st, ev = d.get("struct", {}), d.get("ev", {})
@@ -513,6 +527,8 @@ def verdict(item, d, today):
     free_ok = kauf.startswith("ohne") or "free" in ev or st.get("free")
     if d.get("org_url") and de_ok and free_ok and not warn and st.get("konto") != "unklar":
         return "ok", [], warn
+    if weak_ok(d, ev, st, warn, de_ok, free_ok):
+        return "ok", [WEAK_NOTE], warn
     why = []
     if not d.get("org_url"):
         why.append("Veranstalterseite nicht gelesen")
@@ -544,7 +560,7 @@ def card(item, d, today):
     return {
         "link": item["link"], "source": item["source"], "first_seen": item["first_seen"], "title": item["title"],
         "summary": item.get("summary", "")[:220], "also": [a["link"] for a in item.get("also", [])],
-        "flags": item.get("flags", []), "verdict": v, "why": why, "warn": warn,
+        "flags": item.get("flags", []), "verdict": v, "why": why, "warn": warn, "schwach": WEAK_NOTE in why,
         "org": d.get("org_name"), "org_url": d.get("org_url"), "terms_url": d.get("terms_url"),
         "domain": regdomain(d["org_url"]) if d.get("org_url") else None, "page_title": d.get("title_org"),
         "prize": prize, "cat": category(text), "value": money(text), "count": count_of(prize) or count_of(f"{item['title']} {item.get('summary', '')}"),
@@ -565,10 +581,21 @@ def card(item, d, today):
     }
 
 
+def order_todo(cands, cache):
+    """Noch ungeprüfte Kandidaten in Prüf-Reihenfolge: zuerst neue (nie geprüft), davon die mit der
+    nächsten Frist zuerst, dann neueste zuerst; Wiederholungen fehlgeschlagener Prüfungen kommen zuletzt."""
+    fresh = [c for c in cands if c["link"] not in cache]
+    retry = [c for c in cands if c["link"] in cache and cache[c["link"]].get("errors") and not cache[c["link"]].get("read")
+             and cache[c["link"]].get("tries", 1) < 3]
+    # stabil sortieren: erst nach Aktualität (neueste zuerst), dann nach Frist (früheste zuerst, ohne Frist ans Ende)
+    fresh.sort(key=lambda c: c["first_seen"], reverse=True)
+    fresh.sort(key=lambda c: c.get("deadline") or "9999-12-31")
+    return fresh + retry
+
+
 def run(cands, cache, today, budget, deadline_ts):
     """Prüft bis zu `budget` noch ungeprüfte Kandidaten (neueste zuerst) bis zur Zeitgrenze."""
-    todo = [c for c in cands if c["link"] not in cache or (cache[c["link"]].get("errors") and not cache[c["link"]].get("read")
-                                                          and cache[c["link"]].get("tries", 1) < 3)][:budget]
+    todo = order_todo(cands, cache)[:budget]
     done = 0
 
     def work(c):

@@ -60,6 +60,23 @@ def domain_matches(card):
     return bool(org and dom and (dom in org or org[:6] in dom))
 
 
+def is_excluded(card, excl):
+    """Gesperrter Veranstalter: Eintrag passt auf die Domain (auch Unterdomain) oder, ohne Punkt geschrieben
+    („funke“), auf den Veranstalternamen bzw. den Namen der Domain."""
+    dom = (card.get("domain") or "").lower()
+    names = {norm(card.get("org")), norm(dom.split(".")[0])} - {""}
+    for e in excl:
+        e = (e or "").strip().lower()
+        if not e:
+            continue
+        if "." in e:
+            if dom == e or dom.endswith("." + e):
+                return True
+        elif any(norm(e) in n for n in names):
+            return True
+    return False
+
+
 def region_of(card, regions):
     text = " ".join(str(card.get(k) or "") for k in ("title", "summary", "org", "page_title", "org_url"))
     for r in regions:
@@ -152,7 +169,7 @@ def prepare(a):
         if c.get("deadline") and c["deadline"] < a.today:
             drop(c, "abgelaufen")
             continue
-        if c.get("domain") in excl:
+        if is_excluded(c, excl):
             drop(c, "Veranstalter ausgeschlossen")
             continue
         if cats.get(c.get("cat"), {}).get("off"):

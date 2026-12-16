@@ -146,3 +146,39 @@ class Parsing(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class OrderTodoTest(unittest.TestCase):
+    def test_deadline_first_then_newest_retries_last(self):
+        c = lambda l, fs, dl=None: {"link": l, "first_seen": fs, "deadline": dl}  # noqa: E731
+        cands = [c("a", "2026-12-10T00:00:00Z"), c("b", "2026-12-12T00:00:00Z"), c("c", "2026-12-09T00:00:00Z", "2026-12-20"),
+                 c("d", "2026-12-08T00:00:00Z", "2026-12-18"), c("e", "2026-12-01T00:00:00Z")]
+        cache = {"e": {"errors": ["x"], "read": [], "tries": 1}}
+        self.assertEqual([x["link"] for x in enrich.order_todo(cands, cache)], ["d", "c", "b", "a", "e"])
+
+
+class WeakOk(unittest.TestCase):
+    def v(self, **kw):
+        d = details(terms="", action=kw.pop("action", "Jetzt mitmachen."), **kw)
+        d.update(https=True, imprint=True)
+        d["ev"]["de"] = {"satz": "Wohnsitz in Deutschland", "aus": "Aktionsseite"}
+        return enrich.verdict(ITEM, d, TODAY), d
+
+    def test_weak_ok_without_free_evidence(self):
+        (v, why, _), _ = self.v()
+        self.assertEqual(v, "ok")
+        self.assertEqual(why, [enrich.WEAK_NOTE])
+
+    def test_no_weak_ok_without_imprint(self):
+        (_, d) = self.v()
+        d["imprint"] = False
+        self.assertEqual(enrich.verdict(ITEM, d, TODAY)[0], "unklar")
+
+    def test_no_weak_ok_with_purchase_or_phone_hint(self):
+        for text in ("Teilnahme ist nur mit Kassenbon möglich.", "Telefonnummer ist Pflicht und anzugeben."):
+            (v, _, _), _ = self.v(action=text)
+            self.assertNotEqual(v, "ok", text)
+
+    def test_card_marks_weak(self):
+        (_, _, _), d = self.v()
+        self.assertTrue(enrich.card(ITEM, d, TODAY)["schwach"])
