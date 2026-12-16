@@ -30,6 +30,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import enrich  # noqa: E402
 import prefilter  # noqa: E402
+import watch  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
@@ -238,6 +239,11 @@ def main():
         if st.get("ok"):
             st["fails"] = 0
 
+    try:
+        new_total += watch_run(known, stamp, status)
+    except Exception as exc:  # die Beobachtung darf den Lauf nie stoppen
+        print(f"{watch.SOURCE}: FEHLER {type(exc).__name__}: {str(exc)[:120]}", file=sys.stderr)
+
     cutoff = iso(started - timedelta(days=KEEP_DAYS))
     items = sorted((it for it in known.values() if it["first_seen"] >= cutoff),
                    key=lambda it: (it["first_seen"], it.get("published") or ""), reverse=True)
@@ -307,6 +313,43 @@ def source_report(status, cards):
         elif st.get("ok") and total == 0 and st.get("in_feed", 0) > 0:
             alerts.append(f"{name}: liefert Einträge, aber keiner besteht den Vorfilter")
     status["alerts"] = alerts
+
+
+def watch_run(known, stamp, status):
+    """F7: Übersichtsseiten bewährter Veranstalter absuchen; neue Aktionen laufen wie Feed-Einträge durch Vorfilter und Vorprüfung."""
+    orgs = load_json(DATA / "orgs.json", {}).get("orgs", {})
+    cards = load_json(DATA / "cards.json", {}).get("cards", [])
+    state = load_json(DATA / "watch.json", {"last": {}})
+    last = state.setdefault("last", {})
+    todo = watch.pick(watch.eligible(orgs), last)
+    st = status["sources"].setdefault(watch.SOURCE, {"url": "Übersichtsseiten bewährter Veranstalter"})
+    new, in_feed, fails = 0, 0, 0
+    for dom in todo:
+        last[dom] = stamp
+        got, ok = [], False
+        for hub in watch.hubs_for(dom, cards):
+            final, page = enrich.get(hub)
+            if not final:
+                continue
+            ok = True
+            got = watch.entries(page, final, hub, dom, parse_list_page)
+            if got:
+                break
+        fails += 0 if ok else 1
+        in_feed += len(got)
+        added = 0
+        for e in got:
+            if e["link"] in known or added >= watch.MAX_NEW:
+                continue
+            e.update(source=watch.SOURCE, first_seen=stamp)
+            known[e["link"]] = e
+            added += 1
+        new += added
+    st.update(ok=True, error=None, last_ok=stamp, in_feed=in_feed, new_last_run=new, fails=0, besucht=len(todo), ohne_antwort=fails)
+    state["last"] = {d: t for d, t in last.items() if d in orgs}
+    (DATA / "watch.json").write_text(json.dumps(state, ensure_ascii=False, indent=0), encoding="utf-8")
+    print(f"{watch.SOURCE}: {len(todo)} Veranstalter, {in_feed} Einträge, {new} neu")
+    return new
 
 
 def build_orgs(cands, cache, today):

@@ -9,7 +9,7 @@ import unicodedata
 from datetime import date, datetime
 
 # Quellen, deren Feed auch Nicht-Gewinnspiele enthält: dort nur Einträge mit Gewinnspiel-Wort behalten.
-NEEDS_KEYWORD = {"kostenlos.de", "kostenlos.de Liste", "Region: sensor Mainz/Wiesbaden", "mydealz Gruppe Gewinnspiele"}
+NEEDS_KEYWORD = {"Veranstalter-Beobachtung", "kostenlos.de", "kostenlos.de Liste", "Region: sensor Mainz/Wiesbaden", "mydealz Gruppe Gewinnspiele"}
 GIVEAWAY_WORDS = re.compile(r"gewinn|verlos|glücks?rad|preisausschreiben|adventskalender|adventkalender|türchen|tickets? zu|freikarten", re.I)
 
 EXCLUDE = [
