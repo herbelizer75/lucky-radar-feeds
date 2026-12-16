@@ -240,6 +240,16 @@ class Rhythm(unittest.TestCase):
         self.assertFalse(any("freq_" in b for b in self.freq("Einmal pro Tag.")["belege"]))
 
 
+class EffortTest(unittest.TestCase):
+    def test_kronkorken(self):
+        v, why, _w = enrich.verdict(ITEM, details(terms="Sammle fleißig Kronkorken und sende sie bis zum 31.12. an uns ein."), TODAY)
+        self.assertEqual(v, "raus"); self.assertIn("Aufwand zu groß", why)
+
+    def test_bewertung_ok_wenn_nicht_pflicht(self):
+        v, why, _w = enrich.verdict(ITEM, details(terms="Wir freuen uns über deine Bewertung unseres Shops, sie ist aber keine Bedingung."), TODAY)
+        self.assertNotIn("Aufwand zu groß", why)
+
+
 class CustomerOnly(unittest.TestCase):
     def test_zaehlerstand_is_raus(self):
         v, why, _w = enrich.verdict(ITEM, details(terms="Zur Teilnahme laden Sie ein Foto Ihres Zählerstands hoch."), TODAY)

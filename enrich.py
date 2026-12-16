@@ -457,6 +457,8 @@ def verdict(item, d, today):
         hard.append("Konto nötig")
     if strong("customer_only"):
         hard.append("Nur für Kunden")
+    if strong("effort") or (strong("email") and not d.get("form")):
+        hard.append("Aufwand zu groß")  # Einsenden/Sammeln, Bewertung schreiben, Teilnahme per E-Mail
     if SOCIAL_TITLE.search(f"{item.get('title', '')} {d.get('title_org') or ''}") and "social_alt" not in ev:
         hard.append("Social Media")
     elif strong("social") and "social_alt" not in ev and not (ev["social"]["aus"] == "Bedingungen" and st.get("weg") in ("Formular", "Quiz", "Mail")):
@@ -587,7 +589,7 @@ def order_todo(cands, cache):
     return fresh + retry
 
 
-BF_VERSION = 2  # 2: Formular, Rhythmus, „Nur für Kunden“ aus Aktionsseite und Bedingungen
+BF_VERSION = 3  # 2: Formular, Rhythmus, „Nur für Kunden“ aus Aktionsseite und Bedingungen
 
 
 def backfill(cache, budget, deadline_ts):
@@ -612,7 +614,7 @@ def backfill(cache, budget, deadline_ts):
                 texts.append(("Bedingungen", text_of(page)))
             if u and page:
                 texts.append(("Aktionsseite", text_of(page)[:20000]))
-            for name in ("freq_daily", "freq_weekly", "freq_once", "customer_only"):
+            for name in ("freq_daily", "freq_weekly", "freq_once", "customer_only", "effort", "email"):
                 hit = find_rule(name, [t for t in texts if t[1]])
                 if hit:
                     v.setdefault("ev", {})[name] = {"satz": hit[0], "aus": hit[1]}

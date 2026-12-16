@@ -100,7 +100,7 @@ def is_excluded(card, excl):
     return False
 
 
-OBS_REASONS = {"kunde": ("Nur für Kunden", 1), "login": ("Konto nötig", 1), "social": ("nur Social Media", 2), "receipt": ("Kassenbon nötig", 2)}
+OBS_REASONS = {"aufwand": ("Aufwand zu groß", 1), "kunde": ("Nur für Kunden", 1), "login": ("Konto nötig", 1), "social": ("nur Social Media", 2), "receipt": ("Kassenbon nötig", 2)}
 
 
 def observed_blocks(known, states):

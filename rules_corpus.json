@@ -246,5 +246,19 @@
    "Wir freuen uns über neue Kunden und Fans.",
    "Ihre Kundennummer finden Sie auf der Rechnung."
   ]
+ },
+ "effort": {
+  "match": [
+   "Sammle fleißig Kronkorken und sende sie bis zum 31.12. an uns ein.",
+   "Bitte schicken Sie Ihre gesammelten Deckel an die folgende Adresse.",
+   "Schreibe eine Bewertung zu deinem Lieblingsprodukt und nimm teil.",
+   "Eine Produktbewertung ist Voraussetzung für die Teilnahme."
+  ],
+  "nomatch": [
+   "Die Daten werden nach dem Gewinnspiel gelöscht.",
+   "Bei Reklamation wenden Sie sich an den Kundenservice.",
+   "Wir freuen uns über deine Bewertung unseres Shops, sie ist aber keine Bedingung.",
+   "Die Gewinner geben wir auf der Webseite bekannt."
+  ]
  }
 }
