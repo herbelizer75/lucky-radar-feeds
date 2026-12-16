@@ -231,5 +231,20 @@
    "Mehrfachteilnahmen sind nicht gestattet.",
    "Das Los entscheidet, einmal gezogen ist der Gewinn vergeben."
   ]
+ },
+ "customer_only": {
+  "match": [
+   "Die Teilnahme ist nur für unsere Kunden möglich.",
+   "Bitte laden Sie ein Foto Ihres Zählerstands hoch.",
+   "Teilnahmeberechtigt sind ausschließlich bestehende Kunden der Stadtwerke.",
+   "Geben Sie Ihre Kundennummer an, um teilzunehmen.",
+   "Nur für Mitglieder des Clubs."
+  ],
+  "nomatch": [
+   "Die Teilnahme steht Kunden und Nichtkunden offen.",
+   "Bei Fragen wenden Sie sich an den Kundenservice unter 0800 123.",
+   "Wir freuen uns über neue Kunden und Fans.",
+   "Ihre Kundennummer finden Sie auf der Rechnung."
+  ]
  }
 }

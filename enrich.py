@@ -424,7 +424,7 @@ def check(item, today):
         "form": bool(org_page and re.search(r"(?is)<form\b.*?(?:type=[\"']?email|name=[\"'][^\"']*mail)", org_page)),
         "phone_field": bool(org_page and re.search(r"(?is)<input\b(?=[^>]*\brequired\b)[^>]*(?:tel|phone|telefon)[^>]*>", org_page)),
         "title_org": org_page and (re.search(r"(?is)<title[^>]*>(.*?)</title>", org_page) or [None, None])[1],
-        "formular": formscan.scan(org_page, org_url) if org_page else None, "bf": 1,
+        "formular": formscan.scan(org_page, org_url) if org_page else None, "bf": BF_VERSION,
     })
     if res["title_org"]:
         res["title_org"] = snip(html.unescape(re.sub(r"\s+", " ", res["title_org"])))[:120]
@@ -455,6 +455,8 @@ def verdict(item, d, today):
             warn.append(t)
     if st.get("konto") == "ja" or strong("login"):
         hard.append("Konto nötig")
+    if strong("customer_only"):
+        hard.append("Nur für Kunden")
     if SOCIAL_TITLE.search(f"{item.get('title', '')} {d.get('title_org') or ''}") and "social_alt" not in ev:
         hard.append("Social Media")
     elif strong("social") and "social_alt" not in ev and not (ev["social"]["aus"] == "Bedingungen" and st.get("weg") in ("Formular", "Quiz", "Mail")):
@@ -585,16 +587,19 @@ def order_todo(cands, cache):
     return fresh + retry
 
 
+BF_VERSION = 2  # 2: Formular, Rhythmus, „Nur für Kunden“ aus Aktionsseite und Bedingungen
+
+
 def backfill(cache, budget, deadline_ts):
     """Holt für bereits geprüfte Einträge nach, was spätere Versionen zusätzlich lesen (Formular, Teilnahme-Rhythmus):
     je Eintrag eine Aktionsseite und die Bedingungen, höchstens `budget` Einträge pro Lauf."""
-    todo = [(k, v) for k, v in cache.items() if v.get("org_url") and not v.get("bf")][:budget]
+    todo = [(k, v) for k, v in cache.items() if v.get("org_url") and v.get("bf", 0) < BF_VERSION][:budget]
 
     def work(kv):
         k, v = kv
         if time.time() > deadline_ts:
             return k, None
-        out = {"bf": 1}
+        out = {"bf": BF_VERSION}
         try:
             u, page = get(v["org_url"])
             out["formular"] = formscan.scan(page, u) if u else None
@@ -607,7 +612,7 @@ def backfill(cache, budget, deadline_ts):
                 texts.append(("Bedingungen", text_of(page)))
             if u and page:
                 texts.append(("Aktionsseite", text_of(page)[:20000]))
-            for name in ("freq_daily", "freq_weekly", "freq_once"):
+            for name in ("freq_daily", "freq_weekly", "freq_once", "customer_only"):
                 hit = find_rule(name, [t for t in texts if t[1]])
                 if hit:
                     v.setdefault("ev", {})[name] = {"satz": hit[0], "aus": hit[1]}
@@ -622,7 +627,7 @@ def backfill(cache, budget, deadline_ts):
                 continue
             cache[k].update(out)
             done += 1
-    return done, len([1 for v in cache.values() if v.get("org_url") and not v.get("bf")])
+    return done, len([1 for v in cache.values() if v.get("org_url") and v.get("bf", 0) < BF_VERSION])
 
 
 def run(cands, cache, today, budget, deadline_ts):

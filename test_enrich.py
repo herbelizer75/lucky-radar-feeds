@@ -238,3 +238,14 @@ class Rhythm(unittest.TestCase):
         c = self.freq("Die Gewinner werden täglich per E-Mail benachrichtigt.")
         self.assertEqual(c["freq"], "unbekannt")
         self.assertFalse(any("freq_" in b for b in self.freq("Einmal pro Tag.")["belege"]))
+
+
+class CustomerOnly(unittest.TestCase):
+    def test_zaehlerstand_is_raus(self):
+        v, why, _w = enrich.verdict(ITEM, details(terms="Zur Teilnahme laden Sie ein Foto Ihres Zählerstands hoch."), TODAY)
+        self.assertEqual(v, "raus")
+        self.assertIn("Nur für Kunden", why)
+
+    def test_customers_and_non_customers_ok(self):
+        v, why, _w = enrich.verdict(ITEM, details(terms="Die Teilnahme ist kostenlos und steht Kunden und Nichtkunden offen. Wohnsitz in Deutschland."), TODAY)
+        self.assertNotIn("Nur für Kunden", why)

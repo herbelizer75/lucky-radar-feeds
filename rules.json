@@ -18,7 +18,8 @@
   "age": "(?:vollendete[ns]?|mindestens|ab|das) (\\d{2})\\.? ?(?:lebensjahr|jahre)|volljährig",
   "freq_daily": "(?:einmal|ein mal|1 ?x|1 mal) (?:pro|am|je) tag|einmal täglich|täglich (?:neu |erneut |wieder |einmal )?(?:teilnehm|mitmach|mitspiel|mitraten|gewinnen)|jeden tag (?:neu |erneut |wieder |einmal )?(?:teilnehm|mitmach|mitspiel|mitraten)|tägliche[rn]? (?:teilnahme|gewinnchance)|(?:teilnahme|teilnehmen)[^.]{0,30}\\b(?:täglich|jeden tag)\\b",
   "freq_weekly": "(?:einmal|ein mal|1 ?x|1 mal) (?:pro|in der|je) woche|einmal wöchentlich|wöchentlich(?:e[rn]?)? (?:teilnahme|teilnehm|mitmach)|(?:teilnahme|teilnehmen)[^.]{0,30}\\b(?:wöchentlich|jede woche)\\b",
-  "freq_once": "nur einmal (?:teilnehm|mitmach|mitspiel)|einmalige teilnahme|(?:jede|jeder) (?:person|teilnehmer\\w*|nutzer\\w*)[^.]{0,40}\\bnur einmal\\b|(?:teilnahme|teilnehmen)[^.]{0,30}\\bnur einmal\\b|nur eine teilnahme"
+  "freq_once": "nur einmal (?:teilnehm|mitmach|mitspiel)|einmalige teilnahme|(?:jede|jeder) (?:person|teilnehmer\\w*|nutzer\\w*)[^.]{0,40}\\bnur einmal\\b|(?:teilnahme|teilnehmen)[^.]{0,30}\\bnur einmal\\b|nur eine teilnahme",
+  "customer_only": "nur (?:für|fuer) (?:unsere |bestehende[n]? |registrierte |aktuelle |alle )?(?:kunden|kundinnen|vertragskunden|stromkunden|gaskunden|mitglieder|mieter)|ausschließlich (?:für )?(?:unsere |bestehende[n]? )?(?:kunden|kundinnen|vertragskunden|mitglieder)|teilnahmeberechtigt (?:sind|ist) (?:nur |ausschließlich )?(?:unsere |bestehende[n]? )?(?:kunden|kundinnen|vertragskunden|mitglieder)|z[äa]ehlerstand|zählerstand|stromzähler|gaszähler|zählernummer|(?:kundennummer|vertragsnummer|mitgliedsnummer|versicherungsnummer|kartennummer)[^.]{0,40}(?:angeben|eingeben|eintragen|mitteilen|erforderlich|nötig|hochladen|benötigt)|(?:angeben|eingeben|eintragen|mitteilen|benötigen)[^.]{0,40}(?:kundennummer|vertragsnummer|mitgliedsnummer)|(?:geben sie|gib|tragen sie|trage|teilen sie|teile)[^.]{0,30}(?:kundennummer|vertragsnummer|mitgliedsnummer)"
  },
  "cond": "im falle|sofern|falls\\b|soweit|bei gewinnspielen (?:auf|über|in)|(?:auf|über) (?:facebook|instagram)[^.]{0,30}veranstaltet|gelten (?:auch )?für[^.]{0,80}(?:facebook|instagram)|teilen-?menü|beitrag teilen|artikel (?:auf|teilen)|besonderheiten|bei einer teilnahme an einem|auf dem laufenden|keine [\\w ]{0,20}(?:zu )?verpassen|folge uns auf:|(?:einem|jeweiligen|den|die) (?:facebook|instagram|tiktok|social[- ]media)[\\w-]*(?:gewinnspiel|aktion|verlosung)",
  "neg": "\\b(?:keine?[rn]?|nicht|ohne)\\b[^.]{0,40}(?:registrier|konto|account|login|anmeld)|(?:registrier|konto|account|login|anmeld)\\w*[^.]{0,30}\\b(?:nicht|kein)\\w* (?:erforderlich|notwendig|nötig)|newsletter",
@@ -86,6 +87,7 @@
   "ended": "\\b(?:wird|werden|kann|können|darf|dürfen|sofern|sobald|falls|wenn|im falle|zeitpunkt)\\b|verpasse|betrieb",
   "phone_call": "rufnummernmitnahme|gerne unter|jetzt anrufen|kundenservice|kostenlos",
   "freq_daily": "ausgelost|verlost|gezogen|benachrichtigt|gelöscht|\\bgewinner\\b|\\bsendet\\b|\\bsenden\\b",
-  "freq_weekly": "ausgelost|verlost|gezogen|benachrichtigt|gelöscht|\\bgewinner\\b|\\bsendet\\b|\\bsenden\\b"
+  "freq_weekly": "ausgelost|verlost|gezogen|benachrichtigt|gelöscht|\\bgewinner\\b|\\bsendet\\b|\\bsenden\\b",
+  "customer_only": "nichtkunden|nicht-kunden|auch für nicht|kunden und nicht|unabhängig davon, ob|ob kunde|kunde oder nicht|bei fragen|kundenservice"
  }
 }
