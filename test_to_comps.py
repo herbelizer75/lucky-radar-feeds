@@ -20,3 +20,23 @@ class Excluded(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Observed(unittest.TestCase):
+    known = [{"id": "a", "domain": "eurogamer.de"}, {"id": "b", "domain": "shop.de"}, {"id": "c", "domain": "shop.de"},
+             {"id": "d", "domain": "x.de"}]
+
+    def test_login_counts_from_one(self):
+        r = to_comps.observed_blocks(self.known, [{"id": "a", "obs": {"login": True}}])
+        self.assertEqual(r, {"eurogamer.de": "Konto nötig (von dir beobachtet)"})
+
+    def test_social_and_receipt_need_two_actions(self):
+        self.assertEqual(to_comps.observed_blocks(self.known, [{"id": "b", "obs": {"social": True}}]), {})
+        r = to_comps.observed_blocks(self.known, [{"id": "b", "obs": {"social": True}}, {"id": "c", "obs": {"social": True}}])
+        self.assertEqual(r, {"shop.de": "nur Social Media (von dir beobachtet)"})
+
+    def test_unknown_ids_and_false_flags_ignored(self):
+        r = to_comps.observed_blocks(self.known, [{"id": "zzz", "obs": {"login": True}}, {"id": "d", "obs": {"login": False}}])
+        self.assertEqual(r, {})
+
+

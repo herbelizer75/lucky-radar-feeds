@@ -6,6 +6,7 @@ Schritt 1 (vorbereiten):
     settings.json  Daten von config/settings (categories, regions, excludedOrgs; das Profil wird nicht gelesen)
     known.json     Liste bekannter comps: [{"id","url","dir","domain","title"}]
     seen.json      Liste bereits bewerteter Links (config/feedstate.seen)
+    states.json    optional: [{"id","obs"}] – Vermerke des Nutzers je Eintrag (Konto/Social/Kassenbon), gelten für den Veranstalter
   schreibt OUT/docs/<id>.json, OUT/classify.txt (eine Zeile je Eintrag für die Orts-/Kategorie-Prüfung),
   OUT/state.json (Zwischenstand)
 
@@ -77,6 +78,32 @@ def is_excluded(card, excl):
     return False
 
 
+OBS_REASONS = {"login": ("Konto nötig", 1), "social": ("nur Social Media", 2), "receipt": ("Kassenbon nötig", 2)}
+
+
+def observed_blocks(known, states):
+    """Rückmeldung des Nutzers: Vermerke aus den Dashboard-Karten („Konto nötig“, „nur Social Media“, „Kassenbon nötig“)
+    gelten für den Veranstalter. Ein Konto ist Sache des Veranstalters und gilt ab 1 Vermerk für alle seine Aktionen;
+    Social Media und Kassenbon sind oft nur eine einzelne Aktion und zählen erst ab 2 verschiedenen Aktionen.
+    Rückgabe: {domain: Begründung}."""
+    dom_of = {k.get("id"): k.get("domain") for k in known if k.get("id") and k.get("domain")}
+    seen = {}
+    for st in states or []:
+        dom = dom_of.get(st.get("id"))
+        if not dom:
+            continue
+        for kind, on in (st.get("obs") or {}).items():
+            if on and kind in OBS_REASONS:
+                seen.setdefault(dom, {}).setdefault(kind, set()).add(st["id"])
+    out = {}
+    for dom, kinds in seen.items():
+        for kind, (label, need) in OBS_REASONS.items():  # Reihenfolge: Konto vor Social vor Kassenbon
+            if len(kinds.get(kind, ())) >= need:
+                out[dom] = f"{label} (von dir beobachtet)"
+                break
+    return out
+
+
 def region_of(card, regions):
     text = " ".join(str(card.get(k) or "") for k in ("title", "summary", "org", "page_title", "org_url"))
     for r in regions:
@@ -143,13 +170,19 @@ def prepare(a):
     cats = {c["name"]: c for c in st.get("categories", [])}
     regions = st.get("regions", [])
     excl = set(st.get("excludedOrgs", []))
+    states = json.loads(Path(a.states).read_text(encoding="utf-8")) if a.states else []
+    observed = observed_blocks(known, states)
+    pre_of = {k.get("id"): k.get("pre") for k in known}
+    flagged = [x for x in states if any((x.get("obs") or {}).get(k) for k in OBS_REASONS)]
     k_ids = {k.get("id") for k in known}
     k_urls = {u for k in known for u in (k.get("url"), k.get("dir")) if u}
     k_titles = {norm(k.get("title"))[:40] for k in known if k.get("title")}
     orgs = {}
     out = Path(a.out)
     (out / "docs").mkdir(parents=True, exist_ok=True)
-    count = {"karten": len(cards), "offen": 0, "schon_bekannt": 0, "raus": {}, "eingetragen_ok": 0, "eingetragen_selbst_pruefen": 0}
+    count = {"karten": len(cards), "offen": 0, "schon_bekannt": 0, "raus": {}, "eingetragen_ok": 0, "eingetragen_selbst_pruefen": 0,
+             "rueckmeldung": {"vermerke": len(flagged), "bei_urteil_ok": sum(1 for x in flagged if pre_of.get(x.get("id")) == "ok"),
+                              "veranstalter_gesperrt": len(observed)}}
     new_seen, rows, ids = [], [], set()
 
     def drop(card, why):
@@ -171,6 +204,9 @@ def prepare(a):
             continue
         if is_excluded(c, excl):
             drop(c, "Veranstalter ausgeschlossen")
+            continue
+        if c.get("domain") in observed:
+            drop(c, observed[c["domain"]])
             continue
         if cats.get(c.get("cat"), {}).get("off"):
             drop(c, "Kategorie ausgeschlossen")
@@ -242,6 +278,7 @@ if __name__ == "__main__":
         p1.add_argument("--" + k, required=True)
     p1.add_argument("--known")
     p1.add_argument("--seen")
+    p1.add_argument("--states")
     p2 = sp.add_parser("finish")
     p2.add_argument("--out", required=True)
     p2.add_argument("--classified")
