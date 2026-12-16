@@ -256,6 +256,7 @@ def main():
             cd = enrich.card(c, cache[c["link"]], today)
             o = orgs.get(cd["domain"] or "")
             cd["org_memory"] = {"gesehen": o["seen"], "ok": o["ok"], "raus": o["raus"]} if o else None
+            enrich.apply_org_memory(cd, o)
         else:
             cd = {"link": c["link"], "source": c["source"], "first_seen": c["first_seen"], "title": c["title"],
                   "summary": c.get("summary", "")[:220], "deadline": c.get("deadline"), "flags": c.get("flags", []),

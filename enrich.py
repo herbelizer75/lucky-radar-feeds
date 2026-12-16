@@ -541,6 +541,29 @@ def verdict(item, d, today):
     return "unklar", why, warn
 
 
+ORG_MIN = 3          # so viele gleichartige Urteile braucht das Gedächtnis, bevor es mitentscheidet
+ORG_SHARE = 0.8      # so groß muss der Anteil des häufigsten Ausschlussgrunds sein
+
+
+def apply_org_memory(cd, o):
+    """Veranstalter-Gedächtnis (Urteile der letzten 21 Tage aus orgs.json) für Karten mit Urteil „unklar“:
+      - Veranstalter mit mindestens ORG_MIN Ausschlüssen, nie „ok“ und einem klar vorherrschenden Grund -> „raus“;
+      - Veranstalter mit mindestens ORG_MIN „ok“ und nie „raus“, Karte ohne Warnsignal und mit gelesener Veranstalterseite -> „ok“.
+    Solche Karten tragen aus_gedaechtnis=True und zählen nicht wieder ins Gedächtnis (kein Selbstverstärken).
+    Rückgabe: True, wenn das Urteil geändert wurde."""
+    if not o or cd.get("verdict") != "unklar":
+        return False
+    if o["raus"] >= ORG_MIN and o["ok"] == 0 and o.get("gruende"):
+        grund, n = max(o["gruende"].items(), key=lambda kv: kv[1])
+        if n / o["raus"] >= ORG_SHARE:
+            cd.update(verdict="raus", why=[f"Veranstalter bekannt: {grund} ({n} von {o['seen']} Aktionen)"], aus_gedaechtnis=True)
+            return True
+    if o["ok"] >= ORG_MIN and o["raus"] == 0 and not cd.get("warn") and cd.get("org_url"):
+        cd.update(verdict="ok", why=[f"Veranstalter bewährt ({o['ok']} von {o['seen']} Aktionen unauffällig)"], schwach=True, aus_gedaechtnis=True)
+        return True
+    return False
+
+
 def card(item, d, today):
     v, why, warn = verdict(item, d, today)
     st = d.get("struct", {})

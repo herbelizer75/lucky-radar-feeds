@@ -182,3 +182,38 @@ class WeakOk(unittest.TestCase):
     def test_card_marks_weak(self):
         (_, _, _), d = self.v()
         self.assertTrue(enrich.card(ITEM, d, TODAY)["schwach"])
+
+
+class OrgMemory(unittest.TestCase):
+    def cd(self, verdict="unklar", warn=None, org_url="https://x.de/a"):
+        return {"verdict": verdict, "why": ["Kostenfreiheit nicht belegt"], "warn": warn or [], "org_url": org_url}
+
+    def test_bad_org_becomes_raus(self):
+        c = self.cd()
+        o = {"seen": 6, "ok": 0, "raus": 6, "gruende": {"Konto nötig": 6}}
+        self.assertTrue(enrich.apply_org_memory(c, o))
+        self.assertEqual(c["verdict"], "raus")
+        self.assertIn("Konto nötig", c["why"][0])
+        self.assertTrue(c["aus_gedaechtnis"])
+
+    def test_bad_org_needs_dominant_reason_and_no_ok(self):
+        o = {"seen": 6, "ok": 0, "raus": 5, "gruende": {"Konto nötig": 2, "Social Media": 2, "Kauf nötig": 1}}
+        self.assertFalse(enrich.apply_org_memory(self.cd(), o))
+        o = {"seen": 6, "ok": 1, "raus": 5, "gruende": {"Konto nötig": 5}}
+        self.assertFalse(enrich.apply_org_memory(self.cd(), o))
+        o = {"seen": 2, "ok": 0, "raus": 2, "gruende": {"Konto nötig": 2}}
+        self.assertFalse(enrich.apply_org_memory(self.cd(), o))
+
+    def test_good_org_becomes_weak_ok(self):
+        c = self.cd()
+        self.assertTrue(enrich.apply_org_memory(c, {"seen": 7, "ok": 7, "raus": 0, "gruende": {}}))
+        self.assertEqual((c["verdict"], c["schwach"]), ("ok", True))
+
+    def test_good_org_not_with_warning_or_without_org_page(self):
+        o = {"seen": 7, "ok": 7, "raus": 0, "gruende": {}}
+        self.assertFalse(enrich.apply_org_memory(self.cd(warn=["Telefonnummer evtl. Pflicht"]), o))
+        self.assertFalse(enrich.apply_org_memory(self.cd(org_url=None), o))
+
+    def test_only_unclear_cards_change(self):
+        for v in ("ok", "raus", "offen"):
+            self.assertFalse(enrich.apply_org_memory(self.cd(verdict=v), {"seen": 6, "ok": 0, "raus": 6, "gruende": {"Konto nötig": 6}}))
