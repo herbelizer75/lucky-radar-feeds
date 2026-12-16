@@ -84,13 +84,22 @@ def domain_matches(card):
 
 
 def topic_hit(card, topics):
-    """Thema ohne Interesse (vom Nutzer gepflegt): Begriff in Titel, Gewinn, Veranstalter oder Domain."""
-    hay = norm(" ".join(str(card.get(k) or "") for k in ("title", "prize", "org", "domain")))
-    for t in topics:
-        n = norm(t)
-        if len(n) > 2 and n in hay:
-            return t
-    return None
+    """Thema ohne Interesse (vom Nutzer gepflegt). Veranstalter/Domain mit dem Begriff: immer raus.
+    Sonst nur, wenn ALLE genannten Gewinne zum Thema gehören; gibt es mehrere Gewinne („u. a.“, Aufzählung),
+    bleibt die Aktion erhalten."""
+    topics = [t for t in topics if len(norm(t)) > 2]
+    if not topics:
+        return None
+    find = lambda txt: next((t for t in topics if norm(t) in norm(txt)), None)  # noqa: E731
+    hit = find(f"{card.get('org') or ''} {card.get('domain') or ''}")
+    if hit:
+        return hit
+    txt = (card.get("prize") or "").strip() or (card.get("title") or "")
+    if re.search(r"\bu\.\s?a\.|\bund (?:mehr|weitere|viele)|\bweitere|\bsowie\b|\bdiverse|\bviele\b", txt, re.I):
+        return None
+    parts = [x for x in re.split(r"\s*(?:,|;|\+|&|\bund\b|\bsowie\b|\boder\b|\bplus\b)\s*", txt, flags=re.I) if len(x) > 2]
+    hits = [find(x) for x in parts]
+    return hits[0] if parts and all(hits) else None
 
 
 def is_excluded(card, excl):

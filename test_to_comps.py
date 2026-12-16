@@ -104,3 +104,15 @@ class TopicTest(unittest.TestCase):
         c = {"title": "2 Fanpakete „Angry Birds 3“", "prize": "", "org": "X", "domain": "x.de"}
         self.assertEqual(to_comps.topic_hit(c, ["angry birds"]), "angry birds")
         self.assertIsNone(to_comps.topic_hit(c, ["lego", "ab"]))
+
+    def test_mehrere_gewinne_bleiben(self):
+        c = {"title": "Adventsverlosung", "prize": "Lego-Set, Gutschein und Reisekoffer", "org": "X", "domain": "x.de"}
+        self.assertIsNone(to_comps.topic_hit(c, ["lego"]))
+        c["prize"] = "Lego-Set und 2 Lego-Figuren"
+        self.assertEqual(to_comps.topic_hit(c, ["lego"]), "lego")
+        c["prize"] = "Lego-Set u. a."
+        self.assertIsNone(to_comps.topic_hit(c, ["lego"]))
+
+    def test_veranstalter_immer(self):
+        c = {"title": "Gewinnspiel", "prize": "Reise", "org": "LEGO GmbH", "domain": "lego.com"}
+        self.assertEqual(to_comps.topic_hit(c, ["lego"]), "lego")
