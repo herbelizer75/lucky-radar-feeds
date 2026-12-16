@@ -40,3 +40,33 @@ class Observed(unittest.TestCase):
         self.assertEqual(r, {})
 
 
+
+
+class SchemaVertrag(unittest.TestCase):
+    """Sammler -> Cloud: Die Felder, die to_comps.py liest, liefert enrich.card() tatsächlich."""
+
+    def test_card_builds_doc(self):
+        import enrich
+        from datetime import date
+        from test_enrich import ITEM, details
+        card = enrich.card(ITEM, details(terms="Die Teilnahme ist kostenlos. Teilnahme ab 18 Jahren. Wohnsitz in Deutschland."), date(2026, 12, 13))
+        doc = to_comps.build_doc(card, "2026-12-13", [{"name": "Haus & Garten"}], ["Mainz"], None)
+        for key in ("title", "domain", "pre", "belege"):
+            self.assertIn(key, doc)
+
+    def test_schema_constants_match(self):
+        import enrich
+        self.assertEqual(enrich.SCHEMA, to_comps.SUPPORTED_SCHEMA)
+
+    def test_newer_schema_aborts(self):
+        import json
+        import tempfile
+        from pathlib import Path
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "cards.json"
+            p.write_text(json.dumps({"schema": 99, "cards": []}), encoding="utf-8")
+            with self.assertRaises(SystemExit) as cm:
+                to_comps.read_cards(p)
+            self.assertEqual(cm.exception.code, 2)
+            p.write_text(json.dumps({"cards": []}), encoding="utf-8")  # alt ohne Feld = Version 1
+            self.assertEqual(to_comps.read_cards(p), ([], 1))

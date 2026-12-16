@@ -37,6 +37,13 @@ Teilen-Knöpfe zählen nicht. Harte Ausschlüsse nur mit Beleg aus Bedingungen o
 der Fundstelle führt zu `unklar`. Höchstens 300 neue Prüfungen bzw. 14 Minuten je Lauf, 6 parallel, 1 s Abstand je Host.
 Es werden nur öffentliche Seiten gelesen (GET), nie etwas ausgefüllt oder abgeschickt. Tests: `python -m unittest test_enrich`.
 
+## Datenschema-Version
+
+`data/cards.json` und `data/status.json` tragen `schema` (aktuell 1, Konstante `enrich.SCHEMA`). `to_comps.py` kennt die höchste Version,
+die es versteht (`SUPPORTED_SCHEMA`); ist `cards.json` neuer, bricht `prepare` mit Exit-Code 2 und einer JSON-Zeile `{"fehler": "schema", …}` ab
+und trägt nichts ein. Die Cloud-Aufgabe holt `to_comps.py` bei jedem Lauf frisch aus diesem Repository. Wer ein Feld entfernt oder
+umdeutet, erhöht `SCHEMA` und passt `to_comps.py` im selben Commit an; `test_to_comps.SchemaVertrag` prüft, dass Sammler und Skript zusammenpassen.
+
 ## Regelwerk (`rules.json`, `rules_corpus.json`)
 
 Alle Muster der Vorprüfung (Konto, Social Media, Kauf, Wohnsitz, beendet, Newsletter, Telefon …, dazu Kategorien) stehen in

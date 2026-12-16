@@ -161,8 +161,23 @@ def build_doc(card, today, cats, regions, mem):
     }
 
 
+SUPPORTED_SCHEMA = 1  # höchste Version von cards.json, die dieses Skript versteht (fehlt das Feld, gilt Version 1)
+
+
+def read_cards(path):
+    """Liest cards.json und bricht bei einer neueren Version ab, statt falsch umzuwandeln."""
+    data = json.loads(Path(path).read_text(encoding="utf-8"))
+    version = data.get("schema", 1)
+    if version > SUPPORTED_SCHEMA:
+        print(json.dumps({"fehler": "schema", "cards_schema": version, "unterstuetzt": SUPPORTED_SCHEMA,
+                          "hinweis": "to_comps.py ist älter als der Sammler: Skript im Repository aktualisieren, nichts eingetragen"},
+                         ensure_ascii=False))
+        sys.exit(2)
+    return data["cards"], version
+
+
 def prepare(a):
-    cards = json.loads(Path(a.cards).read_text(encoding="utf-8"))["cards"]
+    cards, schema = read_cards(a.cards)
     st = json.loads(Path(a.settings).read_text(encoding="utf-8"))
     st = st.get("data", st)
     known = json.loads(Path(a.known).read_text(encoding="utf-8")) if a.known else []
@@ -180,7 +195,7 @@ def prepare(a):
     orgs = {}
     out = Path(a.out)
     (out / "docs").mkdir(parents=True, exist_ok=True)
-    count = {"karten": len(cards), "offen": 0, "schon_bekannt": 0, "raus": {}, "eingetragen_ok": 0, "eingetragen_selbst_pruefen": 0,
+    count = {"schema": schema, "karten": len(cards), "offen": 0, "schon_bekannt": 0, "raus": {}, "eingetragen_ok": 0, "eingetragen_selbst_pruefen": 0,
              "rueckmeldung": {"vermerke": len(flagged), "bei_urteil_ok": sum(1 for x in flagged if pre_of.get(x.get("id")) == "ok"),
                               "veranstalter_gesperrt": len(observed)}}
     new_seen, rows, ids = [], [], set()

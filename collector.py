@@ -269,10 +269,11 @@ def main():
     source_report(status, cards)
     (DATA / "details.json").write_text(json.dumps(cache, ensure_ascii=False, indent=0), encoding="utf-8")
     (DATA / "orgs.json").write_text(json.dumps({"updated": stamp, "orgs": orgs}, ensure_ascii=False, indent=1), encoding="utf-8")
-    (DATA / "cards.json").write_text(json.dumps({"updated": stamp, "count": len(cards), "urteile": vstats, "cards": cards},
+    (DATA / "cards.json").write_text(json.dumps({"schema": enrich.SCHEMA, "updated": stamp, "count": len(cards), "urteile": vstats, "cards": cards},
                                                 ensure_ascii=False, indent=0), encoding="utf-8")
     store = {"updated": stamp, "keep_days": KEEP_DAYS, "count": len(items), "pages": n_pages, "items": items}
     status["updated"] = stamp
+    status["schema"] = enrich.SCHEMA
     status["prefilter"] = stats
     (DATA / "candidates.json").write_text(json.dumps({"updated": stamp, "count": len(cands), "items": cands}, ensure_ascii=False, indent=1), encoding="utf-8")
     (DATA / "items.json").write_text(json.dumps(store, ensure_ascii=False, indent=1), encoding="utf-8")

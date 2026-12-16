@@ -520,6 +520,9 @@ def apply_org_memory(cd, o):
     return False
 
 
+SCHEMA = 1  # Version von data/cards.json und data/status.json; erhöhen, wenn Felder wegfallen oder ihre Bedeutung ändern
+
+
 def card(item, d, today):
     v, why, warn = verdict(item, d, today)
     st = d.get("struct", {})
