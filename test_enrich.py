@@ -217,3 +217,24 @@ class OrgMemory(unittest.TestCase):
     def test_only_unclear_cards_change(self):
         for v in ("ok", "raus", "offen"):
             self.assertFalse(enrich.apply_org_memory(self.cd(verdict=v), {"seen": 6, "ok": 0, "raus": 6, "gruende": {"Konto nötig": 6}}))
+
+
+class Rhythm(unittest.TestCase):
+    def freq(self, terms):
+        return enrich.card(ITEM, details(terms=terms), TODAY)
+
+    def test_daily(self):
+        c = self.freq("Du kannst einmal pro Tag teilnehmen.")
+        self.assertEqual((c["freq"], c["freq_satz"]), ("täglich", "Du kannst einmal pro Tag teilnehmen."))
+
+    def test_daily_beats_once(self):
+        self.assertEqual(self.freq("Jede Person darf nur einmal teilnehmen. Einmal pro Tag ist eine Teilnahme möglich.")["freq"], "täglich")
+
+    def test_weekly_and_once(self):
+        self.assertEqual(self.freq("Einmal pro Woche kannst du teilnehmen.")["freq"], "wöchentlich")
+        self.assertEqual(self.freq("Jede Person darf nur einmal teilnehmen.")["freq"], "einmalig")
+
+    def test_unknown_and_no_belege_clutter(self):
+        c = self.freq("Die Gewinner werden täglich per E-Mail benachrichtigt.")
+        self.assertEqual(c["freq"], "unbekannt")
+        self.assertFalse(any("freq_" in b for b in self.freq("Einmal pro Tag.")["belege"]))

@@ -197,5 +197,39 @@
    "Alle Gewinner werden per Post und/oder per E-Mail benachrichtigt. d."
   ],
   "nomatch": []
+ },
+ "freq_daily": {
+  "match": [
+   "Du kannst einmal pro Tag teilnehmen.",
+   "Jeden Tag neu mitmachen und gewinnen.",
+   "Eine Teilnahme ist täglich möglich.",
+   "Tägliche Teilnahme ist erlaubt."
+  ],
+  "nomatch": [
+   "Die Gewinner werden täglich per E-Mail benachrichtigt.",
+   "Das Gewinnspiel läuft täglich von 8 bis 18 Uhr im Radio.",
+   "Wir löschen die Daten täglich.",
+   "Tagesgewinne werden einmal pro Tag ausgelost, die Teilnahme ist einmalig möglich."
+  ]
+ },
+ "freq_weekly": {
+  "match": [
+   "Du kannst einmal pro Woche teilnehmen.",
+   "Teilnahme ist wöchentlich möglich."
+  ],
+  "nomatch": [
+   "Wöchentlich verlosen wir einen Preis unter allen Teilnehmern."
+  ]
+ },
+ "freq_once": {
+  "match": [
+   "Jede Person darf nur einmal teilnehmen.",
+   "Es gilt die einmalige Teilnahme.",
+   "Die Teilnahme ist nur einmal möglich."
+  ],
+  "nomatch": [
+   "Mehrfachteilnahmen sind nicht gestattet.",
+   "Das Los entscheidet, einmal gezogen ist der Gewinn vergeben."
+  ]
  }
 }

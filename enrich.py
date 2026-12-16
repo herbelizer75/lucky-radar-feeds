@@ -520,6 +520,14 @@ def apply_org_memory(cd, o):
     return False
 
 
+def rhythm(ev):
+    """Teilnahme-Rhythmus aus den Bedingungen (F10): täglich vor wöchentlich vor einmalig; sonst unbekannt."""
+    for rule, name in (("freq_daily", "täglich"), ("freq_weekly", "wöchentlich"), ("freq_once", "einmalig")):
+        if rule in ev:
+            return {"freq": name, "freq_satz": ev[rule]["satz"]}
+    return {"freq": "unbekannt", "freq_satz": None}
+
+
 SCHEMA = 1  # Version von data/cards.json und data/status.json; erhöhen, wenn Felder wegfallen oder ihre Bedeutung ändern
 
 
@@ -555,9 +563,9 @@ def card(item, d, today):
         "konto": "ja" if (st.get("konto") == "ja" or "login" in ev) else "nein" if st.get("konto") == "nein" else "unbekannt",
         "captcha": "ja" if "captcha" in ev else "unbekannt",
         "checks": {"imprint": d.get("imprint"), "privacy": d.get("privacy"), "https": d.get("https"), "terms": bool(d.get("terms_url"))},
-        "ampel": st.get("ampel"), "mehrfach": st.get("mehrfach"),
+        "ampel": st.get("ampel"), "mehrfach": st.get("mehrfach"), **rhythm(ev),
         "belege": ([f"Verzeichnis: {st['zitat']}"] if st.get("zitat") else [])
-                  + [f"{k} ({e['aus']}): {e['satz']}" for k, e in ev.items() if k not in ("free", "de", "age", "captcha")][:4]
+                  + [f"{k} ({e['aus']}): {e['satz']}" for k, e in ev.items() if k not in ("free", "de", "age", "captcha", "freq_daily", "freq_weekly", "freq_once")][:4]
                   + ([f"Frist: {d['deadline_satz']}"] if d.get("deadline_satz") else []),
         "read": d.get("read", []), "errors": d.get("errors", []), "checked": d.get("checked"),
     }
