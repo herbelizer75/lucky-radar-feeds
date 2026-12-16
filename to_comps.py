@@ -3,7 +3,7 @@
 Schritt 1 (vorbereiten):
   python to_comps.py prepare --cards cards.json --settings settings.json --known known.json --seen seen.json \
                              --today YYYY-MM-DD --out OUT
-    settings.json  Daten von config/settings (categories, regions, excludedOrgs; das Profil wird nicht gelesen)
+    settings.json  Daten von config/settings (categories, regions, excludedOrgs, skipTopics; das Profil wird nicht gelesen)
     known.json     Liste bekannter comps: [{"id","url","dir","domain","title"}]
     seen.json      Liste bereits bewerteter Links (config/feedstate.seen)
     states.json    optional: [{"id","obs"}] – Vermerke des Nutzers je Eintrag (Konto/Social/Kassenbon), gelten für den Veranstalter
@@ -81,6 +81,16 @@ def norm(s):
 def domain_matches(card):
     org, dom = norm(card.get("org")), norm((card.get("domain") or "").split(".")[0])
     return bool(org and dom and (dom in org or org[:6] in dom))
+
+
+def topic_hit(card, topics):
+    """Thema ohne Interesse (vom Nutzer gepflegt): Begriff in Titel, Gewinn, Veranstalter oder Domain."""
+    hay = norm(" ".join(str(card.get(k) or "") for k in ("title", "prize", "org", "domain")))
+    for t in topics:
+        n = norm(t)
+        if len(n) > 2 and n in hay:
+            return t
+    return None
 
 
 def is_excluded(card, excl):
@@ -208,6 +218,7 @@ def prepare(a):
     cats = {c["name"]: c for c in st.get("categories", [])}
     regions = st.get("regions", [])
     excl = set(st.get("excludedOrgs", []))
+    topics = [x for x in st.get("skipTopics", []) if isinstance(x, str)]
     states = json.loads(Path(a.states).read_text(encoding="utf-8")) if a.states else []
     observed = observed_blocks(known, states)
     pre_of = {k.get("id"): k.get("pre") for k in known}
@@ -242,6 +253,10 @@ def prepare(a):
             continue
         if is_excluded(c, excl):
             drop(c, "Veranstalter ausgeschlossen")
+            continue
+        hit = topic_hit(c, topics)
+        if hit:
+            drop(c, "Kein Interesse am Thema")
             continue
         if c.get("domain") in observed:
             drop(c, observed[c["domain"]])

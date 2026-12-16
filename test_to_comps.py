@@ -97,3 +97,10 @@ class FormularFelder(unittest.TestCase):
         import formscan
         u = "https://x.de/a?utm_campaign=1&b=2&gclid=z"
         self.assertEqual(to_comps.clean_url(u), formscan.clean_url(u))
+
+
+class TopicTest(unittest.TestCase):
+    def test_topic_hit(self):
+        c = {"title": "2 Fanpakete „Angry Birds 3“", "prize": "", "org": "X", "domain": "x.de"}
+        self.assertEqual(to_comps.topic_hit(c, ["angry birds"]), "angry birds")
+        self.assertIsNone(to_comps.topic_hit(c, ["lego", "ab"]))
