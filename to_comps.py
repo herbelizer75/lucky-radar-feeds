@@ -36,6 +36,28 @@ ESTABLISHED = {"bild.de", "funke.fun", "lidl.de", "rewe.de", "edeka.de", "kaufla
                "philips.de", "volkswagen.de", "outdoor-magazin.com", "kino.de", "deutschlandfunk.de", "radiodrei.de"}
 
 
+TRACKING = re.compile(r"^(utm_.*|fbclid|gclid|dclid|msclkid|mc_cid|mc_eid|igshid|yclid|_hsenc|_hsmi|ref|ref_src|campaign|cmpid|wt_mc|"
+                      r"ns_.*|piwik_.*|pk_.*|at_.*|adobe_mc)$", re.I)
+
+
+def clean_url(url):
+    """Entfernt Tracking-Parameter aus der Adresse (gleich wie formscan.clean_url; to_comps.py läuft allein in der Cloud)."""
+    from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
+    p = urlparse(url)
+    return urlunparse(p._replace(query=urlencode([(k, v) for k, v in parse_qsl(p.query, keep_blank_values=True) if not TRACKING.match(k)])))
+
+
+def form_summary(card):
+    """Kurzfassung des gelesenen Formulars für das Dashboard (nur Lesen, nichts ausgefüllt)."""
+    f = card.get("formular")
+    if not f:
+        return None
+    return {"felder": f.get("felder", [])[:12], "pflicht": f.get("pflicht", 0), "aufwand": f.get("aufwand"), "upload": bool(f.get("upload")),
+            "frage": f.get("frage"), "optionen": (f.get("optionen") or [])[:8], "embed": f.get("embed"),
+            "embedUrl": f.get("embed_url") if (f.get("embed_url") or "").startswith("https://") else None, "mailto": f.get("mailto"),
+            "werbung": sum(1 for c in f.get("checkboxen", []) if c.get("werbung")), "haken": len(f.get("checkboxen", []))}
+
+
 def slug(text, n=60):
     t = unicodedata.normalize("NFKD", (text or "").lower())
     t = "".join(c for c in t if not unicodedata.combining(c))
@@ -127,7 +149,7 @@ def build_doc(card, today, cats, regions, mem):
         pitch = f"{prize} bei {org}" + (f", Teilnahme bis {dl[8:10]}.{dl[5:7]}.{dl[:4]}" if dl else "") + "."
     else:
         pitch = "Automatisch vorgeprüft, bitte selbst prüfen: " + "; ".join(hints) + "."
-    url = card.get("org_url") if (card.get("org_url") or "").startswith("https://") else None
+    url = clean_url(card["org_url"]) if (card.get("org_url") or "").startswith("https://") else None
     news = {"ja": "veranstalter", "nein": "nein"}.get(card.get("news"), "unbekannt")
     return {
         "title": card["title"][:200], "org": org, "domain": card.get("domain"), "url": url,
@@ -144,7 +166,7 @@ def build_doc(card, today, cats, regions, mem):
         "news": news, "newsNote": "Werbeeinwilligung evtl. Pflicht" if news == "veranstalter" else None,
         "purchase": "nein" if card.get("kauf") == "nein" else "unbekannt",
         "flags": {"third_party_marketing_consent": True} if "Datenweitergabe an Dritte zu Werbezwecken" in hints else {},
-        "auto": "unklar", "autoNote": None, "q": None, "a": None, "aConf": "keine_frage",
+        "auto": "unklar", "autoNote": None, "a": None, "aConf": "keine_frage",
         "ev": {"official_terms_found": bool(st_terms), "imprint_found": bool(card.get("checks", {}).get("imprint")),
                "privacy_policy_found": bool(card.get("checks", {}).get("privacy")), "organizer_identified": bool(card.get("org")),
                "domain_matches_organizer": domain_matches(card), "established_organization": established,
@@ -157,6 +179,7 @@ def build_doc(card, today, cats, regions, mem):
                   "newsletter": "verifiziert" if card.get("news") in ("ja", "nein") else "unbekannt", "answer": "unbekannt"},
         "about": card.get("about"), "ortHint": card.get("ort"),
         "regional": region_of(card, regions), "pitch": pitch[:300], "found": today,
+        "form": form_summary(card), "formRead": bool(card.get("form_read")), "q": (card.get("formular") or {}).get("frage"),
         "pre": pre, "preHints": hints[:6], "belege": card.get("belege", [])[:5], "source": card.get("source"),
     }
 

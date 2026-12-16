@@ -28,6 +28,7 @@ from pathlib import Path
 from urllib.parse import urljoin, urlparse
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import formscan  # noqa: E402
 import prefilter  # noqa: E402
 
 UA = "Mozilla/5.0 (compatible; LuckyRadar-Pruefer/1.0; privates Gewinnspiel-Dashboard, nur Lesen)"
@@ -423,6 +424,7 @@ def check(item, today):
         "form": bool(org_page and re.search(r"(?is)<form\b.*?(?:type=[\"']?email|name=[\"'][^\"']*mail)", org_page)),
         "phone_field": bool(org_page and re.search(r"(?is)<input\b(?=[^>]*\brequired\b)[^>]*(?:tel|phone|telefon)[^>]*>", org_page)),
         "title_org": org_page and (re.search(r"(?is)<title[^>]*>(.*?)</title>", org_page) or [None, None])[1],
+        "formular": formscan.scan(org_page, org_url) if org_page else None, "bf": 1,
     })
     if res["title_org"]:
         res["title_org"] = snip(html.unescape(re.sub(r"\s+", " ", res["title_org"])))[:120]
@@ -563,7 +565,7 @@ def card(item, d, today):
         "konto": "ja" if (st.get("konto") == "ja" or "login" in ev) else "nein" if st.get("konto") == "nein" else "unbekannt",
         "captcha": "ja" if "captcha" in ev else "unbekannt",
         "checks": {"imprint": d.get("imprint"), "privacy": d.get("privacy"), "https": d.get("https"), "terms": bool(d.get("terms_url"))},
-        "ampel": st.get("ampel"), "mehrfach": st.get("mehrfach"), **rhythm(ev),
+        "ampel": st.get("ampel"), "mehrfach": st.get("mehrfach"), **rhythm(ev), "formular": d.get("formular"), "form_read": bool(d.get("bf")),
         "belege": ([f"Verzeichnis: {st['zitat']}"] if st.get("zitat") else [])
                   + [f"{k} ({e['aus']}): {e['satz']}" for k, e in ev.items() if k not in ("free", "de", "age", "captcha", "freq_daily", "freq_weekly", "freq_once")][:4]
                   + ([f"Frist: {d['deadline_satz']}"] if d.get("deadline_satz") else []),
@@ -581,6 +583,46 @@ def order_todo(cands, cache):
     fresh.sort(key=lambda c: c["first_seen"], reverse=True)
     fresh.sort(key=lambda c: c.get("deadline") or "9999-12-31")
     return fresh + retry
+
+
+def backfill(cache, budget, deadline_ts):
+    """Holt für bereits geprüfte Einträge nach, was spätere Versionen zusätzlich lesen (Formular, Teilnahme-Rhythmus):
+    je Eintrag eine Aktionsseite und die Bedingungen, höchstens `budget` Einträge pro Lauf."""
+    todo = [(k, v) for k, v in cache.items() if v.get("org_url") and not v.get("bf")][:budget]
+
+    def work(kv):
+        k, v = kv
+        if time.time() > deadline_ts:
+            return k, None
+        out = {"bf": 1}
+        try:
+            u, page = get(v["org_url"])
+            out["formular"] = formscan.scan(page, u) if u else None
+            texts = []
+            if v.get("terms_url") and v["terms_url"] != v["org_url"]:
+                tu, tp = get(v["terms_url"])
+                if tu:
+                    texts.append(("Bedingungen", text_of(tp)))
+            elif u and page:
+                texts.append(("Bedingungen", text_of(page)))
+            if u and page:
+                texts.append(("Aktionsseite", text_of(page)[:20000]))
+            for name in ("freq_daily", "freq_weekly", "freq_once"):
+                hit = find_rule(name, [t for t in texts if t[1]])
+                if hit:
+                    v.setdefault("ev", {})[name] = {"satz": hit[0], "aus": hit[1]}
+        except Exception as e:  # ein kaputter Eintrag darf den Lauf nicht stoppen
+            out["bf_fehler"] = type(e).__name__
+        return k, out
+
+    done = 0
+    with ThreadPoolExecutor(WORKERS) as ex:
+        for k, out in ex.map(work, todo):
+            if out is None:
+                continue
+            cache[k].update(out)
+            done += 1
+    return done, len([1 for v in cache.values() if v.get("org_url") and not v.get("bf")])
 
 
 def run(cands, cache, today, budget, deadline_ts):

@@ -20,6 +20,7 @@ import html
 import json
 import re
 import sys
+import time
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -35,6 +36,8 @@ DATA = ROOT / "data"
 KEEP_DAYS = 21
 ENRICH_BUDGET = 300      # höchstens so viele neue Vorprüfungen je Lauf
 ENRICH_SECONDS = 14 * 60  # Zeitgrenze der Vorprüfung je Lauf
+BACKFILL_BUDGET = 80     # so viele ältere Einträge je Lauf um Formular und Rhythmus ergänzen
+BACKFILL_SECONDS = 4 * 60
 SUMMARY_CHARS = 220
 PAGE_BYTES = 24000
 TIMEOUT = 30
@@ -249,6 +252,7 @@ def main():
     cache = {k: v for k, v in cache.items() if k in links}
     live = [c for c in cands if not c.get("deadline") or c["deadline"] >= today.isoformat()]
     done, todo = enrich.run(live, cache, today, ENRICH_BUDGET, started.timestamp() + ENRICH_SECONDS)
+    bf_done, bf_left = enrich.backfill(cache, BACKFILL_BUDGET, time.time() + BACKFILL_SECONDS)
     orgs = build_orgs(cands, cache, today)
     cards = []
     for c in cands:
@@ -265,7 +269,7 @@ def main():
     vstats = {}
     for cd in cards:
         vstats[cd["verdict"]] = vstats.get(cd["verdict"], 0) + 1
-    status["enrich"] = {"neu_geprueft": done, "geplant": todo, "urteile": vstats}
+    status["enrich"] = {"neu_geprueft": done, "geplant": todo, "urteile": vstats, "nachgetragen": bf_done, "nachzutragen": bf_left}
     source_report(status, cards)
     (DATA / "details.json").write_text(json.dumps(cache, ensure_ascii=False, indent=0), encoding="utf-8")
     (DATA / "orgs.json").write_text(json.dumps({"updated": stamp, "orgs": orgs}, ensure_ascii=False, indent=1), encoding="utf-8")

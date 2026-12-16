@@ -70,3 +70,30 @@ class SchemaVertrag(unittest.TestCase):
             self.assertEqual(cm.exception.code, 2)
             p.write_text(json.dumps({"cards": []}), encoding="utf-8")  # alt ohne Feld = Version 1
             self.assertEqual(to_comps.read_cards(p), ([], 1))
+
+
+class FormularFelder(unittest.TestCase):
+    def doc(self, **extra):
+        import enrich
+        from datetime import date
+        from test_enrich import ITEM, details
+        d = details(terms="Teilnahme kostenlos.", org_url="https://marke.de/aktion?utm_source=x&id=7&fbclid=abc")
+        d.update(extra)
+        card = enrich.card(ITEM, d, date(2026, 12, 13))
+        return to_comps.build_doc(card, "2026-12-13", [{"name": "Haus & Garten"}], [], None)
+
+    def test_tracking_removed_from_url(self):
+        self.assertEqual(self.doc()["url"], "https://marke.de/aktion?id=7")
+
+    def test_form_summary_and_question(self):
+        import formscan
+        page = '<form><input type="email" name="mail" required><label for="a">Wie heißt die Hauptstadt von Frankreich?</label><input id="a" name="antwort" required></form>'
+        doc = self.doc(formular=formscan.scan(page, "https://marke.de/aktion"))
+        self.assertEqual(doc["q"], "Wie heißt die Hauptstadt von Frankreich?")
+        self.assertEqual(doc["form"]["pflicht"], 2)
+        self.assertIsNone(self.doc()["form"])
+
+    def test_clean_url_same_as_formscan(self):
+        import formscan
+        u = "https://x.de/a?utm_campaign=1&b=2&gclid=z"
+        self.assertEqual(to_comps.clean_url(u), formscan.clean_url(u))

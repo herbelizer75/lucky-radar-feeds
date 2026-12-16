@@ -22,7 +22,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Vorfilter testen
-        run: python -m unittest test_prefilter test_enrich test_to_comps test_collector test_rules
+        run: python -m unittest test_prefilter test_enrich test_to_comps test_collector test_rules test_formscan
       - name: Feeds abholen
         run: python collector.py
       - name: Ergebnis speichern
