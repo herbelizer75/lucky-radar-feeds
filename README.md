@@ -37,6 +37,13 @@ Teilen-Knöpfe zählen nicht. Harte Ausschlüsse nur mit Beleg aus Bedingungen o
 der Fundstelle führt zu `unklar`. Höchstens 300 neue Prüfungen bzw. 14 Minuten je Lauf, 6 parallel, 1 s Abstand je Host.
 Es werden nur öffentliche Seiten gelesen (GET), nie etwas ausgefüllt oder abgeschickt. Tests: `python -m unittest test_enrich`.
 
+## Veranstalter-Beobachtung (`watch.py`)
+
+Je Lauf werden bis zu 12 bewährte Veranstalter (Veranstalter-Gedächtnis: mindestens 3 unauffällige, keine ausgeschlossene Aktion) besucht, der
+am längsten nicht besuchte zuerst (`data/watch.json`). Als Übersichtsseite dient der Elternpfad früherer Aktionsseiten, sofern er nach
+Gewinnspiel aussieht, sonst `/gewinnspiele/` und `/gewinnspiel/`. Links desselben Veranstalters mit Gewinnspiel-Wort im Pfad werden als Quelle
+„Veranstalter-Beobachtung“ aufgenommen (höchstens 4 neue je Veranstalter) und durchlaufen Vorfilter und Vorprüfung wie Feed-Einträge.
+
 ## Datenschema-Version
 
 `data/cards.json` und `data/status.json` tragen `schema` (aktuell 1, Konstante `enrich.SCHEMA`). `to_comps.py` kennt die höchste Version,
