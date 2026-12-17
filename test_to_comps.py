@@ -116,3 +116,11 @@ class TopicTest(unittest.TestCase):
     def test_veranstalter_immer(self):
         c = {"title": "Gewinnspiel", "prize": "Reise", "org": "LEGO GmbH", "domain": "lego.com"}
         self.assertEqual(to_comps.topic_hit(c, ["lego"]), "lego")
+
+
+class LokalTest(unittest.TestCase):
+    def test_obs_lokal_sperrt_veranstalter(self):
+        known = [{"id": "a--1", "domain": "kn-online.de"}]
+        out = to_comps.observed_blocks(known, [{"id": "a--1", "obs": {"lokal": True}}])
+        self.assertIn("kn-online.de", out)
+        self.assertIn("lokal", out["kn-online.de"].lower())

@@ -250,6 +250,16 @@ class EffortTest(unittest.TestCase):
         self.assertNotIn("Aufwand zu groß", why)
 
 
+class LokalTest(unittest.TestCase):
+    def test_lokal_flag(self):
+        d = details(terms="Teilnahmeberechtigt sind alle Personen mit Wohnsitz im Landkreis Harburg.")
+        self.assertTrue(enrich.card(ITEM, d, TODAY)["lokal"])
+
+    def test_deutschland_nicht_lokal(self):
+        d = details(terms="Teilnahmeberechtigt sind alle Personen mit Wohnsitz in Deutschland.")
+        self.assertFalse(enrich.card(ITEM, d, TODAY)["lokal"])
+
+
 class CustomerOnly(unittest.TestCase):
     def test_zaehlerstand_is_raus(self):
         v, why, _w = enrich.verdict(ITEM, details(terms="Zur Teilnahme laden Sie ein Foto Ihres Zählerstands hoch."), TODAY)

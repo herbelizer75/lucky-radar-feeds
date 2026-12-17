@@ -119,7 +119,7 @@ def is_excluded(card, excl):
     return False
 
 
-OBS_REASONS = {"aufwand": ("Aufwand zu groß", 1), "kunde": ("Nur für Kunden", 1), "login": ("Konto nötig", 1), "social": ("nur Social Media", 2), "receipt": ("Kassenbon nötig", 2)}
+OBS_REASONS = {"lokal": ("Nur lokal/regional", 1), "aufwand": ("Aufwand zu groß", 1), "kunde": ("Nur für Kunden", 1), "login": ("Konto nötig", 1), "social": ("nur Social Media", 2), "receipt": ("Kassenbon nötig", 2)}
 
 
 def observed_blocks(known, states):
@@ -197,7 +197,7 @@ def build_doc(card, today, cats, regions, mem):
                   "eligibility": "verifiziert" if card.get("de") == "ja" else "unbekannt", "frequency": "verifiziert" if card.get("freq") in ("täglich", "wöchentlich", "einmalig") else "unbekannt",
                   "newsletter": "verifiziert" if card.get("news") in ("ja", "nein") else "unbekannt", "answer": "unbekannt"},
         "about": card.get("about"), "ortHint": card.get("ort"),
-        "regional": region_of(card, regions), "pitch": pitch[:300], "found": today,
+        "regional": region_of(card, regions), "lokal": bool(card.get("lokal")), "pitch": pitch[:300], "found": today,
         "form": form_summary(card), "formRead": bool(card.get("form_read")), "q": (card.get("formular") or {}).get("frage"),
         "pre": pre, "preHints": hints[:6], "belege": card.get("belege", [])[:5], "source": card.get("source"),
     }
@@ -262,6 +262,9 @@ def prepare(a):
             continue
         if is_excluded(c, excl):
             drop(c, "Veranstalter ausgeschlossen")
+            continue
+        if c.get("lokal") and not region_of(c, regions):
+            drop(c, "Lokal/regional außerhalb deiner Region")
             continue
         hit = topic_hit(c, topics)
         if hit:

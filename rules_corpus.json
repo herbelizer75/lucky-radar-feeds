@@ -260,5 +260,18 @@
    "Wir freuen uns über deine Bewertung unseres Shops, sie ist aber keine Bedingung.",
    "Die Gewinner geben wir auf der Webseite bekannt."
   ]
+ },
+ "local_only": {
+  "match": [
+   "Teilnahmeberechtigt sind alle Personen mit Wohnsitz im Landkreis Harburg.",
+   "Die Aktion richtet sich an Leser im Verbreitungsgebiet der Zeitung.",
+   "Teilnahme nur für Einwohner der Stadt Kiel ab 18 Jahren."
+  ],
+  "nomatch": [
+   "Teilnahmeberechtigt sind alle Personen mit Wohnsitz in Deutschland.",
+   "Der Versand erfolgt bundesweit an Gewinner im gesamten Verbreitungsgebiet von Deutschland.",
+   "Wohnsitz in der Europäischen Union.",
+   "Die Daten werden gemäß Datenschutz verarbeitet."
+  ]
  }
 }
