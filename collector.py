@@ -321,13 +321,14 @@ def watch_run(known, stamp, status):
     cards = load_json(DATA / "cards.json", {}).get("cards", [])
     state = load_json(DATA / "watch.json", {"last": {}})
     last = state.setdefault("last", {})
-    todo = watch.pick(watch.eligible(orgs), last)
+    brands = watch.brand_hubs(load_json(ROOT / "brands.json", {}))
+    todo = [d for d in watch.pick(watch.eligible(orgs), last) if d not in brands] + sorted(brands)
     st = status["sources"].setdefault(watch.SOURCE, {"url": "Übersichtsseiten bewährter Veranstalter"})
     new, in_feed, fails = 0, 0, 0
     for dom in todo:
         last[dom] = stamp
         got, ok = [], False
-        for hub in watch.hubs_for(dom, cards):
+        for hub in (brands.get(dom) or watch.hubs_for(dom, cards)):
             final, page = enrich.get(hub)
             if not final:
                 continue

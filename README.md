@@ -64,3 +64,11 @@ Bei einem falschen Urteil: Satz mit `python rules_check.py add REGEL nomatch "Sa
 
 Läuft in der täglichen Cloud-Recherche: `prepare` wandelt neue Steckbriefe in Dashboard-Einträge um (ohne Netz, ohne
 Profil), `finish` arbeitet die Ortsprüfung des Hilfsagenten ein und erzeugt die Schreibaufträge (je 50 Dokumente).
+
+
+## Marken-Beobachtung und Gewinnwert
+
+- `brands.json`: Übersichtsseiten großer Händler (REWE, EDEKA, Lidl, Kaufland, Netto, Globus). Der Sammler liest sie bei jedem Lauf (nur GET) und nimmt neue Aktionen wie Feed-Einträge auf. Neue Marken: Seite prüfen (`watch.entries` muss Treffer liefern), Eintrag ergänzen.
+- Gewinnwert (`value`) kommt zusätzlich aus Aktions-/Bedingungstext (`enrich.money_page`, nur im Zusammenhang mit „Wert“/„Hauptgewinn“/„Gesamtwert“).
+- Einstellung `accountWorth` (Dashboard, Standard 1000 €): `to_comps` behält Aktionen, deren einziger Ausschlussgrund „Konto nötig“ ist, ab diesem Gewinnwert als „Selbst prüfen“ (`to_comps.account_worth`).
+- Englische Teilnahmeregeln („worldwide“, „residents of Germany“, „US residents only“) sind in `rules.json` (`de`, `atch_only`).

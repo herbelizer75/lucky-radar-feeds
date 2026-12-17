@@ -83,6 +83,11 @@ def domain_matches(card):
     return bool(org and dom and (dom in org or org[:6] in dom))
 
 
+def account_worth(card, worth):
+    """Nur „Konto nötig“ ist der Ausschlussgrund und der Gewinn ist groß genug (Einstellung accountWorth, 0 = nie)."""
+    return bool(worth) and card.get("why") == ["Konto nötig"] and (card.get("value") or 0) >= worth
+
+
 def topic_hit(card, topics):
     """Thema ohne Interesse (vom Nutzer gepflegt). Veranstalter/Domain mit dem Begriff: immer raus.
     Sonst nur, wenn ALLE genannten Gewinne zum Thema gehören; gibt es mehrere Gewinne („u. a.“, Aufzählung),
@@ -228,6 +233,7 @@ def prepare(a):
     regions = st.get("regions", [])
     excl = set(st.get("excludedOrgs", []))
     topics = [x for x in st.get("skipTopics", []) if isinstance(x, str)]
+    worth = int(st.get("accountWorth", 1000) or 0)
     states = json.loads(Path(a.states).read_text(encoding="utf-8")) if a.states else []
     observed = observed_blocks(known, states)
     pre_of = {k.get("id"): k.get("pre") for k in known}
@@ -255,8 +261,11 @@ def prepare(a):
             count["offen"] += 1
             continue
         if c["verdict"] == "raus":
-            drop(c, ", ".join(c.get("why", [])) or "raus")
-            continue
+            if account_worth(c, worth):  # Doppelregel: lohnender Gewinn hebt „Konto nötig“ auf, Nutzer prüft selbst
+                c = {**c, "verdict": "unklar", "why": [f"Konto nötig – Gewinn ab {worth:,} € lohnt evtl. ein Konto".replace(",", ".")]}
+            else:
+                drop(c, ", ".join(c.get("why", [])) or "raus")
+                continue
         if c.get("deadline") and c["deadline"] < a.today:
             drop(c, "abgelaufen")
             continue

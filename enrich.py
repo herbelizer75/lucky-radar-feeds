@@ -194,6 +194,19 @@ def money(text):
     return best
 
 
+VALUE_CTX = re.compile(r"(?:gesamtwert|im wert von|wert von|hauptgewinn|preise? (?:im|mit einem) |gewinne? (?:im|mit einem) |gewinnsumme|preispool|insgesamt|gewinnen sie|gewinne? ?:)[^.]{0,60}?(\d{1,3}(?:[.\s]\d{3})+|\d{3,6})(?:,\d{2})?\s?(?:€|euro\b|eur\b)", re.I)
+
+
+def money_page(text):
+    """Gewinnwert aus Aktions-/Bedingungstext, nur wenn die Zahl im Zusammenhang mit Gewinn/Wert steht (größte Zahl)."""
+    best = None
+    for m in VALUE_CTX.finditer(text or ""):
+        v = int(re.sub(r"[.\s]", "", m.group(1)))
+        if 50 <= v <= 500000:
+            best = max(best or 0, v)
+    return best
+
+
 COUNT2 = re.compile(r"\b(\d{1,4})\s+(?:[\w-]+\s)?(?:gewinne|tagespreise|preise|reisegewinne|traumreisen|reisen|gewinnchancen|gutscheine|sachpreise)\b", re.I)
 
 
@@ -461,6 +474,7 @@ def check(item, today):
         hit = find_rule(name, texts)
         if hit:
             ev[name] = {"satz": hit[0], "aus": hit[1]}
+    res["value_page"] = money_page(" ".join(t[:15000] for lbl, t in texts if lbl != "Fundstelle"))
     dl, dl_s = find_deadline(texts, seen_day)
     om = ORG.search(" ".join(t for _l, t in texts[:2]))
 
@@ -613,7 +627,7 @@ def card(item, d, today):
         "flags": item.get("flags", []), "verdict": v, "why": why, "warn": warn, "schwach": WEAK_NOTE in why,
         "org": d.get("org_name"), "org_url": d.get("org_url"), "terms_url": d.get("terms_url"),
         "domain": regdomain(d["org_url"]) if d.get("org_url") else None, "page_title": d.get("title_org"),
-        "prize": prize, "cat": category(text), "value": money(text), "count": count_of(prize) or count_of(f"{item['title']} {item.get('summary', '')}"),
+        "prize": prize, "cat": category(text), "value": money(text) or d.get("value_page"), "count": count_of(prize) or count_of(f"{item['title']} {item.get('summary', '')}"),
         "about": about, "ort": place_of(f"{item['title']} {item.get('summary', '')}"),
         "deadline": d.get("deadline"), "method": method, "minAge": age,
         "de": "ja" if (st.get("de") == "ja" or "de" in ev) else "nein" if st.get("de") == "nein" else "unbekannt",
@@ -643,7 +657,7 @@ def order_todo(cands, cache):
     return fresh + retry
 
 
-BF_VERSION = 6  # 2: Formular, Rhythmus, „Nur für Kunden“ aus Aktionsseite und Bedingungen
+BF_VERSION = 7  # 2: Formular, Rhythmus, „Nur für Kunden“ aus Aktionsseite und Bedingungen
 
 
 def backfill(cache, budget, deadline_ts):
@@ -675,6 +689,7 @@ def backfill(cache, budget, deadline_ts):
                 texts.append(("Bedingungen", text_of(page)))
             if u and page:
                 texts.append(("Aktionsseite", text_of(page)[:20000]))
+            out["value_page"] = money_page(" ".join(t[1][:15000] for t in texts if t[1]))
             for name in ("freq_daily", "freq_weekly", "freq_once", "customer_only", "effort", "email", "local_only", "app_only"):
                 hit = find_rule(name, [t for t in texts if t[1]])
                 if hit:

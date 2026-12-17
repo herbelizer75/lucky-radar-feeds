@@ -32,3 +32,9 @@ class Watch(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class BrandsTest(unittest.TestCase):
+    def test_brand_hubs(self):
+        out = watch.brand_hubs({"_hinweis": "x", "rewe.de": ["https://www.rewe.de/aktionen/gewinnspiele/"], "leer.de": []})
+        self.assertEqual(list(out), ["rewe.de"])

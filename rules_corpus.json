@@ -51,10 +51,14 @@
   ]
  },
  "atch_only": {
-  "match": [],
+  "match": [
+   "Open to legal residents of the 50 United States only.",
+   "Open to US residents only."
+  ],
   "nomatch": [
    "Sofern du deinen Wohnsitz in der Schweiz hast, findest du die für dich gültigen Informationen zur Datenverarbeitung hier. § 7 Haftung.",
-   "Für Teilnehmende mit Wohnsitz in Österreich bleiben die zwingenden Verbraucherschutzvorschriften ihres Wohnsitzstaats unberührt."
+   "Für Teilnehmende mit Wohnsitz in Österreich bleiben die zwingenden Verbraucherschutzvorschriften ihres Wohnsitzstaats unberührt.",
+   "Open to legal residents of the United States, Canada and Germany."
   ]
  },
  "third": {
@@ -129,7 +133,9 @@
    "Teilnahme: ab 18 Jahren mit Wohnsitz in Deutschland.",
    "Ab 18 Jahren mit Wohnsitz in Deutschland oder Österreich.",
    "Die teilnehmer müssen ihren Wohnsitz in Deutschland haben.",
-   "Lebensjahr und Wohnsitz in der Bundesrepublik Deutschland."
+   "Lebensjahr und Wohnsitz in der Bundesrepublik Deutschland.",
+   "The giveaway is open worldwide.",
+   "Open to residents of Germany aged 18 or older."
   ],
   "nomatch": []
  },

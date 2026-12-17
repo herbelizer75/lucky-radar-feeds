@@ -18,6 +18,11 @@ NAV_TITLE = re.compile(r"(?:gewinnspiele?|zur |zum |weiter|mehr |teilnahmebeding
 FALLBACK_HUBS = ("/gewinnspiele/", "/gewinnspiel/")
 
 
+def brand_hubs(brands):
+    """Große Marken/Händler aus brands.json: {Domain: [Übersichtsseiten]} (Schlüssel mit „_“ sind Kommentare)."""
+    return {d: h for d, h in brands.items() if not d.startswith("_") and isinstance(h, list) and h}
+
+
 def eligible(orgs):
     """Domains mit bewährtem Verlauf (ohne Sammelseiten)."""
     return sorted(d for d, o in orgs.items() if d and o.get("ok", 0) >= MIN_OK and o.get("raus", 0) == 0

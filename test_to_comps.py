@@ -124,3 +124,12 @@ class LokalTest(unittest.TestCase):
         out = to_comps.observed_blocks(known, [{"id": "a--1", "obs": {"lokal": True}}])
         self.assertIn("kn-online.de", out)
         self.assertIn("lokal", out["kn-online.de"].lower())
+
+
+class KontoLohntTest(unittest.TestCase):
+    def test_account_worth(self):
+        c = {"why": ["Konto nötig"], "value": 5000}
+        self.assertTrue(to_comps.account_worth(c, 1000))
+        self.assertFalse(to_comps.account_worth({"why": ["Konto nötig"], "value": 500}, 1000))
+        self.assertFalse(to_comps.account_worth({"why": ["Konto nötig", "Social Media"], "value": 5000}, 1000))
+        self.assertFalse(to_comps.account_worth(c, 0))
