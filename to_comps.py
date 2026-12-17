@@ -197,7 +197,7 @@ def build_doc(card, today, cats, regions, mem):
                   "eligibility": "verifiziert" if card.get("de") == "ja" else "unbekannt", "frequency": "verifiziert" if card.get("freq") in ("täglich", "wöchentlich", "einmalig") else "unbekannt",
                   "newsletter": "verifiziert" if card.get("news") in ("ja", "nein") else "unbekannt", "answer": "unbekannt"},
         "about": card.get("about"), "ortHint": card.get("ort"),
-        "regional": region_of(card, regions), "lokal": bool(card.get("lokal")), "pitch": pitch[:300], "found": today,
+        "regional": region_of(card, regions), "lokal": bool(card.get("lokal")), "linkNote": card.get("link_hinweis"), "pitch": pitch[:300], "found": today,
         "form": form_summary(card), "formRead": bool(card.get("form_read")), "q": (card.get("formular") or {}).get("frage"),
         "pre": pre, "preHints": hints[:6], "belege": card.get("belege", [])[:5], "source": card.get("source"),
     }

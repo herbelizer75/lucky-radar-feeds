@@ -260,6 +260,20 @@ class LokalTest(unittest.TestCase):
         self.assertFalse(enrich.card(ITEM, d, TODAY)["lokal"])
 
 
+class TermsLink(unittest.TestCase):
+    def test_is_terms_url(self):
+        self.assertTrue(enrich.is_terms_url("https://x.de/pages/teilnahmebedingungen-gewinnspiel"))
+        self.assertTrue(enrich.is_terms_url("https://x.de/aktion/frozen_terms/"))
+        self.assertFalse(enrich.is_terms_url("https://x.de/gewinnspiel/adventskalender-2026"))
+
+    def test_warnung(self):
+        d = details(terms="Die Teilnahme ist kostenlos. Wohnsitz in Deutschland.")
+        d["link_hinweis"] = "nur_bedingungen"
+        v, why, warn = enrich.verdict(ITEM, d, TODAY)
+        self.assertIn("Link führt nur zu den Teilnahmebedingungen", warn)
+        self.assertNotEqual(v, "ok")
+
+
 class CustomerOnly(unittest.TestCase):
     def test_zaehlerstand_is_raus(self):
         v, why, _w = enrich.verdict(ITEM, details(terms="Zur Teilnahme laden Sie ein Foto Ihres Zählerstands hoch."), TODAY)

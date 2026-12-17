@@ -305,6 +305,43 @@ def parse_checker(page, text):
     return f
 
 
+TERMS_PATH = re.compile(r"teilnahme-?bedingung|gewinnspiel-?bedingung|gewinnspiel-?regeln|spiel-?regeln|(?:^|[/_-])agb(?:[/_.-]|$)|terms|conditions|rechtliche|datenschutz|bedingungen", re.I)
+JOIN_TEXT = re.compile(r"zum gewinnspiel|zur aktion|zur verlosung|zum formular|jetzt (?:mit)?(?:machen|teilnehmen)|hier (?:mit)?(?:machen|teilnehmen)|zur teilnahme|zum teilnahmeformular|jetzt gewinnen|mitmachen", re.I)
+
+
+def is_terms_url(url):
+    """Die Adresse selbst ist eine Bedingungs-/Rechtsseite (Pfad oder Dateiname), nicht die Aktion."""
+    return bool(url and TERMS_PATH.search(urlparse(url).path))
+
+
+def participation_page(page, base):
+    """Zur Aktionsseite finden, wenn der Link nur auf die Bedingungen zeigt: Link mit Teilnahme-Text (gleiche Domain),
+    sonst die übergeordnete Seite des Pfads. Rückgabe: (url, seite) oder (None, None)."""
+    cands = []
+    for href, txt in links_of(page, base) if page else []:
+        p = urlparse(href)
+        if p.scheme in ("http", "https") and regdomain(href) == regdomain(base) and not is_terms_url(href) and JOIN_TEXT.search(txt or ""):
+            cands.append(href)
+    u = urlparse(base)
+    parts = [x for x in u.path.split("/") if x]
+    if parts:
+        slug = TERMS_PATH.sub("", parts[-1]).strip("-_.")
+        if len(slug) > 3 and slug != parts[-1]:
+            cands.append(f"{u.scheme}://{u.netloc}/" + "/".join(parts[:-1] + [slug]))
+        if len(parts) > 1 and re.search(r"gewinn|aktion|verlos|advent|kalender|promo", "/".join(parts[:-1]), re.I):
+            cands.append(f"{u.scheme}://{u.netloc}/" + "/".join(parts[:-1]) + "/")
+    for c in cands[:3]:
+        try:
+            cu, cp = get(c)
+        except Exception:
+            continue
+        if cu and cp and not is_terms_url(cu):
+            f = formscan.scan(cp, cu) or {}
+            if f.get("felder") or f.get("embed") or f.get("mailto") or JOIN_TEXT.search(text_of(cp)[:6000]):
+                return cu, cp
+    return None, None
+
+
 def action_link(page, base):
     """Link von der Fundstelle zur Aktion des Veranstalters (oder interner Weiterleitungslink)."""
     best = None
@@ -390,6 +427,19 @@ def check(item, today):
             res["errors"].append(f"Aktion: {p}")
     org_text = text_of(org_page) if org_page else ""
 
+    # Der Link führt nur zu den Teilnahmebedingungen? Dann die eigentliche Aktionsseite suchen.
+    res["link_hinweis"] = None
+    if org_url and is_terms_url(org_url) and not is_aggregator(org_url):
+        pu, pp = participation_page(org_page, org_url)
+        if pu:
+            res["terms_page"] = org_url
+            org_url, org_page = pu, pp
+            org_text = text_of(org_page)
+            res["read"].append(pu)
+            res["link_hinweis"] = "gefunden"
+        else:
+            res["link_hinweis"] = "nur_bedingungen"
+
     terms_url = terms_text = None
     t_link = (terms_link(org_page, org_url, org_url) if org_page else None) or (terms_link(agg_page, agg_url, org_url) if agg_page and org_url else None)
     if t_link and not is_aggregator(t_link):
@@ -415,7 +465,7 @@ def check(item, today):
     om = ORG.search(" ".join(t for _l, t in texts[:2]))
 
     res.update({
-        "org_url": org_url, "terms_url": terms_url, "ev": ev,
+        "org_url": org_url, "terms_url": terms_url, "ev": ev, "link_hinweis": res.get("link_hinweis"),
         "deadline": st.get("deadline") or dl or item.get("deadline"), "deadline_satz": dl_s,
         "org_name": (om.group(1).strip(" ,.") if om else None) or st.get("org"),
         "imprint": bool(org_page and has_link(org_page, r"impressum|imprint")),
@@ -473,6 +523,8 @@ def verdict(item, d, today):
     dl = d.get("deadline")
     if dl and dl < today.isoformat():
         hard.append("abgelaufen")
+    if d.get("link_hinweis") == "nur_bedingungen":
+        warn.append("Link führt nur zu den Teilnahmebedingungen")
     if strong("phone_call") and not d.get("form") and st.get("weg") not in ("Formular", "Quiz", "Mail"):
         warn.append("Teilnahme evtl. nur telefonisch")
     if "phone_req" in ev or d.get("phone_field"):
@@ -569,7 +621,7 @@ def card(item, d, today):
         "konto": "ja" if (st.get("konto") == "ja" or "login" in ev) else "nein" if st.get("konto") == "nein" else "unbekannt",
         "captcha": "ja" if "captcha" in ev else "unbekannt",
         "checks": {"imprint": d.get("imprint"), "privacy": d.get("privacy"), "https": d.get("https"), "terms": bool(d.get("terms_url"))},
-        "ampel": st.get("ampel"), "mehrfach": st.get("mehrfach"), **rhythm(ev), "formular": d.get("formular"), "form_read": bool(d.get("bf")), "lokal": "local_only" in ev,
+        "ampel": st.get("ampel"), "mehrfach": st.get("mehrfach"), **rhythm(ev), "formular": d.get("formular"), "form_read": bool(d.get("bf")), "lokal": "local_only" in ev, "link_hinweis": d.get("link_hinweis"),
         "belege": ([f"Verzeichnis: {st['zitat']}"] if st.get("zitat") else [])
                   + [f"{k} ({e['aus']}): {e['satz']}" for k, e in ev.items() if k not in ("free", "de", "age", "captcha", "freq_daily", "freq_weekly", "freq_once")][:4]
                   + ([f"Frist: {d['deadline_satz']}"] if d.get("deadline_satz") else []),
@@ -589,7 +641,7 @@ def order_todo(cands, cache):
     return fresh + retry
 
 
-BF_VERSION = 4  # 2: Formular, Rhythmus, „Nur für Kunden“ aus Aktionsseite und Bedingungen
+BF_VERSION = 5  # 2: Formular, Rhythmus, „Nur für Kunden“ aus Aktionsseite und Bedingungen
 
 
 def backfill(cache, budget, deadline_ts):
@@ -605,6 +657,13 @@ def backfill(cache, budget, deadline_ts):
         try:
             u, page = get(v["org_url"])
             out["formular"] = formscan.scan(page, u) if u else None
+            if u and is_terms_url(u):
+                pu, pp = participation_page(page, u)
+                if pu:
+                    out.update(org_url=pu, terms_page=u, link_hinweis="gefunden", formular=formscan.scan(pp, pu))
+                    u, page = pu, pp
+                else:
+                    out["link_hinweis"] = "nur_bedingungen"
             texts = []
             if v.get("terms_url") and v["terms_url"] != v["org_url"]:
                 tu, tp = get(v["terms_url"])
