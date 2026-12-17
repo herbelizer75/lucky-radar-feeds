@@ -1,6 +1,1223 @@
 {
- "updated": "2026-12-16T19:26:58Z",
+ "updated": "2026-12-17T01:47:15Z",
  "orgs": {
+  "nicko-cruises.de": {
+   "name": "nicko cruises",
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "biohotels.de": {
+   "name": "Biohotels.de",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "gapa-tourismus.de": {
+   "name": "GaPa Tourismus GmbH",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "reisenaktuell.com": {
+   "name": "Reisen Aktuell GmbH",
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "usedom.de": {
+   "name": "Usedom Tourismus",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 0
+  },
+  "edeka-ferrero-gewinnspiel.de": {
+   "name": "EDEKA",
+   "seen": 2,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Konto nötig": 1
+   },
+   "terms": 2,
+   "imprint": 2
+  },
+  "abendzeitung-muenchen.de": {
+   "name": "Abendzeitung München",
+   "seen": 14,
+   "ok": 12,
+   "raus": 1,
+   "gruende": {
+    "Konto nötig": 1
+   },
+   "terms": 1,
+   "imprint": 14
+  },
+  "caracalla.de": {
+   "name": "Caracalla Therme (CARASANA)",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "haribo.com": {
+   "name": "HARIBO",
+   "seen": 3,
+   "ok": 3,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 2
+  },
+  "kreuzfahrtberater.de": {
+   "name": "Kreuzfahrtberater",
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "ndz.de": {
+   "name": "Neue Deister-Zeitung",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "santacux.de": {
+   "name": "Nordseeheilbad Cuxhaven",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "meinschiff.com": {
+   "name": "TUI Cruises (Mein Schiff)",
+   "seen": 3,
+   "ok": 1,
+   "raus": 1,
+   "gruende": {
+    "Aufwand zu groß": 1
+   },
+   "terms": 3,
+   "imprint": 3
+  },
+  "storyfischer-ontour.de": {
+   "name": "Storyfischer on Tour",
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "claudius-therme.de": {
+   "name": "Claudius Therme",
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "malibu-carthago.com": {
+   "name": "Malibu (Carthago)",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "umfulana.de": {
+   "name": "Umfulana",
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "goebel-hotels.com": {
+   "name": "Göbel Hotels",
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "povnomad.com": {
+   "name": "POVNOMAD",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "robinson.com": {
+   "name": "ROBINSON Club",
+   "seen": 2,
+   "ok": 1,
+   "raus": 1,
+   "gruende": {
+    "Konto nötig": 1
+   },
+   "terms": 1,
+   "imprint": 2
+  },
+  "bremerhaven-erleben.de": {
+   "name": "Erlebnis Bremerhaven",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "reisemobil-international.de": {
+   "name": "DoldeMedien (Reisemobil International)",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "tourismus.li": {
+   "name": "Liechtenstein Marketing",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 0
+  },
+  "furtherwirt.at": {
+   "name": "Familotel Landgut Furtherwirt",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "ventaja-media.de": {
+   "name": "GEW Ferien",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 0
+  },
+  "m-tours.de": {
+   "name": "M-Tours Live Reisen",
+   "seen": 2,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 2,
+   "imprint": 2
+  },
+  "taruk.com": {
+   "name": "TARUK",
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 0
+  },
+  "arosahotels.de": {
+   "name": "A-ROSA Hotels",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "paradiso.de": {
+   "name": "Radio Paradiso",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "condorholidays.com": {
+   "name": "Condor Holidays",
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "pnp.de": {
+   "name": "Passauer Neue Presse",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "donaukurier.de": {
+   "name": "Donaukurier",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "schoener-wohnen.de": {
+   "name": "SCHÖNER WOHNEN",
+   "seen": 3,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 3,
+   "imprint": 3
+  },
+  "radio21.de": {
+   "name": "RADIO 21 GmbH & Co. KG",
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "viventura.de": {
+   "name": "Viventura (Ventura TRAVEL)",
+   "seen": 2,
+   "ok": 1,
+   "raus": 1,
+   "gruende": {
+    "Konto nötig": 1
+   },
+   "terms": 2,
+   "imprint": 0
+  },
+  "brigitte.de": {
+   "name": "BRIGITTE",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "kuren.de": {
+   "name": "MediKur Reisen",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Konto nötig": 1
+   },
+   "terms": 1,
+   "imprint": 1
+  },
+  "connect.de": {
+   "name": "kr3m. media GmbH / Five Monkeys Tech GmbH (connect)",
+   "seen": 2,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Konto nötig": 1
+   },
+   "terms": 0,
+   "imprint": 2
+  },
+  "t-online.de": {
+   "name": "Ströer News Publishing GmbH (t-online)",
+   "seen": 4,
+   "ok": 3,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 4
+  },
+  "schauinsland-reisen.de": {
+   "name": "schauinsland-reisen",
+   "seen": 2,
+   "ok": 0,
+   "raus": 2,
+   "gruende": {
+    "Aufwand zu groß": 2
+   },
+   "terms": 2,
+   "imprint": 2
+  },
+  "ameropa.de": {
+   "name": "Ameropa",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "holidaycheck.de": {
+   "name": "HolidayCheck",
+   "seen": 3,
+   "ok": 0,
+   "raus": 3,
+   "gruende": {
+    "Konto nötig": 1,
+    "Aufwand zu groß": 3
+   },
+   "terms": 3,
+   "imprint": 3
+  },
+  "juist.de": {
+   "name": "Kurverwaltung Juist",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "berge-meer.de": {
+   "name": "Berge & Meer",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "rewe.de": {
+   "name": "REWE",
+   "seen": 3,
+   "ok": 0,
+   "raus": 3,
+   "gruende": {
+    "Konto nötig": 2,
+    "Kauf nötig": 3
+   },
+   "terms": 3,
+   "imprint": 3
+  },
+  "urlaubspiraten.de": {
+   "name": "HolidayPirates GmbH",
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "magiclife.com": {
+   "name": "TUI MAGIC LIFE",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "visitspessart.de": {
+   "name": "Spessart Tourismus",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Konto nötig": 1
+   },
+   "terms": 1,
+   "imprint": 1
+  },
+  "rewe-reisen.de": {
+   "name": "REWE",
+   "seen": 2,
+   "ok": 2,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 2
+  },
+  "caravaning.info": {
+   "name": "CARAVANING",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "lascana.de": {
+   "name": "LASCANA",
+   "seen": 2,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 2,
+   "imprint": 2
+  },
+  "hitchecker.de": {
+   "name": "hitchecker",
+   "seen": 17,
+   "ok": 12,
+   "raus": 5,
+   "gruende": {
+    "abgelaufen": 5
+   },
+   "terms": 0,
+   "imprint": 17
+  },
+  "aida.de": {
+   "name": "AIDA Cruises",
+   "seen": 2,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 0
+  },
+  "leboat.com": {
+   "name": "Le Boat",
+   "seen": 2,
+   "ok": 2,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 2
+  },
+  "1000thingsmagazine.com": {
+   "name": "1000things",
+   "seen": 2,
+   "ok": 2,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 2
+  },
+  "ticino.ch": {
+   "name": "Ticino Turismo",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 0
+  },
+  "kinder.com": {
+   "name": "Ferrero",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Kauf nötig": 1
+   },
+   "terms": 1,
+   "imprint": 0
+  },
+  "familotel.com": {
+   "name": "Familotel (mit HiPP)",
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "a-rosa.de": {
+   "name": "A-ROSA Flussschiff",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "lavazza.de": {
+   "name": "Lavazza Deutschland GmbH",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "gaeste-zufriedenheit.de": {
+   "name": "Bad Bevensen Marketing GmbH",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "beitune.de": {
+   "name": "beitune (Andrea Köngeter Vogtsburg)",
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "penninger.de": {
+   "name": "Penninger",
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "ferrero-derperfekteurlaub.de": {
+   "name": "Ferrero",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Kauf nötig": 1
+   },
+   "terms": 1,
+   "imprint": 1
+  },
+  "labelkitchen.de": {
+   "name": "Label Kitchen",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "substral-gewinnspiel.de": {
+   "name": "Evergreen Garden Care Deutschland (Substral)",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Kauf nötig": 1
+   },
+   "terms": 1,
+   "imprint": 1
+  },
+  "mms.com": {
+   "name": "Mars Wrigley Deutschland (M&M's)",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Kauf nötig": 1
+   },
+   "terms": 1,
+   "imprint": 1
+  },
+  "100-jahre-rk.de": {
+   "name": "Rotkäppchen-Mumm Sektkellereien",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Kauf nötig": 1
+   },
+   "terms": 1,
+   "imprint": 1
+  },
+  "coca-cola.com": {
+   "name": "Coca-Cola Deutschland",
+   "seen": 2,
+   "ok": 0,
+   "raus": 2,
+   "gruende": {
+    "Kauf nötig": 2,
+    "Aufwand zu groß": 1
+   },
+   "terms": 2,
+   "imprint": 2
+  },
+  "durex-festival26.de": {
+   "name": "Durex",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "ostfalia.de": {
+   "name": "Ostfalia Hochschule, Institut für Tourismus und Regionalforschung",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "eatfreda.com": {
+   "name": "siu foods GmbH (FREDA)",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Kauf nötig": 1
+   },
+   "terms": 0,
+   "imprint": 1
+  },
+  "vrbankmitte.de": {
+   "name": "VR-Bank Mitte eG",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "stadtwerke-werdau.de": {
+   "name": "Stadtwerke Werdau GmbH",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Nur für Kunden": 1
+   },
+   "terms": 0,
+   "imprint": 1
+  },
+  "fernstudium-direkt.de": {
+   "name": "Fernstudium Direkt",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Aufwand zu groß": 1
+   },
+   "terms": 1,
+   "imprint": 1
+  },
+  "2kreuzfahrer.de": {
+   "name": "2Kreuzfahrer",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Konto nötig": 1
+   },
+   "terms": 1,
+   "imprint": 1
+  },
+  "wochenblatt-reporter.de": {
+   "name": "Wochenblatt Reporter",
+   "seen": 3,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Social Media": 1
+   },
+   "terms": 0,
+   "imprint": 3
+  },
+  "hl-cruises.de": {
+   "name": "Hapag-Lloyd Cruises",
+   "seen": 3,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 3
+  },
+  "hotel-apollo.de": {
+   "name": "Hotel Apollo",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "faz.net": {
+   "name": "F.A.Z.",
+   "seen": 2,
+   "ok": 1,
+   "raus": 1,
+   "gruende": {
+    "Konto nötig": 1
+   },
+   "terms": 0,
+   "imprint": 2
+  },
+  "fischersports.com": {
+   "name": "Fischer Sports",
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "hafenliebe.eu": {
+   "name": "Hafenliebe",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "wso-wein.de": {
+   "name": "Weingut Schloss Ortenberg",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "jonelia.at": {
+   "name": "Zum Sausaler Betriebs GmbH",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Kauf nötig": 1
+   },
+   "terms": 1,
+   "imprint": 1
+  },
+  "schmallenberger-sauerland.de": {
+   "name": "Schmallenberger Sauerland Tourismus",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "avida.at": {
+   "name": "AVIDA Media",
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "havilavoyages.com": {
+   "name": "Havila Voyages",
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 0
+  },
+  "awmagazin.de": {
+   "name": "AW Architektur & Wohnen",
+   "seen": 2,
+   "ok": 2,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 2
+  },
+  "merian.de": {
+   "name": "MERIAN",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "auto-motor-und-sport.de": {
+   "name": "auto motor und sport",
+   "seen": 2,
+   "ok": 2,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 2
+  },
+  "bergzeit.de": {
+   "name": "Bergzeit, Kari Traa & Achensee",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "hotel-kessler-meyer.de": {
+   "name": "Moselromantik-Hotel Kessler-Meyer GmbH",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "sportbild.de": {
+   "name": "SPORT BILD-Fanmeile",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Konto nötig": 1
+   },
+   "terms": 1,
+   "imprint": 0
+  },
+  "essen-und-trinken.de": {
+   "name": "essen & trinken / RTL Deutschland",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "einfachhausgemacht.de": {
+   "name": "Landwirtschaftsverlag (Landlust / einfach hausgemacht)",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "dbregio.de": {
+   "name": "DB Regio",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "wochenspiegellive.de": {
+   "name": "Wochenspiegel / M-TOURS",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "hotel-bb.com": {
+   "name": "B&B HOTELS Germany GmbH",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "purelei.com": {
+   "name": "PURELEI",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Konto nötig": 1
+   },
+   "terms": 1,
+   "imprint": 1
+  },
+  "eltern.de": {
+   "name": "ELTERN",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Konto nötig": 1
+   },
+   "terms": 0,
+   "imprint": 1
+  },
+  "op-online.de": {
+   "name": "op-online.de",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "derhund.de": {
+   "name": "DER HUND",
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "spezi-haus.de": {
+   "name": "Spezialitäten-Haus",
+   "seen": 2,
+   "ok": 2,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 2
+  },
+  "interspar.at": {
+   "name": "INTERSPAR",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 0
+  },
+  "trendtours.de": {
+   "name": "trendtours Touristik GmbH",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "prime-skiing.de": {
+   "name": "PRIME Skiing",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Social Media": 1
+   },
+   "terms": 0,
+   "imprint": 1
+  },
+  "emp.de": {
+   "name": "EMP",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Kauf nötig": 1
+   },
+   "terms": 0,
+   "imprint": 1
+  },
+  "gew-ferien.de": {
+   "name": "GEW-Ferien (GEW Gemeinnützige Erholungseinrichtungen)",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "stadt-barth.de": {
+   "name": "Stadt Barth",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "saarbruecken.de": {
+   "name": "Visit Saarbrücken",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "dtv.de": {
+   "name": "dtv",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "urlaub-tipps.reise": {
+   "name": "urlaub-tipps.reise",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Aufwand zu groß": 1,
+    "beendet": 1
+   },
+   "terms": 1,
+   "imprint": 1
+  },
+  "europapark.de": {
+   "name": "Europa-Park",
+   "seen": 2,
+   "ok": 2,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 2
+  },
+  "krone-fisch.de": {
+   "name": "KRONE FISCH",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "derpart.com": {
+   "name": "DERPART Reisebüro",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "meine-lieblinge.com": {
+   "name": "TINEMA GmbH (MEINE LIEBLINGE)",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "pepsi-maxtonhall.de": {
+   "name": "PepsiCo Deutschland",
+   "seen": 2,
+   "ok": 0,
+   "raus": 2,
+   "gruende": {
+    "Kauf nötig": 2
+   },
+   "terms": 2,
+   "imprint": 2
+  },
+  "milchwerkeschwaben.de": {
+   "name": "Milchwerke Schwaben",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Kauf nötig": 1
+   },
+   "terms": 1,
+   "imprint": 1
+  },
+  "mein-gewinnspiel.de": {
+   "name": "kultkontor",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Kauf nötig": 1
+   },
+   "terms": 0,
+   "imprint": 1
+  },
+  "katlenburger.de": {
+   "name": "Katlenburger Kellerei",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "eoft.eu": {
+   "name": "Moving Adventures Medien GmbH (E.O.F.T.) / Wikinger Reisen",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "boerjerwehr.de": {
+   "name": "Stadtwache Oecher Börjerwehr 1922 e.V.",
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "green-lifestyle-magazin.de": {
+   "name": "green Lifestyle (mit Cocoon Hotel)",
+   "seen": 2,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 2
+  },
+  "game7days.de": {
+   "name": null,
+   "seen": 11,
+   "ok": 9,
+   "raus": 0,
+   "gruende": {},
+   "terms": 11,
+   "imprint": 11
+  },
+  "gipfelfieber.com": {
+   "name": "Gipfelfieber",
+   "seen": 12,
+   "ok": 10,
+   "raus": 2,
+   "gruende": {
+    "abgelaufen": 2
+   },
+   "terms": 12,
+   "imprint": 9
+  },
+  "hallo-muenchen.de": {
+   "name": "Hallo München",
+   "seen": 13,
+   "ok": 5,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 13
+  },
+  "blick.de": {
+   "name": "BLICK",
+   "seen": 18,
+   "ok": 12,
+   "raus": 0,
+   "gruende": {},
+   "terms": 17,
+   "imprint": 18
+  },
   "homeplaza.de": {
    "name": "homeplaza",
    "seen": 4,
@@ -20,15 +1237,6 @@
    "gruende": {},
    "terms": 0,
    "imprint": 31
-  },
-  "gipfelfieber.com": {
-   "name": "Gipfelfieber",
-   "seen": 10,
-   "ok": 10,
-   "raus": 0,
-   "gruende": {},
-   "terms": 10,
-   "imprint": 6
   },
   "dergartencoach.com": {
    "name": null,
@@ -243,15 +1451,6 @@
    "name": "Radio Hamburg",
    "seen": 2,
    "ok": 2,
-   "raus": 0,
-   "gruende": {},
-   "terms": 2,
-   "imprint": 2
-  },
-  "schoener-wohnen.de": {
-   "name": "SCHÖNER WOHNEN",
-   "seen": 2,
-   "ok": 0,
    "raus": 0,
    "gruende": {},
    "terms": 2,
@@ -903,15 +2102,6 @@
    "terms": 0,
    "imprint": 0
   },
-  "t-online.de": {
-   "name": "t-online",
-   "seen": 3,
-   "ok": 2,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 3
-  },
   "sportsillustrated.de": {
    "name": "Sports Illustrated",
    "seen": 1,
@@ -939,15 +2129,6 @@
    "terms": 0,
    "imprint": 0
   },
-  "hitchecker.de": {
-   "name": "hitchecker",
-   "seen": 15,
-   "ok": 15,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 15
-  },
   "meinefz.de": {
    "name": "Fuldaer Zeitung",
    "seen": 1,
@@ -956,18 +2137,6 @@
    "gruende": {},
    "terms": 1,
    "imprint": 1
-  },
-  "rewe.de": {
-   "name": "REWE",
-   "seen": 2,
-   "ok": 0,
-   "raus": 2,
-   "gruende": {
-    "Konto nötig": 1,
-    "Kauf nötig": 2
-   },
-   "terms": 2,
-   "imprint": 2
   },
   "berchtesgaden.de": {
    "name": "Bergerlebnis Berchtesgaden",
@@ -1013,17 +2182,6 @@
    "gruende": {},
    "terms": 1,
    "imprint": 1
-  },
-  "abendzeitung-muenchen.de": {
-   "name": "Abendzeitung München",
-   "seen": 3,
-   "ok": 1,
-   "raus": 1,
-   "gruende": {
-    "Konto nötig": 1
-   },
-   "terms": 1,
-   "imprint": 3
   },
   "touridat.com": {
    "name": "touriDat",
@@ -1348,9 +2506,11 @@
   "kreisbote.de": {
    "name": "Kreisbote Landsberg",
    "seen": 5,
-   "ok": 3,
-   "raus": 0,
-   "gruende": {},
+   "ok": 2,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 0,
    "imprint": 5
   },
@@ -1364,15 +2524,6 @@
    },
    "terms": 4,
    "imprint": 4
-  },
-  "blick.de": {
-   "name": "BLICK",
-   "seen": 17,
-   "ok": 12,
-   "raus": 0,
-   "gruende": {},
-   "terms": 16,
-   "imprint": 17
   },
   "mdr.de": {
    "name": "MDR Sachsenradio",
@@ -1900,8 +3051,10 @@
    "name": "Wochenspiegel Saarland",
    "seen": 2,
    "ok": 0,
-   "raus": 0,
-   "gruende": {},
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 2,
    "imprint": 2
   },
@@ -2001,15 +3154,6 @@
    },
    "terms": 0,
    "imprint": 0
-  },
-  "hl-cruises.de": {
-   "name": "Hapag-Lloyd Cruises / MERIAN",
-   "seen": 2,
-   "ok": 0,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 2
   },
   "silvlife.de": {
    "name": "silvlife / trendtours",
@@ -2395,12 +3539,12 @@
   },
   "journal-frankfurt.de": {
    "name": "JOURNAL FRANKFURT",
-   "seen": 3,
-   "ok": 3,
+   "seen": 2,
+   "ok": 2,
    "raus": 0,
    "gruende": {},
    "terms": 0,
-   "imprint": 3
+   "imprint": 2
   },
   "wagner-win-big-with-big-city.de": {
    "name": "Wagner Tiefkühlprodukte",
@@ -2584,32 +3728,14 @@
    "terms": 1,
    "imprint": 1
   },
-  "game7days.de": {
-   "name": null,
-   "seen": 7,
-   "ok": 6,
-   "raus": 0,
-   "gruende": {},
-   "terms": 7,
-   "imprint": 7
-  },
-  "hallo-muenchen.de": {
-   "name": "Hallo München",
-   "seen": 9,
-   "ok": 5,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 9
-  },
   "in-muenchen.de": {
    "name": "IN München",
-   "seen": 18,
-   "ok": 14,
+   "seen": 17,
+   "ok": 13,
    "raus": 0,
    "gruende": {},
-   "terms": 16,
-   "imprint": 18
+   "terms": 15,
+   "imprint": 17
   },
   "kino.de": {
    "name": "kino.de",
@@ -2617,7 +3743,8 @@
    "ok": 0,
    "raus": 7,
    "gruende": {
-    "Aufwand zu groß": 7
+    "Aufwand zu groß": 7,
+    "abgelaufen": 1
    },
    "terms": 7,
    "imprint": 7
@@ -2735,9 +3862,11 @@
   "only-entertainment.de": {
    "name": "ONLY-E.DE",
    "seen": 4,
-   "ok": 4,
-   "raus": 0,
-   "gruende": {},
+   "ok": 3,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 4,
    "imprint": 4
   },
@@ -2974,12 +4103,12 @@
   },
   "freiepresse.de": {
    "name": "Freie Presse",
-   "seen": 13,
+   "seen": 12,
    "ok": 0,
    "raus": 0,
    "gruende": {},
-   "terms": 13,
-   "imprint": 13
+   "terms": 12,
+   "imprint": 12
   },
   "diestadtgaertner.de": {
    "name": "TDJ Stadtgärtner GmbH (Die Stadtgärtner)",
@@ -3011,9 +4140,11 @@
   "myheimat.de": {
    "name": "myheimat",
    "seen": 2,
-   "ok": 2,
-   "raus": 0,
-   "gruende": {},
+   "ok": 1,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 2,
    "imprint": 2
   },
@@ -3174,15 +4305,6 @@
    "terms": 1,
    "imprint": 0
   },
-  "leboat.com": {
-   "name": "Le Boat",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 1
-  },
   "pilotpen.de": {
    "name": "Pilot Pen (Deutschland)",
    "seen": 1,
@@ -3190,15 +4312,6 @@
    "raus": 0,
    "gruende": {},
    "terms": 1,
-   "imprint": 1
-  },
-  "robinson.com": {
-   "name": "Robinson Club GmbH",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
    "imprint": 1
   },
   "fressnapf.de": {
@@ -3520,9 +4633,11 @@
   "ndr.de": {
    "name": "NDR 1 Niedersachsen",
    "seen": 3,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 3,
    "imprint": 3
   },
@@ -3777,15 +4892,6 @@
    "terms": 1,
    "imprint": 1
   },
-  "haribo.com": {
-   "name": "HARIBO Deutschland",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 0
-  },
   "haz.de": {
    "name": "HAZ und Neue Presse (Madsack)",
    "seen": 1,
@@ -3876,24 +4982,6 @@
    "terms": 0,
    "imprint": 0
   },
-  "1000thingsmagazine.com": {
-   "name": "1000things",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 1,
-   "imprint": 1
-  },
-  "europapark.de": {
-   "name": "Europa-Park",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 1
-  },
   "toppits-aktion.de": {
    "name": "Toppits",
    "seen": 1,
@@ -3911,7 +4999,8 @@
    "ok": 2,
    "raus": 1,
    "gruende": {
-    "beendet": 1
+    "beendet": 1,
+    "abgelaufen": 1
    },
    "terms": 3,
    "imprint": 3
@@ -3943,15 +5032,6 @@
    "terms": 0,
    "imprint": 1
   },
-  "awmagazin.de": {
-   "name": "AW Architektur & Wohnen",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 1
-  },
   "marktspiegel.de": {
    "name": "Marktspiegel",
    "seen": 2,
@@ -3973,9 +5053,11 @@
   "cityguide-rhein-neckar.de": {
    "name": "CityGuide Rhein-Neckar",
    "seen": 4,
-   "ok": 4,
-   "raus": 0,
-   "gruende": {},
+   "ok": 3,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 0,
    "imprint": 4
   },
@@ -3983,53 +5065,65 @@
    "name": "Halti",
    "seen": 1,
    "ok": 0,
-   "raus": 0,
-   "gruende": {},
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 0,
    "imprint": 0
   },
   "smilodox.de": {
    "name": "SMILODOX",
    "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 0,
    "imprint": 0
   },
   "ai-onair.com": {
    "name": "AI.OnAir",
    "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 1,
    "imprint": 1
   },
   "moviebreak.de": {
    "name": "Moviebreak",
    "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 0,
    "imprint": 1
   },
   "wdr.de": {
    "name": "WDR 1LIVE",
    "seen": 2,
-   "ok": 2,
-   "raus": 0,
-   "gruende": {},
+   "ok": 1,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 2,
    "imprint": 2
   },
   "eseltreiber.de": {
    "name": "Der Eseltreiber",
    "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 0,
    "imprint": 1
   },
@@ -4037,44 +5131,54 @@
    "name": "Nixenzauber",
    "seen": 1,
    "ok": 0,
-   "raus": 0,
-   "gruende": {},
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 0,
    "imprint": 1
   },
   "kinopolis.de": {
    "name": "Kinopolis Sulzbach",
    "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 1,
    "imprint": 1
   },
   "film-rezensionen.de": {
    "name": "film-rezensionen.de",
    "seen": 2,
-   "ok": 2,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 2,
+   "gruende": {
+    "abgelaufen": 2
+   },
    "terms": 0,
    "imprint": 2
   },
   "myfanbase.de": {
    "name": "myFanbase",
    "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 1,
    "imprint": 1
   },
   "barmer.de": {
    "name": "BARMER",
    "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 1,
    "imprint": 1
   },
@@ -4085,7 +5189,8 @@
    "raus": 1,
    "gruende": {
     "Konto nötig": 1,
-    "Social Media": 1
+    "Social Media": 1,
+    "abgelaufen": 1
    },
    "terms": 1,
    "imprint": 1
@@ -4664,24 +5769,6 @@
    "terms": 0,
    "imprint": 1
   },
-  "connect.de": {
-   "name": null,
-   "seen": 1,
-   "ok": 0,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 1
-  },
-  "lascana.de": {
-   "name": null,
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 1,
-   "imprint": 1
-  },
   "chip.de": {
    "name": null,
    "seen": 1,
@@ -4690,15 +5777,6 @@
    "gruende": {},
    "terms": 0,
    "imprint": 1
-  },
-  "heide-kurier-print.de": {
-   "name": "Heide Kurier",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 1,
-   "imprint": 0
   },
   "hamburg-magazin.de": {
    "name": "hamburg-magazin.de",
@@ -4878,17 +5956,6 @@
    "terms": 1,
    "imprint": 1
   },
-  "edeka-ferrero-gewinnspiel.de": {
-   "name": null,
-   "seen": 1,
-   "ok": 0,
-   "raus": 1,
-   "gruende": {
-    "Konto nötig": 1
-   },
-   "terms": 1,
-   "imprint": 1
-  },
   "canon.de": {
    "name": null,
    "seen": 1,
@@ -4936,35 +6003,6 @@
    "gruende": {},
    "terms": 2,
    "imprint": 2
-  },
-  "wochenblatt-reporter.de": {
-   "name": "Wochenblatt Reporter",
-   "seen": 4,
-   "ok": 0,
-   "raus": 3,
-   "gruende": {
-    "Social Media": 3
-   },
-   "terms": 0,
-   "imprint": 4
-  },
-  "google.com": {
-   "name": "Turm Kaffee",
-   "seen": 1,
-   "ok": 0,
-   "raus": 0,
-   "gruende": {},
-   "terms": 1,
-   "imprint": 0
-  },
-  "nordseetourismus.de": {
-   "name": "Nordsee-Tourismus-Service",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 1,
-   "imprint": 1
   },
   "lr.de": {
    "name": "Lausitzer Rundschau",
@@ -5147,15 +6185,6 @@
    "terms": 0,
    "imprint": 2
   },
-  "stadtwaerme-kiel.de": {
-   "name": "Stadtwärme Kiel",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 1
-  },
   "vvs.de": {
    "name": "VVS",
    "seen": 1,
@@ -5249,15 +6278,6 @@
    "imprint": 1
   },
   "beyondpixels.de": {
-   "name": null,
-   "seen": 1,
-   "ok": 0,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 1
-  },
-  "green-lifestyle-magazin.de": {
    "name": null,
    "seen": 1,
    "ok": 0,
@@ -5560,17 +6580,6 @@
    "gruende": {},
    "terms": 0,
    "imprint": 1
-  },
-  "holidaycheck.de": {
-   "name": null,
-   "seen": 2,
-   "ok": 0,
-   "raus": 2,
-   "gruende": {
-    "Aufwand zu groß": 2
-   },
-   "terms": 2,
-   "imprint": 2
   },
   "unicum.de": {
    "name": null,
@@ -6048,15 +7057,6 @@
    "terms": 1,
    "imprint": 1
   },
-  "viventura.de": {
-   "name": null,
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 1,
-   "imprint": 0
-  },
   "autozeitung.de": {
    "name": null,
    "seen": 1,
@@ -6064,15 +7064,6 @@
    "raus": 0,
    "gruende": {},
    "terms": 1,
-   "imprint": 0
-  },
-  "aida.de": {
-   "name": null,
-   "seen": 1,
-   "ok": 0,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
    "imprint": 0
   },
   "nestle-produkttests.de": {
@@ -6085,17 +7076,6 @@
    "imprint": 1
   },
   "festool.de": {
-   "name": null,
-   "seen": 1,
-   "ok": 0,
-   "raus": 1,
-   "gruende": {
-    "Aufwand zu groß": 1
-   },
-   "terms": 1,
-   "imprint": 1
-  },
-  "schauinsland-reisen.de": {
    "name": null,
    "seen": 1,
    "ok": 0,
@@ -6203,15 +7183,6 @@
    "raus": 0,
    "gruende": {},
    "terms": 1,
-   "imprint": 1
-  },
-  "faz.net": {
-   "name": null,
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
    "imprint": 1
   }
  }
