@@ -274,6 +274,16 @@ class TermsLink(unittest.TestCase):
         self.assertNotEqual(v, "ok")
 
 
+class AppOnly(unittest.TestCase):
+    def test_nur_app_ist_raus(self):
+        v, why, _w = enrich.verdict(ITEM, details(terms="Die Teilnahme am Gewinnspiel ist nur in der App möglich."), TODAY)
+        self.assertEqual(v, "raus"); self.assertIn("Nur in der App", why)
+
+    def test_app_oder_web_bleibt(self):
+        v, why, _w = enrich.verdict(ITEM, details(terms="Die Teilnahme ist über die App oder über die Website möglich."), TODAY)
+        self.assertNotIn("Nur in der App", why)
+
+
 class CustomerOnly(unittest.TestCase):
     def test_zaehlerstand_is_raus(self):
         v, why, _w = enrich.verdict(ITEM, details(terms="Zur Teilnahme laden Sie ein Foto Ihres Zählerstands hoch."), TODAY)

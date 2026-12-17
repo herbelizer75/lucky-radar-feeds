@@ -273,5 +273,20 @@
    "Wohnsitz in der Europäischen Union.",
    "Die Daten werden gemäß Datenschutz verarbeitet."
   ]
+ },
+ "app_only": {
+  "match": [
+   "Die Teilnahme am Gewinnspiel ist nur in der App möglich.",
+   "Teilnahme erfolgt ausschließlich über die Solakon App.",
+   "Lade die App herunter, um teilzunehmen.",
+   "Mitmachen kannst du nur über unsere App."
+  ],
+  "nomatch": [
+   "Du kannst auch über die Webseite teilnehmen, nicht nur in der App.",
+   "Die Teilnahme ist über die App oder über die Website möglich.",
+   "Versandkostenfrei in der App.",
+   "Registrierte Kunden können den Coupon über die App nutzen.",
+   "Die Teilnahme ist nicht ausschließlich in der App möglich."
+  ]
  }
 }
