@@ -1,6 +1,1159 @@
 {
- "updated": "2026-12-17T22:03:15Z",
+ "updated": "2026-12-18T05:18:28Z",
  "orgs": {
+  "gardena.com": {
+   "name": null,
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "rheinenergie.com": {
+   "name": "RheinEnergie",
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "rheinkind-koeln.de": {
+   "name": "Rheinkind (MWK)",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 0
+  },
+  "ronnefeldt.com": {
+   "name": "Ronnefeldt",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "rot-weiss-essen.de": {
+   "name": "Rot-Weiss Essen",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "rp-online.de": {
+   "name": "RP Online",
+   "seen": 2,
+   "ok": 2,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 2
+  },
+  "sachsen-fernsehen.de": {
+   "name": "Sachsen Fernsehen",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 0
+  },
+  "radiozwickau.de": {
+   "name": "Sächsische LokalRadios",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "milch.com": {
+   "name": "SalzburgMilch",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "shfv-kiel.de": {
+   "name": "Schleswig-Holsteinischer Fußballverband (SHFV)",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "schloesserland-sachsen.de": {
+   "name": "Staatliche Schlösser, Burgen und Gärten Sachsen gGmbH",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "schoene-weihnachten.de": {
+   "name": "Schöne Weihnachten",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "schrotundkorn.de": {
+   "name": "Schrot&Korn",
+   "seen": 2,
+   "ok": 1,
+   "raus": 1,
+   "gruende": {
+    "Konto nötig": 1
+   },
+   "terms": 1,
+   "imprint": 2
+  },
+  "selbermachen.de": {
+   "name": "SELBER MACHEN (GeraNova Bruckmann)",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 0
+  },
+  "selberwoelfe.de": {
+   "name": "Selber Wölfe GmbH",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "sicherheitsingenieur.nrw": {
+   "name": "Sicherheitsingenieur.NRW",
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "solinger-tageblatt.de": {
+   "name": "Solinger Tageblatt (B. Boll)",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "spielbanken-bayern.de": {
+   "name": "Spielbanken Bayern",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "staatsschauspiel-dresden.de": {
+   "name": "Staatsschauspiel Dresden",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "stadt-kurier.de": {
+   "name": "Stadt-Kurier Neuss",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "event-countdown.de": {
+   "name": "Stadtmarketing Meschede",
+   "seen": 2,
+   "ok": 0,
+   "raus": 2,
+   "gruende": {
+    "Konto nötig": 2
+   },
+   "terms": 0,
+   "imprint": 0
+  },
+  "stadtwerke-bernau.de": {
+   "name": "Stadtwerke Bernau",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "stark-verlag.de": {
+   "name": "STARK Verlag",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "test.de": {
+   "name": "Stiftung Warentest",
+   "seen": 3,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 3,
+   "imprint": 3
+  },
+  "styleupyourlife.at": {
+   "name": "StyleUpYourLife",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "sunnyweddingfilm.de": {
+   "name": "Sunny Wedding Film",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Konto nötig": 1,
+    "Social Media": 1
+   },
+   "terms": 1,
+   "imprint": 1
+  },
+  "toggo.de": {
+   "name": "TOGGO",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 0
+  },
+  "supernurse.de": {
+   "name": "SuperNurse",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "surf-magazin.de": {
+   "name": "SURF",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "takko.com": {
+   "name": "Takko",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Konto nötig": 1,
+    "Nur in der App": 1
+   },
+   "terms": 1,
+   "imprint": 1
+  },
+  "tantefanny.com": {
+   "name": "Tante Fanny",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "tanzmuster.de": {
+   "name": "tanzmuster GmbH",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "tauchen.de": {
+   "name": "TAUCHEN",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "teekanne.de": {
+   "name": "TEEKANNE",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "texterella.de": {
+   "name": "Texterella",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Social Media": 1
+   },
+   "terms": 0,
+   "imprint": 1
+  },
+  "therme-erding.de": {
+   "name": "Therme Erding",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "thueringen-park.de": {
+   "name": "Thüringen Park Erfurt",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Konto nötig": 1,
+    "Social Media": 1
+   },
+   "terms": 0,
+   "imprint": 1
+  },
+  "thw-handball.de": {
+   "name": "THW Kiel",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "ticaa.de": {
+   "name": "MVH GmbH & Co. KG (TiCAA)",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Konto nötig": 1
+   },
+   "terms": 1,
+   "imprint": 1
+  },
+  "time-for-metal.eu": {
+   "name": "Time For Metal",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "toom.de": {
+   "name": "toom",
+   "seen": 2,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 2,
+   "imprint": 2
+  },
+  "tour-magazin.de": {
+   "name": "TOUR",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "rhein-ruhr-bahn.de": {
+   "name": "Transdev Rhein-Ruhr (RheinRuhrBahn)",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Konto nötig": 1
+   },
+   "terms": 1,
+   "imprint": 1
+  },
+  "tri-mag.de": {
+   "name": "triathlon (tri-mag)",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "online-adventskalender.de": {
+   "name": "Trierischer Volksfreund",
+   "seen": 2,
+   "ok": 2,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 0
+  },
+  "tupperware-eu.com": {
+   "name": "Tupperware (OOBO)",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "unicum.de": {
+   "name": "UNICUM",
+   "seen": 2,
+   "ok": 2,
+   "raus": 0,
+   "gruende": {},
+   "terms": 2,
+   "imprint": 2
+  },
+  "vanilla-pepper.de": {
+   "name": "VANILLA & PEPPER Marketing GmbH",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Konto nötig": 1
+   },
+   "terms": 1,
+   "imprint": 1
+  },
+  "vedes.com": {
+   "name": "VEDES",
+   "seen": 2,
+   "ok": 2,
+   "raus": 0,
+   "gruende": {},
+   "terms": 2,
+   "imprint": 2
+  },
+  "vergoelst.de": {
+   "name": "Vergölst",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "vet-concept.at": {
+   "name": "Vet-Concept",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "vinum.eu": {
+   "name": "VINUM",
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "voelkel.bio": {
+   "name": "Voelkel",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Konto nötig": 1,
+    "Social Media": 1
+   },
+   "terms": 1,
+   "imprint": 1
+  },
+  "vogue.de": {
+   "name": "Vogue Germany (Condé Nast)",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "volksbank-luebeck.de": {
+   "name": "Volksbank Lübeck",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Konto nötig": 1,
+    "Social Media": 1
+   },
+   "terms": 1,
+   "imprint": 1
+  },
+  "voltimum.de": {
+   "name": "Voltimum Deutschland",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "vorablesen.de": {
+   "name": "Vorablesen",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "vorwerk.com": {
+   "name": "Vorwerk",
+   "seen": 2,
+   "ok": 2,
+   "raus": 0,
+   "gruende": {},
+   "terms": 2,
+   "imprint": 2
+  },
+  "wahl-group.de": {
+   "name": "Wahl-Group",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "weicon.de": {
+   "name": "WEICON",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Aufwand zu groß": 1
+   },
+   "terms": 0,
+   "imprint": 1
+  },
+  "weihnachtszauber.koeln": {
+   "name": "Weihnachtszauber.koeln (Stadtmarketing Köln)",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "wenko.de": {
+   "name": "WENKO",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Aufwand zu groß": 1
+   },
+   "terms": 0,
+   "imprint": 1
+  },
+  "weserpark.de": {
+   "name": "Weserpark Bremen",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Konto nötig": 1
+   },
+   "terms": 1,
+   "imprint": 1
+  },
+  "wgv.de": {
+   "name": "WGV Versicherung",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "wildundhund.de": {
+   "name": "WILD UND HUND (Paul Parey)",
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "wildes-land.de": {
+   "name": "Premium Pet Products GmbH",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "tourismus-peine.de": {
+   "name": "wito (Tourismus Peine)",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Konto nötig": 1
+   },
+   "terms": 1,
+   "imprint": 1
+  },
+  "wochenspiegellive.de": {
+   "name": "Wochenspiegel / Weiss-Verlag",
+   "seen": 2,
+   "ok": 2,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 2
+  },
+  "woodmizer.de": {
+   "name": "Wood-Mizer",
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "woolworth.de": {
+   "name": "Woolworth GmbH",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "wuerttfv.de": {
+   "name": "Württembergischer Fußballverband e.V.",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Konto nötig": 1
+   },
+   "terms": 0,
+   "imprint": 1
+  },
+  "yara.de": {
+   "name": "YARA Deutschland",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "hfsnews24.tv": {
+   "name": "hfsNews24",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "beendet": 1
+   },
+   "terms": 0,
+   "imprint": 1
+  },
+  "maintal-werke.de": {
+   "name": "Maintal-Werke",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Konto nötig": 1,
+    "Social Media": 1
+   },
+   "terms": 1,
+   "imprint": 1
+  },
+  "familysurf.de": {
+   "name": "Jink GmbH (FamilySurf.de)",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "yslbeauty.de": {
+   "name": "YSL Beauty",
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "inhaledesign2026.de": {
+   "name": "Inhale Design",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Konto nötig": 1
+   },
+   "terms": 1,
+   "imprint": 1
+  },
+  "lidl.de": {
+   "name": "Lidl",
+   "seen": 4,
+   "ok": 3,
+   "raus": 0,
+   "gruende": {},
+   "terms": 4,
+   "imprint": 4
+  },
+  "bahn.de": {
+   "name": "DB Fernverkehr",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "eatsmarter.de": {
+   "name": "EAT SMARTER",
+   "seen": 3,
+   "ok": 3,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 3
+  },
+  "weihnachtsbaeckerei-musical.de": {
+   "name": "Weihnachtsbäckerei Musical (Zuckowski)",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "eltern.de": {
+   "name": "ELTERN",
+   "seen": 7,
+   "ok": 2,
+   "raus": 5,
+   "gruende": {
+    "Konto nötig": 5
+   },
+   "terms": 0,
+   "imprint": 7
+  },
+  "hahnenklee.de": {
+   "name": "Hahnenklee Tourismus",
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "watchguide.net": {
+   "name": "watchguide.net",
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "cosmopolitan.de": {
+   "name": "Bauer Media (Cosmopolitan)",
+   "seen": 7,
+   "ok": 7,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 0
+  },
+  "lecker.de": {
+   "name": "LECKER",
+   "seen": 18,
+   "ok": 7,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 0
+  },
+  "freundin.de": {
+   "name": "freundin",
+   "seen": 7,
+   "ok": 5,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 7
+  },
+  "funke.fun": {
+   "name": "myself",
+   "seen": 43,
+   "ok": 11,
+   "raus": 4,
+   "gruende": {
+    "abgelaufen": 3,
+    "beendet": 1,
+    "Konto nötig": 1
+   },
+   "terms": 0,
+   "imprint": 43
+  },
+  "elle.de": {
+   "name": "ELLE",
+   "seen": 4,
+   "ok": 4,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 4
+  },
+  "ok-magazin.de": {
+   "name": "OK! Magazin",
+   "seen": 2,
+   "ok": 2,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 0
+  },
+  "blick-aktuell.de": {
+   "name": "BLICK",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Konto nötig": 1
+   },
+   "terms": 0,
+   "imprint": 1
+  },
+  "essen-und-trinken.de": {
+   "name": "essen & trinken",
+   "seen": 2,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 2
+  },
+  "autobild.de": {
+   "name": "AUTO BILD",
+   "seen": 4,
+   "ok": 2,
+   "raus": 2,
+   "gruende": {
+    "Konto nötig": 2
+   },
+   "terms": 2,
+   "imprint": 0
+  },
+  "reisenexclusiv.com": {
+   "name": "reisen EXCLUSIV",
+   "seen": 2,
+   "ok": 2,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "minerva-vision.de": {
+   "name": "Minerva VISION",
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "kraeuterkontor.de": {
+   "name": "Kräuterkontor",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Konto nötig": 1
+   },
+   "terms": 1,
+   "imprint": 1
+  },
+  "coppenrath-wiese.de": {
+   "name": "Conditorei Coppenrath & Wiese KG",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "gala.de": {
+   "name": "GALA",
+   "seen": 3,
+   "ok": 1,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
+   "terms": 0,
+   "imprint": 3
+  },
+  "vino24.de": {
+   "name": "Vino24",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "rindchen.de": {
+   "name": "Rindchen",
+   "seen": 2,
+   "ok": 2,
+   "raus": 0,
+   "gruende": {},
+   "terms": 2,
+   "imprint": 2
+  },
+  "schoener-wohnen.de": {
+   "name": "SCHÖNER WOHNEN",
+   "seen": 8,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 8,
+   "imprint": 8
+  },
+  "playboy.de": {
+   "name": "PLAYBOY",
+   "seen": 6,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 6,
+   "imprint": 6
+  },
+  "maltwhisky.de": {
+   "name": "MALT WHISKY",
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "malta.reise": {
+   "name": "Fremdenverkehrsamt Malta",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "landskron.de": {
+   "name": "Landskron Brau-Manufaktur",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Nur für Kunden": 1,
+    "Aufwand zu groß": 1
+   },
+   "terms": 1,
+   "imprint": 1
+  },
+  "ferrero-pralinen.de": {
+   "name": "Ferrero",
+   "seen": 2,
+   "ok": 0,
+   "raus": 2,
+   "gruende": {
+    "Kauf nötig": 2
+   },
+   "terms": 2,
+   "imprint": 2
+  },
+  "bsh-group.com": {
+   "name": "SEG Hausgeräte GmbH (Siemens Hausgeräte)",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Aufwand zu groß": 1
+   },
+   "terms": 1,
+   "imprint": 1
+  },
+  "moevenpick-wein.de": {
+   "name": "Mövenpick Wein",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "delinat.com": {
+   "name": "Delinat",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "tchibo.de": {
+   "name": "Tchibo",
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "auto-motor-und-sport.de": {
+   "name": "auto motor und sport",
+   "seen": 6,
+   "ok": 4,
+   "raus": 2,
+   "gruende": {
+    "abgelaufen": 2
+   },
+   "terms": 0,
+   "imprint": 6
+  },
+  "klambt.services": {
+   "name": "petra",
+   "seen": 4,
+   "ok": 4,
+   "raus": 0,
+   "gruende": {},
+   "terms": 4,
+   "imprint": 0
+  },
+  "genussmaenner.de": {
+   "name": "Genussmänner",
+   "seen": 9,
+   "ok": 9,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 9
+  },
+  "dallmayr.com": {
+   "name": "Alois Dallmayr KG",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Konto nötig": 1
+   },
+   "terms": 1,
+   "imprint": 0
+  },
+  "alpinawein.de": {
+   "name": "ALPINA",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "geniesserinnen.de": {
+   "name": "geniesserinnen.de",
+   "seen": 2,
+   "ok": 1,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
+   "terms": 0,
+   "imprint": 2
+  },
+  "kultur-port.de": {
+   "name": "KulturPort.De",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "autozeitung.de": {
+   "name": "AUTO ZEITUNG",
+   "seen": 5,
+   "ok": 5,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 0
+  },
+  "biomagazin.de": {
+   "name": "BIO",
+   "seen": 2,
+   "ok": 2,
+   "raus": 0,
+   "gruende": {},
+   "terms": 2,
+   "imprint": 2
+  },
+  "blick.de": {
+   "name": "BLICK",
+   "seen": 24,
+   "ok": 8,
+   "raus": 5,
+   "gruende": {
+    "abgelaufen": 5
+   },
+   "terms": 21,
+   "imprint": 24
+  },
   "dm.de": {
    "name": "dm",
    "seen": 4,
@@ -42,17 +1195,6 @@
    "gruende": {},
    "terms": 5,
    "imprint": 5
-  },
-  "funke.fun": {
-   "name": "FUNKE FUN",
-   "seen": 37,
-   "ok": 7,
-   "raus": 1,
-   "gruende": {
-    "Konto nötig": 1
-   },
-   "terms": 0,
-   "imprint": 37
   },
   "bild.de": {
    "name": "kr3m. media GmbH / Bild GmbH (Axel Springer)",
@@ -137,17 +1279,6 @@
    "gruende": {},
    "terms": 1,
    "imprint": 1
-  },
-  "eltern.de": {
-   "name": "ELTERN",
-   "seen": 2,
-   "ok": 1,
-   "raus": 1,
-   "gruende": {
-    "Konto nötig": 1
-   },
-   "terms": 0,
-   "imprint": 2
   },
   "originalstollen.de": {
    "name": "Erzgebirgischer Stollenverband",
@@ -337,15 +1468,6 @@
    },
    "terms": 0,
    "imprint": 1
-  },
-  "gala.de": {
-   "name": "GALA",
-   "seen": 2,
-   "ok": 2,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 2
   },
   "adventkal.de": {
    "name": "Gemeindeverwaltung Haßloch",
@@ -807,15 +1929,6 @@
    "terms": 0,
    "imprint": 0
   },
-  "lecker.de": {
-   "name": "LECKER",
-   "seen": 14,
-   "ok": 3,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 0
-  },
   "leckerschmecker.me": {
    "name": "Leckerschmecker",
    "seen": 1,
@@ -1027,15 +2140,6 @@
    "terms": 1,
    "imprint": 2
   },
-  "auto-motor-und-sport.de": {
-   "name": "auto motor und sport (Motor Presse Stuttgart)",
-   "seen": 5,
-   "ok": 5,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 5
-  },
   "motorradundreisen.de": {
    "name": "Motorrad & Reisen Verlag GmbH",
    "seen": 1,
@@ -1048,10 +2152,10 @@
   "moviebreak.de": {
    "name": "Moviebreak",
    "seen": 7,
-   "ok": 6,
-   "raus": 1,
+   "ok": 1,
+   "raus": 6,
    "gruende": {
-    "abgelaufen": 1
+    "abgelaufen": 6
    },
    "terms": 0,
    "imprint": 7
@@ -1150,15 +2254,6 @@
    "gruende": {},
    "terms": 1,
    "imprint": 1
-  },
-  "ok-magazin.de": {
-   "name": "OK! Magazin",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 0
   },
   "omaze.de": {
    "name": "Omaze Deutschland",
@@ -1347,15 +2442,6 @@
    "terms": 0,
    "imprint": 1
   },
-  "freundin.de": {
-   "name": "freundin",
-   "seen": 5,
-   "ok": 3,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 5
-  },
   "bleib-gesund.de": {
    "name": "AOK BleibGesund",
    "seen": 5,
@@ -1482,15 +2568,6 @@
    "terms": 0,
    "imprint": 3
   },
-  "autozeitung.de": {
-   "name": "AUTO ZEITUNG",
-   "seen": 4,
-   "ok": 4,
-   "raus": 0,
-   "gruende": {},
-   "terms": 1,
-   "imprint": 0
-  },
   "hengstenberg-aktion.de": {
    "name": "Hengstenberg",
    "seen": 1,
@@ -1513,8 +2590,10 @@
    "name": "Gardenplaza",
    "seen": 5,
    "ok": 4,
-   "raus": 0,
-   "gruende": {},
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 0,
    "imprint": 5
   },
@@ -1672,15 +2751,6 @@
    "terms": 0,
    "imprint": 1
   },
-  "elle.de": {
-   "name": "ELLE",
-   "seen": 2,
-   "ok": 2,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 2
-  },
   "t-online.de": {
    "name": "t-online",
    "seen": 6,
@@ -1689,15 +2759,6 @@
    "gruende": {},
    "terms": 0,
    "imprint": 6
-  },
-  "genussmaenner.de": {
-   "name": "Genussmänner",
-   "seen": 8,
-   "ok": 8,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 8
   },
   "sportsillustrated.de": {
    "name": "Sports Illustrated",
@@ -2012,15 +3073,6 @@
    "terms": 1,
    "imprint": 1
   },
-  "online-adventskalender.de": {
-   "name": "Beckmann",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 0
-  },
   "beitune.de": {
    "name": "beitune (Andrea Köngeter Vogtsburg)",
    "seen": 2,
@@ -2131,15 +3183,6 @@
    "terms": 1,
    "imprint": 1
   },
-  "blick.de": {
-   "name": "BLICK",
-   "seen": 25,
-   "ok": 13,
-   "raus": 0,
-   "gruende": {},
-   "terms": 22,
-   "imprint": 25
-  },
   "boeckmann-mode.de": {
    "name": "BÖCKMANN Modehaus",
    "seen": 1,
@@ -2212,8 +3255,10 @@
    "name": "BRIGITTE",
    "seen": 3,
    "ok": 2,
-   "raus": 0,
-   "gruende": {},
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 0,
    "imprint": 3
   },
@@ -2378,15 +3423,6 @@
    },
    "terms": 1,
    "imprint": 1
-  },
-  "cosmopolitan.de": {
-   "name": "COSMOPOLITAN",
-   "seen": 4,
-   "ok": 4,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 0
   },
   "couchstyle.de": {
    "name": "COUCH",
@@ -2572,8 +3608,8 @@
   },
   "mucke-und-mehr.de": {
    "name": "Mucke und mehr",
-   "seen": 7,
-   "ok": 5,
+   "seen": 6,
+   "ok": 4,
    "raus": 0,
    "gruende": {},
    "terms": 3,
@@ -2612,22 +3648,13 @@
    "terms": 3,
    "imprint": 5
   },
-  "lidl.de": {
-   "name": "Lidl",
-   "seen": 3,
-   "ok": 2,
-   "raus": 0,
-   "gruende": {},
-   "terms": 3,
-   "imprint": 3
-  },
   "hitchecker.de": {
    "name": "hitchecker",
    "seen": 22,
-   "ok": 17,
-   "raus": 5,
+   "ok": 13,
+   "raus": 9,
    "gruende": {
-    "abgelaufen": 5
+    "abgelaufen": 9
    },
    "terms": 0,
    "imprint": 22
@@ -2635,27 +3662,33 @@
   "zuhausewohnen.de": {
    "name": "zuhausewohnen.de (GeraNova Bruckmann)",
    "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 0,
    "imprint": 1
   },
   "glamour.de": {
    "name": "GLAMOUR (Condé Nast)",
    "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 0,
    "imprint": 1
   },
   "das-gelbe-heft.de": {
    "name": "Das gelbe Heft",
    "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 1,
    "imprint": 1
   },
@@ -2766,15 +3799,6 @@
    "terms": 1,
    "imprint": 1
   },
-  "biomagazin.de": {
-   "name": "BIO-Magazin",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 1,
-   "imprint": 1
-  },
   "your-berghaus.com": {
    "name": "Berghaus (Pentland Brands)",
    "seen": 1,
@@ -2795,12 +3819,12 @@
   },
   "braut.de": {
    "name": "braut.de",
-   "seen": 5,
+   "seen": 4,
    "ok": 2,
    "raus": 0,
    "gruende": {},
    "terms": 1,
-   "imprint": 5
+   "imprint": 4
   },
   "arte-magazin.de": {
    "name": "ARTE Magazin",
@@ -3356,24 +4380,6 @@
    "terms": 1,
    "imprint": 1
   },
-  "playboy.de": {
-   "name": "PLAYBOY",
-   "seen": 5,
-   "ok": 0,
-   "raus": 0,
-   "gruende": {},
-   "terms": 5,
-   "imprint": 5
-  },
-  "schoener-wohnen.de": {
-   "name": "SCHÖNER WOHNEN",
-   "seen": 7,
-   "ok": 0,
-   "raus": 0,
-   "gruende": {},
-   "terms": 7,
-   "imprint": 7
-  },
   "space-walkers.de": {
    "name": "Space Walkers",
    "seen": 1,
@@ -3555,12 +4561,12 @@
   },
   "testingbuddies.de": {
    "name": "TestingBuddies",
-   "seen": 3,
-   "ok": 2,
+   "seen": 2,
+   "ok": 1,
    "raus": 0,
    "gruende": {},
    "terms": 0,
-   "imprint": 3
+   "imprint": 2
   },
   "spektr-apps.com": {
    "name": "GUINNESS",
@@ -3628,17 +4634,6 @@
    "terms": 1,
    "imprint": 1
   },
-  "autobild.de": {
-   "name": "AUTO BILD",
-   "seen": 3,
-   "ok": 1,
-   "raus": 2,
-   "gruende": {
-    "Konto nötig": 2
-   },
-   "terms": 2,
-   "imprint": 0
-  },
   "inside-digital.de": {
    "name": "inside digital (beebuzz media GmbH)",
    "seen": 1,
@@ -3680,10 +4675,10 @@
   "hallo-muenchen.de": {
    "name": "Hallo München",
    "seen": 17,
-   "ok": 5,
-   "raus": 2,
+   "ok": 4,
+   "raus": 3,
    "gruende": {
-    "abgelaufen": 2
+    "abgelaufen": 3
    },
    "terms": 0,
    "imprint": 17
@@ -4475,15 +5470,6 @@
    "terms": 1,
    "imprint": 0
   },
-  "essen-und-trinken.de": {
-   "name": "essen & trinken / RTL Deutschland",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 1,
-   "imprint": 1
-  },
   "einfachhausgemacht.de": {
    "name": "Landwirtschaftsverlag (Landlust / einfach hausgemacht)",
    "seen": 1,
@@ -4495,15 +5481,6 @@
   },
   "dbregio.de": {
    "name": "DB Regio",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 1,
-   "imprint": 1
-  },
-  "wochenspiegellive.de": {
-   "name": "Wochenspiegel / M-TOURS",
    "seen": 1,
    "ok": 1,
    "raus": 0,
@@ -4714,13 +5691,13 @@
   },
   "gipfelfieber.com": {
    "name": "Gipfelfieber",
-   "seen": 12,
-   "ok": 10,
-   "raus": 2,
+   "seen": 11,
+   "ok": 8,
+   "raus": 3,
    "gruende": {
-    "abgelaufen": 2
+    "abgelaufen": 3
    },
-   "terms": 12,
+   "terms": 11,
    "imprint": 9
   },
   "outdoor-magazin.com": {
@@ -5472,21 +6449,14 @@
    "terms": 0,
    "imprint": 0
   },
-  "rp-online.de": {
-   "name": "Stadt Erkrath",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 1
-  },
   "biocompany.de": {
    "name": "BIO COMPANY",
    "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 0,
    "imprint": 0
   },
@@ -6793,15 +7763,6 @@
    "terms": 0,
    "imprint": 1
   },
-  "eatsmarter.de": {
-   "name": "EAT SMARTER",
-   "seen": 2,
-   "ok": 2,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 2
-  },
   "tk.de": {
    "name": "Techniker Krankenkasse",
    "seen": 1,
@@ -6842,15 +7803,6 @@
   },
   "pureandfun.bio": {
    "name": "Healthy Kids GmbH (PURE&FUN, Salzburg)",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 1,
-   "imprint": 1
-  },
-  "rindchen.de": {
-   "name": "Rindchen's Weinkontor",
    "seen": 1,
    "ok": 1,
    "raus": 0,
@@ -6934,8 +7886,10 @@
    "name": "Ferrero",
    "seen": 1,
    "ok": 0,
-   "raus": 0,
-   "gruende": {},
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 1,
    "imprint": 1
   },
@@ -7359,12 +8313,12 @@
   },
   "freiepresse.de": {
    "name": "Freie Presse",
-   "seen": 12,
+   "seen": 9,
    "ok": 0,
    "raus": 0,
    "gruende": {},
-   "terms": 12,
-   "imprint": 12
+   "terms": 9,
+   "imprint": 9
   },
   "diestadtgaertner.de": {
    "name": "TDJ Stadtgärtner GmbH (Die Stadtgärtner)",
@@ -7560,17 +8514,6 @@
    "ok": 1,
    "raus": 0,
    "gruende": {},
-   "terms": 1,
-   "imprint": 1
-  },
-  "ferrero-pralinen.de": {
-   "name": "Ferrero",
-   "seen": 1,
-   "ok": 0,
-   "raus": 1,
-   "gruende": {
-    "Kauf nötig": 1
-   },
    "terms": 1,
    "imprint": 1
   },
@@ -8196,15 +9139,6 @@
    "terms": 3,
    "imprint": 3
   },
-  "reisenexclusiv.com": {
-   "name": "reisen EXCLUSIV",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 0
-  },
   "rundreisen.de": {
    "name": "Rundreisen.de",
    "seen": 1,
@@ -8375,21 +9309,14 @@
    "terms": 1,
    "imprint": 1
   },
-  "geniesserinnen.de": {
-   "name": "geniesserinnen.de",
-   "seen": 2,
-   "ok": 2,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 2
-  },
   "nextgengamersnet.com": {
    "name": "Nextgengamersnet",
    "seen": 2,
-   "ok": 2,
-   "raus": 0,
-   "gruende": {},
+   "ok": 1,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 0,
    "imprint": 2
   },
@@ -8399,7 +9326,8 @@
    "ok": 0,
    "raus": 1,
    "gruende": {
-    "Social Media": 1
+    "Social Media": 1,
+    "abgelaufen": 1
    },
    "terms": 1,
    "imprint": 1
@@ -8408,17 +9336,21 @@
    "name": "RADIO SALÜ",
    "seen": 1,
    "ok": 0,
-   "raus": 0,
-   "gruende": {},
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 1,
    "imprint": 1
   },
   "mz.de": {
    "name": "Mitteldeutsche Zeitung",
    "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 1,
    "imprint": 1
   },
@@ -8428,7 +9360,8 @@
    "ok": 0,
    "raus": 1,
    "gruende": {
-    "Aufwand zu groß": 1
+    "Aufwand zu groß": 1,
+    "abgelaufen": 1
    },
    "terms": 0,
    "imprint": 1
@@ -8436,9 +9369,11 @@
   "splashgames.de": {
    "name": "Splashgames",
    "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 0,
    "imprint": 1
   },
@@ -8722,15 +9657,6 @@
    "terms": 1,
    "imprint": 1
   },
-  "tuzzi.de": {
-   "name": "TUZZI",
-   "seen": 1,
-   "ok": 0,
-   "raus": 0,
-   "gruende": {},
-   "terms": 1,
-   "imprint": 1
-  },
   "wn.de": {
    "name": "Westfälische Nachrichten",
    "seen": 1,
@@ -8875,17 +9801,6 @@
    "terms": 1,
    "imprint": 1
   },
-  "schrotundkorn.de": {
-   "name": "Schrot&Korn",
-   "seen": 2,
-   "ok": 1,
-   "raus": 1,
-   "gruende": {
-    "Konto nötig": 1
-   },
-   "terms": 2,
-   "imprint": 2
-  },
   "eurogamer.de": {
    "name": "Eurogamer.de",
    "seen": 6,
@@ -8912,26 +9827,6 @@
    "name": null,
    "seen": 1,
    "ok": 0,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 1
-  },
-  "hamburg-magazin.de": {
-   "name": "hamburg-magazin.de",
-   "seen": 7,
-   "ok": 0,
-   "raus": 7,
-   "gruende": {
-    "Aufwand zu groß": 7
-   },
-   "terms": 7,
-   "imprint": 7
-  },
-  "gitarrebass.de": {
-   "name": "GITARRE & BASS",
-   "seen": 1,
-   "ok": 1,
    "raus": 0,
    "gruende": {},
    "terms": 0,
@@ -8982,6 +9877,17 @@
    "terms": 1,
    "imprint": 1
   },
+  "hamburg-magazin.de": {
+   "name": "hamburg-magazin.de",
+   "seen": 6,
+   "ok": 0,
+   "raus": 6,
+   "gruende": {
+    "Aufwand zu groß": 6
+   },
+   "terms": 6,
+   "imprint": 6
+  },
   "aquaroemerquelle.de": {
    "name": "aquaRömer",
    "seen": 1,
@@ -8999,15 +9905,6 @@
    "gruende": {},
    "terms": 0,
    "imprint": 1
-  },
-  "klambt.services": {
-   "name": "Für Sie",
-   "seen": 4,
-   "ok": 4,
-   "raus": 0,
-   "gruende": {},
-   "terms": 4,
-   "imprint": 0
   },
   "tvmovie.de": {
    "name": "TV Movie",
@@ -9114,54 +10011,6 @@
    "raus": 0,
    "gruende": {},
    "terms": 0,
-   "imprint": 1
-  },
-  "vorwerk.com": {
-   "name": null,
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 1,
-   "imprint": 1
-  },
-  "test.de": {
-   "name": null,
-   "seen": 2,
-   "ok": 0,
-   "raus": 0,
-   "gruende": {},
-   "terms": 2,
-   "imprint": 2
-  },
-  "lr.de": {
-   "name": "Lausitzer Rundschau",
-   "seen": 1,
-   "ok": 0,
-   "raus": 0,
-   "gruende": {},
-   "terms": 1,
-   "imprint": 1
-  },
-  "pcmasters.de": {
-   "name": "PCMasters.de",
-   "seen": 1,
-   "ok": 0,
-   "raus": 1,
-   "gruende": {
-    "Konto nötig": 1,
-    "Social Media": 1
-   },
-   "terms": 0,
-   "imprint": 1
-  },
-  "erzgebirge.de": {
-   "name": "erzgebirge.de",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 1,
    "imprint": 1
   },
   "rockhard.de": {
@@ -9305,15 +10154,6 @@
    "gruende": {},
    "terms": 0,
    "imprint": 0
-  },
-  "vvs.de": {
-   "name": "VVS",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 1,
-   "imprint": 1
   },
   "ab-in-den-urlaub.de": {
    "name": null,
@@ -9633,15 +10473,6 @@
    "raus": 0,
    "gruende": {},
    "terms": 0,
-   "imprint": 1
-  },
-  "unicum.de": {
-   "name": null,
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 1,
    "imprint": 1
   },
   "tourispo.de": {
@@ -10111,24 +10942,6 @@
    "imprint": 1
   },
   "cinetrend.de": {
-   "name": null,
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 1,
-   "imprint": 1
-  },
-  "vedes.com": {
-   "name": null,
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 1,
-   "imprint": 1
-  },
-  "toom.de": {
    "name": null,
    "seen": 1,
    "ok": 1,
