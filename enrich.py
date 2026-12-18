@@ -624,7 +624,7 @@ def card(item, d, today):
     return {
         "link": item["link"], "source": item["source"], "first_seen": item["first_seen"], "title": item["title"],
         "summary": item.get("summary", "")[:220], "also": [a["link"] for a in item.get("also", [])],
-        "flags": item.get("flags", []), "verdict": v, "why": why, "warn": warn, "schwach": WEAK_NOTE in why,
+        "flags": item.get("flags", []), "topic_drop": item.get("topic_drop"), "verdict": v, "why": why, "warn": warn, "schwach": WEAK_NOTE in why,
         "org": d.get("org_name"), "org_url": d.get("org_url"), "terms_url": d.get("terms_url"),
         "domain": regdomain(d["org_url"]) if d.get("org_url") else None, "page_title": d.get("title_org"),
         "prize": prize, "cat": category(text), "value": money(text) or d.get("value_page"), "count": count_of(prize) or count_of(f"{item['title']} {item.get('summary', '')}"),

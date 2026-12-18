@@ -8,6 +8,8 @@ import re
 import unicodedata
 from datetime import date, datetime
 
+import topics
+
 # Quellen, deren Feed auch Nicht-Gewinnspiele enthält: dort nur Einträge mit Gewinnspiel-Wort behalten.
 NEEDS_KEYWORD = {"Veranstalter-Beobachtung", "kostenlos.de", "kostenlos.de Liste", "Region: sensor Mainz/Wiesbaden", "mydealz Gruppe Gewinnspiele"}
 GIVEAWAY_WORDS = re.compile(r"gewinn|verlos|glücks?rad|preisausschreiben|adventskalender|adventkalender|türchen|tickets? zu|freikarten", re.I)
@@ -99,10 +101,12 @@ def is_dup(a, b):
     return small >= 2 and len(sa & sb) / small >= 0.8
 
 
-def apply(items, today=None):
+def apply(items, today=None, topic_cfg=None):
     """Setzt je Eintrag deadline, excluded (Grund oder None), dup_of, also, flags. Gibt Statistik zurück."""
     today = today or datetime.utcnow().date()
-    stats = {"kept": 0, "duplicates": 0, "excluded": {}}
+    topic_cfg = topic_cfg or topics.load()
+    stats = {"kept": 0, "duplicates": 0, "excluded": {},
+             "topics": {"mode": topic_cfg["mode"], "drop": {}, "konflikt": 0, "kalender": 0}}
     kept = []
     for it in sorted(items, key=lambda x: (x["first_seen"], x["link"])):
         text = f"{it['title']} {it.get('summary', '')}"
@@ -111,6 +115,7 @@ def apply(items, today=None):
         it["deadline"] = dl.isoformat() if dl else None
         it["excluded"], it["dup_of"] = None, None
         it.pop("also", None)
+        it.pop("topic_drop", None)
         flags = []
         if re.search(r"newsletter", text, re.I):
             flags.append("newsletter")
@@ -130,6 +135,19 @@ def apply(items, today=None):
                     break
             if not reason and SOCIAL.search(text) and not SOCIAL_ALT.search(text):
                 reason = "Social-Media-Teilnahme"
+        if not reason:
+            ta = topics.assess(text, topic_cfg)
+            if ta["form"] == "kalender" and ta["raus"] and not ta["will"]:
+                stats["topics"]["kalender"] += 1
+            if ta["konflikt"]:
+                flags.append("thema_konflikt")
+                stats["topics"]["konflikt"] += 1
+            if ta["drop"]:
+                stats["topics"]["drop"][ta["drop"]] = stats["topics"]["drop"].get(ta["drop"], 0) + 1
+                if topic_cfg["mode"] == "live":
+                    reason = f"Thema: {ta['drop']}"
+                else:
+                    it["topic_drop"] = ta["drop"]
         if reason:
             it["excluded"] = reason
             stats["excluded"][reason] = stats["excluded"].get(reason, 0) + 1

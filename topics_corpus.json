@@ -1,0 +1,187 @@
+{
+ "_hinweis": "Echte Titel. match: Thema muss treffen, nomatch: darf nicht treffen. Prüfung: python -m unittest test_topics",
+ "hund_katze": {
+  "match": [
+   "3 Dreamies-Pakete (je 100 €)",
+   "Jahresvorrat Hundefutter (Wert 500 €)",
+   "5x 140-€-Felix-Gutschein (zooplus)"
+  ],
+  "nomatch": [
+   "Hunderte Preise im Adventskalender",
+   "Hundertwasser-Ausstellung Tickets"
+  ]
+ },
+ "pferd_reiten": {
+  "match": [
+   "3x Josera HELP MOBILITY+ für Pferde",
+   "Dressur-Studien Adventskalender 2026"
+  ],
+  "nomatch": [
+   "Mitarbeiter-Gewinnspiel mit Breitreifen"
+  ]
+ },
+ "motorrad": {
+  "match": [
+   "Motorrad-Zubehör, jedes Los gewinnt"
+  ],
+  "nomatch": [
+   "E-Bike ADO Air28 Ultra"
+  ]
+ },
+ "camping_caravan_wohnmobil": {
+  "match": [
+   "12 Monate Rocket Camper",
+   "Campingpreise bei Fritz Berger"
+  ],
+  "nomatch": [
+   "Wochenende in einem Spa-Hotel"
+  ]
+ },
+ "klettern_bergsport": {
+  "match": [
+   "Kletterseil von Tendon im Wert von 250 Euro",
+   "Skitouren-Wochenende Achensee für 2"
+  ],
+  "nomatch": [
+   "Merino-Shirt von Gipfelfieber",
+   "Leichtwanderschuhe im outdoor-Adventskalender"
+  ]
+ },
+ "romane_krimis_sachbuecher": {
+  "match": [
+   "Roman „Unter Wasser Nacht“ von Kristina Hauff",
+   "Krimi „Hildur – Das Tal der Schuld“"
+  ],
+  "nomatch": [
+   "iPhone Duo gewinnen (bei Online-Buchung)",
+   "Romantik-Wochenende im Spa-Hotel"
+  ]
+ },
+ "dvd_blu_ray": {
+  "match": [
+   "DVD-Box „Ringe der Macht“ Staffel 2",
+   "2 Blu-rays „Deep Water“"
+  ],
+  "nomatch": [
+   "Samsung Neo QLED 65 Zoll TV"
+  ]
+ },
+ "spielzeug_lego_fanpakete": {
+  "match": [
+   "LEGO Technic Koenigsegg",
+   "2 Hasbro-Spielepakete"
+  ],
+  "nomatch": [
+   "Gewinnspiel: Staubsauger von Dyson"
+  ]
+ },
+ "brett_kartenspiele_puzzle": {
+  "match": [
+   "25 Rätsel, 25 Brettspiel-Preise",
+   "Harry-Potter-Puzzle mit 2.000 Teilen"
+  ],
+  "nomatch": [
+   "Gewinnspiel Dezember: Philips Airfryer",
+   "Spielkonsole Xbox Series S"
+  ]
+ },
+ "autos_probefahrten": {
+  "match": [
+   "Volkswagen ID.Buzz",
+   "Kia EV4 zwei Wochen lang testen"
+  ],
+  "nomatch": [
+   "Audio-Technica ATH-M20xBT Bluetooth-Kopfhörer",
+   "Tankgutschein von Aral (20x 100 Euro)"
+  ]
+ },
+ "fussball_eishockey_andere": {
+  "match": [
+   "Trikotsatz für Frauenteams (Ost)",
+   "Eintracht gegen Schalke Tickets"
+  ],
+  "nomatch": [
+   "Frankenwein-Gewinnspiel: Reise nach Bayern",
+   "Bayerischer Wald Aufenthalt"
+  ]
+ },
+ "kreuzfahrt_flussreise_hausboot": {
+  "match": [
+   "MSC-Mittelmeerkreuzfahrt",
+   "7 Nächte Hausbooturlaub von Le Boat"
+  ],
+  "nomatch": [
+   "Wochenendtrip für 2 Personen nach Jena"
+  ]
+ },
+ "kino_filmevents": {
+  "match": [
+   "2x2 Kino-Freikarten „Nur Geträumt“"
+  ],
+  "nomatch": [
+   "Kinderbuch von happyhug"
+  ]
+ },
+ "konzerte_pop_rock": {
+  "match": [
+   "Philipp Poisel mit seiner „Gute Zeiten – Tour 2027“",
+   "2x2 Tickets Vierfalt-Festival (RNN)"
+  ],
+  "nomatch": [
+   "Skitourenrucksack von KOHLA im Wert von 190 Euro"
+  ]
+ },
+ "kosmetik_parfum_pflege": {
+  "match": [
+   "Beauty-Set von FEILER im Wert von 206,10 Euro"
+  ],
+  "nomatch": [
+   "3 Pakete mit je sechs Gläsern „Mr. Tom“-Creme von Naughty Nut"
+  ]
+ },
+ "uhren_schmuck": {
+  "match": [
+   "Briston-Uhr „Clubmaster Lady“"
+  ],
+  "nomatch": [
+   "GOLD & WEISS: 3 Goldbarren"
+  ]
+ },
+ "musik": {
+  "match": [
+   "Electric Callboy Merch und Konzerttickets",
+   "Unheilig-CD „Liebe Glaube Monster“"
+  ],
+  "nomatch": [
+   "Merchandising-Preise Schramm Verpackung"
+  ]
+ },
+ "radio_anruf": {
+  "match": [
+   "Radio Hamburg: Anruf und gewinnen",
+   "antenne 1: Hotline anrufen und 1.000 € gewinnen"
+  ],
+  "nomatch": [
+   "Radio Erft: täglich 150-€-Gutschein online",
+   "Hotelanruf-Service"
+  ]
+ },
+ "smartphones_tablets_zubehoer": {
+  "match": [
+   "iPhone 18 Pro Max",
+   "Apple iPad 11 Zoll"
+  ],
+  "nomatch": [
+   "Handyhase Adventskalender"
+  ]
+ },
+ "kaffee_tee_genusspakete": {
+  "match": [
+   "Molinari-Kaffee-Sets mit Zubehör",
+   "Genussreise für 2 in die Pfalz"
+  ],
+  "nomatch": [
+   "Tickets Helge Schneider"
+  ]
+ }
+}

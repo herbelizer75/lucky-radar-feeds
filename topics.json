@@ -1,0 +1,540 @@
+{
+ "_hinweis": "Themen-Vorfilter. mode: dry = nur markieren (topic_drop), live = aussortieren (Grund 'Thema: ...'). Status: raus / will / egal. Raus-Treffer ohne Will-Treffer werden aussortiert; mit Will-Treffer bleibt der Eintrag (Vermerk thema_konflikt). Kalender und Sammelseiten werden nie aussortiert. Ein Thema ausschalten: \"on\": false. Auswahl des Nutzers vom 2026-12-18.",
+ "mode": "dry",
+ "topics": [
+  {
+   "id": "hund_katze",
+   "group": "Tiere",
+   "name": "Hund & Katze (Futter, Zubehör)",
+   "status": "raus",
+   "pattern": "\\bhunde?n?\\b|\\bkatzen?\\b|dreamies|happy dog|fressnapf|zooplus|checkforpet|tierfutter|haustier|\\bfelix\\b|\\bhundefutter"
+  },
+  {
+   "id": "pferd_reiten",
+   "group": "Tiere",
+   "name": "Pferd & Reiten",
+   "status": "raus",
+   "pattern": "\\bpferde?\\b|pferd(?:e|s)?\\w*|\\breit(?:er|en|stall|turnier)\\b|dressur|eskadron|pikeur|cavallo|weissl|christmas on horse"
+  },
+  {
+   "id": "aquaristik_angeln",
+   "group": "Tiere",
+   "name": "Aquaristik & Angeln",
+   "status": "raus",
+   "pattern": "aquaristik|\\bangler\\w*|\\bangeln\\b|anglerboard"
+  },
+  {
+   "id": "zoo_tiererlebnis",
+   "group": "Tiere",
+   "name": "Zoo & Tiererlebnis",
+   "status": "raus",
+   "pattern": "\\bzoo\\b|\\bzoos\\b|tierpark|tiererlebnis|\\balpaka\\w*|zoobesuch"
+  },
+  {
+   "id": "jagd_waffen",
+   "group": "Hobbys & Freizeit",
+   "name": "Jagd & Waffen",
+   "status": "raus",
+   "pattern": "\\bjagd\\w*|\\bjäger\\b|waidbuch|frankonia"
+  },
+  {
+   "id": "klettern_bergsport",
+   "group": "Hobbys & Freizeit",
+   "name": "Klettern & Bergsport",
+   "status": "raus",
+   "pattern": "\\bkletter\\w*|boulder|steigeisen|lawinen|skitour\\w*"
+  },
+  {
+   "id": "motorrad",
+   "group": "Hobbys & Freizeit",
+   "name": "Motorrad",
+   "status": "raus",
+   "pattern": "\\bmotorrad\\w*"
+  },
+  {
+   "id": "camping_caravan_wohnmobil",
+   "group": "Hobbys & Freizeit",
+   "name": "Camping, Caravan & Wohnmobil",
+   "status": "raus",
+   "pattern": "\\bcamper\\w*|camping\\w*|caravan\\w*|wohnmobil\\w*|reisemobil\\w*|dachzelt\\w*|paulcamper|fritz berger|\\bzelt\\b"
+  },
+  {
+   "id": "anime_manga_pokemon",
+   "group": "Hobbys & Freizeit",
+   "name": "Anime, Manga, Pokémon & Fandom-Nische",
+   "status": "raus",
+   "pattern": "\\banime\\b|\\bmanga\\b|pok[eé]mon|one-piece|wrestling|metal\\.de|star[- ]trek|cosplay|summoners"
+  },
+  {
+   "id": "geocaching_windsurfen_sport",
+   "group": "Hobbys & Freizeit",
+   "name": "Geocaching, Windsurfen & Sport-Nische",
+   "status": "raus",
+   "pattern": "geocach\\w*|windsurf\\w*|\\bgolf\\b|\\btennis\\b|\\bsegeln?\\b|\\bsurfen\\b|\\btauchen\\b"
+  },
+  {
+   "id": "yoga_meditation_esoterik",
+   "group": "Hobbys & Freizeit",
+   "name": "Yoga, Meditation & Esoterik",
+   "status": "raus",
+   "pattern": "\\byoga\\w*|meditation|esoter\\w*|\\bastrolog\\w*|kristall\\w*|räucher\\w*"
+  },
+  {
+   "id": "fitness_sportnahrung",
+   "group": "Hobbys & Freizeit",
+   "name": "Fitness & Sportnahrung",
+   "status": "raus",
+   "pattern": "\\bfitness\\w*|recovery|blackroll|suppligator|\\besn\\b|sportnahrung|gymnastics|vibrationsplatte|\\bprotein\\w*"
+  },
+  {
+   "id": "fussball_eishockey_andere",
+   "group": "Hobbys & Freizeit",
+   "name": "Fußball, Eishockey & andere Fan-Artikel",
+   "status": "raus",
+   "pattern": "\\btrikot\\w*|fan-?(?:artikel|shop)|\\bhsv\\b|fc bayern|bayern münchen|\\bwerder\\b|borussia|hertha|hannover 96|\\behc\\b|eishockey|handball\\w*|super bowl|eintracht|fußball\\w*"
+  },
+  {
+   "id": "wandern_outdoor_allgemein",
+   "group": "Hobbys & Freizeit",
+   "name": "Wandern & Outdoor allgemein",
+   "status": "egal",
+   "pattern": "outdoor|wander\\w*|trangia|katadyn|ortlieb|\\bleki\\b|nomady|trekking|stirnlampe|trinkflasche|kühlbox"
+  },
+  {
+   "id": "heimwerken_werkzeug_bau",
+   "group": "Hobbys & Freizeit",
+   "name": "Heimwerken, Werkzeug & Bau",
+   "status": "egal",
+   "pattern": "werkzeug\\w*|spiralbohrer|festool|bohrer|heimwerk\\w*|akkuschrauber|\\bruko\\b|steinel|garagentor|bau-welt|\\btado\\b|arbeitsschutz"
+  },
+  {
+   "id": "basteln_diy_handarbeit",
+   "group": "Hobbys & Freizeit",
+   "name": "Basteln, DIY, Handarbeit & Wolle",
+   "status": "egal",
+   "pattern": "\\bdiy\\b|handmade|handgemacht|funkelfaden|\\bwolle\\b|wollprodukte|stoffmalstifte|\\bstricken\\b|\\bhäkeln\\b|kurzwaren|\\bnähen\\b|modellbau|3d-druck"
+  },
+  {
+   "id": "smartphones_tablets_zubehoer",
+   "group": "Technik & Gaming",
+   "name": "Smartphones, Tablets & Zubehör",
+   "status": "will",
+   "pattern": "iphone|smartphone|\\bgalaxy s\\d|\\bpixel \\d|xiaomi|\\bipad\\b|\\btablet\\b|\\bhandy\\b|airpods|huawei"
+  },
+  {
+   "id": "computer_hardware_software",
+   "group": "Technik & Gaming",
+   "name": "Computer, Hardware & Software",
+   "status": "egal",
+   "pattern": "\\bpc\\b|hardware|\\bssd\\b|tastatur|laptop|notebook|router|fritz!?box|drucker|software|\\bwacom\\b|\\bmsi\\b|seagate|powerbank"
+  },
+  {
+   "id": "konsolen_videospiele",
+   "group": "Technik & Gaming",
+   "name": "Konsolen & Videospiele",
+   "status": "egal",
+   "pattern": "playstation|\\bps5\\b|xbox|nintendo|\\bswitch ?2?\\b|\\bsteam\\b|gaming|spielcode|zelda|splatoon|final fantasy|world of (?:tanks|warships)|sudden strike|ace combat|\\bgta\\b|eneba"
+  },
+  {
+   "id": "tv_audio_kopfhoerer",
+   "group": "Technik & Gaming",
+   "name": "TV, Audio, Kopfhörer & HiFi",
+   "status": "will",
+   "pattern": "\\btv\\b|fernseher|soundbar|lautsprecher|kopfhörer|in-ears|denon|\\bteufel\\b|sonos|\\bhifi|heimkino|dab\\+|klipsch|beyerdynamic"
+  },
+  {
+   "id": "kamera_drohne_foto",
+   "group": "Technik & Gaming",
+   "name": "Kamera, Drohne & Foto",
+   "status": "egal",
+   "pattern": "\\bkamera\\w*|\\bcanon\\b|\\bnikon\\b|drohne|\\bdji\\b|instax|osmo|tamron|fotobuch|sofortbild"
+  },
+  {
+   "id": "smart_home_saugroboter",
+   "group": "Technik & Gaming",
+   "name": "Smart Home, Saugroboter & Solar",
+   "status": "will",
+   "pattern": "smart[- ]?home|homekit|homematic|saugroboter|roborock|mähroboter|putzroboter|ecovacs|tineco|switchbot|solaranlage|stromspeicher|wärmepumpe|kobold"
+  },
+  {
+   "id": "smartwatch_wearables",
+   "group": "Technik & Gaming",
+   "name": "Smartwatch & Wearables",
+   "status": "raus",
+   "pattern": "smartwatch|\\bgarmin\\b|\\bcoros\\b|fitnesstracker|oura ring|apple watch|watch d3"
+  },
+  {
+   "id": "kuechengeraete",
+   "group": "Haus, Küche & Garten",
+   "name": "Küchengeräte (Thermomix, KitchenAid, Airfryer)",
+   "status": "will",
+   "pattern": "thermomix|kitchenaid|airfryer|heißluft\\w*|fritteuse|\\bninja\\b|\\bjura\\b|vollautomat|handmixer|raclette|\\btefal\\b|küchenmaschine|pizzaofen|wasserkocher|fissler|kochgeschirr"
+  },
+  {
+   "id": "haushaltsgeraete_reinigung",
+   "group": "Haus, Küche & Garten",
+   "name": "Haushaltsgeräte & Reinigung",
+   "status": "will",
+   "pattern": "staubsauger|\\bdyson\\b|kärcher|trockner|febreze|reinigung\\w*|waschmittel|perwoll"
+  },
+  {
+   "id": "moebel_wohnen_deko",
+   "group": "Haus, Küche & Garten",
+   "name": "Möbel, Wohnen & Deko",
+   "status": "will",
+   "pattern": "möbel|matratze|\\bbett(?:en)?\\b|couchtisch|teppich|\\bdeko\\w*|porzellan|geschirr|villeroy|goebel|kreidefarbe|home24"
+  },
+  {
+   "id": "garten_grill",
+   "group": "Haus, Küche & Garten",
+   "name": "Garten & Grill",
+   "status": "will",
+   "pattern": "\\bgarten\\w*|\\bgrill\\w*|kamado|\\bworx\\b|gardenplaza|gartencoach"
+  },
+  {
+   "id": "kochen_backen_kochbuecher",
+   "group": "Haus, Küche & Garten",
+   "name": "Kochen, Backen & Kochbücher",
+   "status": "egal",
+   "pattern": "kochbuch|kochkurs|\\bkochen\\b|\\bbacken\\b|backbuch|küchenhelfer"
+  },
+  {
+   "id": "wein_sekt_spirituosen",
+   "group": "Essen & Trinken",
+   "name": "Wein, Sekt & Spirituosen",
+   "status": "will",
+   "pattern": "\\bwein\\w*|\\bsekt\\b|whisk(?:e)?y|cocktail|henkell|rioja|glühwein|\\blikör\\b|\\bgin\\b"
+  },
+  {
+   "id": "bier_brauerei",
+   "group": "Essen & Trinken",
+   "name": "Bier & Brauerei",
+   "status": "will",
+   "pattern": "\\bbier\\w*|\\bpils\\b|brauerei|krombacher|\\bjever\\b|freibier|kronkorken"
+  },
+  {
+   "id": "kaffee_tee_genusspakete",
+   "group": "Essen & Trinken",
+   "name": "Kaffee, Tee & Genusspakete",
+   "status": "will",
+   "pattern": "kaffee|\\btee\\b|genuss\\w*|feinkost|molinari|balsamico|ahornsirup|\\bhonig\\b|\\bkäse\\w*"
+  },
+  {
+   "id": "suesses_snacks",
+   "group": "Essen & Trinken",
+   "name": "Süßes & Snacks",
+   "status": "will",
+   "pattern": "schoko\\w*|praline\\w*|ferrero|lindt|haribo|nutella|\\bkeks\\w*|milka|\\bsnack\\w*|\\briegel\\b|müsli|bonbon"
+  },
+  {
+   "id": "restaurant_lieferdienst_kochboxen",
+   "group": "Essen & Trinken",
+   "name": "Restaurant, Lieferdienst & Kochboxen",
+   "status": "will",
+   "pattern": "restaurant\\w*|lieferando|\\bwolt\\b|knuspr|\\bmenü\\b|\\bpizza\\b|schlemmer\\w*|\\bdinner\\b|brunch"
+  },
+  {
+   "id": "dvd_blu_ray",
+   "group": "Medien & Kultur",
+   "name": "DVD, Blu-ray & Serien",
+   "status": "raus",
+   "pattern": "\\bdvds?\\b|blu-?rays?|\\bstaffel\\b|filmpaket"
+  },
+  {
+   "id": "romane_krimis_sachbuecher",
+   "group": "Medien & Kultur",
+   "name": "Romane, Krimis & Sachbücher",
+   "status": "raus",
+   "pattern": "\\bbuch\\b|\\bbücher\\b|\\bromane?\\b|\\bkrimi\\w*|buchpaket|\\babos?\\b|jahresabo"
+  },
+  {
+   "id": "kinder_bilderbuecher_hoerspiele",
+   "group": "Medien & Kultur",
+   "name": "Kinder- & Bilderbücher, Hörspiele",
+   "status": "raus",
+   "pattern": "kinderbuch|bilderbuch|hörspiel\\w*|\\bconni\\b|magische tiere"
+  },
+  {
+   "id": "reisefuehrer_bildbaende",
+   "group": "Medien & Kultur",
+   "name": "Reiseführer & Bildbände",
+   "status": "raus",
+   "pattern": "reiseführer|bildband|bergtourenatlas"
+  },
+  {
+   "id": "musik",
+   "group": "Medien & Kultur",
+   "name": "Musik (CD, Vinyl, Merch)",
+   "status": "raus",
+   "pattern": "\\bcds?\\b|\\bvinyl\\b|\\balbum\\b|doppel-lp|\\bmerch\\b"
+  },
+  {
+   "id": "konzerte_pop_rock",
+   "group": "Medien & Kultur",
+   "name": "Konzerte Pop/Rock & Festivals",
+   "status": "raus",
+   "pattern": "\\bkonzert\\w*|(?<![a-z])tour\\b|\\btournee\\b|festival|tollwood|poisel|keating|unheilig|sleeping with sirens|danger-dan|\\bfalco\\b"
+  },
+  {
+   "id": "klassik_jazz_neujahrskonzerte",
+   "group": "Medien & Kultur",
+   "name": "Klassik, Jazz & Neujahrskonzerte",
+   "status": "raus",
+   "pattern": "klassik|philharm\\w*|orchester|neujahrs\\w*|gospel|\\bjazz\\b|tenöre|weihnachtssingen"
+  },
+  {
+   "id": "theater_musical_revue",
+   "group": "Medien & Kultur",
+   "name": "Theater, Musical & Revue",
+   "status": "raus",
+   "pattern": "\\bmusical\\w*|\\btheater\\b|starlight|csárdás|\\brevue\\b|\\boper\\b|ballett|breakin"
+  },
+  {
+   "id": "comedy_kabarett_lesungen",
+   "group": "Medien & Kultur",
+   "name": "Comedy, Kabarett & Lesungen",
+   "status": "raus",
+   "pattern": "\\bcomedy\\b|kabarett|rütter|kaminer|helge schneider|\\blesung\\w*|paul holland|\\bsitzung\\b"
+  },
+  {
+   "id": "zirkus_shows_eisshows",
+   "group": "Medien & Kultur",
+   "name": "Zirkus, Shows & Eisshows",
+   "status": "raus",
+   "pattern": "zirkus|circus|roncalli|holiday on ice|zensation|\\bshow\\b"
+  },
+  {
+   "id": "kino_filmevents",
+   "group": "Medien & Kultur",
+   "name": "Kino & Filmevents",
+   "status": "raus",
+   "pattern": "\\bkino\\w*|\\bpremiere\\b|miracle club|nur geträumt|best of cinema"
+  },
+  {
+   "id": "sport_tickets",
+   "group": "Medien & Kultur",
+   "name": "Sport-Tickets (live)",
+   "status": "raus",
+   "pattern": "\\behc\\b|\\btvb\\b|\\bhbw\\b|baskets|schalke|eintracht gegen|super bowl|wild wings"
+  },
+  {
+   "id": "spielzeug_lego_fanpakete",
+   "group": "Familie & Kinder",
+   "name": "Spielzeug, LEGO & Fanpakete",
+   "status": "raus",
+   "pattern": "\\blego\\b|spielzeug|playmobil|hasbro|\\bdisney\\b|paw patrol|minnie|\\bpuppe\\w*|tiptoi|carrera|vtech|vedes|fanpaket\\w*|plüsch|fisher-price"
+  },
+  {
+   "id": "brett_kartenspiele_puzzle",
+   "group": "Familie & Kinder",
+   "name": "Brett- & Kartenspiele, Puzzle",
+   "status": "raus",
+   "pattern": "brettspiel\\w*|\\bpuzzle\\w*|labyrinth|carcassonne|\\bcatan\\b|würfelspiel|\\bamigo\\b|pegasus spiele|frosted games|ravensburger"
+  },
+  {
+   "id": "baby_kleinkind",
+   "group": "Familie & Kinder",
+   "name": "Baby & Kleinkind",
+   "status": "raus",
+   "pattern": "\\bbaby\\w*|babys|\\bmummy\\b|kleinkind|meinbaby|luna mum"
+  },
+  {
+   "id": "familienausflug_freizeitpark",
+   "group": "Familie & Kinder",
+   "name": "Familienausflug & Freizeitpark",
+   "status": "will",
+   "pattern": "freizeitpark|europa-park|heide park|disneyland|familienurlaub|familotel"
+  },
+  {
+   "id": "kosmetik_parfum_pflege",
+   "group": "Mode, Beauty & Gesundheit",
+   "name": "Kosmetik, Parfum & Pflege",
+   "status": "raus",
+   "pattern": "kosmetik\\w*|parfum|\\bduft\\w*|\\bbeauty\\b|\\bskin\\w*|\\bcreme\\b|perlweiss|sebamed|alverde|lexur|epilierer|therabody|prada",
+   "skip": "naughty nut|brotaufstrich|nuss-?nougat|\\bnuss\\b"
+  },
+  {
+   "id": "rasierer_haarpflege_bartpflege",
+   "group": "Mode, Beauty & Gesundheit",
+   "name": "Rasierer, Haarpflege & Bartpflege",
+   "status": "raus",
+   "pattern": "rasierer|remington|bartpflege|haarpflege|warmluftbürste"
+  },
+  {
+   "id": "mode_bekleidung",
+   "group": "Mode, Beauty & Gesundheit",
+   "name": "Mode & Bekleidung",
+   "status": "egal",
+   "pattern": "\\bjacke\\b|\\bschuhe\\b|sneaker|pullover|hoodie|merino|\\bsocken\\b|\\bshirt\\b|\\bhose\\b|\\bmütze\\w*|marc cain|hessnatur|camp david|\\bjeans\\b|yeans|devold|jack wolfskin|handschuh\\w*"
+  },
+  {
+   "id": "uhren_schmuck",
+   "group": "Mode, Beauty & Gesundheit",
+   "name": "Uhren & Schmuck",
+   "status": "raus",
+   "pattern": "\\buhr\\b|\\buhren\\b|\\bschmuck\\w*|armband"
+  },
+  {
+   "id": "taschen_koffer_rucksaecke",
+   "group": "Mode, Beauty & Gesundheit",
+   "name": "Taschen, Koffer & Rucksäcke",
+   "status": "will",
+   "pattern": "\\btasche\\w*|rucksack\\w*|\\bkoffer\\b|trolley|duffle|hip bag"
+  },
+  {
+   "id": "gesundheit_wellness_produkte",
+   "group": "Mode, Beauty & Gesundheit",
+   "name": "Gesundheit, Wellness-Produkte & Apotheke",
+   "status": "egal",
+   "pattern": "apotheke|erste-hilfe|massage|wärmepflaster|zahnbürste|curaprox|\\baok\\b|bleibgesund|sanotact"
+  },
+  {
+   "id": "autos_probefahrten",
+   "group": "Auto & Mobilität",
+   "name": "Autos & Probefahrten",
+   "status": "raus",
+   "pattern": "\\bauto\\b|\\bvw\\b|volkswagen|\\bbmw\\b|\\baudi\\b|mercedes|seat ibiza|renault|kia ev|cupra|porsche|tiguan|t-roc|tesla|mazda|\\bbyd\\b|autohaus|auto bild|auto zeitung|felgen"
+  },
+  {
+   "id": "e_bike_fahrrad",
+   "group": "Auto & Mobilität",
+   "name": "E-Bike & Fahrrad",
+   "status": "will",
+   "pattern": "e-?bike\\w*|fahrrad|\\bmtb\\b|cannondale|little john"
+  },
+  {
+   "id": "e_scooter",
+   "group": "Auto & Mobilität",
+   "name": "E-Scooter",
+   "status": "raus",
+   "pattern": "e-?scooter"
+  },
+  {
+   "id": "tanken_auto_service",
+   "group": "Auto & Mobilität",
+   "name": "Tanken & Auto-Service",
+   "status": "will",
+   "pattern": "\\baral\\b|tankgutschein\\w*|autowäsche|mr\\. wash"
+  },
+  {
+   "id": "bargeld_ueberweisung",
+   "group": "Geld & Gutscheine",
+   "name": "Bargeld & Überweisung",
+   "status": "will",
+   "pattern": "\\bbar\\b|bargeld|\\bcash\\b|weihnachtsgeld|geldpreis|paypal|\\d\\s?mio"
+  },
+  {
+   "id": "einkaufsgutscheine_handel",
+   "group": "Geld & Gutscheine",
+   "name": "Einkaufsgutscheine Handel (Amazon, REWE, EDEKA …)",
+   "status": "will",
+   "pattern": "gutschein\\w*|geschenkkarte\\w*|\\bcoupon\\w*|amazon|\\bnetto\\b|edeka|\\brewe\\b|\\blidl\\b|\\baldi\\b|kaufland|globus|tchibo|\\bikea\\b|\\bdm\\b|payback|zalando|takko|primark"
+  },
+  {
+   "id": "gold_edelmetall",
+   "group": "Geld & Gutscheine",
+   "name": "Gold & Edelmetall",
+   "status": "egal",
+   "pattern": "\\bgold\\b|goldbarren"
+  },
+  {
+   "id": "lose_lotto_rubbellose",
+   "group": "Geld & Gutscheine",
+   "name": "Lose, Lotto & Rubbellose",
+   "status": "raus",
+   "pattern": "\\blotto\\b|jackpot|\\blose\\b|rubbellos\\w*|\\bskl\\b|aktion-mensch"
+  },
+  {
+   "id": "finanzprodukte",
+   "group": "Geld & Gutscheine",
+   "name": "Finanzprodukte (Rente, Fonds, Depot, Steuern)",
+   "status": "egal",
+   "pattern": "\\brente\\b|fondsanteil\\w*|\\bdepot\\b|altersvorsorge|taxfix|remitly|steuertipps|revolut|business-credits|cashback"
+  },
+  {
+   "id": "energie_stadtwerke",
+   "group": "Geld & Gutscheine",
+   "name": "Energie & Stadtwerke (Strombonus, kWh)",
+   "status": "raus",
+   "pattern": "strombonus|\\bkwh\\b|energie-gutschrift|stadtwerke"
+  },
+  {
+   "id": "fachbuecher_weiterbildung_studium",
+   "group": "Beruf & Fachliches",
+   "name": "Fachbücher, Weiterbildung & Studium",
+   "status": "raus",
+   "pattern": "fachbücher|weiterbildung|studierende|frühpädagogik|\\bganztag\\b|bibliothek|hogrefe|\\btaw\\b|deutschkurse|führerschein"
+  },
+  {
+   "id": "firmen_b2b_angebote",
+   "group": "Beruf & Fachliches",
+   "name": "Firmen-/B2B-Angebote",
+   "status": "raus",
+   "pattern": "nur firmen|\\bbusiness\\b|recruiting|karriere|vebego|\\bsifa\\b|feuerwehr|dräger"
+  },
+  {
+   "id": "verbraucher_services",
+   "group": "Beruf & Fachliches",
+   "name": "Verbraucher-Services (Immobilien, Versicherung)",
+   "status": "raus",
+   "pattern": "immoscout|versicherung|\\baxa\\b|barmer|\\bkasse\\b|schlemmerblock|myheimat"
+  },
+  {
+   "id": "wellness_spa_wochenende",
+   "group": "Reisen",
+   "name": "Wellness- & Spa-Wochenende",
+   "status": "will",
+   "pattern": "wellness\\w*|\\btherme\\w*|\\bspa\\b|auszeit\\w*|wochenende\\w*"
+  },
+  {
+   "id": "hotel_uebernachtung",
+   "group": "Reisen",
+   "name": "Hotel-Übernachtung (2–3 Nächte)",
+   "status": "will",
+   "pattern": "nächte|übernachtung\\w*|\\bhotel\\w*"
+  },
+  {
+   "id": "fernreise",
+   "group": "Reisen",
+   "name": "Fernreise (Malediven, Bali, Thailand …)",
+   "status": "will",
+   "pattern": "malediven|\\bbali\\b|thailand|seychellen|las vegas|new york|\\bjapan\\b|sri-lanka|rundreise|marokko|guatemala|namibia|lappland|teneriffa|fuerteventura"
+  },
+  {
+   "id": "staedtereise",
+   "group": "Reisen",
+   "name": "Städtereise",
+   "status": "will",
+   "pattern": "städtereise|städtetrip|barcelona|sevilla|amalfi|\\bhamburg\\b|münchen|\\bberlin\\b|\\bjena\\b|dublin"
+  },
+  {
+   "id": "kreuzfahrt_flussreise_hausboot",
+   "group": "Reisen",
+   "name": "Kreuzfahrt, Flussreise & Hausboot",
+   "status": "raus",
+   "pattern": "kreuzfahrt\\w*|\\baida\\b|hurtigruten|mein schiff|hapag|flussreise|hausboot\\w*|le boat"
+  },
+  {
+   "id": "skiurlaub_winterreise",
+   "group": "Reisen",
+   "name": "Skiurlaub & Winterreise",
+   "status": "raus",
+   "pattern": "skiurlaub|ski-reise|skipass\\w*|skigebiet|heliskiing|\\biglu\\b"
+  },
+  {
+   "id": "reisegutscheine",
+   "group": "Reisen",
+   "name": "Reisegutscheine (ohne Personenbindung)",
+   "status": "will",
+   "pattern": "reisegutschein\\w*|dertour|tui-reise|urlaubsgutschein\\w*"
+  },
+  {
+   "id": "radio_anruf",
+   "group": "Teilnahmeweise",
+   "name": "Radio-Gewinnspiele mit Anruf/Hotline",
+   "status": "raus",
+   "pattern": "\\bradio\\b|\\bantenne\\b|\\benergy\\b|\\bö3\\b|\\bfm\\b",
+   "and": "\\banruf\\w*|\\banrufen\\b|\\bhotline\\b|\\btelefon\\w*|ruf(?:t)? an\\b"
+  }
+ ]
+}

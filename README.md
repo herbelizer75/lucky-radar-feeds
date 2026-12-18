@@ -72,3 +72,16 @@ Profil), `finish` arbeitet die Ortsprüfung des Hilfsagenten ein und erzeugt die
 - Gewinnwert (`value`) kommt zusätzlich aus Aktions-/Bedingungstext (`enrich.money_page`, nur im Zusammenhang mit „Wert“/„Hauptgewinn“/„Gesamtwert“).
 - Einstellung `accountWorth` (Dashboard, Standard 1000 €): `to_comps` behält Aktionen, deren einziger Ausschlussgrund „Konto nötig“ ist, ab diesem Gewinnwert als „Selbst prüfen“ (`to_comps.account_worth`).
 - Englische Teilnahmeregeln („worldwide“, „residents of Germany“, „US residents only“) sind in `rules.json` (`de`, `atch_only`).
+
+
+## Themen-Vorfilter (`topics.py`, `topics.json`)
+
+Themen-Wolken nach Auswahl des Nutzers (2026-12-18): je Thema `status` raus / will / egal und ein Muster für Titel und Kurztext
+(optional `and` = zweites Muster muss auch treffen, `skip` = Satzmuster, die nie zählen, `"on": false` schaltet ein Thema ab).
+Entscheidung je Eintrag (`topics.assess`): mindestens ein Raus-Treffer und kein Will-Treffer → aussortiert mit Grund „Thema: <Name>“;
+Raus und Will zugleich → bleibt, Vermerk `thema_konflikt`. Kalender/Mehrfach-Aktionen und Sammelseiten werden nie aussortiert.
+Der Schritt läuft im Vorfilter nach den bisherigen Ausschlüssen, also vor Seitenabruf und Vorprüfung.
+
+`mode` in `topics.json`: `dry` markiert nur (`topic_drop` auf Eintrag und Karte, Zähler in `status.json` › `prefilter` › `topics`),
+`live` sortiert wirklich aus. Probelauf gegen den Bestand: `python topics_check.py` (Zusammenfassung), `python topics_check.py thema ID`,
+`python topics_check.py konflikt`. Prüfsätze: `topics_corpus.json`; Tests: `python -m unittest test_topics`.
