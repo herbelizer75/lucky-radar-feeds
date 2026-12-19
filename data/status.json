@@ -4,37 +4,37 @@
    "url": "https://gewinnspielchecker.de/feed.xml",
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-19T00:28:28Z",
+   "last_ok": "2026-12-19T09:10:31Z",
    "in_feed": 50,
-   "new_last_run": 0,
+   "new_last_run": 34,
    "fails": 0,
    "urteile": {
-    "raus": 73,
-    "unklar": 49,
-    "ok": 116
+    "ok": 130,
+    "raus": 82,
+    "unklar": 57
    },
-   "ok_anteil": 0.49
+   "ok_anteil": 0.48
   },
   "4kleeblatt.de": {
    "url": "https://www.4kleeblatt.de/feed/",
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-19T00:28:28Z",
+   "last_ok": "2026-12-19T09:10:31Z",
    "in_feed": 30,
    "new_last_run": 4,
    "fails": 0,
    "urteile": {
+    "ok": 75,
     "unklar": 89,
-    "ok": 72,
     "raus": 9
    },
-   "ok_anteil": 0.42
+   "ok_anteil": 0.43
   },
   "gewinnspielwelt.de": {
    "url": "https://www.gewinnspielwelt.de/feed/",
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-19T00:28:28Z",
+   "last_ok": "2026-12-19T09:10:31Z",
    "in_feed": 20,
    "new_last_run": 0,
    "fails": 0,
@@ -49,7 +49,7 @@
    "url": "https://gewinnspiellotse.de/feed/",
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-19T00:28:28Z",
+   "last_ok": "2026-12-19T09:10:31Z",
    "in_feed": 10,
    "new_last_run": 0,
    "fails": 0,
@@ -62,12 +62,12 @@
   },
   "gewinnguide Adventskalender": {
    "url": "https://gewinnguide.de/gewinnspielkategorie/adventskalender/feed/",
-   "ok": true,
-   "error": null,
+   "ok": false,
+   "error": "ParseError: mismatched tag: line 93, column 2",
    "last_ok": "2026-12-19T00:28:28Z",
    "in_feed": 10,
    "new_last_run": 0,
-   "fails": 0,
+   "fails": 1,
    "urteile": {
     "unklar": 5,
     "ok": 8,
@@ -79,7 +79,7 @@
    "url": "https://www.mydealz.de/rss/gruppe/gewinnspiele",
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-19T00:28:28Z",
+   "last_ok": "2026-12-19T09:10:31Z",
    "in_feed": 30,
    "new_last_run": 0,
    "fails": 0,
@@ -92,9 +92,9 @@
    "url": "https://www.kostenlos.de/feed",
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-19T00:28:28Z",
+   "last_ok": "2026-12-19T09:10:31Z",
    "in_feed": 9,
-   "new_last_run": 1,
+   "new_last_run": 0,
    "fails": 0,
    "urteile": {
     "unklar": 28,
@@ -107,7 +107,7 @@
    "url": "https://frizzgehtaus.de/verlosung/index.rss",
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-19T00:28:28Z",
+   "last_ok": "2026-12-19T09:10:31Z",
    "in_feed": 0,
    "new_last_run": 0,
    "fails": 0,
@@ -120,7 +120,7 @@
    "url": "https://sensor-magazin.de/feed/",
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-19T00:28:28Z",
+   "last_ok": "2026-12-19T09:10:31Z",
    "in_feed": 10,
    "new_last_run": 0,
    "fails": 0,
@@ -131,22 +131,22 @@
    "url": "https://gewinnspielchecker.de/neueste-gewinnspiele/",
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-19T00:28:28Z",
-   "in_feed": 1792,
-   "new_last_run": 0,
+   "last_ok": "2026-12-19T09:10:31Z",
+   "in_feed": 1846,
+   "new_last_run": 76,
    "fails": 0,
    "urteile": {
-    "ok": 862,
-    "raus": 429,
-    "unklar": 284
+    "ok": 895,
+    "unklar": 304,
+    "raus": 444
    },
-   "ok_anteil": 0.55
+   "ok_anteil": 0.54
   },
   "kostenlos.de Liste": {
    "url": "https://www.kostenlos.de/gewinnspiele/page/{n}",
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-19T00:28:28Z",
+   "last_ok": "2026-12-19T09:10:31Z",
    "in_feed": 44,
    "new_last_run": 0,
    "fails": 0,
@@ -160,30 +160,30 @@
    "url": "Übersichtsseiten bewährter Veranstalter",
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-19T00:28:28Z",
-   "in_feed": 47,
-   "new_last_run": 13,
+   "last_ok": "2026-12-19T09:10:31Z",
+   "in_feed": 45,
+   "new_last_run": 8,
    "fails": 0,
    "besucht": 18,
-   "ohne_antwort": 2,
+   "ohne_antwort": 5,
    "urteile": {
-    "unklar": 11,
-    "raus": 25,
-    "ok": 67
+    "ok": 69,
+    "raus": 26,
+    "unklar": 13
    },
-   "ok_anteil": 0.65
+   "ok_anteil": 0.64
   }
  },
- "updated": "2026-12-19T00:28:28Z",
+ "updated": "2026-12-19T09:10:31Z",
  "prefilter": {
-  "kept": 2236,
-  "duplicates": 92,
+  "kept": 2343,
+  "duplicates": 104,
   "excluded": {
    "Social-Media-Teilnahme": 7,
    "abgelaufen": 177,
    "nur Kunden/Mitglieder": 11,
    "Konto/Registrierung nötig": 19,
-   "kein Gewinnspiel": 92,
+   "kein Gewinnspiel": 95,
    "Diskussionsbeitrag": 5,
    "Kauf/Kassenbon nötig": 9
   },
@@ -191,30 +191,30 @@
    "mode": "dry",
    "drop": {
     "Klassik, Jazz & Neujahrskonzerte": 13,
-    "Konzerte Pop/Rock & Festivals": 10,
+    "Konzerte Pop/Rock & Festivals": 11,
     "Kosmetik, Parfum & Pflege": 11,
     "Brett- & Kartenspiele, Puzzle": 11,
     "Klettern & Bergsport": 6,
     "Smartwatch & Wearables": 6,
     "Motorrad": 3,
-    "DVD, Blu-ray & Serien": 67,
-    "Spielzeug, LEGO & Fanpakete": 31,
+    "DVD, Blu-ray & Serien": 71,
+    "Spielzeug, LEGO & Fanpakete": 32,
     "Kino & Filmevents": 17,
-    "Fußball, Eishockey & andere Fan-Artikel": 13,
+    "Fußball, Eishockey & andere Fan-Artikel": 15,
     "Rasierer, Haarpflege & Bartpflege": 9,
     "Skiurlaub & Winterreise": 4,
     "Autos & Probefahrten": 13,
     "Sport-Tickets (live)": 1,
-    "Zoo & Tiererlebnis": 2,
-    "Romane, Krimis & Sachbücher": 64,
-    "Zirkus, Shows & Eisshows": 1,
+    "Zoo & Tiererlebnis": 4,
+    "Romane, Krimis & Sachbücher": 67,
+    "Zirkus, Shows & Eisshows": 4,
     "Pferd & Reiten": 4,
     "Fitness & Sportnahrung": 3,
     "Reiseführer & Bildbände": 21,
     "Yoga, Meditation & Esoterik": 1,
-    "Musik (CD, Vinyl, Merch)": 9,
+    "Musik (CD, Vinyl, Merch)": 10,
     "Kinder- & Bilderbücher, Hörspiele": 9,
-    "Theater, Musical & Revue": 5,
+    "Theater, Musical & Revue": 6,
     "Lose, Lotto & Rubbellose": 2,
     "Comedy, Kabarett & Lesungen": 4,
     "Verbraucher-Services (Immobilien, Versicherung)": 2,
@@ -228,23 +228,23 @@
     "E-Scooter": 1,
     "Jagd & Waffen": 1,
     "Geocaching, Windsurfen & Sport-Nische": 4,
-    "Baby & Kleinkind": 4,
+    "Baby & Kleinkind": 5,
     "Uhren & Schmuck": 2
    },
-   "konflikt": 133,
+   "konflikt": 143,
    "kalender": 111
   }
  },
  "enrich": {
-  "neu_geprueft": 16,
-  "geplant": 16,
+  "neu_geprueft": 108,
+  "geplant": 108,
   "urteile": {
-   "unklar": 536,
-   "ok": 1142,
-   "raus": 558
+   "ok": 1194,
+   "raus": 583,
+   "unklar": 566
   },
   "nachgetragen": 80,
-  "nachzutragen": 930
+  "nachzutragen": 850
  },
  "alerts": [
   "Region: sensor Mainz/Wiesbaden: liefert Einträge, aber keiner besteht den Vorfilter"
