@@ -3,6 +3,7 @@ name: Feeds sammeln
 on:
   schedule:
     - cron: "17 */3 * * *"   # alle 3 Stunden (UTC)
+    - cron: "30 5 * * *"     # fester Morgenlauf 05:30 UTC = 06:30 Winterzeit (07:30 Sommerzeit), damit die Cloud-Recherche um 08:00 frische Daten hat
   workflow_dispatch:
 
 permissions:
