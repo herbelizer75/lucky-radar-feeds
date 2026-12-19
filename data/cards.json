@@ -1,13 +1,756 @@
 {
 "schema": 1,
-"updated": "2026-12-19T19:06:36Z",
-"count": 2361,
+"updated": "2026-12-19T23:51:40Z",
+"count": 2372,
 "urteile": {
-"unklar": 568,
-"ok": 1202,
-"raus": 591
+"unklar": 576,
+"ok": 1201,
+"raus": 595
 },
 "cards": [
+{
+"link": "https://www.kostenlos.de/adventskalender-tuerchen-20",
+"source": "kostenlos.de",
+"first_seen": "2026-12-19T23:51:40Z",
+"title": "iPhone 16 am 4. Advent beim Kostenlos.de-Adventskalender gewinnen",
+"summary": "Heute ist bereits der 4. Advent und passend dazu haben wir einen richtig großen Gewinn für euch: Hinter Türchen Nummer 20 wartet ein Apple iPhone … weiterlesen>> Der Beitrag iPhone 16 am 4. Advent beim Kostenlos.de-Adve…",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Veranstalterseite nicht gelesen",
+"Teilnahme aus Deutschland nicht belegt",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": null,
+"terms_url": null,
+"domain": null,
+"page_title": null,
+"prize": "iPhone 16 am 4. Advent beim Kostenlos.de-Adventskalender",
+"cat": "Technik & Elektronik",
+"value": null,
+"count": null,
+"about": "Heute ist bereits der 4. Advent und passend dazu haben wir einen richtig großen Gewinn für euch: Hinter Türchen Nummer 20 wartet ein Apple iPhone",
+"ort": null,
+"deadline": null,
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": false,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"social_alt (Fundstelle): Der Versand des Newsletters ist jederzeit widerruflich (Abmeldung über den Abmelden-Link am Ende jedes Newsletters oder per E-Mail an [email protected] ) und erfolgt entsprechend unserer Datenschutzerklärung ."
+],
+"read": [
+"https://www.kostenlos.de/adventskalender-tuerchen-20"
+],
+"errors": [],
+"checked": "2026-12-19T23:53Z",
+"org_memory": null
+},
+{
+"link": "https://www.gewinnspielwelt.de/gewinnspiel/haribo-adventskalender-2026-5-000-e-aida-reisegutschein-und-340-weitere-preise/",
+"source": "gewinnspielwelt.de",
+"first_seen": "2026-12-19T23:51:40Z",
+"title": "HARIBO Adventskalender 2026: 5.000 € AIDA Reisegutschein und 340 weitere Preise",
+"summary": "Beim HARIBO Adventskalender 2026 erwarten dich insgesamt 341 attraktive Gewinnpakete. Als Hauptpreis winkt ein AIDA Reisegutschein im Wert von 5.000 € inklusive eines leckeren HARIBO Naschpakets. Darüber hinaus werden z…",
+"also": [],
+"flags": [
+"thema_konflikt"
+],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Teilnahme aus Deutschland nicht belegt",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [
+"Fundstelle nennt evtl. Kauf"
+],
+"schwach": false,
+"org": null,
+"org_url": "https://www.haribo.com/de-de/gewinnen/adventskalender",
+"terms_url": null,
+"domain": "haribo.com",
+"page_title": "HARIBO Adventskalender",
+"prize": "HARIBO Adventskalender 2026: 5.000 € AIDA Reisegutschein und 340 weitere Preise",
+"cat": "Reisen, Urlaub & Hotel",
+"value": 5000,
+"count": 340,
+"about": "Beim HARIBO Adventskalender 2026 erwarten dich insgesamt 341 attraktive Gewinnpakete. Als Hauptpreis winkt ein AIDA Reisegutschein im Wert von 5.000 € inklusive eines leckeren HARIBO Naschpakets. Darüber hinaus werden z…",
+"ort": null,
+"deadline": "2026-12-24",
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "täglich",
+"freq_satz": "Da du jeden Tag erneut mitmachen kannst, lohnt sich ein regelmäßiger Besuch des HARIBO Adventskalenders.",
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"purchase (Fundstelle): Ein Produktkauf oder die Eingabe eines Aktionscodes ist dabei nicht erforderlich.",
+"Frist: Dezember 2026 | von: Gewinnspielwelt-Team | läuft bis 24.12.2026 | verfügbar."
+],
+"read": [
+"https://www.gewinnspielwelt.de/gewinnspiel/haribo-adventskalender-2026-5-000-e-aida-reisegutschein-und-340-weitere-preise/",
+"https://www.haribo.com/de-de/gewinnen/adventskalender"
+],
+"errors": [],
+"checked": "2026-12-19T23:53Z",
+"org_memory": {
+"gesehen": 6,
+"ok": 5,
+"raus": 0
+}
+},
+{
+"link": "https://www.gewinnspielwelt.de/gewinnspiel/douglas-adventskalender-2026-67-beauty-preise-und-reisegutscheine-gewinnen/",
+"source": "gewinnspielwelt.de",
+"first_seen": "2026-12-19T23:51:40Z",
+"title": "Douglas Adventskalender 2026: 67 Beauty-Preise und Reisegutscheine gewinnen",
+"summary": "Beim Douglas Adventskalender 2026 erwarten dich insgesamt 67 attraktive Preise namhafter Marken. Neben exklusiven Kosmetikprodukten, Parfums, Schmuck und hochwertigen Beauty-Sets werden an Heiligabend vier DERTOUR Reise…",
+"also": [],
+"flags": [
+"thema_konflikt"
+],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Veranstalterseite nicht gelesen",
+"Teilnahme aus Deutschland nicht belegt"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": null,
+"terms_url": null,
+"domain": null,
+"page_title": null,
+"prize": "Douglas Adventskalender 2026: 67 Beauty-Preise und Reisegutscheine",
+"cat": "Reisen, Urlaub & Hotel",
+"value": null,
+"count": 67,
+"about": "Beim Douglas Adventskalender 2026 erwarten dich insgesamt 67 attraktive Preise namhafter Marken. Neben exklusiven Kosmetikprodukten, Parfums, Schmuck und hochwertigen Beauty-Sets werden an Heiligabend vier DERTOUR Reise…",
+"ort": null,
+"deadline": "2026-12-24",
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": false,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "täglich",
+"freq_satz": "Da hinter jedem Türchen eine eigenständige Verlosung steckt, kannst du jeden Tag erneut mitmachen.",
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Dezember 2026 | von: Gewinnspielwelt-Team | läuft bis 24.12.2026 | verfügbar."
+],
+"read": [
+"https://www.gewinnspielwelt.de/gewinnspiel/douglas-adventskalender-2026-67-beauty-preise-und-reisegutscheine-gewinnen/"
+],
+"errors": [
+"Aktion: HTTP 403"
+],
+"checked": "2026-12-19T23:53Z",
+"org_memory": null
+},
+{
+"link": "https://www.4kleeblatt.de/game7days-gewinnspiel-call-of-duty-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-19T23:51:40Z",
+"title": "GAME7DAYS Gewinnspiel: Call of Duty: Modern Warfare 4 für PS5 oder Xbox gewinnen",
+"summary": "Teilnahmeschluss 03.01.2027 · 2 × Call of Duty: Modern Warfare 4 (digital).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://game7days.de/2026/12/19/adventskalender-2026-tuerchen-19-call-of-duty-modern-warfare-4/",
+"terms_url": "https://game7days.de/2026/12/19/adventskalender-2026-tuerchen-19-call-of-duty-modern-warfare-4/",
+"domain": "game7days.de",
+"page_title": "Adventskalender 2026 Tag 19 – Modern Warfare 4 gewinnen",
+"prize": "Call of Duty: Modern Warfare 4 für PS5 oder Xbox – 2 × Call of Duty: Modern Warfare 4 (digital)",
+"cat": "Technik & Elektronik",
+"value": null,
+"count": 2,
+"about": null,
+"ort": null,
+"deadline": "2027-01-03",
+"method": null,
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"ended (Bedingungen): Weitere Artikel Skyforge: Xbox One Starter Packs – Gewinnspiel [beendet] .",
+"Frist: Teilnahmeschluss 03.01.2027 · 2 × Call of Duty: Modern Warfare 4 (digital)."
+],
+"read": [
+"https://www.4kleeblatt.de/game7days-gewinnspiel-call-of-duty-gewinnen/",
+"https://game7days.de/2026/12/19/adventskalender-2026-tuerchen-19-call-of-duty-modern-warfare-4/"
+],
+"errors": [],
+"checked": "2026-12-19T23:53Z",
+"org_memory": {
+"gesehen": 20,
+"ok": 16,
+"raus": 1
+}
+},
+{
+"link": "https://www.4kleeblatt.de/game7days-gewinnspiel-street-fighter-oder-mutiny-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-19T23:51:40Z",
+"title": "GAME7DAYS Gewinnspiel: Street Fighter und MUTINY als Heimkino-Preise gewinnen",
+"summary": "Teilnahmeschluss 03.01.2027 · 4 × Apple-TV-Code Street Fighter, 1 × DVD und 1 × Blu-ray MUTINY.",
+"also": [],
+"flags": [
+"thema_konflikt"
+],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://game7days.de/2026/12/18/adventskalender-2026-tuerchen-18-street-fighter-mutiny/",
+"terms_url": "https://game7days.de/2026/12/18/adventskalender-2026-tuerchen-18-street-fighter-mutiny/",
+"domain": "game7days.de",
+"page_title": "Adventskalender 2026 Tag 18 – Street Fighter und MUTINY gewinnen",
+"prize": "Street Fighter und MUTINY als Heimkino-Preise – 4 × Apple-TV-Code Street Fighter, 1 × DVD und 1 × Blu-ray MUTINY",
+"cat": "Reisen, Urlaub & Hotel",
+"value": null,
+"count": 4,
+"about": null,
+"ort": null,
+"deadline": "2027-01-03",
+"method": null,
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"ended (Bedingungen): Gewinnspiel: Cloud Pirates [beendet] .",
+"Frist: Teilnahmeschluss 03.01.2027 · 4 × Apple-TV-Code Street Fighter, 1 × DVD und 1 × Blu-ray MUTINY."
+],
+"read": [
+"https://www.4kleeblatt.de/game7days-gewinnspiel-street-fighter-oder-mutiny-gewinnen/",
+"https://game7days.de/2026/12/18/adventskalender-2026-tuerchen-18-street-fighter-mutiny/"
+],
+"errors": [],
+"checked": "2026-12-19T23:53Z",
+"org_memory": {
+"gesehen": 20,
+"ok": 16,
+"raus": 1
+}
+},
+{
+"link": "https://www.4kleeblatt.de/game7days-gewinnspiel-wild-west-pioneers-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-19T23:51:40Z",
+"title": "GAME7DAYS Gewinnspiel: PC-Spiel Wild West Pioneers zweimal gewinnen",
+"summary": "Teilnahmeschluss 03.01.2027 · 2 × Wild West Pioneers (PC, digital).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://game7days.de/2026/12/17/adventskalender-2026-tuerchen-17-wild-west-pioneers/",
+"terms_url": "https://game7days.de/2026/12/17/adventskalender-2026-tuerchen-17-wild-west-pioneers/",
+"domain": "game7days.de",
+"page_title": "Adventskalender 2026 Tag 17 – Wild West Pioneers gewinnen",
+"prize": "PC-Spiel Wild West Pioneers zweimal – 2 × Wild West Pioneers (PC, digital)",
+"cat": "Familienerlebnisse",
+"value": null,
+"count": 2,
+"about": null,
+"ort": null,
+"deadline": "2027-01-03",
+"method": null,
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss 03.01.2027 · 2 × Wild West Pioneers (PC, digital)."
+],
+"read": [
+"https://www.4kleeblatt.de/game7days-gewinnspiel-wild-west-pioneers-gewinnen/",
+"https://game7days.de/2026/12/17/adventskalender-2026-tuerchen-17-wild-west-pioneers/"
+],
+"errors": [],
+"checked": "2026-12-19T23:53Z",
+"org_memory": {
+"gesehen": 20,
+"ok": 16,
+"raus": 1
+}
+},
+{
+"link": "https://www.4kleeblatt.de/gipfelfieber-gewinnspiel-deuter-rucksack-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-19T23:51:40Z",
+"title": "Gipfelfieber Gewinnspiel: Deuter-Rucksack UP Sydney gewinnen",
+"summary": "Teilnahmeschluss 23.12.2026 · 1 × Rucksack Deuter UP Sydney (22 l).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://gipfelfieber.com/outdoor-adventskalender-2026-19/",
+"terms_url": "https://gipfelfieber.com/outdoor-adventskalender-teilnahmebedingungen/",
+"domain": "gipfelfieber.com",
+"page_title": "Outdoor Adventskalender 2026: Chiemsee-Alpenland entdecken",
+"prize": "Deuter-Rucksack UP Sydney – 1 × Rucksack Deuter UP Sydney (22 l)",
+"cat": "Familienerlebnisse",
+"value": null,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2026-12-23",
+"method": null,
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "andreas@gipfelfieber.com",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss ist am 23.12.2026, 23:59 Uhr."
+],
+"read": [
+"https://www.4kleeblatt.de/gipfelfieber-gewinnspiel-deuter-rucksack-gewinnen/",
+"https://gipfelfieber.com/outdoor-adventskalender-2026-19/",
+"https://gipfelfieber.com/outdoor-adventskalender-teilnahmebedingungen/"
+],
+"errors": [],
+"checked": "2026-12-19T23:53Z",
+"org_memory": {
+"gesehen": 13,
+"ok": 9,
+"raus": 4
+}
+},
+{
+"link": "https://www.4kleeblatt.de/gipfelfieber-gewinnspiel-wandersocken-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-19T23:51:40Z",
+"title": "Gipfelfieber Gewinnspiel: Fünf Paar Wandersocken von Wrightsock gewinnen",
+"summary": "Teilnahmeschluss 22.12.2026 · 5 × Paar Wandersocken Wrightsock Stride.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://gipfelfieber.com/outdoor-adventskalender-2026-18/",
+"terms_url": "https://gipfelfieber.com/outdoor-adventskalender-teilnahmebedingungen/",
+"domain": "gipfelfieber.com",
+"page_title": "Outdoor Adventskalender 2026: WRIGHTSOCK Socken gewinnen",
+"prize": "Fünf Paar Wandersocken von Wrightsock – 5 × Paar Wandersocken Wrightsock Stride",
+"cat": "Familienerlebnisse",
+"value": null,
+"count": 5,
+"about": null,
+"ort": null,
+"deadline": "2026-12-22",
+"method": null,
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "andreas@gipfelfieber.com",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss ist am 22.12.2026, 23:59 Uhr."
+],
+"read": [
+"https://www.4kleeblatt.de/gipfelfieber-gewinnspiel-wandersocken-gewinnen/",
+"https://gipfelfieber.com/outdoor-adventskalender-2026-18/",
+"https://gipfelfieber.com/outdoor-adventskalender-teilnahmebedingungen/"
+],
+"errors": [],
+"checked": "2026-12-19T23:53Z",
+"org_memory": {
+"gesehen": 13,
+"ok": 9,
+"raus": 4
+}
+},
+{
+"link": "https://www.4kleeblatt.de/gipfelfieber-gewinnspiel-merino-outdoorpaket-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-19T23:51:40Z",
+"title": "Gipfelfieber Gewinnspiel: Merino-Outdoorpaket von Alpenwert gewinnen",
+"summary": "Teilnahmeschluss 21.12.2026 · 1 × Alpenwert-Ausrüstungspaket (über 360 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://gipfelfieber.com/outdoor-adventskalender-2026-17/",
+"terms_url": "https://gipfelfieber.com/outdoor-adventskalender-teilnahmebedingungen/",
+"domain": "gipfelfieber.com",
+"page_title": "Outdoor Adventskalender 2026: Merino-Skisocken von Alpenwert",
+"prize": "Merino-Outdoorpaket von Alpenwert – 1 × Alpenwert-Ausrüstungspaket (über 360 €)",
+"cat": "Familienerlebnisse",
+"value": 360,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2026-12-21",
+"method": null,
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "andreas@gipfelfieber.com",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss ist am 21.12.2026, 23:59 Uhr."
+],
+"read": [
+"https://www.4kleeblatt.de/gipfelfieber-gewinnspiel-merino-outdoorpaket-gewinnen/",
+"https://gipfelfieber.com/outdoor-adventskalender-2026-17/",
+"https://gipfelfieber.com/outdoor-adventskalender-teilnahmebedingungen/"
+],
+"errors": [],
+"checked": "2026-12-19T23:53Z",
+"org_memory": {
+"gesehen": 13,
+"ok": 9,
+"raus": 4
+}
+},
+{
+"link": "https://www.gewinnspielwelt.de/gewinnspiel/o2-adventskalender-2026/",
+"source": "gewinnspielwelt.de",
+"first_seen": "2026-12-19T23:51:40Z",
+"title": "O2 Adventskalender 2026: Nintendo Switch 2 und 13 weitere Preise gewinnen",
+"summary": "Beim O2 Adventskalender 2026 warten insgesamt 14 attraktive Gewinne auf dich. Neben einem umfangreichen Nintendo Switch 2 Paket werden Gesellschaftsspiele, ein LEGO-Set und weitere Sachpreise verlost. Je mehr Adventskal…",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "raus",
+"why": [
+"Social Media",
+"abgelaufen"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://hilfe.o2online.de/p/adventskalender-2026",
+"terms_url": "https://hilfe.o2online.de/dokumente-und-teilnahmebedingungen-85",
+"domain": "o2online.de",
+"page_title": "Adventskalender 2026 | O₂ Community",
+"prize": "O2 Adventskalender 2026: Nintendo Switch 2 und 13 weitere Preise",
+"cat": "Reisen, Urlaub & Hotel",
+"value": null,
+"count": 13,
+"about": "Beim O2 Adventskalender 2026 warten insgesamt 14 attraktive Gewinne auf dich. Neben einem umfangreichen Nintendo Switch 2 Paket werden Gesellschaftsspiele, ein LEGO-Set und weitere Sachpreise verlost. Je mehr Adventskal…",
+"ort": null,
+"deadline": "2022-03-10",
+"method": null,
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://hilfe.o2online.de/member/forgotPassword",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"social (Bedingungen): Die Teilnehmer nehmen teil, indem sie in den Kommentaren unter dem entsprechenden Communitybeitrag die Frage beantworten, auf welchen TV-Klassiker, den sie mit o2 TV sehen können, sie sich freuen und dazu ein Bild ihres…",
+"purchase (Bedingungen): Tauschprämie ist eine Registrierung des Aktions- und des Altgerätes unter samsung.de/galaxy-tauschaktion bis spätestens 30.09.2022 (Ausschlussfrist) unter Angabe der Kontaktdaten, des Bestell-/Kaufbelegs und der IMEI…",
+"Frist: Hier symbolisch eingesetzte Empfangsbalken sindauf Mobilfunkgeräten nur ein Indikator für die örtliche Signalstärke des Netzes. **Aktion gilt bei (Vor-)Bestellung bis 10.3.2022."
+],
+"read": [
+"https://www.gewinnspielwelt.de/gewinnspiel/o2-adventskalender-2026/",
+"https://hilfe.o2online.de/p/adventskalender-2026",
+"https://hilfe.o2online.de/dokumente-und-teilnahmebedingungen-85"
+],
+"errors": [],
+"checked": "2026-12-19T23:53Z",
+"org_memory": {
+"gesehen": 1,
+"ok": 0,
+"raus": 1
+}
+},
+{
+"link": "https://www.gewinnspielwelt.de/gewinnspiel/kribbelbunt-adventskalender-2026/",
+"source": "gewinnspielwelt.de",
+"first_seen": "2026-12-19T23:51:40Z",
+"title": "Kribbelbunt Adventskalender 2026 – Tolle Preise für die ganze Familie gewinnen",
+"summary": "Der Kribbelbunt Adventskalender 2026 versüßt dir und deiner Familie die Vorweihnachtszeit mit zahlreichen Gewinnchancen. Hinter 24 Türchen verbergen sich abwechslungsreiche Sachpreise für Kinder und Erwachsene. Neben Sp…",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://www.kribbelbunt.de/gewinnspiele-1/weihnachtsgewinnspiel-2026/",
+"terms_url": "https://www.kribbelbunt.de/teilnahmebedingungen/",
+"domain": "kribbelbunt.de",
+"page_title": "Weihnachtsgewinnspiel 2026 | Kribbelbunt - Rezepte für Familien, basteln mit Kindern, Bastelanleitung, Ausmalbilder u.v.",
+"prize": "Kribbelbunt Adventskalender 2026 – Tolle Preise für die ganze Familie",
+"cat": "Reisen, Urlaub & Hotel",
+"value": null,
+"count": null,
+"about": "Der Kribbelbunt Adventskalender 2026 versüßt dir und deiner Familie die Vorweihnachtszeit mit zahlreichen Gewinnchancen. Hinter 24 Türchen verbergen sich abwechslungsreiche Sachpreise für Kinder und Erwachsene. Neben Sp…",
+"ort": null,
+"deadline": "2026-12-24",
+"method": "post",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"social_alt (Bedingungen): Die Einwilligung kann jederzeit über den Abmeldelink im Newsletter oder per E-Mail widerrufen werden.",
+"post (Bedingungen): Die Gewinne werden an die Postanschrift des Gewinners per Post versandt.",
+"Frist: In unserem Weihnachts-Gewinnspiel für Familien verlosen wir vom 01.12. bis 24.12.2026 jeden Tag neue tolle Gewinne."
+],
+"read": [
+"https://www.gewinnspielwelt.de/gewinnspiel/kribbelbunt-adventskalender-2026/",
+"https://www.kribbelbunt.de/gewinnspiele-1/weihnachtsgewinnspiel-2026/",
+"https://www.kribbelbunt.de/teilnahmebedingungen/"
+],
+"errors": [],
+"checked": "2026-12-19T23:53Z",
+"org_memory": {
+"gesehen": 3,
+"ok": 1,
+"raus": 0
+}
+},
 {
 "link": "https://www.4kleeblatt.de/leben-erziehen-gewinnspiel-familien-kurzurlaub-gewinnen/",
 "source": "4kleeblatt.de",
@@ -29863,7 +30606,7 @@
 "errors": [],
 "checked": "2026-12-18T12:46Z",
 "org_memory": {
-"gesehen": 5,
+"gesehen": 6,
 "ok": 5,
 "raus": 0
 }
@@ -30210,7 +30953,7 @@
 "errors": [],
 "checked": "2026-12-18T12:46Z",
 "org_memory": {
-"gesehen": 5,
+"gesehen": 6,
 "ok": 5,
 "raus": 0
 }
@@ -50117,8 +50860,8 @@
 "errors": [],
 "checked": "2026-12-17T22:06Z",
 "org_memory": {
-"gesehen": 17,
-"ok": 13,
+"gesehen": 20,
+"ok": 16,
 "raus": 1
 }
 },
@@ -51655,8 +52398,8 @@
 "checked": "2026-12-17T22:06Z",
 "org_memory": {
 "gesehen": 2,
-"ok": 2,
-"raus": 0
+"ok": 1,
+"raus": 1
 }
 },
 {
@@ -72360,8 +73103,8 @@
 "errors": [],
 "checked": "2026-12-17T18:05Z",
 "org_memory": {
-"gesehen": 17,
-"ok": 13,
+"gesehen": 20,
+"ok": 16,
 "raus": 1
 }
 },
@@ -84546,8 +85289,8 @@
 "errors": [],
 "checked": "2026-12-17T09:54Z",
 "org_memory": {
-"gesehen": 17,
-"ok": 13,
+"gesehen": 20,
+"ok": 16,
 "raus": 1
 }
 },
@@ -84604,8 +85347,8 @@
 "errors": [],
 "checked": "2026-12-17T09:54Z",
 "org_memory": {
-"gesehen": 17,
-"ok": 13,
+"gesehen": 20,
+"ok": 16,
 "raus": 1
 }
 },
@@ -84662,8 +85405,8 @@
 "errors": [],
 "checked": "2026-12-17T09:54Z",
 "org_memory": {
-"gesehen": 17,
-"ok": 13,
+"gesehen": 20,
+"ok": 16,
 "raus": 1
 }
 },
@@ -84720,8 +85463,8 @@
 "errors": [],
 "checked": "2026-12-17T09:54Z",
 "org_memory": {
-"gesehen": 17,
-"ok": 13,
+"gesehen": 20,
+"ok": 16,
 "raus": 1
 }
 },
@@ -86399,7 +87142,7 @@
 "errors": [],
 "checked": "2026-12-17T01:49Z",
 "org_memory": {
-"gesehen": 5,
+"gesehen": 6,
 "ok": 5,
 "raus": 0
 }
@@ -92130,7 +92873,7 @@
 "errors": [],
 "checked": "2026-12-17T01:53Z",
 "org_memory": {
-"gesehen": 5,
+"gesehen": 6,
 "ok": 5,
 "raus": 0
 }
@@ -96299,8 +97042,8 @@
 "errors": [],
 "checked": "2026-12-17T01:57Z",
 "org_memory": {
-"gesehen": 17,
-"ok": 13,
+"gesehen": 20,
+"ok": 16,
 "raus": 1
 }
 },
@@ -96363,8 +97106,8 @@
 "errors": [],
 "checked": "2026-12-17T01:57Z",
 "org_memory": {
-"gesehen": 17,
-"ok": 13,
+"gesehen": 20,
+"ok": 16,
 "raus": 1
 }
 },
@@ -96421,8 +97164,8 @@
 "errors": [],
 "checked": "2026-12-17T01:57Z",
 "org_memory": {
-"gesehen": 17,
-"ok": 13,
+"gesehen": 20,
+"ok": 16,
 "raus": 1
 }
 },
@@ -96479,8 +97222,8 @@
 "errors": [],
 "checked": "2026-12-17T01:57Z",
 "org_memory": {
-"gesehen": 17,
-"ok": 13,
+"gesehen": 20,
+"ok": 16,
 "raus": 1
 }
 },
@@ -96551,8 +97294,8 @@
 "errors": [],
 "checked": "2026-12-17T01:57Z",
 "org_memory": {
-"gesehen": 10,
-"ok": 6,
+"gesehen": 13,
+"ok": 9,
 "raus": 4
 }
 },
@@ -96625,8 +97368,8 @@
 "errors": [],
 "checked": "2026-12-17T01:57Z",
 "org_memory": {
-"gesehen": 10,
-"ok": 6,
+"gesehen": 13,
+"ok": 9,
 "raus": 4
 }
 },
@@ -96697,8 +97440,8 @@
 "errors": [],
 "checked": "2026-12-17T01:57Z",
 "org_memory": {
-"gesehen": 10,
-"ok": 6,
+"gesehen": 13,
+"ok": 9,
 "raus": 4
 }
 },
@@ -97480,8 +98223,8 @@
 "errors": [],
 "checked": "2026-12-16T19:28Z",
 "org_memory": {
-"gesehen": 10,
-"ok": 6,
+"gesehen": 13,
+"ok": 9,
 "raus": 4
 }
 },
@@ -108818,7 +109561,7 @@
 "warn": [],
 "schwach": false,
 "org": "MDR Sachsenradio",
-"org_url": "https://www.mdr.de/sachsenradio/programm/aktionen/teilnahmebedingungen-adventskalender-holzkunst-erzgebirge-100.html",
+"org_url": "https://www.mdr.de/sachsenradio/programm/aktionen",
 "terms_url": null,
 "domain": "mdr.de",
 "page_title": "Teilnahmebedingungen für den Sachsenradio-Adventskalender 2026 | mdr.de",
@@ -108864,7 +109607,7 @@
 },
 "form_read": true,
 "lokal": false,
-"link_hinweis": null,
+"link_hinweis": "gefunden",
 "belege": [
 "Verzeichnis: Alle personenbezogenen Daten werden ausschließlich zum Zwecke der Abwicklung des Gewinnspiels verwendet und nicht an Dritte weitergegeben.",
 "Frist: Im Programm von MDR SACHSEN - Das Sachsenradio wird im Zeitraum vom 01.12.2026 bis zum 24.12.2026 täglich im Frühprogramm \"Guten Morgen Sachsen\" zwischen 5 und 10 Uhr das Gewinspiel Adventskalender durchgeführt."
@@ -109455,7 +110198,7 @@
 "link_hinweis": null,
 "belege": [
 "Verzeichnis: „Die Stadtwerke Düsseldorf geben diese gespeicherten Daten nicht an Dritte weiter und verwenden sie nicht zu anderen als den für das Gewinnspiel erforderlichen Zwecken.",
-"customer_only (Aktionsseite): Zählerstand mitteilen ."
+"customer_only (Bedingungen): Zählerstand mitteilen ."
 ],
 "read": [
 "https://gewinnspielchecker.de/gewinnspiel/stadtwerke-duesseldorf-adventskalender-2026-5190/",
@@ -109532,7 +110275,7 @@
 "belege": [
 "Verzeichnis: „Die bei diesem Tippspiel gemachten Angaben werden nur zum Zwecke des Gewinnspiels verwendet.",
 "ended (Aktionsseite): Nach 23:59 ist eine Teilnahme am jeweiligen Türchen nicht mehr möglich!",
-"email (Aktionsseite): Bei Fragen sendet bitte eine E-Mail an m.gepp@brauerei-schoenram.de ."
+"email (Bedingungen): Bei Fragen sendet bitte eine E-Mail an m.gepp@brauerei-schoenram.de ."
 ],
 "read": [
 "https://gewinnspielchecker.de/gewinnspiel/schoenramer-brauerei-adventskalender-2026-5200/",
@@ -109773,7 +110516,7 @@
 "embed": null,
 "embed_url": null,
 "mailto": null,
-"action": "https://www.breitsamer.de/online-adventskalender-2026/#wpcf7-f14820-p51699-o1",
+"action": "https://www.breitsamer.de/online-adventskalender-2026/#wpcf7-f14820-p51745-o1",
 "aufwand": "gering"
 },
 "form_read": true,
@@ -115433,7 +116176,7 @@
 "checked": "2026-12-16T11:07Z",
 "org_memory": {
 "gesehen": 2,
-"ok": 1,
+"ok": 0,
 "raus": 0
 }
 },
@@ -121656,8 +122399,8 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 17,
-"ok": 13,
+"gesehen": 20,
+"ok": 16,
 "raus": 1
 }
 },
@@ -121714,8 +122457,8 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 17,
-"ok": 13,
+"gesehen": 20,
+"ok": 16,
 "raus": 1
 }
 },
@@ -121772,8 +122515,8 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 17,
-"ok": 13,
+"gesehen": 20,
+"ok": 16,
 "raus": 1
 }
 },
@@ -121846,8 +122589,8 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 10,
-"ok": 6,
+"gesehen": 13,
+"ok": 9,
 "raus": 4
 }
 },
@@ -121920,8 +122663,8 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 10,
-"ok": 6,
+"gesehen": 13,
+"ok": 9,
 "raus": 4
 }
 },
@@ -121994,8 +122737,8 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 10,
-"ok": 6,
+"gesehen": 13,
+"ok": 9,
 "raus": 4
 }
 },
@@ -122066,8 +122809,8 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 10,
-"ok": 6,
+"gesehen": 13,
+"ok": 9,
 "raus": 4
 }
 },
@@ -128630,8 +129373,10 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "ok",
-"why": [],
+"verdict": "raus",
+"why": [
+"Nur für Kunden"
+],
 "warn": [],
 "schwach": false,
 "org": "EWE Aktiengesellschaft",
@@ -128668,6 +129413,7 @@
 "lokal": false,
 "link_hinweis": null,
 "belege": [
+"customer_only (Bedingungen): Zählerstand melden .",
 "Frist: Teilnahmeschluss: 31.12.2026, 23:59 Uhr ."
 ],
 "read": [
@@ -128678,8 +129424,8 @@
 "checked": "2026-12-16T10:45Z",
 "org_memory": {
 "gesehen": 2,
-"ok": 2,
-"raus": 0
+"ok": 1,
+"raus": 1
 }
 },
 {
@@ -128702,7 +129448,7 @@
 "page_title": "Farbstarke Gewinnspiele und frühere Preisträgerinnen",
 "prize": "Gudrun Sjödén Gutscheine",
 "cat": "Einkaufsgutscheine",
-"value": null,
+"value": 199,
 "count": null,
 "about": null,
 "ort": null,
@@ -128948,7 +129694,18 @@
 "mehrfach": null,
 "freq": "einmalig",
 "freq_satz": "Preis Laepoca-Cocktailset Wert Geschätzter Wert: 30 € Teilnahme aus Deutschland ja · Österreich ja · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig nein Konto nötig nein Mehrfach teilne…",
-"formular": null,
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "team@laepoca.de",
+"aufwand": "gering"
+},
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -129087,7 +129844,7 @@
 "page_title": "Gewinnspiel AlpakaZeit 2026 - Alpakaerlebnis teilen & gewinnen",
 "prize": "Waytalla Alpaka-Wanderung",
 "cat": "Sonstiges",
-"value": null,
+"value": 165,
 "count": null,
 "about": null,
 "ort": null,
@@ -129154,9 +129911,13 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "ok",
-"why": [],
-"warn": [],
+"verdict": "unklar",
+"why": [
+"Hinweise prüfen"
+],
+"warn": [
+"Link führt nur zu den Teilnahmebedingungen"
+],
 "schwach": false,
 "org": "myMuesli",
 "org_url": "https://nl.mymuesli.com/de/pages/teilnahmebedingungen-mymuesli-adventskalender-2026",
@@ -129205,7 +129966,7 @@
 },
 "form_read": true,
 "lokal": false,
-"link_hinweis": null,
+"link_hinweis": "nur_bedingungen",
 "belege": [
 "Frist: Der Kaufzeitraum der Adventskalender erstreckt sich vom 01.10.2026 bis zum 31.12.2026."
 ],
@@ -129217,7 +129978,7 @@
 "checked": "2026-12-16T10:46Z",
 "org_memory": {
 "gesehen": 1,
-"ok": 1,
+"ok": 0,
 "raus": 0
 }
 },
@@ -129354,7 +130115,8 @@
 "topic_drop": null,
 "verdict": "raus",
 "why": [
-"Konto nötig"
+"Konto nötig",
+"Aufwand zu groß"
 ],
 "warn": [],
 "schwach": false,
@@ -129365,7 +130127,7 @@
 "page_title": "Deine Meinung zählt! | SATURN",
 "prize": "Saturn 300-€-Coupon",
 "cat": "Sonstiges",
-"value": null,
+"value": 100,
 "count": null,
 "about": null,
 "ort": null,
@@ -129596,8 +130358,10 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "ok",
-"why": [],
+"verdict": "raus",
+"why": [
+"Nur für Kunden"
+],
 "warn": [],
 "schwach": false,
 "org": "Hilton Honors",
@@ -129647,7 +130411,9 @@
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
-"belege": [],
+"belege": [
+"customer_only (Bedingungen): Das Besondere: Teilnahmeberechtigt sind ausschließlich Mitglieder mit Wohnsitz in Deutschland und dem Vereinigten Königreich."
+],
 "read": [
 "https://gewinnspielchecker.de/gewinnspiel/hilton-honors-1-mio-punkte-3311/",
 "https://www.upgradeguru.de/hilton-honors-punkte-gewinnen-1-million-im-pot/"
@@ -129656,8 +130422,8 @@
 "checked": "2026-12-16T10:46Z",
 "org_memory": {
 "gesehen": 1,
-"ok": 1,
-"raus": 0
+"ok": 0,
+"raus": 1
 }
 },
 {
@@ -129774,6 +130540,7 @@
 "Verzeichnis: Für die ordnungsgemäße Abwicklung des Gewinnspiels (Zusendung der Gewinne) ist eine Weitergabe der Daten (Name und Adresse der Gewinner) an den für die Zustellung der Ware beauftragten Transportdienstleister erforderlic…",
 "ended (Bedingungen): Eine Teilnahme am Gewinnspiel ist damit nicht mehr möglich.",
 "email (Bedingungen): Der Teilnehmer ist berechtigt, von der Teilnahme am Gewinnspiel jederzeit durch E-Mail mit dem Betreff „Produktbewertung Löschung persönlicher Daten“ an info at vertrieb.kaercher.com zurückzutreten und die Löschung sein…",
+"effort (Aktionsseite): Im Anschluss erhalten Sie eine E-Mail inklusive Ihrer abgegebenen Bewertung.",
 "Frist: Aktionszeitraum ist vom 01.01.2026 bis einschließlich 31.12.2026."
 ],
 "read": [
@@ -130145,8 +130912,10 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "ok",
-"why": [],
+"verdict": "raus",
+"why": [
+"Aufwand zu groß"
+],
 "warn": [],
 "schwach": false,
 "org": "Waldhaus Bier",
@@ -130200,7 +130969,8 @@
 "belege": [
 "social_alt (Bedingungen): Für die Durchführung der Aktion verarbeitet der Veranstalter personenbezogene Daten der Teilnehmenden, insbesondere Name, Geburtsdatum, Anschrift, E-Mail-Adresse sowie die für die Teilnahme und Gewinnabwicklung erforder…",
 "news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
-"post (Bedingungen): Die vollständige Sammlung der Aktionskronkorken kann unter der Angabe des Stichworts “Kronkorkenjagd” per Post oder persönlich (Montag bis Freitag, zwischen 7 –12 und 13 –16 Uhr) in Waldhaus, Adresse siehe unter 1., ein…"
+"post (Bedingungen): Die vollständige Sammlung der Aktionskronkorken kann unter der Angabe des Stichworts “Kronkorkenjagd” per Post oder persönlich (Montag bis Freitag, zwischen 7 –12 und 13 –16 Uhr) in Waldhaus, Adresse siehe unter 1., ein…",
+"effort (Bedingungen): Um an der Verlosung teilzunehmen, müssen Teilnehmende die Aktionskronkorken sammeln und daraus vollständig das Wort “ NATURHOPFEN ” bilden."
 ],
 "read": [
 "https://gewinnspielchecker.de/gewinnspiel/waldhaus-bier-kronkorkenjagd-10-freibier-gewinnen-3436/",
@@ -130211,8 +130981,8 @@
 "checked": "2026-12-16T10:46Z",
 "org_memory": {
 "gesehen": 1,
-"ok": 1,
-"raus": 0
+"ok": 0,
+"raus": 1
 }
 },
 {
@@ -130285,9 +131055,13 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "ok",
-"why": [],
-"warn": [],
+"verdict": "unklar",
+"why": [
+"Hinweise prüfen"
+],
+"warn": [
+"Link führt nur zu den Teilnahmebedingungen"
+],
 "schwach": false,
 "org": "CITY DOG",
 "org_url": "https://www.citydog24.de/city-dog-adventskalender-teilnahmebedingungen/",
@@ -130336,7 +131110,7 @@
 },
 "form_read": true,
 "lokal": false,
-"link_hinweis": null,
+"link_hinweis": "nur_bedingungen",
 "belege": [
 "social_alt (Aktionsseite): Hinter den Türchen wird der Teilnehmer um die Angabe der zur Durchführung des Gewinnspiels benötigten Daten wie Vor- und Zuname, Adresse, Telefonnummer, E-Mail-Adresse sowie das jeweilige Stichwort und gegebenenfalls de…",
 "news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
@@ -130350,7 +131124,7 @@
 "checked": "2026-12-16T10:47Z",
 "org_memory": {
 "gesehen": 1,
-"ok": 1,
+"ok": 0,
 "raus": 0
 }
 },
@@ -130374,7 +131148,7 @@
 "page_title": "Dein Moment – Dein Wein: Gewinne eine Genussreise in die Pfalz!",
 "prize": "Genussreise für 2 in die Pfalz",
 "cat": "Reisen, Urlaub & Hotel",
-"value": null,
+"value": 6000,
 "count": null,
 "about": null,
 "ort": null,
@@ -130543,7 +131317,7 @@
 "page_title": "Dein Moment – Dein Wein: Gewinne ein Weinwochenende an der Mosel!",
 "prize": "2 Weinwochenenden für 2 an der Mosel",
 "cat": "Kulinarik & Restaurants",
-"value": null,
+"value": 4000,
 "count": null,
 "about": null,
 "ort": null,
@@ -131434,7 +132208,7 @@
 "page_title": "Fahrschule München - Fahrschule KD - Aktuelles",
 "prize": "100-€-Gutschein für den Führerschein (Anzahl legt",
 "cat": "Einkaufsgutscheine",
-"value": null,
+"value": 100,
 "count": null,
 "about": null,
 "ort": null,
@@ -131883,7 +132657,7 @@
 "freq_satz": "Jede Person darf nur einmal am Gewinnspiel teilnehmen.",
 "formular": {
 "felder": [
-"text",
+"name",
 "vorname",
 "nachname",
 "strasse",
@@ -132261,7 +133035,7 @@
 "page_title": "Teilnahmebedingungen Gewinnspiel für ein hochwertiges WEISSL Pferdeges – WEISSL - Die Fahrsport-Marke seit 1955",
 "prize": "Ein WEISSL Pferdegeschirr",
 "cat": "Sonstiges",
-"value": null,
+"value": 1000,
 "count": null,
 "about": null,
 "ort": null,
@@ -132608,9 +133382,13 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "ok",
-"why": [],
-"warn": [],
+"verdict": "unklar",
+"why": [
+"Hinweise prüfen"
+],
+"warn": [
+"Link führt nur zu den Teilnahmebedingungen"
+],
 "schwach": false,
 "org": "Oceanmata",
 "org_url": "https://oceanmata.com/pages/bali-reise-verlosung-teilnahmebedingungen",
@@ -132619,7 +133397,7 @@
 "page_title": "Teilnahmebedingungen Bali-Reise-Verlosung",
 "prize": "Bali-Reise für 1 Person inkl. Beach-Clean-up",
 "cat": "Reisen, Urlaub & Hotel",
-"value": null,
+"value": 1500,
 "count": null,
 "about": null,
 "ort": null,
@@ -132658,7 +133436,7 @@
 },
 "form_read": true,
 "lokal": false,
-"link_hinweis": null,
+"link_hinweis": "nur_bedingungen",
 "belege": [
 "Verzeichnis: Die personenbezogenen Daten werden ausschließlich zur Durchführung der Verlosung verarbeitet und nach Abschluss gelöscht, soweit keine gesetzlichen Aufbewahrungspflichten bestehen.",
 "news_req (Fundstelle): Beach-Clean-up (1.500 €) Wert 1.500 € Teilnahme aus Deutschland ja · Österreich ja · Schweiz ja So machst du mit E-Mail Kauf Kauf nötig Newsletter nötig unklar Konto nötig nein Voraussetzung kein Kauf nötig (E-Mail-Alte…",
@@ -132673,7 +133451,7 @@
 "checked": "2026-12-16T10:48Z",
 "org_memory": {
 "gesehen": 1,
-"ok": 1,
+"ok": 0,
 "raus": 0
 }
 },
@@ -132778,9 +133556,13 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "ok",
-"why": [],
-"warn": [],
+"verdict": "unklar",
+"why": [
+"Hinweise prüfen"
+],
+"warn": [
+"Link führt nur zu den Teilnahmebedingungen"
+],
 "schwach": false,
 "org": "Digitalradio Deutschland e.V.",
 "org_url": "https://www.dabplus.de/teilnahmebedingungen/",
@@ -132814,7 +133596,7 @@
 "formular": null,
 "form_read": true,
 "lokal": false,
-"link_hinweis": null,
+"link_hinweis": "nur_bedingungen",
 "belege": [
 "Verzeichnis: Wenn Sie sich für das Gewinnspiel eintragen, werden die darin von Ihnen angegebene Daten (z.B. Vor-, Nachname, Anschrift, E-Mailadresse) ausschließlich für den Zweck des Gewinnspiels genutzt und nach der Durchführung de…",
 "post (Bedingungen): Die Tagesgewinner/innen werden täglich per Losentscheid ermittelt, vom Veranstalter per E-Mail benachrichtigt und dabei um Angabe ihrer Anschrift gebeten, damit ihnen der Gewinn per Post zugestellt werden kann.",
@@ -132828,7 +133610,7 @@
 "checked": "2026-12-16T10:48Z",
 "org_memory": {
 "gesehen": 2,
-"ok": 1,
+"ok": 0,
 "raus": 0
 }
 },
@@ -133401,9 +134183,13 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "ok",
-"why": [],
-"warn": [],
+"verdict": "unklar",
+"why": [
+"Hinweise prüfen"
+],
+"warn": [
+"Link führt nur zu den Teilnahmebedingungen"
+],
 "schwach": false,
 "org": "BRISANT",
 "org_url": "https://www.brisant.de/redaktion/gewinnspiel,teilnahmebedingungen-agb-adventskalender-2026-100.html",
@@ -133437,7 +134223,7 @@
 "formular": null,
 "form_read": true,
 "lokal": false,
-"link_hinweis": null,
+"link_hinweis": "nur_bedingungen",
 "belege": [
 "Verzeichnis: Personen- bzw. geschäftsbezogene Daten werden ausschließlich zum Zwecke der Abwicklung des Gewinnspiels verwendet und nicht an Dritte weitergegeben.",
 "post (Aktionsseite): Die Gewinnenden bekommen durch den MDR bis spätestens 11.01.2027 per Post ein BRISANT Überraschungspaket zugesendet.",
@@ -133451,7 +134237,7 @@
 "checked": "2026-12-16T10:49Z",
 "org_memory": {
 "gesehen": 1,
-"ok": 1,
+"ok": 0,
 "raus": 0
 }
 },
@@ -133827,7 +134613,7 @@
 "page_title": "TARGOBANK Adventskalender",
 "prize": "24 Preise im TARGOBANK Adventskalender",
 "cat": "Reisen, Urlaub & Hotel",
-"value": null,
+"value": 100,
 "count": 24,
 "about": null,
 "ort": null,
@@ -133894,7 +134680,7 @@
 "page_title": "Adventskalender 2026 | RENNSTEIG Werkzeuge",
 "prize": "4 Werkzeugpakete an den Adventsonntagen",
 "cat": "Haus & Garten",
-"value": null,
+"value": 2000,
 "count": null,
 "about": null,
 "ort": null,
@@ -133918,29 +134704,19 @@
 "freq_satz": "Preis RENNSTEIG Adventskalender 2026 (Adventsonntage): 1 von 4 Werkzeugpaketen, Gesamtwert über 2.000 € Wert Geschätzter Wert: 500 € Teilnahme aus Deutschland ja · Österreich ja · Schweiz ja So machst du mit Formular Ka…",
 "formular": {
 "felder": [
-"email"
+"text"
 ],
-"pflicht": 5,
-"checkboxen": [
-{
-"text": "Ich bin damit einverstanden, dass meine mitgeteilten Daten gespeichert und zur Bearbeitung meiner Anfrage und Kontaktaufnahme telefonisch od",
-"pflicht": true,
-"werbung": false
-},
-{
-"text": "Ja, ich möchte künftig den Newsletter der Rennsteig Werkzeuge GmbH mit Informationen zu Produkten, Aktionen und Angeboten per E-Mail erhalte",
-"pflicht": false,
-"werbung": true
-}
-],
+"pflicht": 1,
+"checkboxen": [],
 "upload": false,
 "frage": null,
 "optionen": [],
 "embed": null,
 "embed_url": null,
 "mailto": null,
-"action": "https://www.rennsteig.com/adventskalender.html?tx_powermail_pi1%5Baction%5D=checkCreate&tx_powermail_pi1%5Bcontroller%5D=Form&cHash=757b10e610b0c841f7f1093882f3235f#c4079",
-"aufwand": "mittel"
+"action": "https://www.rennsteig.com/suche/results.html",
+"form_id": "tx_indexedsearch",
+"aufwand": "gering"
 },
 "form_read": true,
 "lokal": false,
@@ -134173,7 +134949,7 @@
 "errors": [],
 "checked": "2026-12-16T10:04Z",
 "org_memory": {
-"gesehen": 5,
+"gesehen": 6,
 "ok": 5,
 "raus": 0
 }
@@ -143119,8 +143895,8 @@
 "errors": [],
 "checked": "2026-12-16T10:10Z",
 "org_memory": {
-"gesehen": 10,
-"ok": 6,
+"gesehen": 13,
+"ok": 9,
 "raus": 4
 }
 },
@@ -148479,8 +149255,8 @@
 "errors": [],
 "checked": "2026-12-16T08:34Z",
 "org_memory": {
-"gesehen": 10,
-"ok": 6,
+"gesehen": 13,
+"ok": 9,
 "raus": 4
 }
 },
@@ -167685,8 +168461,8 @@
 "errors": [],
 "checked": "2026-12-13T11:06Z",
 "org_memory": {
-"gesehen": 2,
-"ok": 0,
+"gesehen": 3,
+"ok": 1,
 "raus": 0
 }
 },
@@ -169556,8 +170332,8 @@
 "errors": [],
 "checked": "2026-12-13T11:07Z",
 "org_memory": {
-"gesehen": 2,
-"ok": 0,
+"gesehen": 3,
+"ok": 1,
 "raus": 0
 }
 },
@@ -173581,8 +174357,8 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 17,
-"ok": 13,
+"gesehen": 20,
+"ok": 16,
 "raus": 1
 }
 },
@@ -173647,8 +174423,8 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 17,
-"ok": 13,
+"gesehen": 20,
+"ok": 16,
 "raus": 1
 }
 },
@@ -173708,8 +174484,8 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 17,
-"ok": 13,
+"gesehen": 20,
+"ok": 16,
 "raus": 1
 }
 },
@@ -173770,8 +174546,8 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 17,
-"ok": 13,
+"gesehen": 20,
+"ok": 16,
 "raus": 1
 }
 },
@@ -175767,7 +176543,9 @@
 "first_seen": "2026-12-08T22:00:25Z",
 "title": "CAMP DAVID & SOCCX Adventskalender Gewinnspiel 2026: täglich zwei Modepreise",
 "summary": "Die Modemarken CAMP DAVID und SOCCX verlosen vom 1. bis 24. Dezember 2026 in ihrem Online-Adventskalender jeden Tag zwei Preise. Veranstalter ist die Clinton Großhandels-GmbH aus Hoppegarten. Was …",
-"also": [],
+"also": [
+"https://www.gewinnspielwelt.de/gewinnspiel/camp-david-soccx-adventskalender-2026/"
+],
 "flags": [],
 "topic_drop": null,
 "verdict": "ok",

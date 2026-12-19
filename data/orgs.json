@@ -1,6 +1,58 @@
 {
- "updated": "2026-12-19T19:06:36Z",
+ "updated": "2026-12-19T23:51:40Z",
  "orgs": {
+  "haribo.com": {
+   "name": "HARIBO Deutschland",
+   "seen": 6,
+   "ok": 5,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 4
+  },
+  "game7days.de": {
+   "name": null,
+   "seen": 20,
+   "ok": 16,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
+   "terms": 20,
+   "imprint": 20
+  },
+  "gipfelfieber.com": {
+   "name": "Gipfelfieber",
+   "seen": 13,
+   "ok": 9,
+   "raus": 4,
+   "gruende": {
+    "abgelaufen": 4
+   },
+   "terms": 13,
+   "imprint": 8
+  },
+  "o2online.de": {
+   "name": null,
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Social Media": 1,
+    "abgelaufen": 1
+   },
+   "terms": 1,
+   "imprint": 1
+  },
+  "kribbelbunt.de": {
+   "name": "Kribbelbunt",
+   "seen": 3,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 3,
+   "imprint": 3
+  },
   "leben-und-erziehen.de": {
    "name": "Leben & erziehen",
    "seen": 2,
@@ -1893,15 +1945,6 @@
    "terms": 1,
    "imprint": 0
   },
-  "haribo.com": {
-   "name": "HARIBO Deutschland",
-   "seen": 5,
-   "ok": 5,
-   "raus": 0,
-   "gruende": {},
-   "terms": 1,
-   "imprint": 3
-  },
   "hipp.de": {
    "name": "HiPP GmbH & Co. Vertrieb KG",
    "seen": 2,
@@ -3265,17 +3308,6 @@
    "terms": 0,
    "imprint": 1
   },
-  "game7days.de": {
-   "name": null,
-   "seen": 17,
-   "ok": 13,
-   "raus": 1,
-   "gruende": {
-    "abgelaufen": 1
-   },
-   "terms": 17,
-   "imprint": 17
-  },
   "duplo-frank.de": {
    "name": "Ferrero",
    "seen": 1,
@@ -3391,9 +3423,11 @@
   "ewe.de": {
    "name": "EWE Aktiengesellschaft",
    "seen": 2,
-   "ok": 2,
-   "raus": 0,
-   "gruende": {},
+   "ok": 1,
+   "raus": 1,
+   "gruende": {
+    "Nur für Kunden": 1
+   },
    "terms": 2,
    "imprint": 2
   },
@@ -7357,17 +7391,6 @@
    "terms": 0,
    "imprint": 1
   },
-  "gipfelfieber.com": {
-   "name": "Gipfelfieber",
-   "seen": 10,
-   "ok": 6,
-   "raus": 4,
-   "gruende": {
-    "abgelaufen": 4
-   },
-   "terms": 10,
-   "imprint": 8
-  },
   "knax.de": {
    "name": null,
    "seen": 1,
@@ -9161,7 +9184,7 @@
   "dabplus.de": {
    "name": "Digitalradio Deutschland e.V.",
    "seen": 2,
-   "ok": 1,
+   "ok": 0,
    "raus": 0,
    "gruende": {},
    "terms": 2,
@@ -10139,7 +10162,7 @@
   "mymuesli.com": {
    "name": "myMuesli",
    "seen": 1,
-   "ok": 1,
+   "ok": 0,
    "raus": 0,
    "gruende": {},
    "terms": 1,
@@ -10169,7 +10192,8 @@
    "ok": 0,
    "raus": 1,
    "gruende": {
-    "Konto nötig": 1
+    "Konto nötig": 1,
+    "Aufwand zu groß": 1
    },
    "terms": 1,
    "imprint": 1
@@ -10195,9 +10219,11 @@
   "upgradeguru.de": {
    "name": "Hilton Honors",
    "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Nur für Kunden": 1
+   },
    "terms": 0,
    "imprint": 1
   },
@@ -10262,16 +10288,18 @@
   "waldhaus-bier.de": {
    "name": "Waldhaus Bier",
    "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Aufwand zu groß": 1
+   },
    "terms": 1,
    "imprint": 1
   },
   "citydog24.de": {
    "name": "CITY DOG",
    "seen": 1,
-   "ok": 1,
+   "ok": 0,
    "raus": 0,
    "gruende": {},
    "terms": 0,
@@ -10401,7 +10429,7 @@
   "oceanmata.com": {
    "name": "Oceanmata",
    "seen": 1,
-   "ok": 1,
+   "ok": 0,
    "raus": 0,
    "gruende": {},
    "terms": 1,
@@ -10489,7 +10517,7 @@
   "brisant.de": {
    "name": "BRISANT",
    "seen": 1,
-   "ok": 1,
+   "ok": 0,
    "raus": 0,
    "gruende": {},
    "terms": 0,
@@ -11945,15 +11973,6 @@
    "gruende": {},
    "terms": 1,
    "imprint": 1
-  },
-  "kribbelbunt.de": {
-   "name": "Kribbelbunt",
-   "seen": 2,
-   "ok": 0,
-   "raus": 0,
-   "gruende": {},
-   "terms": 2,
-   "imprint": 2
   },
   "reisemagazin-online.com": {
    "name": "reisemagazin-online.com",
