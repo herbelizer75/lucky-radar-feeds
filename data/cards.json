@@ -1,13 +1,303 @@
 {
 "schema": 1,
-"updated": "2026-12-19T09:10:31Z",
-"count": 2343,
+"updated": "2026-12-19T14:58:49Z",
+"count": 2347,
 "urteile": {
-"ok": 1194,
-"raus": 583,
-"unklar": 566
+"ok": 1196,
+"unklar": 567,
+"raus": 584
 },
 "cards": [
+{
+"link": "https://www.4kleeblatt.de/marie-claire-gewinnspiel-etsy-potato-bag-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-19T14:58:49Z",
+"title": "Marie Claire Gewinnspiel: Limitierte Potato Bag von Etsy gewinnen",
+"summary": "Teilnahmeschluss 06.01.2027 · 1 × Potato Bag (25,50 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://marieclaire.de/life/essen-trinken/etsy-potato-bag-gewinnen/",
+"terms_url": null,
+"domain": "marieclaire.de",
+"page_title": "Potato Bag von Etsy gewinnen: Raclette-Tasche",
+"prize": "Limitierte Potato Bag von Etsy – 1 × Potato Bag (25,50 €)",
+"cat": "Familienerlebnisse",
+"value": 25,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-01-06",
+"method": "webformular",
+"minAge": 18,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"text",
+"vorname",
+"nachname",
+"email"
+],
+"pflicht": 5,
+"checkboxen": [
+{
+"text": "Ich habe die Allgemeinen Bedingungen und AGB gelesen und stimme zu.",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "Am Gewinnspiel dürfen nur volljährige Nutzerinnen mit Postadresse in D/AT/CH teilnehmen. Eine Barauszahlung ist nicht möglich. Die Gewinner ",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://marieclaire.de/wp-json/mc/v1/gewinnspiel",
+"aufwand": "mittel"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss 06.01.2027 · 1 × Potato Bag (25,50 €)."
+],
+"read": [
+"https://www.4kleeblatt.de/marie-claire-gewinnspiel-etsy-potato-bag-gewinnen/",
+"https://marieclaire.de/life/essen-trinken/etsy-potato-bag-gewinnen/"
+],
+"errors": [],
+"checked": "2026-12-19T15:01Z",
+"org_memory": {
+"gesehen": 20,
+"ok": 2,
+"raus": 0
+}
+},
+{
+"link": "https://www.mydealz.de/diskussion/kaufland-app-coupon-gewinnspiel-2897789?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=kaufland-app-coupon-gewinnspiel-2897789",
+"source": "mydealz Gruppe Gewinnspiele",
+"first_seen": "2026-12-19T14:58:49Z",
+"title": "Kaufland App Coupon Gewinnspiel",
+"summary": "Minigame, wobei man ein Gratis Coupon für Produkte gewinnen kann. Nur verfügbar wenn man etwas gekauft hat.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Veranstalterseite nicht gelesen",
+"Teilnahme aus Deutschland nicht belegt",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": null,
+"terms_url": null,
+"domain": null,
+"page_title": null,
+"prize": "Kaufland App Coupon Gewinnspiel",
+"cat": "Familienerlebnisse",
+"value": null,
+"count": null,
+"about": "Minigame, wobei man ein Gratis Coupon für Produkte gewinnen kann. Nur verfügbar wenn man etwas gekauft hat.",
+"ort": null,
+"deadline": null,
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": false,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [],
+"read": [
+"https://www.mydealz.de/diskussion/kaufland-app-coupon-gewinnspiel-2897789?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=kaufland-app-coupon-gewinnspiel-2897789"
+],
+"errors": [],
+"checked": "2026-12-19T15:01Z",
+"org_memory": null
+},
+{
+"link": "https://www.choices.de/verlosungen",
+"source": "Veranstalter-Beobachtung",
+"first_seen": "2026-12-19T14:58:49Z",
+"title": "Verlosungen.",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.choices.de/verlosungen",
+"terms_url": null,
+"domain": "choices.de",
+"page_title": "Verlosungen. | choices - Kultur. Kino. Köln.",
+"prize": "Verlosungen.",
+"cat": "Sonstiges",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2026-12-20",
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email",
+"nachricht"
+],
+"pflicht": 3,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "newnotification",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Verlosungen. bis 20.12. bis 3.1. bis 10.1. bis 17.1. bis 24.1."
+],
+"read": [
+"https://www.choices.de/verlosungen"
+],
+"errors": [],
+"checked": "2026-12-19T15:01Z",
+"org_memory": {
+"gesehen": 4,
+"ok": 3,
+"raus": 0
+}
+},
+{
+"link": "https://www.radiohamburg.de/aktionen/gewinnspiele/Teilnahmebedingungen-bei-Gewinnspielen-id391123.html",
+"source": "Veranstalter-Beobachtung",
+"first_seen": "2026-12-19T14:58:49Z",
+"title": "Das solltet ihr beachten Teilnahmebedingungen bei Gewinnspielen Hier erfahrt ihr alles zu den Teilnahmebedingungen und z",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "raus",
+"why": [
+"beendet"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://www.radiohamburg.de/aktionen/gewinnspiele/",
+"terms_url": "https://www.radiohamburg.de/aktionen/gewinnspiele/Teilnahmebedingungen-bei-Gewinnspielen-id391123.html",
+"domain": "radiohamburg.de",
+"page_title": "Gewinnspiele | Radio Hamburg",
+"prize": "Das solltet ihr beachten Teilnahmebedingungen bei Gewinnspielen Hier erfahrt ihr alles zu den Teilnahmebedingungen und z",
+"cat": "Sonstiges",
+"value": 250,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": null,
+"method": null,
+"minAge": null,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": "gefunden",
+"belege": [
+"ended (Aktionsseite): Login über Quantyoo in der iOS App nicht mehr möglich."
+],
+"read": [
+"https://www.radiohamburg.de/aktionen/gewinnspiele/Teilnahmebedingungen-bei-Gewinnspielen-id391123.html",
+"https://www.radiohamburg.de/aktionen/gewinnspiele/",
+"https://www.radiohamburg.de/aktionen/gewinnspiele/Teilnahmebedingungen-bei-Gewinnspielen-id391123.html"
+],
+"errors": [],
+"checked": "2026-12-19T15:01Z",
+"org_memory": {
+"gesehen": 6,
+"ok": 4,
+"raus": 1
+}
+},
 {
 "link": "https://www.4kleeblatt.de/tv-movie-gewinnspiel-100-tchibo-gutschein-gewinnen/",
 "source": "4kleeblatt.de",
@@ -1159,7 +1449,7 @@
 "errors": [],
 "checked": "2026-12-19T09:12Z",
 "org_memory": {
-"gesehen": 3,
+"gesehen": 4,
 "ok": 3,
 "raus": 0
 }
@@ -1241,7 +1531,7 @@
 "errors": [],
 "checked": "2026-12-19T09:12Z",
 "org_memory": {
-"gesehen": 3,
+"gesehen": 4,
 "ok": 3,
 "raus": 0
 }
@@ -9358,7 +9648,7 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 19,
+"gesehen": 20,
 "ok": 2,
 "raus": 0
 }
@@ -9449,7 +9739,7 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 19,
+"gesehen": 20,
 "ok": 2,
 "raus": 0
 }
@@ -9540,7 +9830,7 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 19,
+"gesehen": 20,
 "ok": 2,
 "raus": 0
 }
@@ -9631,7 +9921,7 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 19,
+"gesehen": 20,
 "ok": 2,
 "raus": 0
 }
@@ -9726,7 +10016,7 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 19,
+"gesehen": 20,
 "ok": 2,
 "raus": 0
 }
@@ -9821,7 +10111,7 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 19,
+"gesehen": 20,
 "ok": 2,
 "raus": 0
 }
@@ -20894,9 +21184,9 @@
 "errors": [],
 "checked": "2026-12-18T19:54Z",
 "org_memory": {
-"gesehen": 5,
+"gesehen": 6,
 "ok": 4,
-"raus": 0
+"raus": 1
 }
 },
 {
@@ -22067,9 +22357,9 @@
 "errors": [],
 "checked": "2026-12-18T19:55Z",
 "org_memory": {
-"gesehen": 5,
+"gesehen": 6,
 "ok": 4,
-"raus": 0
+"raus": 1
 }
 },
 {
@@ -22881,7 +23171,7 @@
 "errors": [],
 "checked": "2026-12-18T12:43Z",
 "org_memory": {
-"gesehen": 19,
+"gesehen": 20,
 "ok": 2,
 "raus": 0
 }
@@ -29649,9 +29939,9 @@
 "errors": [],
 "checked": "2026-12-18T12:46Z",
 "org_memory": {
-"gesehen": 5,
+"gesehen": 6,
 "ok": 4,
-"raus": 0
+"raus": 1
 }
 },
 {
@@ -35646,7 +35936,7 @@
 "errors": [],
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
-"gesehen": 19,
+"gesehen": 20,
 "ok": 2,
 "raus": 0
 }
@@ -56113,7 +56403,7 @@
 "errors": [],
 "checked": "2026-12-17T22:12Z",
 "org_memory": {
-"gesehen": 19,
+"gesehen": 20,
 "ok": 2,
 "raus": 0
 }
@@ -98002,9 +98292,9 @@
 "errors": [],
 "checked": "2026-12-16T19:29Z",
 "org_memory": {
-"gesehen": 5,
+"gesehen": 6,
 "ok": 4,
-"raus": 0
+"raus": 1
 }
 },
 {
@@ -135258,9 +135548,9 @@
 "errors": [],
 "checked": "2026-12-16T10:05Z",
 "org_memory": {
-"gesehen": 5,
+"gesehen": 6,
 "ok": 4,
-"raus": 0
+"raus": 1
 }
 },
 {
@@ -136895,8 +137185,21 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
-"form_read": false,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "gering"
+},
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -136959,10 +137262,36 @@
 },
 "ampel": "Grün",
 "mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": null,
-"form_read": false,
+"freq": "einmalig",
+"freq_satz": "Pro Person ist nur eine Teilnahme m�glich.",
+"formular": {
+"felder": [
+"text",
+"name"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Ich bin 18 Jahre oder �lter.",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ich habe die",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.only-entertainment.de/cgi-bin/gewinnform.pl",
+"aufwand": "gering"
+},
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -137024,10 +137353,21 @@
 },
 "ampel": "Offen",
 "mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": null,
-"form_read": false,
+"freq": "einmalig",
+"freq_satz": "3) Jede Person darf nur einmal am Gewinnspiel teilnehmen.",
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "win@kino.de",
+"aufwand": "gering"
+},
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -137091,7 +137431,7 @@
 "freq": "unbekannt",
 "freq_satz": null,
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -137156,8 +137496,28 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
-"form_read": false,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Eingeloggt bleiben",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.eseltreiber.de/gehe/produkte/nutzen.php",
+"aufwand": "gering"
+},
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [],
@@ -137220,7 +137580,7 @@
 "freq": "unbekannt",
 "freq_satz": null,
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -137280,10 +137640,37 @@
 },
 "ampel": "Offen",
 "mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": null,
-"form_read": false,
+"freq": "einmalig",
+"freq_satz": "(2) Jeder Teilnehmer darf an einem Gewinnspiel nur einmal teilnehmen.",
+"formular": {
+"felder": [
+"anrede",
+"vorname",
+"name",
+"email",
+"strasse",
+"plz",
+"geburtsdatum",
+"text"
+],
+"pflicht": 2,
+"checkboxen": [
+{
+"text": "Bitte fülle die Felder vollständig aus",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.kinopolis.de/__action/sweepstakes",
+"aufwand": "mittel"
+},
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -137346,8 +137733,28 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
-"form_read": false,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Angemeldet bleiben",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.film-rezensionen.de/wp-login.php?template=default",
+"aufwand": "gering"
+},
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [],
@@ -137407,8 +137814,45 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
-"form_read": false,
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"email",
+"geburtsdatum",
+"strasse",
+"plz",
+"ort",
+"land"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Ich habe die Teilnahmebedingungen gelesen und stimme ihnen zu.",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ich habe die Datenschutzerklärung gelesen und stimme ihr zu.",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Teilnahmeschluss: 16. Dezember 2026",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.myfanbase.de/participate.php",
+"aufwand": "mittel"
+},
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -137472,8 +137916,28 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
-"form_read": false,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Angemeldet bleiben",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.film-rezensionen.de/wp-login.php?template=default",
+"aufwand": "gering"
+},
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [],
@@ -137533,8 +137997,23 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
-"form_read": false,
+"formular": {
+"felder": [
+"nachricht"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.ndr.de/suche",
+"form_id": "main-search",
+"aufwand": "gering"
+},
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -137600,8 +138079,32 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
-"form_read": false,
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"email",
+"text"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Wie hat Ihnen dieser Inhalt gefallen?",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.barmer.de/formClient/barmer-de/1238846/gewinnspiel,step=process.html",
+"form_id": "gewinnspielBasisForm",
+"aufwand": "gering"
+},
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -137637,7 +138140,9 @@
 "Social Media",
 "abgelaufen"
 ],
-"warn": [],
+"warn": [
+"Link führt nur zu den Teilnahmebedingungen"
+],
 "schwach": false,
 "org": "happyhug",
 "org_url": "https://happyhug.de/pages/teilnahmebedingungen-weihnachtsbuch-gewinnspiel",
@@ -137669,9 +138174,9 @@
 "freq": "unbekannt",
 "freq_satz": null,
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
-"link_hinweis": null,
+"link_hinweis": "nur_bedingungen",
 "belege": [
 "social (Aktionsseite): Personen, die du markierst, benachrichtigt Instagram; wir nutzen ihre Namen nicht weiter.",
 "purchase (Bedingungen): (2) Einkaufsgutscheine sind persönlich und an dein Kundenkonto gebunden, einmal verwendbar, ab einem Mindestbestellwert von 30 € (Warenwert) einlösbar, mit anderen Rabattcodes kombinierbar, sofern der jeweilige Rabattco…",
@@ -137738,7 +138243,7 @@
 "freq": "unbekannt",
 "freq_satz": null,
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -137801,7 +138306,7 @@
 "freq": "unbekannt",
 "freq_satz": null,
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -137863,8 +138368,32 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
-"form_read": false,
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"email",
+"telefon",
+"nachricht"
+],
+"pflicht": 4,
+"checkboxen": [
+{
+"text": "* Pflichtfelder",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "form_1796905667795_2826004_form",
+"aufwand": "mittel"
+},
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -137929,7 +138458,7 @@
 "freq": "unbekannt",
 "freq_satz": null,
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -137995,7 +138524,7 @@
 "freq": "unbekannt",
 "freq_satz": null,
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -138059,7 +138588,7 @@
 "freq": "unbekannt",
 "freq_satz": null,
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -138123,7 +138652,7 @@
 "freq": "unbekannt",
 "freq_satz": null,
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -138186,7 +138715,7 @@
 "freq": "unbekannt",
 "freq_satz": null,
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -138306,10 +138835,21 @@
 },
 "ampel": "Gelb",
 "mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": null,
-"form_read": false,
+"freq": "einmalig",
+"freq_satz": "3) Jede Person darf nur einmal am Gewinnspiel teilnehmen.",
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "win@kino.de",
+"aufwand": "gering"
+},
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -138374,7 +138914,7 @@
 "freq": "unbekannt",
 "freq_satz": null,
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -138493,10 +139033,21 @@
 },
 "ampel": "Grün",
 "mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": null,
-"form_read": false,
+"freq": "einmalig",
+"freq_satz": "Pro Person ist nur eine Teilnahme erlaubt.",
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "win@blick-punkt.com",
+"aufwand": "gering"
+},
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -138560,7 +139111,7 @@
 "freq": "unbekannt",
 "freq_satz": null,
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -138623,7 +139174,7 @@
 "freq": "unbekannt",
 "freq_satz": null,
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -138688,8 +139239,31 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
-"form_read": false,
+"formular": {
+"felder": [
+"text",
+"vorname",
+"nachname",
+"email",
+"plz",
+"ort",
+"geburtsdatum",
+"telefon",
+"nachricht"
+],
+"pflicht": 12,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.radiogong.de/weihnachtshits-hoeren-weihnachtsgeld-sichern#quantyoo-form",
+"form_id": "custom-form-brick.formBuilderQuantyoo.name-2",
+"aufwand": "hoch"
+},
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [],
@@ -138751,8 +139325,21 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
-"form_read": false,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "gering"
+},
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -138817,8 +139404,32 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
-"form_read": false,
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"email",
+"telefon",
+"nachricht"
+],
+"pflicht": 4,
+"checkboxen": [
+{
+"text": "* Pflichtfelder",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "form_1796996420958_2826108_form",
+"aufwand": "mittel"
+},
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -138878,8 +139489,22 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
-"form_read": false,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.bremenvier.de/service/suche/suche-100.html",
+"aufwand": "gering"
+},
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -138940,10 +139565,36 @@
 },
 "ampel": "Grün",
 "mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": null,
-"form_read": false,
+"freq": "einmalig",
+"freq_satz": "Pro Person ist nur eine Teilnahme m�glich.",
+"formular": {
+"felder": [
+"text",
+"name"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Ich bin 18 Jahre oder �lter.",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ich habe die",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.only-entertainment.de/cgi-bin/gewinnform.pl",
+"aufwand": "gering"
+},
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -139006,7 +139657,7 @@
 "freq": "unbekannt",
 "freq_satz": null,
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -139045,7 +139696,7 @@
 "page_title": "Supernova gewinnen | Irisfotografie Heilbronn",
 "prize": "Iris-Fotografie Heilbronn verlost Supernova-Fotopaket im Wer",
 "cat": "Sonstiges",
-"value": null,
+"value": 450,
 "count": null,
 "about": null,
 "ort": null,
@@ -139065,10 +139716,31 @@
 },
 "ampel": "Grün",
 "mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": null,
-"form_read": false,
+"freq": "einmalig",
+"freq_satz": "Pro Person und E-Mail-Adresse ist nur eine Teilnahme erlaubt.",
+"formular": {
+"felder": [
+"vorname",
+"email",
+"text"
+],
+"pflicht": 2,
+"checkboxen": [
+{
+"text": "Ich habe die Teilnahmebedingungen gelesen und bin mindestens 18 Jahre alt. *",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "gering"
+},
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -139130,8 +139802,83 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
-"form_read": false,
+"formular": {
+"felder": [
+"anrede",
+"vorname",
+"nachname",
+"geburtsdatum",
+"email",
+"strasse"
+],
+"pflicht": 5,
+"checkboxen": [
+{
+"text": "1x eine Nacht für 2 Personen inkl. veganer Halbpension im Naturidyll Hotel Steinschalerhof",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "1x ein veganes 3-Gänge Überraschungsmenü (für 1 Person, exkl. Getränke) im Haus26",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "10x Monatskarte für das Wien Taekwondo Centre",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "3x 2 Eintrittskarten für den Wiener Vegan Ball",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "8x Winterduette von unverschwendet",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "10x Recheis Original Tyroler Teigwaren Pakete bestehend aus vier verschiedenen Nudelsorten",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "1x Winterpaket von Sonnentor",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Adresse",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ich stimme zu, dass meine personenbezogenen Daten, nämlich Name und E-Mail-Adresse, zum Zweck der Zusendung des VEGAN.AT-Newsletters bei der",
+"pflicht": false,
+"werbung": true
+},
+{
+"text": "Ich stimme zu, dass meine personenbezogenen Daten, nämlich Name, Adresse und E-Mail-Adresse zum Zweck der Zusendung des VEGAN.AT-Magazins be",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ich stimme zu, dass meine personenbezogenen Daten, nämlich Name und E-Mail-Adresse, von der Veganen Gesellschaft Österreich gespeichert und ",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.vegan.at/wintergewinnspiel?fbclid=IwYWZsZQWTSgRleHRuA2FlbQEwAHBkb2YFYWRpZAGrOHgAwGfvc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfjRrtRO2GYBSqx2-TEjRmS4EZDx4kFpZ_fmNcYxOf-svUUS3wWl9dqvOz2EA_aem_dVXmMErI-bHt8LCIYAbPLg&utm_medium=paid&utm_source=fb&utm_id=120251902410650607&utm_content=120251902410640607&utm_term=120251902410660607&utm_campaign=120251902410650607",
+"aufwand": "mittel"
+},
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -139195,7 +139942,7 @@
 "freq": "unbekannt",
 "freq_satz": null,
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -139256,8 +140003,25 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
-"form_read": false,
+"formular": {
+"felder": [
+"name",
+"ort",
+"geburtsdatum",
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cg-news-test-form",
+"aufwand": "gering"
+},
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -139318,8 +140082,25 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
-"form_read": false,
+"formular": {
+"felder": [
+"name",
+"ort",
+"geburtsdatum",
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cg-news-test-form",
+"aufwand": "gering"
+},
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -139381,7 +140162,7 @@
 "freq": "unbekannt",
 "freq_satz": null,
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [],
@@ -139440,7 +140221,7 @@
 "freq": "unbekannt",
 "freq_satz": null,
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [],
@@ -139499,7 +140280,7 @@
 "freq": "unbekannt",
 "freq_satz": null,
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [],
@@ -139561,8 +140342,37 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
-"form_read": false,
+"formular": {
+"felder": [
+"text",
+"anrede",
+"vorname",
+"nachname",
+"strasse",
+"plz",
+"ort",
+"telefon",
+"email",
+"land"
+],
+"pflicht": 10,
+"checkboxen": [
+{
+"text": "Ich akzeptiere die Teilnahmebedingungen und habe die Datenschutzhinweise gelesen.",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www2.moritz.de/wp-admin/admin-post.php",
+"aufwand": "hoch"
+},
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -139624,7 +140434,7 @@
 "freq": "unbekannt",
 "freq_satz": null,
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [],
@@ -139683,7 +140493,7 @@
 "freq": "unbekannt",
 "freq_satz": null,
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [],
@@ -139742,7 +140552,7 @@
 "freq": "unbekannt",
 "freq_satz": null,
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [],
@@ -139801,7 +140611,7 @@
 "freq": "unbekannt",
 "freq_satz": null,
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [],
@@ -139860,7 +140670,7 @@
 "freq": "unbekannt",
 "freq_satz": null,
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [],
@@ -139921,7 +140731,7 @@
 "freq": "unbekannt",
 "freq_satz": null,
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -139985,7 +140795,7 @@
 "freq": "unbekannt",
 "freq_satz": null,
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -140047,7 +140857,7 @@
 "freq": "unbekannt",
 "freq_satz": null,
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -140109,7 +140919,7 @@
 "freq": "unbekannt",
 "freq_satz": null,
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [],
@@ -140168,7 +140978,7 @@
 "freq": "unbekannt",
 "freq_satz": null,
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -140229,7 +141039,7 @@
 "freq": "unbekannt",
 "freq_satz": null,
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -140290,7 +141100,7 @@
 "freq": "unbekannt",
 "freq_satz": null,
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -140351,7 +141161,7 @@
 "freq": "unbekannt",
 "freq_satz": null,
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [],
@@ -140409,8 +141219,23 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
-"form_read": false,
+"formular": {
+"felder": [
+"email",
+"nachricht"
+],
+"pflicht": 3,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "newnotification",
+"aufwand": "gering"
+},
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -140424,7 +141249,7 @@
 "errors": [],
 "checked": "2026-12-16T10:10Z",
 "org_memory": {
-"gesehen": 3,
+"gesehen": 4,
 "ok": 3,
 "raus": 0
 }
@@ -140472,7 +141297,7 @@
 "freq": "unbekannt",
 "freq_satz": null,
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -140533,8 +141358,77 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
-"form_read": false,
+"formular": {
+"felder": [
+"anrede",
+"vorname",
+"text",
+"name",
+"email"
+],
+"pflicht": 5,
+"checkboxen": [
+{
+"text": "John Quincy Hunt",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "William Herbert Hunt",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "James Spencer Hunt",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "etwa 10 Gramm",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "etwa 80 Gramm",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "etwa 250 Gramm",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Faruk",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Charles III.",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ludwig II.",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Absenden",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "guw_Gewinnspiel",
+"aufwand": "mittel"
+},
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -140569,7 +141463,9 @@
 "why": [
 "Aufwand zu groß"
 ],
-"warn": [],
+"warn": [
+"Link führt nur zu den Teilnahmebedingungen"
+],
 "schwach": false,
 "org": "AMIGO Spiel + Freizeit GmbH / Familotel",
 "org_url": "https://blog.amigo-spiele.de/2026/10/28/teilnahmebedingungen-halli-galli-gewinnspiel-winter2026/",
@@ -140598,12 +141494,12 @@
 },
 "ampel": "Offen",
 "mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
+"freq": "einmalig",
+"freq_satz": "Jede Person darf nur einmal am Gewinnspiel teilnehmen.",
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
-"link_hinweis": null,
+"link_hinweis": "nur_bedingungen",
 "belege": [
 "social_alt (Bedingungen): Kontaktdaten wie E-Mail-Adresse sowie die postalische Anschrift und Telefonnummer.",
 "ended (Bedingungen): In diesem Fall ist eine weitere Teilnahme an der laufenden Verlosung naturgemäß nicht mehr möglich.",
@@ -140665,10 +141561,58 @@
 },
 "ampel": "Offen",
 "mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": null,
-"form_read": false,
+"freq": "einmalig",
+"freq_satz": "Einmalige Teilnahme pro Kassenbon.",
+"formular": {
+"felder": [
+"datei",
+"text",
+"plz",
+"name",
+"vorname",
+"nachname",
+"email",
+"anrede",
+"geburtsdatum"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Ich möchte von der Ferrero Deutschland GmbH (\"Ferrero\") möglichst zielgenau auf mich zugeschnittene Informationen und Angebote per E-Mail, P",
+"pflicht": false,
+"werbung": true
+},
+{
+"text": "Ich bin einverstanden, dass Ferrero Deutschland GmbH (\"Ferrero\") mir personalisierte Informationen über Ferrero-Produkte und -Aktionen sowie",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ich bin einverstanden, dass Ferrero die personalisierten Informationen auch dazu nutzt, um mich auf postalischem Wege über Ferrero-Produkte ",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ich bin einverstanden, dass Ferrero die personalisierten Informationen auch für die Ausspielung von zielgenauen Informationen und Angeboten ",
+"pflicht": false,
+"werbung": true
+},
+{
+"text": "Ich bin einverstanden, dass Ferrero die über mich gewonnenen Informationen mit bei Partnerunternehmen vorhandenen Informationen abgleicht, w",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": true,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.ferrero-weihnachten.de/senden",
+"aufwand": "hoch"
+},
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -140732,8 +141676,40 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
-"form_read": false,
+"formular": {
+"felder": [
+"vorname",
+"email"
+],
+"pflicht": 2,
+"checkboxen": [
+{
+"text": "*Ja, ich habe die Teilnahmebedingungen gelesen und akzeptiert.",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "*Mit deiner Anmeldung erklärst du dich damit einverstanden, regelmäßig personalisierte Produktempfehlungen per E-Mail zu erhalten. Weitere I",
+"pflicht": false,
+"werbung": true
+},
+{
+"text": "*Pflichtfeld",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.milram.de/rezepte/saisonales/?tx_dmsweepstakes_flowform%5Baction%5D=send&tx_dmsweepstakes_flowform%5Bcontroller%5D=Flowform&cHash=21902043b0d447a9787c60db35ac537b04cddd12456c1ea73065c47ed1a13204",
+"form_id": "promoform",
+"aufwand": "gering"
+},
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -140795,7 +141771,7 @@
 "freq": "unbekannt",
 "freq_satz": null,
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -140858,8 +141834,23 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
-"form_read": false,
+"formular": {
+"felder": [
+"nachname",
+"email"
+],
+"pflicht": 3,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.schlepper.oldtimer-markt.de/gewinnspiel/#wpcf7-f217-p18-o1",
+"aufwand": "gering"
+},
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [],
@@ -140920,12 +141911,12 @@
 "freq": "unbekannt",
 "freq_satz": null,
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
 "news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
-"email (Aktionsseite): Dezember 2026 per E-Mail an feiernmitbayern@gmx.de."
+"email (Bedingungen): Dezember 2026 per E-Mail an feiernmitbayern@gmx.de."
 ],
 "read": [
 "https://gewinnspielchecker.de/gewinnspiel/fc-bayern-heimtrikot-6455/",
@@ -140981,12 +141972,23 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
-"form_read": false,
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "gewinnspiel@niedersachsenaktiv.com",
+"aufwand": "gering"
+},
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
-"email (Aktionsseite): Teilnahme per E-Mail Um an einem Gewinnspiel teilzunehmen, klicke auf „Per E-Mail teilnehmen“ oder sende uns direkt eine E-Mail an gewinnspiel@niedersachsenaktiv.com .",
+"email (Bedingungen): Teilnahme per E-Mail Um an einem Gewinnspiel teilzunehmen, klicke auf „Per E-Mail teilnehmen“ oder sende uns direkt eine E-Mail an gewinnspiel@niedersachsenaktiv.com .",
 "Frist: Teilnahmeschluss 22.12.2026 ."
 ],
 "read": [
@@ -141021,7 +142023,7 @@
 "page_title": "Der WDR 4 Weihnachtsbonus – 1.000 Euro für Ihr \"Guten Morgen WDR 4\" - Aktionen - WDR 4 - Radio",
 "prize": "1.000-€-EDEKA-Gutschein beim WDR 4 Weihnachtsbonus",
 "cat": "Einkaufsgutscheine",
-"value": null,
+"value": 1000,
 "count": null,
 "about": null,
 "ort": null,
@@ -141043,8 +142045,35 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
-"form_read": false,
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"geburtsdatum",
+"ort",
+"telefon",
+"email",
+"nachricht"
+],
+"pflicht": 7,
+"checkboxen": [
+{
+"text": "Teilnahmeschluss ist der 24.12.2026, 09.40 Uhr",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www1.wdr.de/radio/wdr4/aktionen/weihnachtsbonus/wdr-vier-weihnachtsbonus-100.jsp#cptblock-custom-cptblockwdr-vier-weihnachtsbonus-1004",
+"form_id": "custom-cptblockwdr-vier-weihnachtsbonus-1004",
+"aufwand": "hoch"
+},
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -141084,7 +142113,7 @@
 "page_title": "Outdoor Adventskalender 2026: Ausrüstung & Reisen gewinnen",
 "prize": "Gipfelfieber Outdoor-Adventskalender 2026",
 "cat": "Outdoor & Wandern",
-"value": null,
+"value": 7000,
 "count": null,
 "about": null,
 "ort": null,
@@ -141106,8 +142135,19 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
-"form_read": false,
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "andreas@gipfelfieber.com",
+"aufwand": "gering"
+},
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -141167,10 +142207,23 @@
 },
 "ampel": "Grün",
 "mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": null,
-"form_read": false,
+"freq": "täglich",
+"freq_satz": "Freuen Sie sich auf 24 Türchen mit täglichen Gewinnchancen! .",
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "gering"
+},
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -141237,8 +142290,34 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
-"form_read": false,
+"formular": {
+"felder": [
+"email",
+"text"
+],
+"pflicht": 2,
+"checkboxen": [
+{
+"text": "Ich akzeptiere die Teilnahmebedingungen. Teilnahme ab 18 mit Wohnsitz in Deutschland, kein Kauf nötig.",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "Am Gewinnspiel teilnehmen",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "ma-form-gewinnspiel",
+"aufwand": "gering"
+},
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -141277,7 +142356,7 @@
 "page_title": "Adventskalender 2026 | HANDMADE Kultur",
 "prize": "HANDMADE Kultur Adventskalender",
 "cat": "Sonstiges",
-"value": null,
+"value": 100,
 "count": null,
 "about": null,
 "ort": null,
@@ -141299,8 +142378,29 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
-"form_read": false,
+"formular": {
+"felder": [
+"email",
+"text"
+],
+"pflicht": 2,
+"checkboxen": [
+{
+"text": "Ja, ich akzeptiere die Handmade Kultur Datenschutzerklärung und stimme zu, E-Mails zu erhalten. Mir bewusst ist, dass ich mich jederzeit vom",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "newsletter_form",
+"aufwand": "gering"
+},
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -141361,7 +142461,7 @@
 "freq": "unbekannt",
 "freq_satz": null,
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -141399,7 +142499,7 @@
 "page_title": "Adventskalender | Regensburger Nachrichten",
 "prize": "Regensburger Nachrichten Adventskalender",
 "cat": "Sonstiges",
-"value": null,
+"value": 400,
 "count": null,
 "about": null,
 "ort": null,
@@ -141421,8 +142521,39 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
-"form_read": false,
+"formular": {
+"felder": [
+"nachricht",
+"vorname",
+"nachname",
+"strasse",
+"plz",
+"ort",
+"email"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Ich habe die Hinweise zum Datenschutz gelesen.",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Bitte überprüfen Sie regelmäßig auch Ihren",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "adventskalender_form",
+"aufwand": "mittel"
+},
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [],
@@ -141481,7 +142612,7 @@
 "freq": "unbekannt",
 "freq_satz": null,
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -141541,8 +142672,30 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
-"form_read": false,
+"formular": {
+"felder": [
+"email",
+"vorname",
+"text"
+],
+"pflicht": 2,
+"checkboxen": [
+{
+"text": "Ich bin mindestens 18 Jahre alt und akzeptiere die Teilnahmebedingungen (öffnet in einem neuen Fenster).",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://gebers.de/advent/19",
+"aufwand": "gering"
+},
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -141605,7 +142758,7 @@
 "freq": "unbekannt",
 "freq_satz": null,
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -141638,7 +142791,7 @@
 "warn": [],
 "schwach": false,
 "org": "Sankt Wendeler Land",
-"org_url": "https://sankt-wendeler-land.de/adventskalender/teilnahmebedingungen",
+"org_url": "https://sankt-wendeler-land.de/adventskalender/",
 "terms_url": null,
 "domain": "sankt-wendeler-land.de",
 "page_title": "Teilnahmebedingungen",
@@ -141666,10 +142819,25 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
-"form_read": false,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://sankt-wendeler-land.de/suche?tx_indexedsearch_pi2%5Baction%5D=search&tx_indexedsearch_pi2%5Bcontroller%5D=Search&cHash=a81faecc6decf0bc9242bf77bf269f57",
+"form_id": "tx_indexedsearch_quick",
+"aufwand": "gering"
+},
+"form_read": true,
 "lokal": false,
-"link_hinweis": null,
+"link_hinweis": "gefunden",
 "belege": [
 "news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post)."
 ],
@@ -141727,8 +142895,22 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
-"form_read": false,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.coupons.de/suche",
+"aufwand": "gering"
+},
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -141790,7 +142972,7 @@
 "freq": "unbekannt",
 "freq_satz": null,
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -141851,7 +143033,7 @@
 "freq": "unbekannt",
 "freq_satz": null,
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [],
@@ -141911,10 +143093,10 @@
 },
 "ampel": "Offen",
 "mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
+"freq": "einmalig",
+"freq_satz": "Jede natürliche Person und jede E-Mailadresse kann nur einmal teilnehmen.",
 "formular": null,
-"form_read": false,
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -141978,8 +143160,39 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
-"form_read": false,
+"formular": {
+"felder": [
+"name",
+"email"
+],
+"pflicht": 4,
+"checkboxen": [
+{
+"text": "Ich möchte den emons: Newsletter abonnieren",
+"pflicht": false,
+"werbung": true
+},
+{
+"text": "Ich habe die AGB gelesen und akzeptiert *",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "Ich habe die Datenschutz-Bedingungen gelesen und akzeptiert *",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "adventform",
+"aufwand": "mittel"
+},
+"form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
@@ -156499,7 +157712,7 @@
 "errors": [],
 "checked": "2026-12-13T11:00Z",
 "org_memory": {
-"gesehen": 19,
+"gesehen": 20,
 "ok": 2,
 "raus": 0
 }
@@ -158057,7 +159270,7 @@
 "errors": [],
 "checked": "2026-12-13T11:00Z",
 "org_memory": {
-"gesehen": 19,
+"gesehen": 20,
 "ok": 2,
 "raus": 0
 }
@@ -158148,7 +159361,7 @@
 "errors": [],
 "checked": "2026-12-13T11:00Z",
 "org_memory": {
-"gesehen": 19,
+"gesehen": 20,
 "ok": 2,
 "raus": 0
 }
@@ -158239,7 +159452,7 @@
 "errors": [],
 "checked": "2026-12-13T11:00Z",
 "org_memory": {
-"gesehen": 19,
+"gesehen": 20,
 "ok": 2,
 "raus": 0
 }
@@ -158330,7 +159543,7 @@
 "errors": [],
 "checked": "2026-12-13T11:00Z",
 "org_memory": {
-"gesehen": 19,
+"gesehen": 20,
 "ok": 2,
 "raus": 0
 }
@@ -158421,7 +159634,7 @@
 "errors": [],
 "checked": "2026-12-13T11:01Z",
 "org_memory": {
-"gesehen": 19,
+"gesehen": 20,
 "ok": 2,
 "raus": 0
 }
@@ -158512,7 +159725,7 @@
 "errors": [],
 "checked": "2026-12-13T11:01Z",
 "org_memory": {
-"gesehen": 19,
+"gesehen": 20,
 "ok": 2,
 "raus": 0
 }
@@ -158603,7 +159816,7 @@
 "errors": [],
 "checked": "2026-12-13T11:01Z",
 "org_memory": {
-"gesehen": 19,
+"gesehen": 20,
 "ok": 2,
 "raus": 0
 }
@@ -161747,7 +162960,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 19,
+"gesehen": 20,
 "ok": 2,
 "raus": 0
 }
@@ -171771,7 +172984,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 19,
+"gesehen": 20,
 "ok": 2,
 "raus": 0
 }

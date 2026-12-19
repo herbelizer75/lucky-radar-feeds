@@ -34413,7 +34413,23 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Zurück in die Arena: Gewinnt ein Fanpaket zu \"Die | Moviebreak.de"
+"title_org": "Zurück in die Arena: Gewinnt ein Fanpaket zu \"Die | Moviebreak.de",
+"bf": 7,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/seaside-hotel-staffel-2-dvd-5396/": {
 "checked": "2026-12-16T10:07Z",
@@ -34444,6 +34460,10 @@
 "de": {
 "satz": "Teilnahmeberechtigt sind nur Personen, die �ber 18 Jahre alt sind, und ihren Wohnsitz in Deutschland haben.",
 "aus": "Bedingungen"
+},
+"freq_once": {
+"satz": "Pro Person ist nur eine Teilnahme m�glich.",
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-16",
@@ -34454,7 +34474,36 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "ONLY-E.DE » GEWINNSPIEL / VERLOSUNG - SEASIDE HOTEL - STAFFEL 2"
+"title_org": "ONLY-E.DE » GEWINNSPIEL / VERLOSUNG - SEASIDE HOTEL - STAFFEL 2",
+"bf": 7,
+"formular": {
+"felder": [
+"text",
+"name"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Ich bin 18 Jahre oder �lter.",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ich habe die",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.only-entertainment.de/cgi-bin/gewinnform.pl",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/2-fanpakete-shaun-das-schaf-dvd-5563/": {
 "checked": "2026-12-16T10:07Z",
@@ -34490,6 +34539,10 @@
 "email": {
 "satz": "Schreibt uns eine E-Mail an win@kino.de mit dem Betreff „Shaun “ und verratet uns euren Namen, eure Adresse und Folgendes:.",
 "aus": "Aktionsseite"
+},
+"freq_once": {
+"satz": "3) Jede Person darf nur einmal am Gewinnspiel teilnehmen.",
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-16",
@@ -34500,7 +34553,21 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Für Groß und Klein: „Shaun das Schaf“-Fanpakete zum Heimkinostart gewinnen"
+"title_org": "Für Groß und Klein: „Shaun das Schaf“-Fanpakete zum Heimkinostart gewinnen",
+"bf": 7,
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "win@kino.de",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/1live-danger-dan-tickets-koeln-6307/": {
 "checked": "2026-12-16T10:07Z",
@@ -34547,7 +34614,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "1LIVE schenkt euch Danger Dan - Musik-Events - Events - Radio"
+"title_org": "1LIVE schenkt euch Danger Dan - Musik-Events - Events - Radio",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/eseltreiber-kinderfoto-raetsel-6317/": {
 "checked": "2026-12-16T10:07Z",
@@ -34584,7 +34654,30 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Der Eseltreiber - Gewinnspiel die \"lüttchen Eseltreiber\" - raten Sie mit. Bis kommenden Mittwoch ist noch Zeit"
+"title_org": "Der Eseltreiber - Gewinnspiel die \"lüttchen Eseltreiber\" - raten Sie mit. Bis kommenden Mittwoch ist noch Zeit",
+"bf": 7,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Eingeloggt bleiben",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.eseltreiber.de/gehe/produkte/nutzen.php",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/buchpaket-magische-freundschaften-6350/": {
 "checked": "2026-12-16T10:07Z",
@@ -34626,7 +34719,10 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Magische Freundschaften (Gewinnspiel) – Bücher, Mermaid, Autismus & mehr"
+"title_org": "Magische Freundschaften (Gewinnspiel) – Bücher, Mermaid, Autismus & mehr",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/fockers-fanpaket-kinopolis-6351/": {
 "checked": "2026-12-16T10:07Z",
@@ -34662,6 +34758,10 @@
 "age": {
 "satz": "Der Anbieter kann jedoch bei einzelnen Gewinnspielen - auch ohne Angabe von Gründen - den teilnahmeberechtigten Personenkreis weiter einschränken (etwa durch Altersbeschränkung ab 18 Jahre); er wird darauf in den Teilna…",
 "aus": "Bedingungen"
+},
+"freq_once": {
+"satz": "(2) Jeder Teilnehmer darf an einem Gewinnspiel nur einmal teilnehmen.",
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-16",
@@ -34672,7 +34772,37 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Gewinnspiele in Deinem – KINOPOLIS Main-Taunus"
+"title_org": "Gewinnspiele in Deinem – KINOPOLIS Main-Taunus",
+"bf": 7,
+"formular": {
+"felder": [
+"anrede",
+"vorname",
+"name",
+"email",
+"strasse",
+"plz",
+"geburtsdatum",
+"text"
+],
+"pflicht": 2,
+"checkboxen": [
+{
+"text": "Bitte fülle die Felder vollständig aus",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.kinopolis.de/__action/sweepstakes",
+"aufwand": "mittel"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/kinokarten-the-miracle-club-6381/": {
 "checked": "2026-12-16T10:07Z",
@@ -34709,7 +34839,30 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "The Miracle Club [Gewinnspiel] | Film-Rezensionen.de"
+"title_org": "The Miracle Club [Gewinnspiel] | Film-Rezensionen.de",
+"bf": 7,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Angemeldet bleiben",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.film-rezensionen.de/wp-login.php?template=default",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/lilo-stitch-fanpaket-6389/": {
 "checked": "2026-12-16T10:07Z",
@@ -34760,7 +34913,47 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Gewinnspiele: Gewinnspiel: Disney-Weihnachtskampagne - Lilo & Stitch - myFanbase"
+"title_org": "Gewinnspiele: Gewinnspiel: Disney-Weihnachtskampagne - Lilo & Stitch - myFanbase",
+"bf": 7,
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"email",
+"geburtsdatum",
+"strasse",
+"plz",
+"ort",
+"land"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Ich habe die Teilnahmebedingungen gelesen und stimme ihnen zu.",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ich habe die Datenschutzerklärung gelesen und stimme ihr zu.",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Teilnahmeschluss: 16. Dezember 2026",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.myfanbase.de/participate.php",
+"aufwand": "mittel"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/wir-das-orchester-2x2-kinokarten-6411/": {
 "checked": "2026-12-16T10:07Z",
@@ -34797,7 +34990,30 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Wir, das Orchester [Gewinnspiel] | Film-Rezensionen.de"
+"title_org": "Wir, das Orchester [Gewinnspiel] | Film-Rezensionen.de",
+"bf": 7,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Angemeldet bleiben",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.film-rezensionen.de/wp-login.php?template=default",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/komparsenrolle-im-ndr-hoerspiel-6435/": {
 "checked": "2026-12-16T10:08Z",
@@ -34847,7 +35063,25 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Ihr Ticket in die Romantasy-Welt | ndr.de"
+"title_org": "Ihr Ticket in die Romantasy-Welt | ndr.de",
+"bf": 7,
+"formular": {
+"felder": [
+"nachricht"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.ndr.de/suche",
+"form_id": "main-search",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/barmer-in-ears-oder-musikstreaming-6451/": {
 "checked": "2026-12-16T10:08Z",
@@ -34894,7 +35128,34 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "BARMER Gewinnspiel | BARMER"
+"title_org": "BARMER Gewinnspiel | BARMER",
+"bf": 7,
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"email",
+"text"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Wie hat Ihnen dieser Inhalt gefallen?",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.barmer.de/formClient/barmer-de/1238846/gewinnspiel,step=process.html",
+"form_id": "gewinnspielBasisForm",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/15x-kinderbuch-von-happyhug-6457/": {
 "checked": "2026-12-16T10:08Z",
@@ -34952,7 +35213,11 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Teilnahmebedingungen Weihnachtsbuch-Gewinnspiel – happyhug"
+"title_org": "Teilnahmebedingungen Weihnachtsbuch-Gewinnspiel – happyhug",
+"bf": 7,
+"formular": null,
+"link_hinweis": "nur_bedingungen",
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/ehc-muenchen-tickets-krefeld-schwenningen-6305/": {
 "checked": "2026-12-16T10:08Z",
@@ -34994,7 +35259,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Vorweihnachts-Heimspiel-Doppelpack des EHC Red Bull München: Wir verlosen Tickets gegen Krefeld und Schwenningen"
+"title_org": "Vorweihnachts-Heimspiel-Doppelpack des EHC Red Bull München: Wir verlosen Tickets gegen Krefeld und Schwenningen",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/buch-shitfluencer-geniesserinnen-6081/": {
 "checked": "2026-12-16T10:08Z",
@@ -35039,7 +35307,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Shitfluencer - geniesserinnen.de"
+"title_org": "Shitfluencer - geniesserinnen.de",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/blu-ray-xeno-6260/": {
 "checked": "2026-12-16T10:08Z",
@@ -35085,7 +35356,34 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Nextgengamersnet - Xeno"
+"title_org": "Nextgengamersnet - Xeno",
+"bf": 7,
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"email",
+"telefon",
+"nachricht"
+],
+"pflicht": 4,
+"checkboxen": [
+{
+"text": "* Pflichtfelder",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "form_1796905667795_2826004_form",
+"aufwand": "mittel"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/glueckstaler-delbrueck-gutschein-bis-1-250-6285/": {
 "checked": "2026-12-16T10:08Z",
@@ -35131,7 +35429,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "glueckstaler - Delbrück kauft lokal"
+"title_org": "glueckstaler - Delbrück kauft lokal",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/radio-salue-woechentlich-540-euro-6291/": {
 "checked": "2026-12-16T10:08Z",
@@ -35178,7 +35479,10 @@
 "https": true,
 "form": true,
 "phone_field": true,
-"title_org": "RADIO SALÜ Aktionen"
+"title_org": "RADIO SALÜ Aktionen",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/buch-udo-froehliche-2x-6399/": {
 "checked": "2026-12-16T10:08Z",
@@ -35219,7 +35523,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Gewinnen: 2 x 1 Buch Udo Fröhliche von Benjamin von Stuckrad-Barre"
+"title_org": "Gewinnen: 2 x 1 Buch Udo Fröhliche von Benjamin von Stuckrad-Barre",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/nobody-is-perfect-music-10x-6416/": {
 "checked": "2026-12-16T10:08Z",
@@ -35264,7 +35571,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "10 „Nobody is perfect Music Edition“-Spiele gewinnen"
+"title_org": "10 „Nobody is perfect Music Edition“-Spiele gewinnen",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/3x-lego-botanicals-6464/": {
 "checked": "2026-12-16T10:08Z",
@@ -35309,7 +35619,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Splashgames - Gewinnspiele - SplashGames feiert Weihnachten mit LEGO"
+"title_org": "Splashgames - Gewinnspiele - SplashGames feiert Weihnachten mit LEGO",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/andr-rieu-tickets-hamburg-6388/": {
 "checked": "2026-12-16T10:08Z",
@@ -35384,6 +35697,10 @@
 "email": {
 "satz": "Schreibt uns eine E-Mail an win@kino.de mit dem Betreff „Neinhorn “ und verratet uns euren Namen, eure Adresse und Folgendes:.",
 "aus": "Aktionsseite"
+},
+"freq_once": {
+"satz": "3) Jede Person darf nur einmal am Gewinnspiel teilnehmen.",
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-18",
@@ -35394,7 +35711,21 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Mit voller NEINergie ins Kino: Sichert euch Fanpakete zu „Das NEINhorn“"
+"title_org": "Mit voller NEINergie ins Kino: Sichert euch Fanpakete zu „Das NEINhorn“",
+"bf": 7,
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "win@kino.de",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/oe3-christmas-shopping-2026-3827/": {
 "checked": "2026-12-16T10:08Z",
@@ -35435,7 +35766,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Die WKÖ und Ö3 zahlen deinen Weihnachtseinkauf - Ö3"
+"title_org": "Die WKÖ und Ö3 zahlen deinen Weihnachtseinkauf - Ö3",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/kochkurs-mit-tristan-brandt-2-plaetze-6367/": {
 "checked": "2026-12-16T10:08Z",
@@ -35513,6 +35847,10 @@
 "age": {
 "satz": "Teilnahmeberechtigt sind alle natürlichen Personen ab 18 Jahren mit Wohnsitz in Deutschland, Österreich oder der Schweiz.",
 "aus": "Bedingungen"
+},
+"freq_once": {
+"satz": "Pro Person ist nur eine Teilnahme erlaubt.",
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-18",
@@ -35523,7 +35861,21 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Gewinnspiel: Zuckerfee & Zwetschenmanderl - Blickpunkt Verlag Blickpunkt Verlag"
+"title_org": "Gewinnspiel: Zuckerfee & Zwetschenmanderl - Blickpunkt Verlag Blickpunkt Verlag",
+"bf": 7,
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "win@blick-punkt.com",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/dvd-blu-ray-mutiny-6427/": {
 "checked": "2026-12-16T10:08Z",
@@ -35568,7 +35920,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Einen Moment bitte …"
+"title_org": "Einen Moment bitte …",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/blind-date-wochenende-saale-unstrut-fuer-2-564/": {
 "checked": "2026-12-16T10:08Z",
@@ -35610,7 +35965,10 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Dein Blind Date, das dich treiben lässt | Kanufahren in Saale-Unstrut"
+"title_org": "Dein Blind Date, das dich treiben lässt | Kanufahren in Saale-Unstrut",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/10-000-weihnachtsgeld-iphone-18-pro-6175/": {
 "checked": "2026-12-16T10:08Z",
@@ -35649,7 +36007,33 @@
 "https": true,
 "form": true,
 "phone_field": true,
-"title_org": "Gong 96.3 – Weihnachtshits hören, 10.000 Euro Weihnachtsgeld sichern!"
+"title_org": "Gong 96.3 – Weihnachtshits hören, 10.000 Euro Weihnachtsgeld sichern!",
+"bf": 7,
+"formular": {
+"felder": [
+"text",
+"vorname",
+"nachname",
+"email",
+"plz",
+"ort",
+"geburtsdatum",
+"telefon",
+"nachricht"
+],
+"pflicht": 12,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.radiogong.de/weihnachtshits-hoeren-weihnachtsgeld-sichern#quantyoo-form",
+"form_id": "custom-form-brick.formBuilderQuantyoo.name-2",
+"aufwand": "hoch"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/radio-saw-weihnachtsgeld-bis-1-000-6204/": {
 "checked": "2026-12-16T10:08Z",
@@ -35692,7 +36076,23 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Ho-Ho-Holt Euch Euer Weihnachtsgeld! | radio SAW"
+"title_org": "Ho-Ho-Holt Euch Euer Weihnachtsgeld! | radio SAW",
+"bf": 7,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/dvd-drei-maenner-fuer-vilma-6366/": {
 "checked": "2026-12-16T10:08Z",
@@ -35730,7 +36130,34 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Nextgengamersnet - Drei Männer für Vilma"
+"title_org": "Nextgengamersnet - Drei Männer für Vilma",
+"bf": 7,
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"email",
+"telefon",
+"nachricht"
+],
+"pflicht": 4,
+"checkboxen": [
+{
+"text": "* Pflichtfelder",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "form_1796996420958_2826108_form",
+"aufwand": "mittel"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/150-rewe-gutschein-kuehlschrankquiz-6344/": {
 "checked": "2026-12-16T10:09Z",
@@ -35773,7 +36200,24 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Frei Haus - Bremen Vier"
+"title_org": "Frei Haus - Bremen Vier",
+"bf": 7,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.bremenvier.de/service/suche/suche-100.html",
+"aufwand": "gering"
+},
+"value_page": 150
 },
 "https://gewinnspielchecker.de/gewinnspiel/blu-ray-box-the-agency-staffel-1-6423/": {
 "checked": "2026-12-16T10:09Z",
@@ -35809,6 +36253,10 @@
 "news_req": {
 "satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
 "aus": "Fundstelle"
+},
+"freq_once": {
+"satz": "Pro Person ist nur eine Teilnahme m�glich.",
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-19",
@@ -35819,7 +36267,36 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "ONLY-E.DE » GEWINNSPIEL / VERLOSUNG - THE AGENCY - STAFFEL 1"
+"title_org": "ONLY-E.DE » GEWINNSPIEL / VERLOSUNG - THE AGENCY - STAFFEL 1",
+"bf": 7,
+"formular": {
+"felder": [
+"text",
+"name"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Ich bin 18 Jahre oder �lter.",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ich habe die",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.only-entertainment.de/cgi-bin/gewinnform.pl",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/polarstahl-couchtisch-marohu-3275/": {
 "checked": "2026-12-16T10:09Z",
@@ -35864,7 +36341,10 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Gewinnspiel – Polarstahl"
+"title_org": "Gewinnspiel – Polarstahl",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/iris-fotografie-heilbronn-verlost-supernova-fotopaket-im-wer-3410/": {
 "checked": "2026-12-16T10:09Z",
@@ -35901,6 +36381,10 @@
 "age": {
 "satz": "Teilnehmen dürfen natürliche Personen ab 18 Jahren mit Wohnsitz in Deutschland, Österreich oder der Schweiz.",
 "aus": "Bedingungen"
+},
+"freq_once": {
+"satz": "Pro Person und E-Mail-Adresse ist nur eine Teilnahme erlaubt.",
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-20",
@@ -35911,7 +36395,31 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Supernova gewinnen | Irisfotografie Heilbronn"
+"title_org": "Supernova gewinnen | Irisfotografie Heilbronn",
+"bf": 7,
+"formular": {
+"felder": [
+"vorname",
+"email",
+"text"
+],
+"pflicht": 2,
+"checkboxen": [
+{
+"text": "Ich habe die Teilnahmebedingungen gelesen und bin mindestens 18 Jahre alt. *",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "gering"
+},
+"value_page": 450
 },
 "https://gewinnspielchecker.de/gewinnspiel/hotelnacht-fuer-2-im-steinschalerhof-u-a-3859/": {
 "checked": "2026-12-16T10:09Z",
@@ -35963,7 +36471,85 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Wintergewinnspiel"
+"title_org": "Wintergewinnspiel",
+"bf": 7,
+"formular": {
+"felder": [
+"anrede",
+"vorname",
+"nachname",
+"geburtsdatum",
+"email",
+"strasse"
+],
+"pflicht": 5,
+"checkboxen": [
+{
+"text": "1x eine Nacht für 2 Personen inkl. veganer Halbpension im Naturidyll Hotel Steinschalerhof",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "1x ein veganes 3-Gänge Überraschungsmenü (für 1 Person, exkl. Getränke) im Haus26",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "10x Monatskarte für das Wien Taekwondo Centre",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "3x 2 Eintrittskarten für den Wiener Vegan Ball",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "8x Winterduette von unverschwendet",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "10x Recheis Original Tyroler Teigwaren Pakete bestehend aus vier verschiedenen Nudelsorten",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "1x Winterpaket von Sonnentor",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Adresse",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ich stimme zu, dass meine personenbezogenen Daten, nämlich Name und E-Mail-Adresse, zum Zweck der Zusendung des VEGAN.AT-Newsletters bei der",
+"pflicht": false,
+"werbung": true
+},
+{
+"text": "Ich stimme zu, dass meine personenbezogenen Daten, nämlich Name, Adresse und E-Mail-Adresse zum Zweck der Zusendung des VEGAN.AT-Magazins be",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ich stimme zu, dass meine personenbezogenen Daten, nämlich Name und E-Mail-Adresse, von der Veganen Gesellschaft Österreich gespeichert und ",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.vegan.at/wintergewinnspiel?fbclid=IwYWZsZQWTSgRleHRuA2FlbQEwAHBkb2YFYWRpZAGrOHgAwGfvc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfjRrtRO2GYBSqx2-TEjRmS4EZDx4kFpZ_fmNcYxOf-svUUS3wWl9dqvOz2EA_aem_dVXmMErI-bHt8LCIYAbPLg&utm_medium=paid&utm_source=fb&utm_id=120251902410650607&utm_content=120251902410640607&utm_term=120251902410660607&utm_campaign=120251902410650607",
+"aufwand": "mittel"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/3x-xucker-feine-schokopralinen-6050/": {
 "checked": "2026-12-16T10:09Z",
@@ -36009,7 +36595,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Einen Moment bitte …"
+"title_org": "Einen Moment bitte …",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/2x2-tickets-rodgau-monotones-cityguide-6076/": {
 "checked": "2026-12-16T10:09Z",
@@ -36051,7 +36640,27 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "RODGAU MONOTONES | CityGuide"
+"title_org": "RODGAU MONOTONES | CityGuide",
+"bf": 7,
+"formular": {
+"felder": [
+"name",
+"ort",
+"geburtsdatum",
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cg-news-test-form",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/2-tickets-doors-tribute-band-cityguide-6077/": {
 "checked": "2026-12-16T10:09Z",
@@ -36093,7 +36702,27 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "THE DOORS TRIBUTE BAND | CityGuide"
+"title_org": "THE DOORS TRIBUTE BAND | CityGuide",
+"bf": 7,
+"formular": {
+"felder": [
+"name",
+"ort",
+"geburtsdatum",
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cg-news-test-form",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/3-buecher-krone-des-ewigen-winters-event-magazin-6078/": {
 "checked": "2026-12-16T10:09Z",
@@ -36134,7 +36763,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Einen Moment bitte …"
+"title_org": "Einen Moment bitte …",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/3x-buch-functional-gymnastics-6179/": {
 "checked": "2026-12-16T10:09Z",
@@ -36171,7 +36803,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Einen Moment bitte …"
+"title_org": "Einen Moment bitte …",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/3x-hoerspiel-sherlock-holmes-75-6180/": {
 "checked": "2026-12-16T10:09Z",
@@ -36208,7 +36843,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Einen Moment bitte …"
+"title_org": "Einen Moment bitte …",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/2x2-tickets-giora-feidman-stuttgart-6203/": {
 "checked": "2026-12-16T10:09Z",
@@ -36254,7 +36892,39 @@
 "https": true,
 "form": true,
 "phone_field": true,
-"title_org": "moritz.de | Verlosungen"
+"title_org": "moritz.de | Verlosungen",
+"bf": 7,
+"formular": {
+"felder": [
+"text",
+"anrede",
+"vorname",
+"nachname",
+"strasse",
+"plz",
+"ort",
+"telefon",
+"email",
+"land"
+],
+"pflicht": 10,
+"checkboxen": [
+{
+"text": "Ich akzeptiere die Teilnahmebedingungen und habe die Datenschutzhinweise gelesen.",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www2.moritz.de/wp-admin/admin-post.php",
+"aufwand": "hoch"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/buch-echo-of-breaking-ice-6210/": {
 "checked": "2026-12-16T10:09Z",
@@ -36291,7 +36961,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Einen Moment bitte …"
+"title_org": "Einen Moment bitte …",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/buch-get-back-6211/": {
 "checked": "2026-12-16T10:09Z",
@@ -36328,7 +37001,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Einen Moment bitte …"
+"title_org": "Einen Moment bitte …",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/buch-deep-sea-6212/": {
 "checked": "2026-12-16T10:09Z",
@@ -36365,7 +37041,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Einen Moment bitte …"
+"title_org": "Einen Moment bitte …",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/buch-run-for-voices-6213/": {
 "checked": "2026-12-16T10:09Z",
@@ -36402,7 +37081,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Einen Moment bitte …"
+"title_org": "Einen Moment bitte …",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/buch-todeswald-wo-niemand-dich-ve-6214/": {
 "checked": "2026-12-16T10:09Z",
@@ -36439,7 +37121,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Einen Moment bitte …"
+"title_org": "Einen Moment bitte …",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/3x-hoerspiel-die-schule-der-magischen-tiere-6258/": {
 "checked": "2026-12-16T10:09Z",
@@ -36490,7 +37175,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Hörspieltipp: „Hoch hinaus!“ aus der Serie „Die Schule der magischen Tiere“ - Hellas Bote"
+"title_org": "Hörspieltipp: „Hoch hinaus!“ aus der Serie „Die Schule der magischen Tiere“ - Hellas Bote",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/buch-radikal-ehrlich-fuehren-6261/": {
 "checked": "2026-12-16T10:09Z",
@@ -36536,7 +37224,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Einen Moment bitte …"
+"title_org": "Einen Moment bitte …",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/2x-buch-unsterblich-sind-wir-jetzt-6262/": {
 "checked": "2026-12-16T10:10Z",
@@ -36582,7 +37273,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Einen Moment bitte …"
+"title_org": "Einen Moment bitte …",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/2x-dvd-paw-patrol-der-dino-film-6273/": {
 "checked": "2026-12-16T10:10Z",
@@ -36623,7 +37317,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Einen Moment bitte …"
+"title_org": "Einen Moment bitte …",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/take-that-album-dreamers-6282/": {
 "checked": "2026-12-16T10:10Z",
@@ -36665,7 +37362,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Einen Moment bitte …"
+"title_org": "Einen Moment bitte …",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/buch-game-point-6283/": {
 "checked": "2026-12-16T10:10Z",
@@ -36707,7 +37407,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Einen Moment bitte …"
+"title_org": "Einen Moment bitte …",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/buch-a-curse-of-blood-stone-6290/": {
 "checked": "2026-12-16T10:10Z",
@@ -36749,7 +37452,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Einen Moment bitte …"
+"title_org": "Einen Moment bitte …",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/bilou-happy-moodie-set-6363/": {
 "checked": "2026-12-16T10:10Z",
@@ -36786,7 +37492,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Einen Moment bitte …"
+"title_org": "Einen Moment bitte …",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/bilderbuch-mit-maus-in-den-bergen-6453/": {
 "checked": "2026-12-16T10:10Z",
@@ -36831,7 +37540,25 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Mit Maus in den Bergen | choices - Kultur. Kino. Köln."
+"title_org": "Mit Maus in den Bergen | choices - Kultur. Kino. Köln.",
+"bf": 7,
+"formular": {
+"felder": [
+"email",
+"nachricht"
+],
+"pflicht": 3,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "newnotification",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/150-muenchen-ticket-gutschein-6443/": {
 "checked": "2026-12-16T10:10Z",
@@ -36877,7 +37604,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "München Ticket Weihnachts-Gewinnspiel: Wir schenken euch Live-Momente im Wert von 150 €"
+"title_org": "München Ticket Weihnachts-Gewinnspiel: Wir schenken euch Live-Momente im Wert von 150 €",
+"bf": 7,
+"formular": null,
+"value_page": 150
 },
 "https://gewinnspielchecker.de/gewinnspiel/gold-weiss-3-goldbarren-6294/": {
 "checked": "2026-12-16T10:10Z",
@@ -36924,7 +37654,79 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Gold & Weiss Gewinnspiel – ZukunftsForum Edelmetalle"
+"title_org": "Gold & Weiss Gewinnspiel – ZukunftsForum Edelmetalle",
+"bf": 7,
+"formular": {
+"felder": [
+"anrede",
+"vorname",
+"text",
+"name",
+"email"
+],
+"pflicht": 5,
+"checkboxen": [
+{
+"text": "John Quincy Hunt",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "William Herbert Hunt",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "James Spencer Hunt",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "etwa 10 Gramm",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "etwa 80 Gramm",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "etwa 250 Gramm",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Faruk",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Charles III.",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ludwig II.",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Absenden",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "guw_Gewinnspiel",
+"aufwand": "mittel"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/amigo-familotel-urlaub-halli-galli-3179/": {
 "checked": "2026-12-16T10:10Z",
@@ -36972,6 +37774,10 @@
 "age": {
 "satz": "Teilnahmeberechtigt sind alle, die mindestens 18 Jahre alt sind und ihren Wohnsitz in Deutschland haben.",
 "aus": "Bedingungen"
+},
+"freq_once": {
+"satz": "Jede Person darf nur einmal am Gewinnspiel teilnehmen.",
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-21",
@@ -36982,7 +37788,11 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Teilnahmebedingungen 'Halli Galli' - Das Gewinnspiel 2025 | AMIGO"
+"title_org": "Teilnahmebedingungen 'Halli Galli' - Das Gewinnspiel 2025 | AMIGO",
+"bf": 7,
+"formular": null,
+"link_hinweis": "nur_bedingungen",
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/ferrero-weihnachten-christbaumkugel-3200/": {
 "checked": "2026-12-16T10:10Z",
@@ -37026,6 +37836,10 @@
 "age": {
 "satz": "Teilnahmeberechtigt sind alle volljährigen Personen mit Wohnsitz in Deutschland.",
 "aus": "Bedingungen"
+},
+"freq_once": {
+"satz": "Einmalige Teilnahme pro Kassenbon.",
+"aus": "Aktionsseite"
 }
 },
 "deadline": "2026-12-21",
@@ -37036,7 +37850,58 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Mit Ferrero Pralinen gratis Christbaumkugel personalisieren"
+"title_org": "Mit Ferrero Pralinen gratis Christbaumkugel personalisieren",
+"bf": 7,
+"formular": {
+"felder": [
+"datei",
+"text",
+"plz",
+"name",
+"vorname",
+"nachname",
+"email",
+"anrede",
+"geburtsdatum"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Ich möchte von der Ferrero Deutschland GmbH (\"Ferrero\") möglichst zielgenau auf mich zugeschnittene Informationen und Angebote per E-Mail, P",
+"pflicht": false,
+"werbung": true
+},
+{
+"text": "Ich bin einverstanden, dass Ferrero Deutschland GmbH (\"Ferrero\") mir personalisierte Informationen über Ferrero-Produkte und -Aktionen sowie",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ich bin einverstanden, dass Ferrero die personalisierten Informationen auch dazu nutzt, um mich auf postalischem Wege über Ferrero-Produkte ",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ich bin einverstanden, dass Ferrero die personalisierten Informationen auch für die Ausspielung von zielgenauen Informationen und Angeboten ",
+"pflicht": false,
+"werbung": true
+},
+{
+"text": "Ich bin einverstanden, dass Ferrero die über mich gewonnenen Informationen mit bei Partnerunternehmen vorhandenen Informationen abgleicht, w",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": true,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.ferrero-weihnachten.de/senden",
+"aufwand": "hoch"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/milram-kindle-3259/": {
 "checked": "2026-12-16T10:10Z",
@@ -37081,7 +37946,42 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Saisonale Rezepte | MILRAM"
+"title_org": "Saisonale Rezepte | MILRAM",
+"bf": 7,
+"formular": {
+"felder": [
+"vorname",
+"email"
+],
+"pflicht": 2,
+"checkboxen": [
+{
+"text": "*Ja, ich habe die Teilnahmebedingungen gelesen und akzeptiert.",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "*Mit deiner Anmeldung erklärst du dich damit einverstanden, regelmäßig personalisierte Produktempfehlungen per E-Mail zu erhalten. Weitere I",
+"pflicht": false,
+"werbung": true
+},
+{
+"text": "*Pflichtfeld",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.milram.de/rezepte/saisonales/?tx_dmsweepstakes_flowform%5Baction%5D=send&tx_dmsweepstakes_flowform%5Bcontroller%5D=Flowform&cHash=21902043b0d447a9787c60db35ac537b04cddd12456c1ea73065c47ed1a13204",
+"form_id": "promoform",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/5x2-tickets-tollwood-silvesterparty-6232/": {
 "checked": "2026-12-16T10:10Z",
@@ -37136,7 +38036,10 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Tollwood Silvester-Party 2026: 5 x 2 Tickets gewinnen 🎆"
+"title_org": "Tollwood Silvester-Party 2026: 5 x 2 Tickets gewinnen 🎆",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/50-abstimmung-schlepper-im-einsatz-6271/": {
 "checked": "2026-12-16T10:10Z",
@@ -37177,7 +38080,25 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Gewinnspiel – Schlepper im Einsatz"
+"title_org": "Gewinnspiel – Schlepper im Einsatz",
+"bf": 7,
+"formular": {
+"felder": [
+"nachname",
+"email"
+],
+"pflicht": 3,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.schlepper.oldtimer-markt.de/gewinnspiel/#wpcf7-f217-p18-o1",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/fc-bayern-heimtrikot-6455/": {
 "checked": "2026-12-16T10:10Z",
@@ -37215,7 +38136,7 @@
 },
 "email": {
 "satz": "Dezember 2026 per E-Mail an feiernmitbayern@gmx.de.",
-"aus": "Aktionsseite"
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-21",
@@ -37226,7 +38147,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Gewinnspiel !!!! – FC Bayern München Fan Club FeiernMitBayern"
+"title_org": "Gewinnspiel !!!! – FC Bayern München Fan Club FeiernMitBayern",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/10x-hauschild-kalender-hannover-2027-6355/": {
 "checked": "2026-12-16T10:10Z",
@@ -37256,7 +38180,7 @@
 },
 "email": {
 "satz": "Teilnahme per E-Mail Um an einem Gewinnspiel teilzunehmen, klicke auf „Per E-Mail teilnehmen“ oder sende uns direkt eine E-Mail an gewinnspiel@niedersachsenaktiv.com .",
-"aus": "Aktionsseite"
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-22",
@@ -37267,7 +38191,21 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Gewinnspiele - NiedersachsenAktiv"
+"title_org": "Gewinnspiele - NiedersachsenAktiv",
+"bf": 7,
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "gewinnspiel@niedersachsenaktiv.com",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/1-000-edeka-gutschein-beim-wdr-4-weihnachtsbonus-3914/": {
 "checked": "2026-12-16T10:10Z",
@@ -37310,7 +38248,37 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Der WDR 4 Weihnachtsbonus – 1.000 Euro für Ihr \"Guten Morgen WDR 4\" - Aktionen - WDR 4 - Radio"
+"title_org": "Der WDR 4 Weihnachtsbonus – 1.000 Euro für Ihr \"Guten Morgen WDR 4\" - Aktionen - WDR 4 - Radio",
+"bf": 7,
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"geburtsdatum",
+"ort",
+"telefon",
+"email",
+"nachricht"
+],
+"pflicht": 7,
+"checkboxen": [
+{
+"text": "Teilnahmeschluss ist der 24.12.2026, 09.40 Uhr",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www1.wdr.de/radio/wdr4/aktionen/weihnachtsbonus/wdr-vier-weihnachtsbonus-100.jsp#cptblock-custom-cptblockwdr-vier-weihnachtsbonus-1004",
+"form_id": "custom-cptblockwdr-vier-weihnachtsbonus-1004",
+"aufwand": "hoch"
+},
+"value_page": 1000
 },
 "https://gewinnspielchecker.de/gewinnspiel/gipfelfieber-outdoor-adventskalender-2026-3061/": {
 "checked": "2026-12-16T10:10Z",
@@ -37356,7 +38324,21 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Outdoor Adventskalender 2026: Ausrüstung & Reisen gewinnen"
+"title_org": "Outdoor Adventskalender 2026: Ausrüstung & Reisen gewinnen",
+"bf": 7,
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "andreas@gipfelfieber.com",
+"aufwand": "gering"
+},
+"value_page": 7000
 },
 "https://gewinnspielchecker.de/gewinnspiel/ludwig-meister-adventskalender-2026-3369/": {
 "checked": "2026-12-16T10:10Z",
@@ -37389,6 +38371,10 @@
 "email": {
 "satz": "Die Abmeldung ist jederzeit durch einfache Mitteilung per Email an shop@ludwigmeister.de oder schriftlich an die im Impressum angegebene Adresse möglich.",
 "aus": "Bedingungen"
+},
+"freq_daily": {
+"satz": "Freuen Sie sich auf 24 Türchen mit täglichen Gewinnchancen! .",
+"aus": "Aktionsseite"
 }
 },
 "deadline": "2026-12-24",
@@ -37399,7 +38385,23 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Adventskalender 2026 - 24 Türchen und 24 Gewinne Jetzt mitmachen"
+"title_org": "Adventskalender 2026 - 24 Türchen und 24 Gewinne Jetzt mitmachen",
+"bf": 7,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/my-tesla-tuning-adventskalender-3402/": {
 "checked": "2026-12-16T10:10Z",
@@ -37448,7 +38450,36 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Adventskalender 2026: Tagespreise & Gewinnspiele – My Tesla Tuning"
+"title_org": "Adventskalender 2026: Tagespreise & Gewinnspiele – My Tesla Tuning",
+"bf": 7,
+"formular": {
+"felder": [
+"email",
+"text"
+],
+"pflicht": 2,
+"checkboxen": [
+{
+"text": "Ich akzeptiere die Teilnahmebedingungen. Teilnahme ab 18 mit Wohnsitz in Deutschland, kein Kauf nötig.",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "Am Gewinnspiel teilnehmen",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "ma-form-gewinnspiel",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/handmade-kultur-adventskalender-3403/": {
 "checked": "2026-12-16T10:11Z",
@@ -37485,7 +38516,31 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Adventskalender 2026 | HANDMADE Kultur"
+"title_org": "Adventskalender 2026 | HANDMADE Kultur",
+"bf": 7,
+"formular": {
+"felder": [
+"email",
+"text"
+],
+"pflicht": 2,
+"checkboxen": [
+{
+"text": "Ja, ich akzeptiere die Handmade Kultur Datenschutzerklärung und stimme zu, E-Mails zu erhalten. Mir bewusst ist, dass ich mich jederzeit vom",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "newsletter_form",
+"aufwand": "gering"
+},
+"value_page": 100
 },
 "https://gewinnspielchecker.de/gewinnspiel/in-muenchen-adventskalender-3540/": {
 "checked": "2026-12-16T10:11Z",
@@ -37523,7 +38578,10 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "IN München Adventskalender 2026: Jeden Tag ein Türchen"
+"title_org": "IN München Adventskalender 2026: Jeden Tag ein Türchen",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/regensburger-nachrichten-adventskalender-3541/": {
 "checked": "2026-12-16T10:11Z",
@@ -37564,7 +38622,41 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Adventskalender | Regensburger Nachrichten"
+"title_org": "Adventskalender | Regensburger Nachrichten",
+"bf": 7,
+"formular": {
+"felder": [
+"nachricht",
+"vorname",
+"nachname",
+"strasse",
+"plz",
+"ort",
+"email"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Ich habe die Hinweise zum Datenschutz gelesen.",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Bitte überprüfen Sie regelmäßig auch Ihren",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "adventskalender_form",
+"aufwand": "mittel"
+},
+"value_page": 400
 },
 "https://gewinnspielchecker.de/gewinnspiel/motorrad-adventskalender-3542/": {
 "checked": "2026-12-16T10:11Z",
@@ -37602,7 +38694,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Adventskalender 2026 - Mitmachen & gewinnen!"
+"title_org": "Adventskalender 2026 - Mitmachen & gewinnen!",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/gebers-adventskalender-2026-3819/": {
 "checked": "2026-12-16T10:11Z",
@@ -37656,7 +38751,32 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Adventskalender"
+"title_org": "Adventskalender",
+"bf": 7,
+"formular": {
+"felder": [
+"email",
+"vorname",
+"text"
+],
+"pflicht": 2,
+"checkboxen": [
+{
+"text": "Ich bin mindestens 18 Jahre alt und akzeptiere die Teilnahmebedingungen (öffnet in einem neuen Fenster).",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://gebers.de/advent/19",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/daddyhero-adventskalender-2026-3822/": {
 "checked": "2026-12-16T10:11Z",
@@ -37706,7 +38826,10 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Der daddyhero Adventskalender 2026 startet! 24 Tage, jede Menge Gewinne und ganz viel Weihnachtswahnsinn! 🎅🎁 - DADDYHERO"
+"title_org": "Der daddyhero Adventskalender 2026 startet! 24 Tage, jede Menge Gewinne und ganz viel Weihnachtswahnsinn! 🎅🎁 - DADDYHERO",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/sankt-wendeler-land-adventskalender-2026-3823/": {
 "checked": "2026-12-16T10:11Z",
@@ -37727,7 +38850,7 @@
 "konto": "nein",
 "ampel": "Offen"
 },
-"org_url": "https://sankt-wendeler-land.de/adventskalender/teilnahmebedingungen",
+"org_url": "https://sankt-wendeler-land.de/adventskalender/",
 "terms_url": null,
 "ev": {
 "free": {
@@ -37751,7 +38874,27 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Teilnahmebedingungen"
+"title_org": "Teilnahmebedingungen",
+"bf": 7,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://sankt-wendeler-land.de/suche?tx_indexedsearch_pi2%5Baction%5D=search&tx_indexedsearch_pi2%5Bcontroller%5D=Search&cHash=a81faecc6decf0bc9242bf77bf269f57",
+"form_id": "tx_indexedsearch_quick",
+"aufwand": "gering"
+},
+"terms_page": "https://sankt-wendeler-land.de/adventskalender/teilnahmebedingungen",
+"link_hinweis": "gefunden",
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/coupons-de-adventskalender-2026-3825/": {
 "checked": "2026-12-16T10:11Z",
@@ -37796,7 +38939,24 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "COUPONS.DE Adventskalender-Gewinnspiel 2026"
+"title_org": "COUPONS.DE Adventskalender-Gewinnspiel 2026",
+"bf": 7,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.coupons.de/suche",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/preise-und-gutscheine-bei-frankenthaler-haendlern-3868/": {
 "checked": "2026-12-16T10:11Z",
@@ -37837,7 +38997,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "AKTIONEN | FT"
+"title_org": "AKTIONEN | FT",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/3-jahreskarten-fuer-die-insel-mainau-3923/": {
 "checked": "2026-12-16T10:11Z",
@@ -37874,7 +39037,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Insel Mainau Adventskalender 2026: Jetzt drehen & gewinnen!"
+"title_org": "Insel Mainau Adventskalender 2026: Jetzt drehen & gewinnen!",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/gewinne-in-trudes-adventskalender-4204/": {
 "checked": "2026-12-16T10:11Z",
@@ -37926,6 +39092,10 @@
 "age": {
 "satz": "Jede natürliche Person ab 16 Jahren kann einen Verein vorschlagen, der gefördert werden soll.",
 "aus": "Bedingungen"
+},
+"freq_once": {
+"satz": "Jede natürliche Person und jede E-Mailadresse kann nur einmal teilnehmen.",
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-24",
@@ -37936,7 +39106,10 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Trudes Adventskalender 2026 – 24 Türchen & tolle Gewinne | Trude Kuh TELEVISION"
+"title_org": "Trudes Adventskalender 2026 – 24 Türchen & tolle Gewinne | Trude Kuh TELEVISION",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/taegliche-buchpreise-im-emons-adventskalender-2026-4254/": {
 "checked": "2026-12-16T10:11Z",
@@ -37985,7 +39158,41 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Adventskalender | Emons Verlag"
+"title_org": "Adventskalender | Emons Verlag",
+"bf": 7,
+"formular": {
+"felder": [
+"name",
+"email"
+],
+"pflicht": 4,
+"checkboxen": [
+{
+"text": "Ich möchte den emons: Newsletter abonnieren",
+"pflicht": false,
+"werbung": true
+},
+{
+"text": "Ich habe die AGB gelesen und akzeptiert *",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "Ich habe die Datenschutz-Bedingungen gelesen und akzeptiert *",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "adventform",
+"aufwand": "mittel"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/24-tagespreise-tennis-und-reisepreise-von-4256/": {
 "checked": "2026-12-16T10:11Z",
@@ -145065,6 +146272,163 @@
 "mailto": null,
 "aufwand": "gering"
 },
+"bf": 7
+},
+"https://www.4kleeblatt.de/marie-claire-gewinnspiel-etsy-potato-bag-gewinnen/": {
+"checked": "2026-12-19T15:01Z",
+"read": [
+"https://www.4kleeblatt.de/marie-claire-gewinnspiel-etsy-potato-bag-gewinnen/",
+"https://marieclaire.de/life/essen-trinken/etsy-potato-bag-gewinnen/"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://marieclaire.de/life/essen-trinken/etsy-potato-bag-gewinnen/",
+"terms_url": null,
+"ev": {
+"age": {
+"satz": "Am Gewinnspiel dürfen nur volljährige Nutzerinnen mit Postadresse in D/AT/CH teilnehmen.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-01-06",
+"deadline_satz": "Teilnahmeschluss 06.01.2027 · 1 × Potato Bag (25,50 €).",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Potato Bag von Etsy gewinnen: Raclette-Tasche",
+"formular": {
+"felder": [
+"text",
+"vorname",
+"nachname",
+"email"
+],
+"pflicht": 5,
+"checkboxen": [
+{
+"text": "Ich habe die Allgemeinen Bedingungen und AGB gelesen und stimme zu.",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "Am Gewinnspiel dürfen nur volljährige Nutzerinnen mit Postadresse in D/AT/CH teilnehmen. Eine Barauszahlung ist nicht möglich. Die Gewinner ",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://marieclaire.de/wp-json/mc/v1/gewinnspiel",
+"aufwand": "mittel"
+},
+"bf": 7
+},
+"https://www.mydealz.de/diskussion/kaufland-app-coupon-gewinnspiel-2897789?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=kaufland-app-coupon-gewinnspiel-2897789": {
+"checked": "2026-12-19T15:01Z",
+"read": [
+"https://www.mydealz.de/diskussion/kaufland-app-coupon-gewinnspiel-2897789?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=kaufland-app-coupon-gewinnspiel-2897789"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": null,
+"terms_url": null,
+"ev": {},
+"deadline": null,
+"deadline_satz": null,
+"org_name": null,
+"imprint": false,
+"privacy": false,
+"https": false,
+"form": false,
+"phone_field": false,
+"title_org": null,
+"formular": null,
+"bf": 7
+},
+"https://www.choices.de/verlosungen": {
+"checked": "2026-12-19T15:01Z",
+"read": [
+"https://www.choices.de/verlosungen"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.choices.de/verlosungen",
+"terms_url": null,
+"ev": {},
+"deadline": "2026-12-20",
+"deadline_satz": "Verlosungen. bis 20.12. bis 3.1. bis 10.1. bis 17.1. bis 24.1.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Verlosungen. | choices - Kultur. Kino. Köln.",
+"formular": {
+"felder": [
+"email",
+"nachricht"
+],
+"pflicht": 3,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "newnotification",
+"aufwand": "gering"
+},
+"bf": 7
+},
+"https://www.radiohamburg.de/aktionen/gewinnspiele/Teilnahmebedingungen-bei-Gewinnspielen-id391123.html": {
+"checked": "2026-12-19T15:01Z",
+"read": [
+"https://www.radiohamburg.de/aktionen/gewinnspiele/Teilnahmebedingungen-bei-Gewinnspielen-id391123.html",
+"https://www.radiohamburg.de/aktionen/gewinnspiele/",
+"https://www.radiohamburg.de/aktionen/gewinnspiele/Teilnahmebedingungen-bei-Gewinnspielen-id391123.html"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": "gefunden",
+"terms_page": "https://www.radiohamburg.de/aktionen/gewinnspiele/Teilnahmebedingungen-bei-Gewinnspielen-id391123.html",
+"value_page": 250,
+"org_url": "https://www.radiohamburg.de/aktionen/gewinnspiele/",
+"terms_url": "https://www.radiohamburg.de/aktionen/gewinnspiele/Teilnahmebedingungen-bei-Gewinnspielen-id391123.html",
+"ev": {
+"de": {
+"satz": "Lebensjahr, die ihren ständigen Wohnsitz in der Bundesrepublik Deutschland haben.",
+"aus": "Bedingungen"
+},
+"ended": {
+"satz": "Login über Quantyoo in der iOS App nicht mehr möglich.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": null,
+"deadline_satz": null,
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Gewinnspiele | Radio Hamburg",
+"formular": null,
 "bf": 7
 }
 }

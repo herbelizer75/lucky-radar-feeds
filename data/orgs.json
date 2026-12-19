@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-19T09:10:31Z",
+ "updated": "2026-12-19T14:58:49Z",
  "orgs": {
+  "marieclaire.de": {
+   "name": "Marie Claire Deutschland",
+   "seen": 20,
+   "ok": 2,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 20
+  },
+  "choices.de": {
+   "name": "choices",
+   "seen": 4,
+   "ok": 3,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 4
+  },
+  "radiohamburg.de": {
+   "name": "Radio Hamburg",
+   "seen": 6,
+   "ok": 4,
+   "raus": 1,
+   "gruende": {
+    "beendet": 1
+   },
+   "terms": 6,
+   "imprint": 6
+  },
   "tvmovie.de": {
    "name": "TV Movie",
    "seen": 12,
@@ -154,15 +183,6 @@
    "gruende": {},
    "terms": 0,
    "imprint": 1
-  },
-  "choices.de": {
-   "name": "choices",
-   "seen": 3,
-   "ok": 3,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 3
   },
   "ostseewelle.de": {
    "name": "Ostseewelle HIT-RADIO Mecklenburg-Vorpommern",
@@ -782,15 +802,6 @@
    "gruende": {},
    "terms": 0,
    "imprint": 12
-  },
-  "marieclaire.de": {
-   "name": "Marie Claire Deutschland",
-   "seen": 19,
-   "ok": 2,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 19
   },
   "aldiventskalender.de": {
    "name": "ALDI Nord Deutschland Stiftung & Co. KG",
@@ -1509,15 +1520,6 @@
    "gruende": {},
    "terms": 1,
    "imprint": 1
-  },
-  "radiohamburg.de": {
-   "name": "Radio Hamburg",
-   "seen": 5,
-   "ok": 4,
-   "raus": 0,
-   "gruende": {},
-   "terms": 5,
-   "imprint": 5
   },
   "zite.de": {
    "name": "Zite GmbH",
