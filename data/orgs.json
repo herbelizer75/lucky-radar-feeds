@@ -1,6 +1,79 @@
 {
- "updated": "2026-12-19T14:58:49Z",
+ "updated": "2026-12-19T19:06:36Z",
  "orgs": {
+  "leben-und-erziehen.de": {
+   "name": "Leben & erziehen",
+   "seen": 2,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 0
+  },
+  "funke.fun": {
+   "name": "myself",
+   "seen": 51,
+   "ok": 17,
+   "raus": 4,
+   "gruende": {
+    "abgelaufen": 3,
+    "beendet": 1,
+    "Konto nötig": 1
+   },
+   "terms": 0,
+   "imprint": 51
+  },
+  "beyondpixels.de": {
+   "name": null,
+   "seen": 4,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 4
+  },
+  "kosmos.de": {
+   "name": "KOSMOS",
+   "seen": 4,
+   "ok": 1,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
+   "terms": 2,
+   "imprint": 4
+  },
+  "memorypc.de": {
+   "name": "Memory PC",
+   "seen": 2,
+   "ok": 0,
+   "raus": 2,
+   "gruende": {
+    "beendet": 2
+   },
+   "terms": 1,
+   "imprint": 2
+  },
+  "elle.de": {
+   "name": "ELLE",
+   "seen": 16,
+   "ok": 4,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 16
+  },
+  "green-lifestyle-magazin.de": {
+   "name": "green Lifestyle (mit Plant-for-the-Planet)",
+   "seen": 13,
+   "ok": 3,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
+   "terms": 0,
+   "imprint": 13
+  },
   "marieclaire.de": {
    "name": "Marie Claire Deutschland",
    "seen": 20,
@@ -49,19 +122,6 @@
    },
    "terms": 0,
    "imprint": 17
-  },
-  "funke.fun": {
-   "name": "myself",
-   "seen": 50,
-   "ok": 17,
-   "raus": 4,
-   "gruende": {
-    "abgelaufen": 3,
-    "beendet": 1,
-    "Konto nötig": 1
-   },
-   "terms": 0,
-   "imprint": 50
   },
   "queer.de": {
    "name": "queer.de",
@@ -737,15 +797,6 @@
    "terms": 10,
    "imprint": 10
   },
-  "green-lifestyle-magazin.de": {
-   "name": "green Lifestyle (mit Plant-for-the-Planet)",
-   "seen": 9,
-   "ok": 3,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 9
-  },
   "menshealth.de": {
    "name": "Men's Health (Motor Presse)",
    "seen": 6,
@@ -754,15 +805,6 @@
    "gruende": {},
    "terms": 1,
    "imprint": 6
-  },
-  "beyondpixels.de": {
-   "name": null,
-   "seen": 2,
-   "ok": 0,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 2
   },
   "thienemann.de": {
    "name": "Thienemann-Esslinger Verlag",
@@ -793,15 +835,6 @@
    "gruende": {},
    "terms": 0,
    "imprint": 5
-  },
-  "elle.de": {
-   "name": "ELLE",
-   "seen": 12,
-   "ok": 4,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 12
   },
   "aldiventskalender.de": {
    "name": "ALDI Nord Deutschland Stiftung & Co. KG",
@@ -959,15 +992,6 @@
    "gruende": {},
    "terms": 6,
    "imprint": 6
-  },
-  "kosmos.de": {
-   "name": "KOSMOS",
-   "seen": 3,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 2,
-   "imprint": 3
   },
   "concerti.de": {
    "name": "concerti",
@@ -3947,15 +3971,6 @@
    "terms": 1,
    "imprint": 1
   },
-  "leben-und-erziehen.de": {
-   "name": "Leben & erziehen",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 0
-  },
   "leckerschmecker.me": {
    "name": "Leckerschmecker",
    "seen": 1,
@@ -6390,17 +6405,6 @@
    "raus": 0,
    "gruende": {},
    "terms": 1,
-   "imprint": 1
-  },
-  "memorypc.de": {
-   "name": "Memory PC",
-   "seen": 1,
-   "ok": 0,
-   "raus": 1,
-   "gruende": {
-    "beendet": 1
-   },
-   "terms": 0,
    "imprint": 1
   },
   "hardwareluxx.de": {
@@ -9752,9 +9756,11 @@
   "pisa-movies.de": {
    "name": "P.I.S.A.",
    "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Aufwand zu groß": 1
+   },
    "terms": 0,
    "imprint": 1
   },
@@ -9788,9 +9794,11 @@
   "stadtwerke-meissen.de": {
    "name": "Meißener Stadtwerke",
    "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Nur für Kunden": 1
+   },
    "terms": 0,
    "imprint": 1
   },
@@ -9862,9 +9870,11 @@
   "lizzynet.de": {
    "name": "LizzyNet",
    "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Aufwand zu groß": 1
+   },
    "terms": 0,
    "imprint": 1
   },
@@ -10039,9 +10049,11 @@
   "bohlsener-muehle.de": {
    "name": "Bohlsener Mühle GmbH & Co. KG",
    "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Aufwand zu groß": 1
+   },
    "terms": 1,
    "imprint": 1
   },

@@ -39246,7 +39246,26 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Der FANTASTISCHE TennisTraveller-Adventskalender 2026 - TennisTraveller.net"
+"title_org": "Der FANTASTISCHE TennisTraveller-Adventskalender 2026 - TennisTraveller.net",
+"bf": 7,
+"formular": {
+"felder": [
+"name",
+"email"
+],
+"pflicht": 1,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.tennistraveller.net/component/acym/frontusers?tmpl=component",
+"form_id": "formAcym42052",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/24-tagespreise-von-bremer-unternehmen-u-a-sv-4386/": {
 "checked": "2026-12-16T10:11Z",
@@ -39329,7 +39348,27 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Wir verlosen: 2 x 2 Tickets für WLADIMIR KAMINER | CityGuide"
+"title_org": "Wir verlosen: 2 x 2 Tickets für WLADIMIR KAMINER | CityGuide",
+"bf": 7,
+"formular": {
+"felder": [
+"name",
+"ort",
+"geburtsdatum",
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cg-news-test-form",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://www.kostenlos.de/china-gadgets-gewinnspiel": {
 "checked": "2026-12-16T10:11Z",
@@ -39362,6 +39401,10 @@
 "age": {
 "satz": "Teilnahmeberechtigt sind alle Personen, die mindestens 16 Jahre alt sind und ihren ständigen Wohnsitz in der Bundesrepublik Deutschland, der Republik Österreich oder der Schweiz haben.",
 "aus": "Bedingungen"
+},
+"freq_weekly": {
+"satz": "Der Newsletter wird einmal pro Woche verschickt und enthält die aktuellsten Tests und News zu den Gadgets auf unserer Webseite.",
+"aus": "Aktionsseite"
 }
 },
 "deadline": "2020-10-23",
@@ -39372,7 +39415,26 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Gewinne eine Huwei Watch D3 | China-Gadgets"
+"title_org": "Gewinne eine Huwei Watch D3 | China-Gadgets",
+"bf": 7,
+"formular": {
+"felder": [
+"text",
+"nachricht",
+"datei"
+],
+"pflicht": 3,
+"checkboxen": [],
+"upload": true,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "tmx_user_gadget_form",
+"aufwand": "hoch"
+},
+"value_page": 450
 },
 "https://www.kostenlos.de/krombacher-gewinnspiel": {
 "checked": "2026-12-16T10:11Z",
@@ -39576,7 +39638,8 @@
 "action": "https://www.funke.fun/gewinnspiele/newsletter-register",
 "aufwand": "gering"
 },
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/outdoor-produkt-pro-tuerchen-be-outdoor-de-6083/": {
 "checked": "2026-12-16T10:41Z",
@@ -39633,7 +39696,8 @@
 "phone_field": false,
 "title_org": "Adventskalender 2026 - be-outdoor.de",
 "formular": null,
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/weser-kurier-tickets-gutscheine-taeglich-6155/": {
 "checked": "2026-12-16T10:41Z",
@@ -39677,7 +39741,8 @@
 "phone_field": false,
 "title_org": "Adventskalender",
 "formular": null,
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/flz-taeglich-gutscheine-karten-6158/": {
 "checked": "2026-12-16T10:41Z",
@@ -39721,7 +39786,8 @@
 "phone_field": false,
 "title_org": "FLZ-Adventskalender 2026 | FLZ.de",
 "formular": null,
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/kreisbote-landsberg-taegliche-gutscheine-6159/": {
 "checked": "2026-12-16T10:41Z",
@@ -39765,7 +39831,8 @@
 "phone_field": false,
 "title_org": "Kreisbote Landsberg Adventskalender",
 "formular": null,
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/kreisbote-ffb-taegliche-preise-6160/": {
 "checked": "2026-12-16T10:41Z",
@@ -39809,7 +39876,8 @@
 "phone_field": false,
 "title_org": "Kreisbote Fürstenfeldbruck Adventskalender",
 "formular": null,
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/boyens-medien-adventskalender-6164/": {
 "checked": "2026-12-16T10:41Z",
@@ -39853,7 +39921,8 @@
 "phone_field": false,
 "title_org": "Boyens Medien Adventskalender: Weihnachtswelt",
 "formular": null,
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/best-of-wandern-adventskalender-2026-6165/": {
 "checked": "2026-12-16T10:41Z",
@@ -39897,7 +39966,8 @@
 "phone_field": false,
 "title_org": "Adventskalender 2026 – Best of Wandern",
 "formular": null,
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/muehlenstrasse-luebeck-adventskalender-2026-6169/": {
 "checked": "2026-12-16T10:41Z",
@@ -39928,7 +39998,7 @@
 },
 "email": {
 "satz": "Dann sende uns einfach eine E-Mail an innenstadt@luebeck-tourismus.de mit folgenden Angaben:.",
-"aus": "Aktionsseite"
+"aus": "Bedingungen"
 },
 "age": {
 "satz": "Teilnahmeberechtigt sind natürliche Personen ab 18 Jahren.",
@@ -39960,7 +40030,8 @@
 "mailto": "innenstadt@luebeck-tourismus.de",
 "aufwand": "gering"
 },
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/tv-sprachverstaerker-oskar-easy-6222/": {
 "checked": "2026-12-16T10:41Z",
@@ -40057,7 +40128,8 @@
 "mailto": null,
 "aufwand": "gering"
 },
-"bf": 1
+"bf": 7,
+"value_page": 199
 },
 "https://gewinnspielchecker.de/gewinnspiel/vogtlandstreicher-taeglich-ein-gewinn-6296/": {
 "checked": "2026-12-16T10:41Z",
@@ -40092,6 +40164,10 @@
 "freq_daily": {
 "satz": "Preis Vogtlandstreicher Adventskalender 2026: täglich Verlosung Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Mail Kauf Ohne Kauf bestätigt Newsletter nötig nein Konto nötig nein Mehrfac…",
 "aus": "Fundstelle"
+},
+"local_only": {
+"satz": "Verbreitungsgebiet / Auflage .",
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-24",
@@ -40120,7 +40196,8 @@
 "action": "https://vogtlandstreicher.de/category/adventskalender/#wpcf7-f129-o1",
 "aufwand": "gering"
 },
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/leine-on-taeglich-50-gutscheine-6297/": {
 "checked": "2026-12-16T10:41Z",
@@ -40159,6 +40236,10 @@
 "freq_daily": {
 "satz": "Preis leine-on Adventskalender 2026: täglich 50-€-Gutscheine Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Mail Kauf Ohne Kauf bestätigt Newsletter nötig nein Konto nötig nein Mehrfach t…",
 "aus": "Fundstelle"
+},
+"local_only": {
+"satz": "Teilnehmen dürfen Menschen mit nachweisbarem Erstwohnsitz in der Region Hannover ab 18 Jahren.",
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-24",
@@ -40186,7 +40267,8 @@
 "form_id": "form_kesearch_pi1",
 "aufwand": "gering"
 },
-"bf": 1
+"bf": 7,
+"value_page": 150
 },
 "https://gewinnspielchecker.de/gewinnspiel/deichstube-kalender-taeglich-werder-preise-6298/": {
 "checked": "2026-12-16T10:41Z",
@@ -40233,7 +40315,8 @@
 "phone_field": false,
 "title_org": "Adventskalender: Jetzt Mega-Preise im Wert von 10.000 Euro gewinnen!",
 "formular": null,
-"bf": 1
+"bf": 7,
+"value_page": 10000
 },
 "https://gewinnspielchecker.de/gewinnspiel/fm-live-kalender-taeglich-preise-aus-erding-6299/": {
 "checked": "2026-12-16T10:42Z",
@@ -40280,7 +40363,8 @@
 "phone_field": false,
 "title_org": "FM-live: Adventskalender 2026",
 "formular": null,
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/feiler-4x-200-gutschein-6318/": {
 "checked": "2026-12-16T10:42Z",
@@ -40366,7 +40450,8 @@
 "form_id": "cms-form-additional-newsletter-registration-in-footer-column",
 "aufwand": "gering"
 },
-"bf": 1
+"bf": 7,
+"value_page": 200
 },
 "https://gewinnspielchecker.de/gewinnspiel/xeno-blu-ray-und-dvd-6398/": {
 "checked": "2026-12-16T10:42Z",
@@ -40440,7 +40525,8 @@
 "action": "https://www.only-entertainment.de/cgi-bin/gewinnform.pl",
 "aufwand": "gering"
 },
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/3x2-kinokarten-nur-getraeumt-6437/": {
 "checked": "2026-12-16T10:42Z",
@@ -40478,7 +40564,7 @@
 },
 "email": {
 "satz": "Alle, die sich zurück in die Achtziger sehnen oder das Jahrzehnt neu erleben möchten, schreiben einfach eine E-Mail an gewinnen@rollingstone.de mit Namen, Telefonnummer und Adresse.",
-"aus": "Aktionsseite"
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-24",
@@ -40491,7 +40577,8 @@
 "phone_field": false,
 "title_org": "„Nur geträumt“-Gewinnspiel: 3x2 Freikarten zum Kinostart",
 "formular": null,
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/mummy-mag-adventskalender-2026-6471/": {
 "checked": "2026-12-16T10:42Z",
@@ -40558,7 +40645,8 @@
 "form_id": "mc4wp-form-1",
 "aufwand": "gering"
 },
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/apfelpage-adventskalender-2026-6476/": {
 "checked": "2026-12-16T10:42Z",
@@ -40606,7 +40694,8 @@
 "phone_field": false,
 "title_org": "Adventskalender 2026 Archive - Apfelpage",
 "formular": null,
-"bf": 1
+"bf": 7,
+"value_page": 500
 },
 "https://gewinnspielchecker.de/gewinnspiel/kinderbuchblogger-adventskalender-2026-6477/": {
 "checked": "2026-12-16T10:42Z",
@@ -40657,7 +40746,8 @@
 "phone_field": false,
 "title_org": "Kinderbuchblogger-Adventskalender 2026 – zum 10. Mal! - Kinderbuch-Detektive",
 "formular": null,
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/deadline-online-adventskalender-2026-6480/": {
 "checked": "2026-12-16T10:42Z",
@@ -40704,7 +40794,8 @@
 "phone_field": false,
 "title_org": "DEADLINE – Das Filmmagazin – Das Filmmagazin für Action, Horror und Phantastisches",
 "formular": null,
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/windsurfers-adventskalender-2026-6483/": {
 "checked": "2026-12-16T10:42Z",
@@ -40752,7 +40843,8 @@
 "phone_field": false,
 "title_org": "Adventskalender 2026 | WINDSURFERS",
 "formular": null,
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/wrestling-infos-adventskalender-2026-6485/": {
 "checked": "2026-12-16T10:42Z",
@@ -40830,7 +40922,8 @@
 "mailto": null,
 "aufwand": "mittel"
 },
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/kielerleben-adventskalender-2026-6486/": {
 "checked": "2026-12-16T10:42Z",
@@ -40891,7 +40984,8 @@
 "mailto": null,
 "aufwand": "gering"
 },
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/metal-de-adventskalender-2026-6487/": {
 "checked": "2026-12-16T10:42Z",
@@ -40938,7 +41032,8 @@
 "phone_field": false,
 "title_org": "Adventskalender • metal.de",
 "formular": null,
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/taeglich-filme-beauty-mehr-gewinnen-6488/": {
 "checked": "2026-12-16T10:42Z",
@@ -40972,8 +41067,8 @@
 "aus": "Fundstelle"
 },
 "email": {
-"satz": "Adventskalender – Türchen #16 Heute könnt ihr folgendes gewinnen: 5 x 1 Buch von Paradise Coast – Unter der Sonne lauert der Tod Schickt uns eine E-Mail mit eurer Adresse unter dem Kennwort „Adventskalender – Türchen #1…",
-"aus": "Aktionsseite"
+"satz": "Adventskalender – Türchen #19 Heute könnt ihr folgendes gewinnen: 1 x 1 RUNNER DVD mit einem RUNNER-Hoodie 1 x 1 RUNNER Blu-ray mit einem RUNNER-Hoodie Schickt uns eine E-Mail mit eurer Adresse unter dem Kennwort „Adven…",
+"aus": "Bedingungen"
 },
 "freq_once": {
 "satz": "Preis Promi und Eventfotos Adventskalender 2026 Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Mail Kauf Ohne Kauf bestätigt Newsletter nötig nein Konto nötig nein Mehrfach teilnehmen nei…",
@@ -40990,7 +41085,8 @@
 "phone_field": false,
 "title_org": "WIN – Promi und Eventfotos",
 "formular": null,
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/taeglich-blu-rays-und-filmpreise-gewinnen-6489/": {
 "checked": "2026-12-16T10:42Z",
@@ -41060,7 +41156,8 @@
 "form_id": "jp-form-f55fabcec39f84661f4d901dc3f22da2b6b1492d",
 "aufwand": "gering"
 },
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/quizfragen-um-spielzeug-filme-und-spiele-6491/": {
 "checked": "2026-12-16T10:42Z",
@@ -41103,6 +41200,10 @@
 "freq_once": {
 "satz": "Preis PISA-Movies Adventskalender 2026 Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Quiz Kauf Ohne Kauf bestätigt Newsletter nötig nein Konto nötig nein Mehrfach teilnehmen nein, nur ei…",
 "aus": "Fundstelle"
+},
+"effort": {
+"satz": "Schlagwörter: Kinostars, Regional, National, International, Kinofilme, Blockbuster, Kino, Filme, Gewinnspiele, Kinostars, ResidentEvil, JamesBond, Entertainment, DVD, Sponsoring, First StepAward, AdamSandler, Premierenf…",
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-24",
@@ -41138,7 +41239,8 @@
 "mailto": null,
 "aufwand": "hoch"
 },
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/advents-quiz-mit-partnerpreisen-6493/": {
 "checked": "2026-12-16T10:42Z",
@@ -41200,10 +41302,10 @@
 "formular": {
 "felder": [
 "anrede",
+"text",
 "vorname",
 "nachname",
-"email",
-"text"
+"email"
 ],
 "pflicht": 5,
 "checkboxen": [
@@ -41213,9 +41315,9 @@
 "werbung": false
 },
 {
-"text": "Ja, ich möchte ab sofort den DLG-Mitteilungen Newsletter erhalten. Eine Abbestellung der Newsletter ist jederzeit über den Link am Ende des ",
+"text": "Senden",
 "pflicht": false,
-"werbung": true
+"werbung": false
 }
 ],
 "upload": false,
@@ -41228,7 +41330,8 @@
 "form_id": "quiz-36396",
 "aufwand": "mittel"
 },
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/hofer-adventskalender-taeglich-gewinne-6496/": {
 "checked": "2026-12-16T10:42Z",
@@ -41278,7 +41381,8 @@
 "phone_field": false,
 "title_org": "Hofer Adventskalender",
 "formular": null,
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/vonovia-adventskalender-taeglich-quiz-6500/": {
 "checked": "2026-12-16T10:43Z",
@@ -41334,7 +41438,8 @@
 "phone_field": false,
 "title_org": "Mein Zuhause | Vonovia",
 "formular": null,
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/stadtwerke-meissen-nur-fuer-meissner-6501/": {
 "checked": "2026-12-16T10:43Z",
@@ -41376,7 +41481,11 @@
 },
 "freq_daily": {
 "satz": "Fair für alle: Jeder Kunde kann nur einmal täglich teilnehmen.",
-"aus": "Aktionsseite"
+"aus": "Bedingungen"
+},
+"customer_only": {
+"satz": "Vertragsanpassungen, Zählerstandsmeldung, Stammdatenänderung) ist in dieser Zeit nur eingeschränkt verfügbar.",
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-24",
@@ -41389,7 +41498,8 @@
 "phone_field": false,
 "title_org": "MSW-Adventskalender",
 "formular": null,
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/szene-hamburg-taeglich-verlosungen-6502/": {
 "checked": "2026-12-16T10:43Z",
@@ -41476,7 +41586,8 @@
 "action": "https://szene-hamburg.com/wp-admin/admin-post.php?action=mailpoet_subscription_form",
 "aufwand": "gering"
 },
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/vr-bank-rhein-neckar-tagesfrage-6504/": {
 "checked": "2026-12-16T10:43Z",
@@ -41528,7 +41639,8 @@
 "phone_field": false,
 "title_org": "Adventskalender - VR Bank Rhein-Neckar",
 "formular": null,
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/lk-deggendorf-nur-ehrenamtskarte-6505/": {
 "checked": "2026-12-16T10:43Z",
@@ -41590,7 +41702,8 @@
 "mailto": "poststelle@lra-deg.bayern.de",
 "aufwand": "gering"
 },
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/hertha-bsc-adventskalender-2026-6508/": {
 "checked": "2026-12-16T10:43Z",
@@ -41640,7 +41753,8 @@
 "phone_field": false,
 "title_org": "Hertha BSC Adventskalender 2026",
 "formular": null,
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/hfv-adventskalender-taeglich-preise-6509/": {
 "checked": "2026-12-16T10:43Z",
@@ -41688,7 +41802,8 @@
 "phone_field": false,
 "title_org": "News - Hamburger Fußball-Verband e.V.",
 "formular": null,
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/swfv-adventskalender-taeglich-gewinne-6510/": {
 "checked": "2026-12-16T10:43Z",
@@ -41749,7 +41864,8 @@
 "phone_field": false,
 "title_org": "SWFV-Adventskalender",
 "formular": null,
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/primavera-advent-taeglich-tagesgewinne-6515/": {
 "checked": "2026-12-16T10:43Z",
@@ -41793,7 +41909,8 @@
 "phone_field": false,
 "title_org": "PRIMAVERA Online Adventskalender",
 "formular": null,
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/mtb-news-advent-whyte-sythe-rs-und-mehr-6519/": {
 "checked": "2026-12-16T10:43Z",
@@ -41863,7 +41980,8 @@
 "action": "https://www.mtb-news.de/news/wp-admin/admin-post.php",
 "aufwand": "gering"
 },
-"bf": 1
+"bf": 7,
+"value_page": 3900
 },
 "https://gewinnspielchecker.de/gewinnspiel/lizzynet-adventskalender-2026-6521/": {
 "checked": "2026-12-16T10:43Z",
@@ -41895,6 +42013,10 @@
 "freq_daily": {
 "satz": "Preis LizzyNet Adventskalender 2026: täglich Bücher, Spiele und mehr Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Quiz Kauf Ohne Kauf bestätigt Newsletter nötig nein Konto nötig nein Me…",
 "aus": "Fundstelle"
+},
+"effort": {
+"satz": "Rezensionen schreiben.",
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-24",
@@ -41907,7 +42029,8 @@
 "phone_field": false,
 "title_org": "LizzyNet.de - Der LizzyNet-Adventskalender",
 "formular": null,
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/freie-presse-dvd-das-ende-der-sterne-6545/": {
 "checked": "2026-12-16T10:43Z",
@@ -41976,7 +42099,8 @@
 "form_id": "newsletterSingleList",
 "aufwand": "gering"
 },
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/stadtgaertner-adventskalender-2026-3088/": {
 "checked": "2026-12-16T10:43Z",
@@ -42041,7 +42165,8 @@
 "form_id": "ContactFormAsk",
 "aufwand": "mittel"
 },
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/abomix-adventskalender-2026-3401/": {
 "checked": "2026-12-16T10:43Z",
@@ -42101,7 +42226,8 @@
 "phone_field": false,
 "title_org": "FROHE WEIHNACHTEN",
 "formular": null,
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/hannover-96-adventskalender-2026-3820/": {
 "checked": "2026-12-16T10:43Z",
@@ -42198,7 +42324,8 @@
 "mailto": null,
 "aufwand": "gering"
 },
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/freikarten-und-mehr-im-myheimat-kalender-4208/": {
 "checked": "2026-12-16T10:43Z",
@@ -42250,7 +42377,8 @@
 "phone_field": false,
 "title_org": "Der myheimat Adventskalender 2026: Hier öffnen wir jeden Tag ein neues Türchen für Sie! - Augsburg",
 "formular": null,
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/iss-happy-adventskalender-3536/": {
 "checked": "2026-12-16T10:43Z",
@@ -42317,7 +42445,8 @@
 "mailto": null,
 "aufwand": "gering"
 },
-"bf": 1
+"bf": 7,
+"value_page": 3000
 },
 "https://gewinnspielchecker.de/gewinnspiel/dvd-der-tod-ist-ein-arschloch-6219/": {
 "checked": "2026-12-16T10:44Z",
@@ -42347,7 +42476,7 @@
 },
 "email": {
 "satz": "Schickt uns eine E-Mail mit Eurer Adresse unter dem Kennwort „Der Tod ist ein Arschloch“ an gewinnspiel@event-magazin.com .",
-"aus": "Aktionsseite"
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-25",
@@ -42371,7 +42500,8 @@
 "mailto": "gewinnspiel@event-magazin.com",
 "aufwand": "gering"
 },
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/25-raetsel-25-brettspiel-preise-6490/": {
 "checked": "2026-12-16T10:44Z",
@@ -42448,7 +42578,8 @@
 "form_id": "form1",
 "aufwand": "mittel"
 },
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/lidl-bmw-x3-weihnachten-3250/": {
 "checked": "2026-12-16T10:44Z",
@@ -42511,7 +42642,8 @@
 "mailto": "gewinnspiele@lidl.de",
 "aufwand": "gering"
 },
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/t-online-malediven-10000-3303/": {
 "checked": "2026-12-16T10:44Z",
@@ -42562,7 +42694,8 @@
 "phone_field": false,
 "title_org": "Adventskalender-Gewinnspiel 2026: Jetzt mitmachen – kostenlos online",
 "formular": null,
-"bf": 1
+"bf": 7,
+"value_page": 10000
 },
 "https://gewinnspielchecker.de/gewinnspiel/leonardo-adventsgewinnspiel-3537/": {
 "checked": "2026-12-16T10:44Z",
@@ -42634,7 +42767,8 @@
 "form_id": "bh-sl-user-location",
 "aufwand": "gering"
 },
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/tortys-welt-adventskalender-3538/": {
 "checked": "2026-12-16T10:44Z",
@@ -42681,7 +42815,8 @@
 "phone_field": false,
 "title_org": "Hauswirtschafts-Adventskalender 2026: Jeden Tag Haushalts-Tipps & Gewinne",
 "formular": null,
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/dsw21-adventskalender-3543/": {
 "checked": "2026-12-16T10:44Z",
@@ -42745,7 +42880,8 @@
 "form_id": "form_kesearch_searchfield",
 "aufwand": "gering"
 },
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/nordseekrimiwelt-adventskalender-2026-buchstaben-4077/": {
 "checked": "2026-12-16T10:44Z",
@@ -42829,7 +42965,8 @@
 "action": "https://nordseekrimiwelt.de/adventskalender/gewinnspiel/#wpcf7-f4323-p4325-o1",
 "aufwand": "gering"
 },
-"bf": 1
+"bf": 7,
+"value_page": 250
 },
 "https://gewinnspielchecker.de/gewinnspiel/biowein-lenhart-adventkalender-2026-5155/": {
 "checked": "2026-12-16T10:44Z",
@@ -42878,7 +43015,8 @@
 "phone_field": false,
 "title_org": "Adventkalender – Biowein Lenhart",
 "formular": null,
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/elisabeth-green-adventsgewinnspiel-2026-6472/": {
 "checked": "2026-12-16T10:44Z",
@@ -42926,7 +43064,8 @@
 "phone_field": false,
 "title_org": "Adventskalender Archive - Elisabeth Green",
 "formular": null,
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/vinyl-adventskalender-2026-6478/": {
 "checked": "2026-12-16T10:44Z",
@@ -42973,7 +43112,8 @@
 "phone_field": false,
 "title_org": "ADVENTSKALENDER | EINEN HAB ICH NOCH",
 "formular": null,
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/michael-mueller-verlag-adventsgewinnspiel-2026-6484/": {
 "checked": "2026-12-16T10:44Z",
@@ -43020,7 +43160,8 @@
 "phone_field": false,
 "title_org": "Winterreise aus dem Ofen – unser Adventsgewinnspiel",
 "formular": null,
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/15-andechser-genusspaket-30-6709/": {
 "checked": "2026-12-16T10:44Z",
@@ -43107,7 +43248,8 @@
 "form_id": "webform-submission-gewinnaktion-snack-check-kefir-paragraph-2500-add-form",
 "aufwand": "mittel"
 },
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/globus-memo-woechentlich-5x-100-1563/": {
 "checked": "2026-12-16T10:44Z",
@@ -43172,7 +43314,8 @@
 "mailto": null,
 "aufwand": "gering"
 },
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/iphone-duo-gewinnen-bei-online-buchung-4009/": {
 "checked": "2026-12-16T10:44Z",
@@ -43239,7 +43382,8 @@
 "mailto": "office@nowayout-escape.at",
 "aufwand": "gering"
 },
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/bluey-fan-paket-kidslife-6226/": {
 "checked": "2026-12-16T10:44Z",
@@ -43281,7 +43425,7 @@
 },
 "email": {
 "satz": "Sende eine E-Mail mit dem Kennwort „ BLUEY“ an. gewinnen@kidslife-magazin.de .",
-"aus": "Aktionsseite"
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-27",
@@ -43294,7 +43438,8 @@
 "phone_field": false,
 "title_org": "Gewinnspiel für Bluey-Fans!",
 "formular": null,
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/2x-henkell-sektpaket-gutschein-6123/": {
 "checked": "2026-12-16T10:44Z",
@@ -43334,7 +43479,8 @@
 "phone_field": false,
 "title_org": null,
 "formular": null,
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/6-monate-immoscout24-suchen-6206/": {
 "checked": "2026-12-16T10:45Z",
@@ -43385,7 +43531,8 @@
 "mailto": "hotline@nrjmail.de",
 "aufwand": "gering"
 },
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/5x-genusspaket-ahornsirup-jahresabo-444/": {
 "checked": "2026-12-16T10:45Z",
@@ -43448,7 +43595,8 @@
 "form_id": "eatsmarter-search-search-form",
 "aufwand": "gering"
 },
-"bf": 1
+"bf": 7,
+"value_page": 850
 },
 "https://gewinnspielchecker.de/gewinnspiel/7-naechte-hausboot-liberty-445/": {
 "checked": "2026-12-16T10:45Z",
@@ -43491,7 +43639,7 @@
 },
 "freq_once": {
 "satz": "Pro Person ist nur eine Teilnahme erlaubt.",
-"aus": "Aktionsseite"
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-31",
@@ -43504,7 +43652,8 @@
 "phone_field": false,
 "title_org": "Gewinnspiel | Le Boat",
 "formular": null,
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/monatl-10-frixion-pakete-446/": {
 "checked": "2026-12-16T10:45Z",
@@ -43573,7 +43722,8 @@
 "phone_field": false,
 "title_org": "Teilnahmebedingungen FriXion das Original Gewinnspiel 2026",
 "formular": null,
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/robinson-boa-vista-reise-fuer-2-1297/": {
 "checked": "2026-12-16T10:45Z",
@@ -43621,7 +43771,8 @@
 "phone_field": false,
 "title_org": "Unser neuestes Paradies gewinnen - Robinson",
 "formular": null,
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/tineco-floor-one-s7-stretch-1560/": {
 "checked": "2026-12-16T10:45Z",
@@ -43718,7 +43869,8 @@
 "mailto": null,
 "aufwand": "hoch"
 },
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/landgard-bonus-bon-250-3149/": {
 "checked": "2026-12-16T10:45Z",
@@ -43813,7 +43965,8 @@
 "form_id": "form0",
 "aufwand": "hoch"
 },
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/bohlsener-muehle-ninja-airfryer-3181/": {
 "checked": "2026-12-16T10:45Z",
@@ -43853,6 +44006,10 @@
 "age": {
 "satz": "Das Wichtigste im Überblick: . · Aktionszeitraum: 15.08.2026 bis 31.12.2026. · Teilnahme ab 18 Jahren mit Wohnsitz in Deutschland. · Kaufe mindestens 3 teilnehmende Aktionsprodukte von Bohlsener Mühle. · Im Handel: Kass…",
 "aus": "Aktionsseite"
+},
+"effort": {
+"satz": "Treue wird belohnt: Sammle bei jeder Bestellung Treuepunkte, sichere dir Rabatte, Gratisprodukte und exklusive Vorteile. ⭐ Treuepunkte sammeln. ⭐ Gratisprodukte erhalten . ⭐ Rabatte freischalten . ⭐ Exklusive Club-Aktio…",
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-31",
@@ -43864,37 +44021,9 @@
 "form": true,
 "phone_field": false,
 "title_org": "Air Fryer Gewinnspiel 2026 | Bohlsener Mühle",
-"formular": {
-"felder": [
-"vorname",
-"nachname",
-"email",
-"text",
-"datei"
-],
-"pflicht": 4,
-"checkboxen": [
-{
-"text": "Ich habe die Teilnahmebedingungen gelesen und bin mit ihnen einverstanden.*",
-"pflicht": true,
-"werbung": false
-},
-{
-"text": "Die mit einem Stern (*) markierten Felder sind Pflichtfelder.",
-"pflicht": false,
-"werbung": false
-}
-],
-"upload": true,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://bohlsener-muehle.de/register/contest",
-"aufwand": "hoch"
-},
-"bf": 1
+"formular": null,
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/braut-de-saal-gutschein-250-3182/": {
 "checked": "2026-12-16T10:45Z",
@@ -43950,7 +44079,8 @@
 "phone_field": false,
 "title_org": "Win your Memories! - Heiraten mit braut.de",
 "formular": null,
-"bf": 1
+"bf": 7,
+"value_page": 250
 },
 "https://gewinnspielchecker.de/gewinnspiel/diamir-gutschein-guatemala-1000-3192/": {
 "checked": "2026-12-16T10:45Z",
@@ -44040,7 +44170,8 @@
 "action": "https://www.diamir.de/gewinnspiel-guatemala",
 "aufwand": "hoch"
 },
-"bf": 1
+"bf": 7,
+"value_page": 1000
 },
 "https://gewinnspielchecker.de/gewinnspiel/ferrero-pralinen-bmw-i4-3204/": {
 "checked": "2026-12-16T10:45Z",
@@ -44147,7 +44278,8 @@
 "action": "https://www.ferrero-pralinen.de/senden",
 "aufwand": "hoch"
 },
-"bf": 1
+"bf": 7,
+"value_page": 3000
 },
 "https://gewinnspielchecker.de/gewinnspiel/darbo-kitchenaid-3206/": {
 "checked": "2026-12-16T10:45Z",
@@ -44238,7 +44370,8 @@
 "form_id": "drb-main-form",
 "aufwand": "hoch"
 },
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/domjuly-s-airpods-pro-3210/": {
 "checked": "2026-12-16T10:45Z",
@@ -44294,7 +44427,8 @@
 "phone_field": false,
 "title_org": "Gewinnspiele – DomJuly's GmbH",
 "formular": null,
-"bf": 1
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/ewe-iphone-18-pro-3216/": {
 "checked": "2026-12-16T10:45Z",
@@ -146428,6 +146562,490 @@
 "form": false,
 "phone_field": false,
 "title_org": "Gewinnspiele | Radio Hamburg",
+"formular": null,
+"bf": 7
+},
+"https://www.4kleeblatt.de/leben-erziehen-gewinnspiel-familien-kurzurlaub-gewinnen/": {
+"checked": "2026-12-19T19:07Z",
+"read": [
+"https://www.4kleeblatt.de/leben-erziehen-gewinnspiel-familien-kurzurlaub-gewinnen/",
+"https://www.leben-und-erziehen.de/gewinnspiele/20-dezember-adventskalender-tuerchen-15836.html"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.leben-und-erziehen.de/gewinnspiele/20-dezember-adventskalender-tuerchen-15836.html",
+"terms_url": null,
+"ev": {},
+"deadline": "2026-12-20",
+"deadline_satz": "Teilnahmeschluss 20.12.2026 · 1 × 2 Übernachtungen für 2 Erwachsene und 1 Kind.",
+"org_name": null,
+"imprint": false,
+"privacy": false,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "20. Dezember: Gewinne einen Familien-Kurzurlaub im Kinderhotel Feldberger Hof!",
+"formular": null,
+"bf": 7
+},
+"https://www.4kleeblatt.de/kosmos-gewinnspiel-die-drei-paket-gewinnen/": {
+"checked": "2026-12-19T19:07Z",
+"read": [
+"https://www.4kleeblatt.de/kosmos-gewinnspiel-die-drei-paket-gewinnen/",
+"https://www.kosmos.de/pages/gewinnspiel/gewinnspiel-zum-4-advent"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.kosmos.de/pages/gewinnspiel/gewinnspiel-zum-4-advent",
+"terms_url": null,
+"ev": {},
+"deadline": "2026-12-18",
+"deadline_satz": "Bis 18.12. bestellen – pünktlich zu Weihnachten da!.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Gewinnspiel zum 4. Advent",
+"formular": null,
+"bf": 7
+},
+"https://www.4kleeblatt.de/beyond-pixels-gewinnspiel-dkt-spiel-gewinnen/": {
+"checked": "2026-12-19T19:07Z",
+"read": [
+"https://www.4kleeblatt.de/beyond-pixels-gewinnspiel-dkt-spiel-gewinnen/",
+"https://www.beyondpixels.de/gewinnspiel-wir-verlosen-die-90-jahre-dkt-edition/"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.beyondpixels.de/gewinnspiel-wir-verlosen-die-90-jahre-dkt-edition/",
+"terms_url": null,
+"ev": {},
+"deadline": "2026-12-29",
+"deadline_satz": "Teilnahmeschluss ist der 29.12.2026 um 23:59 Uhr.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Gewinnspiel: Wir verlosen DKT - Das Original zum 90. Jubiläum - Beyond Pixels",
+"formular": {
+"felder": [
+"email",
+"name",
+"strasse",
+"ort",
+"plz",
+"land",
+"text"
+],
+"pflicht": 3,
+"checkboxen": [
+{
+"text": "( function() { const style = document.createElement( 'style' ); style.appendChild( document.createTextNode( '#wpforms-123541-field_1-contain",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.beyondpixels.de/gewinnspiel-wir-verlosen-die-90-jahre-dkt-edition/",
+"form_id": "wpforms-form-123541",
+"aufwand": "mittel"
+},
+"bf": 7
+},
+"https://www.4kleeblatt.de/beyond-pixels-gewinnspiel-funko-paket-gewinnen/": {
+"checked": "2026-12-19T19:07Z",
+"read": [
+"https://www.4kleeblatt.de/beyond-pixels-gewinnspiel-funko-paket-gewinnen/",
+"https://www.beyondpixels.de/xmas-gewinnspiel-wir-verlosen-ein-grosses-funko-paket-zu-avengers-doomsday/"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.beyondpixels.de/xmas-gewinnspiel-wir-verlosen-ein-grosses-funko-paket-zu-avengers-doomsday/",
+"terms_url": null,
+"ev": {},
+"deadline": "2026-12-30",
+"deadline_satz": "Teilnahmeschluss ist der 30.12.2026 um 23:59 Uhr.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "XMAS-Gewinnspiel: Wir verlosen ein großes Funko-Paket zu Avengers: Doomsday - Beyond Pixels",
+"formular": {
+"felder": [
+"name",
+"email",
+"strasse",
+"ort",
+"plz",
+"land"
+],
+"pflicht": 3,
+"checkboxen": [
+{
+"text": "( function() { const style = document.createElement( 'style' ); style.appendChild( document.createTextNode( '#wpforms-151363-field_1-contain",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.beyondpixels.de/xmas-gewinnspiel-wir-verlosen-ein-grosses-funko-paket-zu-avengers-doomsday/",
+"form_id": "wpforms-form-151363",
+"aufwand": "mittel"
+},
+"bf": 7
+},
+"https://www.4kleeblatt.de/myself-gewinnspiel-dm-gutschein-gewinnen/": {
+"checked": "2026-12-19T19:07Z",
+"read": [
+"https://www.4kleeblatt.de/myself-gewinnspiel-dm-gutschein-gewinnen/",
+"https://www.funke.fun/gewinnspiele/myself/detail-20"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.funke.fun/gewinnspiele/myself/detail-20",
+"terms_url": null,
+"ev": {
+"de": {
+"satz": "Wer darf mitmachen ab 18 Jahren, Wohnsitz in Deutschland .",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Die Teilnahme ist nur aus Deutschland und für Teilnehmer ab 18 Jahren möglich.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-02-05",
+"deadline_satz": "Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 05.02.2027, 23:59 Uhr .",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Gewinnspiel: Deine Chance auf strahlend weiße Zähne – dein Leben lang! | myself",
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"bf": 7
+},
+"https://gewinnguide.de/gewinnspiele/memory-pc-adventskalender-gewinnspiel/": {
+"checked": "2026-12-19T19:07Z",
+"read": [
+"https://gewinnguide.de/gewinnspiele/memory-pc-adventskalender-gewinnspiel/",
+"https://www.memorypc.de/aktionen/adventskalender/",
+"https://www.memorypc.de/aktionen/adventskalender-teilnahmebedingungen/"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.memorypc.de/aktionen/adventskalender/",
+"terms_url": "https://www.memorypc.de/aktionen/adventskalender-teilnahmebedingungen/",
+"ev": {
+"free": {
+"satz": "Die Teilnahme ist kostenlos und unabhängig vom Erwerb einer Ware oder Dienstleistung.",
+"aus": "Bedingungen"
+},
+"de": {
+"satz": "Teilnahmeberechtigt sind natürliche Personen ab 18 Jahren mit Wohnsitz in Deutschland.",
+"aus": "Bedingungen"
+},
+"ended": {
+"satz": "Gewinnspiel beendet.",
+"aus": "Aktionsseite"
+},
+"news_req": {
+"satz": "Für die Teilnahme ist eine Anmeldung zum Memory PC Newsletter erforderlich.",
+"aus": "Bedingungen"
+},
+"age": {
+"satz": "Teilnahmeberechtigt sind natürliche Personen ab 18 Jahren mit Wohnsitz in Deutschland.",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2026-12-20",
+"deadline_satz": "Bis 20.12. mit Expressbearbeitung bestellen und an Weihnachten zocken – Weitere Infos.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Adventskalender 2026: Gaming-Gear gewinnen | Memory PC",
+"formular": {
+"felder": [
+"email",
+"nachname"
+],
+"pflicht": 1,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.memorypc.de/form/newsletter",
+"aufwand": "gering"
+},
+"bf": 7
+},
+"https://www.elle.de/gewinnspiel-louispoulsen": {
+"checked": "2026-12-19T19:07Z",
+"read": [
+"https://www.elle.de/gewinnspiel-louispoulsen"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": 800,
+"org_url": "https://www.elle.de/gewinnspiel-louispoulsen",
+"terms_url": null,
+"ev": {},
+"deadline": null,
+"deadline_satz": null,
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Gewinnspiel: Elle verlost die neue Minileuchte „PH 1/1 Portable“ von Louis Poulsen",
+"formular": null,
+"bf": 7
+},
+"https://www.elle.de/gewinnspiel-gartenstuhl": {
+"checked": "2026-12-19T19:07Z",
+"read": [
+"https://www.elle.de/gewinnspiel-gartenstuhl"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": 2600,
+"org_url": "https://www.elle.de/gewinnspiel-gartenstuhl",
+"terms_url": null,
+"ev": {
+"age": {
+"satz": "Teilnahme ab 18 Jahren.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": null,
+"deadline_satz": null,
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Verlosung: Designer-Gartenstühle von Royal Botania gewinnen – im Wert von 2.600 Euro",
+"formular": null,
+"bf": 7
+},
+"https://www.elle.de/gewinnspiel-shoemakerchair": {
+"checked": "2026-12-19T19:07Z",
+"read": [
+"https://www.elle.de/gewinnspiel-shoemakerchair"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.elle.de/gewinnspiel-shoemakerchair",
+"terms_url": null,
+"ev": {
+"age": {
+"satz": "Teilnahme ab 18 Jahren.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": null,
+"deadline_satz": null,
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Gewinnspiel: Elle verlost den Nordic Design Klassiker Shoemaker Chair",
+"formular": null,
+"bf": 7
+},
+"https://www.elle.de/gewinnspiel-blomus": {
+"checked": "2026-12-19T19:07Z",
+"read": [
+"https://www.elle.de/gewinnspiel-blomus"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": 1000,
+"org_url": "https://www.elle.de/gewinnspiel-blomus",
+"terms_url": null,
+"ev": {
+"age": {
+"satz": "Teilnahme ab 18 Jahren.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": null,
+"deadline_satz": null,
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Gewinnspiel: Elle Decoration verlost einen Designernsessel von Blomus",
+"formular": null,
+"bf": 7
+},
+"https://green-lifestyle-magazin.de/adventskalender-2026-tuer-19/": {
+"checked": "2026-12-19T19:07Z",
+"read": [
+"https://green-lifestyle-magazin.de/adventskalender-2026-tuer-19/"
+],
+"errors": [
+"Bedingungen: kein HTML (application/pdf)"
+],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://green-lifestyle-magazin.de/adventskalender-2026-tuer-19/",
+"terms_url": null,
+"ev": {},
+"deadline": "2026-12-24",
+"deadline_satz": "Die Teilnahme ist vom 19.12.2026 bis 24.12.2026 möglich.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Adventskalender 2026: Tür 19 - green Lifestyle Magazin",
+"formular": null,
+"bf": 7
+},
+"https://green-lifestyle-magazin.de/adventskalender-2026-tuer-15/": {
+"checked": "2026-12-19T19:07Z",
+"read": [
+"https://green-lifestyle-magazin.de/adventskalender-2026-tuer-15/"
+],
+"errors": [
+"Bedingungen: kein HTML (application/pdf)"
+],
+"struct": {},
+"link_hinweis": null,
+"value_page": 1100,
+"org_url": "https://green-lifestyle-magazin.de/adventskalender-2026-tuer-15/",
+"terms_url": null,
+"ev": {},
+"deadline": "2026-12-20",
+"deadline_satz": "Die Teilnahme ist vom 15.12.2026 bis 20.12.2026 möglich.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Adventskalender 2026: Tür 15 - green Lifestyle Magazin",
+"formular": null,
+"bf": 7
+},
+"https://green-lifestyle-magazin.de/adventskalender-2026-tuer-14/": {
+"checked": "2026-12-19T19:07Z",
+"read": [
+"https://green-lifestyle-magazin.de/adventskalender-2026-tuer-14/"
+],
+"errors": [
+"Bedingungen: kein HTML (application/pdf)"
+],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://green-lifestyle-magazin.de/adventskalender-2026-tuer-14/",
+"terms_url": null,
+"ev": {},
+"deadline": "2026-12-19",
+"deadline_satz": "Die Teilnahme ist vom 14.12.2026 bis 19.12.2026 möglich.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Adventskalender 2026: Tür 14 - green Lifestyle Magazin",
+"formular": null,
+"bf": 7
+},
+"https://green-lifestyle-magazin.de/adventskalender-2026-tuer-13/": {
+"checked": "2026-12-19T19:07Z",
+"read": [
+"https://green-lifestyle-magazin.de/adventskalender-2026-tuer-13/"
+],
+"errors": [
+"Bedingungen: kein HTML (application/pdf)"
+],
+"struct": {},
+"link_hinweis": null,
+"value_page": 100,
+"org_url": "https://green-lifestyle-magazin.de/adventskalender-2026-tuer-13/",
+"terms_url": null,
+"ev": {},
+"deadline": "2026-12-18",
+"deadline_satz": "Die Teilnahme ist vom 13.12.2026 bis 18.12.2026 möglich.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Adventskalender 2026: Tür 13 - green Lifestyle Magazin",
 "formular": null,
 "bf": 7
 }
