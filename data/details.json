@@ -25062,7 +25062,25 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Vanessa Boldt: Wir verlosen 3x1 Krimi \"Das Dorf im Moor\" - hamburg-magazin.de"
+"title_org": "Vanessa Boldt: Wir verlosen 3x1 Krimi \"Das Dorf im Moor\" - hamburg-magazin.de",
+"bf": 7,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.hamburg-magazin.de/suche",
+"form_id": "searchForm",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/2-500-winter-auszeit-aqua-roemer-6825/": {
 "checked": "2026-12-15T15:26Z",
@@ -25117,7 +25135,43 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Winter-Gewinnspiel - Winteredition - Aqua Römer Quelle"
+"title_org": "Winter-Gewinnspiel - Winteredition - Aqua Römer Quelle",
+"bf": 7,
+"formular": {
+"felder": [
+"anrede",
+"vorname",
+"nachname",
+"email"
+],
+"pflicht": 5,
+"checkboxen": [
+{
+"text": "JaJa, ich will den Newsletter abonnieren und regelmäßig Neuigkeiten erfahren.Meine Einwilligung kann ich jederzeit widerrufen.",
+"pflicht": false,
+"werbung": true
+},
+{
+"text": "Datenschutz zustimmen*Ja, ich habe die Datenschutzerklärung zur Kenntnis genommen und bin damit einverstanden, dass meine Angaben zur Durchf",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Teilnahmebedingungen akzeptieren*Ich habe die Teilnahmebedingungen gelesen und akzeptiere sie.",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.aquaroemerquelle.de/winter/#wpcf7-f974-p943-o1",
+"aufwand": "mittel"
+},
+"value_page": 2500
 },
 "https://gewinnspielchecker.de/gewinnspiel/3x-magazin-makey-friends-6834/": {
 "checked": "2026-12-15T15:26Z",
@@ -25171,7 +25225,25 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Das neue Technikheft für Kinder: Makey & Friends - hamburg-magazin.de"
+"title_org": "Das neue Technikheft für Kinder: Makey & Friends - hamburg-magazin.de",
+"bf": 7,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.hamburg-magazin.de/suche",
+"form_id": "searchForm",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/adventskalender-3-energie-gutschriften-kwh-6763/": {
 "checked": "2026-12-15T15:26Z",
@@ -25202,6 +25274,10 @@
 "free": {
 "satz": "Preis Stadtwerke Nortorf Adventskalender 2026: 500, 250 und 100 kWh Energie zu gewinnen Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Quiz Kauf Ohne Kauf bestätigt Newsletter nötig nein…",
 "aus": "Fundstelle"
+},
+"customer_only": {
+"satz": "Zählerstand melden .",
+"aus": "Bedingungen"
 }
 },
 "deadline": "2027-01-06",
@@ -25212,7 +25288,37 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Adventskalender Gewinnspiel - Stadtwerke Nortorf AöR"
+"title_org": "Adventskalender Gewinnspiel - Stadtwerke Nortorf AöR",
+"bf": 7,
+"formular": {
+"felder": [
+"nachname",
+"email",
+"antwort",
+"text"
+],
+"pflicht": 4,
+"checkboxen": [
+{
+"text": "Ich habe die Teilnahmebedingungen und den Datenschutzhinweis zum Gewinnspiel gelesen und bin einverstanden.",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "You need to enable Javascript for the anti-spam check.",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": "Lösungssatz",
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "mittel"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/die-venus-von-paris-kinogutscheine-duft-6811/": {
 "checked": "2026-12-15T15:26Z",
@@ -25263,7 +25369,47 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "VENUS PARIS Kinogutscheine Raumduft | Gewinnspiel"
+"title_org": "VENUS PARIS Kinogutscheine Raumduft | Gewinnspiel",
+"bf": 7,
+"formular": {
+"felder": [
+"anrede",
+"vorname",
+"nachname",
+"email",
+"strasse",
+"plz",
+"ort"
+],
+"pflicht": 10,
+"checkboxen": [
+{
+"text": "Newsletter abonnieren",
+"pflicht": false,
+"werbung": true
+},
+{
+"text": "Ich akzeptiere die Teilnahmebedingungen.",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "CAPTCHA",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://gewinnspiele.klambt.services/node/4545",
+"form_id": "webform-submission-venus-paris-kinogutsch-abeffbc7-node-4545-add-form",
+"aufwand": "hoch"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/balsamico-deliziosissimo-delidia-6836/": {
 "checked": "2026-12-15T15:26Z",
@@ -25312,7 +25458,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Balsamico Deliziosissimo - 7 Jahre gereift | Gewinnspiele | genussmaenner.de"
+"title_org": "Balsamico Deliziosissimo - 7 Jahre gereift | Gewinnspiele | genussmaenner.de",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/blu-ray-xeno-6808/": {
 "checked": "2026-12-15T15:26Z",
@@ -25350,7 +25499,32 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Xeno: Heimkinostart des jugendlichen Alien-Abenteuers"
+"title_org": "Xeno: Heimkinostart des jugendlichen Alien-Abenteuers",
+"bf": 7,
+"formular": {
+"felder": [
+"email",
+"text",
+"vorname"
+],
+"pflicht": 3,
+"checkboxen": [
+{
+"text": "Abschicken",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cf13",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/puzzles-von-puzzle-in-a-bag-6-gewinne-6830/": {
 "checked": "2026-12-15T15:26Z",
@@ -25404,7 +25578,25 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Puzzle in a bag: Kreative Puzzle von lokalen Illustratoren - hamburg-magazin.de"
+"title_org": "Puzzle in a bag: Kreative Puzzle von lokalen Illustratoren - hamburg-magazin.de",
+"bf": 7,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.hamburg-magazin.de/suche",
+"form_id": "searchForm",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/originalbild-collapse-von-boris-jankowski-6833/": {
 "checked": "2026-12-15T15:26Z",
@@ -25458,7 +25650,25 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Der Hamburger Künstler Boris Jankowski - hamburg-magazin.de"
+"title_org": "Der Hamburger Künstler Boris Jankowski - hamburg-magazin.de",
+"bf": 7,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.hamburg-magazin.de/suche",
+"form_id": "searchForm",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/tchibo-gutschein-100-gemuetlichkeit-6797/": {
 "checked": "2026-12-15T15:26Z",
@@ -25500,7 +25710,30 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Zeit für Gemütlichkeit mit Tchibo! | FUNKE FUN"
+"title_org": "Zeit für Gemütlichkeit mit Tchibo! | FUNKE FUN",
+"bf": 7,
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"value_page": 100
 },
 "https://gewinnspielchecker.de/gewinnspiel/perlweiss-sets-mit-50-dm-gutschein-6810/": {
 "checked": "2026-12-15T15:26Z",
@@ -25551,7 +25784,47 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "PERLWEISS Sets mit 50-Euro-dm-Gutscheinen zu gewinnen | Gewinnspiel"
+"title_org": "PERLWEISS Sets mit 50-Euro-dm-Gutscheinen zu gewinnen | Gewinnspiel",
+"bf": 7,
+"formular": {
+"felder": [
+"anrede",
+"vorname",
+"nachname",
+"email",
+"strasse",
+"plz",
+"ort"
+],
+"pflicht": 10,
+"checkboxen": [
+{
+"text": "Newsletter abonnieren",
+"pflicht": false,
+"werbung": true
+},
+{
+"text": "Ich akzeptiere die Teilnahmebedingungen.",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "CAPTCHA",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://gewinnspiele.klambt.services/node/4619",
+"form_id": "webform-submission-perlweiss-sets-mit-50-fcd113f1-node-4619-add-form",
+"aufwand": "hoch"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/briston-uhr-clubmaster-lady-6837/": {
 "checked": "2026-12-15T15:26Z",
@@ -25596,7 +25869,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Die \"Clubmaster Lady\" | Gewinnspiele | genussmaenner.de"
+"title_org": "Die \"Clubmaster Lady\" | Gewinnspiele | genussmaenner.de",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/reisefuehrer-salzburger-land-6807/": {
 "checked": "2026-12-15T15:27Z",
@@ -25634,7 +25910,31 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Süßer die Lügen nie klingen: Familienchaos im ZDF-Herzkino"
+"title_org": "Süßer die Lügen nie klingen: Familienchaos im ZDF-Herzkino",
+"bf": 7,
+"formular": {
+"felder": [
+"email",
+"text"
+],
+"pflicht": 3,
+"checkboxen": [
+{
+"text": "Abschicken",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cf13",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/dvd-weekend-in-taipei-6806/": {
 "checked": "2026-12-15T15:27Z",
@@ -25672,7 +25972,32 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Erstmals im Free-TV: „Weekend In Taipei“ mit Luke Evans läuft im ZDF-Montagskino"
+"title_org": "Erstmals im Free-TV: „Weekend In Taipei“ mit Luke Evans läuft im ZDF-Montagskino",
+"bf": 7,
+"formular": {
+"felder": [
+"email",
+"text",
+"nachname"
+],
+"pflicht": 3,
+"checkboxen": [
+{
+"text": "Abschicken",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cf13",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/kinogutscheine-moments-fotobuchgutscheine-6812/": {
 "checked": "2026-12-15T15:27Z",
@@ -25723,7 +26048,47 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "JAHRE DIR Kinogutscheine moments-Fotobuchgutscheine | Gewinnspiel"
+"title_org": "JAHRE DIR Kinogutscheine moments-Fotobuchgutscheine | Gewinnspiel",
+"bf": 7,
+"formular": {
+"felder": [
+"anrede",
+"vorname",
+"nachname",
+"email",
+"strasse",
+"plz",
+"ort"
+],
+"pflicht": 10,
+"checkboxen": [
+{
+"text": "Newsletter abonnieren",
+"pflicht": false,
+"werbung": true
+},
+{
+"text": "Ich akzeptiere die Teilnahmebedingungen.",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "CAPTCHA",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://gewinnspiele.klambt.services/node/4606",
+"form_id": "webform-submission-jahre-dir-kinogutschei-0704c0e4-node-4606-add-form",
+"aufwand": "hoch"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/3x-buch-traeum-weiter-bernd-muss-6831/": {
 "checked": "2026-12-15T15:27Z",
@@ -25777,7 +26142,25 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Der vielseitige Hamburger Künstler Bernd Muss - hamburg-magazin.de"
+"title_org": "Der vielseitige Hamburger Künstler Bernd Muss - hamburg-magazin.de",
+"bf": 7,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.hamburg-magazin.de/suche",
+"form_id": "searchForm",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/dvd-drei-maenner-fuer-vilma-6805/": {
 "checked": "2026-12-15T15:27Z",
@@ -25815,7 +26198,32 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Weihnachtliche Tragikomödie „Drei Männer für Vilma“ feiert Deutschlandpremiere im Heimkino"
+"title_org": "Weihnachtliche Tragikomödie „Drei Männer für Vilma“ feiert Deutschlandpremiere im Heimkino",
+"bf": 7,
+"formular": {
+"felder": [
+"email",
+"text",
+"name"
+],
+"pflicht": 3,
+"checkboxen": [
+{
+"text": "Abschicken",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cf13",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/dvd-muenchen-mord-6803/": {
 "checked": "2026-12-15T15:27Z",
@@ -25853,7 +26261,32 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Serien der Woche : „Charité“, „Frisco King“, „Lightweights“, „9-1-1: Nashville“, „Blue Lights“ und weitere Tipps"
+"title_org": "Serien der Woche : „Charité“, „Frisco King“, „Lightweights“, „9-1-1: Nashville“, „Blue Lights“ und weitere Tipps",
+"bf": 7,
+"formular": {
+"felder": [
+"email",
+"text",
+"name"
+],
+"pflicht": 3,
+"checkboxen": [
+{
+"text": "Abschicken",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cf13",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/buch-die-foodwerkstatt-sebastian-lege-6804/": {
 "checked": "2026-12-15T15:27Z",
@@ -25891,7 +26324,32 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "„besseresser“ in XXL: Die Tricks der Lebensmittelindustrie weltweit"
+"title_org": "„besseresser“ in XXL: Die Tricks der Lebensmittelindustrie weltweit",
+"bf": 7,
+"formular": {
+"felder": [
+"email",
+"text",
+"nachricht"
+],
+"pflicht": 3,
+"checkboxen": [
+{
+"text": "Abschicken",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cf13",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/switch-2-controller-donkey-kong-bananza-6793/": {
 "checked": "2026-12-15T15:27Z",
@@ -25929,7 +26387,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": null
+"title_org": null,
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/switch-2-controller-donkey-kong-bananza-6823/": {
 "checked": "2026-12-15T15:27Z",
@@ -25975,7 +26436,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": null
+"title_org": null,
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/happy-dog-dental-snack-pakete-6794/": {
 "checked": "2026-12-15T15:27Z",
@@ -26013,7 +26477,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": null
+"title_org": null,
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/happy-dog-dental-snack-paket-6824/": {
 "checked": "2026-12-15T15:27Z",
@@ -26059,7 +26526,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": null
+"title_org": null,
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/apple-iphone-18-pro-homeplaza-6809/": {
 "checked": "2026-12-15T15:27Z",
@@ -26096,7 +26566,36 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Gewinnspiel iPhone"
+"title_org": "Gewinnspiel iPhone",
+"bf": 7,
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Ja, informieren Sie mich bitte regelmäßig über neue Gewinnspiele. Den Newsletter kann ich jederzeit wieder abbestellen.",
+"pflicht": false,
+"werbung": true
+},
+{
+"text": "Ich habe die Datenschutzerklärung gelesen und akzeptiert.",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.homeplaza.de/gewinnspiele/apple-iphone-18burgunder/mn_48914",
+"form_id": "form-48f24ecb11ffe8a4fb4793ebb279893e",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/estrel-tower-berlin-showwochenende-fuer-2-6795/": {
 "checked": "2026-12-15T15:27Z",
@@ -26138,7 +26637,26 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Gewinnspiel: Der Estrel Tower - boe Magazin 2027"
+"title_org": "Gewinnspiel: Der Estrel Tower - boe Magazin 2027",
+"bf": 7,
+"formular": {
+"felder": [
+"name",
+"email",
+"nachricht"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "maglrinterface-contact-form",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/2x2-tickets-chris-cain-logo-hamburg-6829/": {
 "checked": "2026-12-15T15:27Z",
@@ -26192,7 +26710,25 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Chris Cain & Band live im Logo - hamburg-magazin.de"
+"title_org": "Chris Cain & Band live im Logo - hamburg-magazin.de",
+"bf": 7,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.hamburg-magazin.de/suche",
+"form_id": "searchForm",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/moemax-familienurlaub-in-kaprun-6796/": {
 "checked": "2026-12-15T15:27Z",
@@ -26229,7 +26765,38 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": ""
+"title_org": "",
+"bf": 7,
+"formular": {
+"felder": [
+"nachname",
+"vorname",
+"strasse",
+"plz",
+"ort",
+"geburtsdatum",
+"text",
+"email",
+"telefon"
+],
+"pflicht": 8,
+"checkboxen": [
+{
+"text": "Formular ausgefüllt",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "application-MarketingContent-manage-component---ObjectView--DesignView--ContentPage",
+"aufwand": "hoch"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/trigema-charly-memospiel-verlosung-6841/": {
 "checked": "2026-12-15T15:27Z",
@@ -26279,7 +26846,31 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Weihnachtensgewinnspiel | trigema"
+"title_org": "Weihnachtensgewinnspiel | trigema",
+"bf": 7,
+"formular": {
+"felder": [
+"email",
+"text"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Anmelden",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.trigema.de/index.php",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://www.4kleeblatt.de/klettern-gewinnspiel-blackroll-set-gewinnen/": {
 "checked": "2026-12-15T15:28Z",
@@ -26300,7 +26891,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Klettern Adventskalender 2026 - Tag 15"
+"title_org": "Klettern Adventskalender 2026 - Tag 15",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://www.4kleeblatt.de/klettern-gewinnspiel-kletterrucksack-gewinnen/": {
 "checked": "2026-12-15T15:28Z",
@@ -26321,7 +26915,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Klettern Adventskalender 2026 - Tag 14"
+"title_org": "Klettern Adventskalender 2026 - Tag 14",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://www.4kleeblatt.de/klettern-gewinnspiel-zenbivy-schlafsack-gewinnen/": {
 "checked": "2026-12-15T15:28Z",
@@ -26342,7 +26939,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Klettern Adventskalender 2026 - Tag 21"
+"title_org": "Klettern Adventskalender 2026 - Tag 21",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://www.4kleeblatt.de/outdoor-gewinnspiel-bergtourenatlas-gewinnen/": {
 "checked": "2026-12-15T15:28Z",
@@ -26363,7 +26963,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "outdoor Adventskalender 2026 - Tag 23"
+"title_org": "outdoor Adventskalender 2026 - Tag 23",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://www.4kleeblatt.de/outdoor-gewinnspiel-contour-skifell-gewinnen/": {
 "checked": "2026-12-15T15:28Z",
@@ -26384,7 +26987,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "outdoor Adventskalender 2026 - Tag 18"
+"title_org": "outdoor Adventskalender 2026 - Tag 18",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://www.4kleeblatt.de/outdoor-gewinnspiel-bauerfeind-socken-gewinnen/": {
 "checked": "2026-12-15T15:28Z",
@@ -26405,7 +27011,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "outdoor Adventskalender 2026 - Tag 17"
+"title_org": "outdoor Adventskalender 2026 - Tag 17",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://www.4kleeblatt.de/outdoor-gewinnspiel-rab-rucksack-gewinnen/": {
 "checked": "2026-12-15T15:28Z",
@@ -26426,7 +27035,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "outdoor Adventskalender 2026 - Tag 16"
+"title_org": "outdoor Adventskalender 2026 - Tag 16",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://www.4kleeblatt.de/outdoor-gewinnspiel-leki-wanderstoecke-gewinnen/": {
 "checked": "2026-12-15T15:28Z",
@@ -26447,7 +27059,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "outdoor Adventskalender 2026 - Tag 15"
+"title_org": "outdoor Adventskalender 2026 - Tag 15",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://www.4kleeblatt.de/outdoor-gewinnspiel-therm-ic-handschuhe-gewinnen/": {
 "checked": "2026-12-15T15:28Z",
@@ -26468,7 +27083,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "outdoor Adventskalender 2026 - Tag 14"
+"title_org": "outdoor Adventskalender 2026 - Tag 14",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://www.4kleeblatt.de/outdoor-gewinnspiel-dachzelt-gewinnen/": {
 "checked": "2026-12-15T15:28Z",
@@ -26489,7 +27107,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "outdoor Adventskalender 2026 - Tag 24"
+"title_org": "outdoor Adventskalender 2026 - Tag 24",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://www.4kleeblatt.de/funke-fun-gewinnspiel-samsung-ssd-gewinnen/": {
 "checked": "2026-12-15T15:28Z",
@@ -26515,7 +27136,30 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Gewinne die Samsung Portable SSD T7 für deine schönsten Festtagsmomente | FUNKE FUN"
+"title_org": "Gewinne die Samsung Portable SSD T7 für deine schönsten Festtagsmomente | FUNKE FUN",
+"bf": 7,
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"value_page": 478
 },
 "https://www.4kleeblatt.de/funke-fun-gewinnspiel-stanley-winter-sets-gewinnen/": {
 "checked": "2026-12-15T15:28Z",
@@ -26541,7 +27185,30 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Schütz Dich vorher: algovir Erkältungsspray & Stanley Cup für Deine gesunde Winterroutine | FUNKE FUN"
+"title_org": "Schütz Dich vorher: algovir Erkältungsspray & Stanley Cup für Deine gesunde Winterroutine | FUNKE FUN",
+"bf": 7,
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"value_page": 327
 },
 "https://www.4kleeblatt.de/funke-fun-gewinnspiel-sonos-lautsprecher-gewinnen/": {
 "checked": "2026-12-15T15:28Z",
@@ -26567,7 +27234,30 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Lieblingsmusik für die schönsten Weihnachtsmomente: Jetzt Sonos Play gewinnen | FUNKE FUN"
+"title_org": "Lieblingsmusik für die schönsten Weihnachtsmomente: Jetzt Sonos Play gewinnen | FUNKE FUN",
+"bf": 7,
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://www.4kleeblatt.de/funke-fun-gewinnspiel-teufel-soundbar-gewinnen/": {
 "checked": "2026-12-15T15:28Z",
@@ -26593,7 +27283,30 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Gewinne die \"CINEBAR 11 für Dolby Atmos\" von Teufel für großes Kino zu Hause | FUNKE FUN"
+"title_org": "Gewinne die \"CINEBAR 11 für Dolby Atmos\" von Teufel für großes Kino zu Hause | FUNKE FUN",
+"bf": 7,
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"value_page": 449
 },
 "https://www.4kleeblatt.de/funke-fun-gewinnspiel-tchibo-kaffeepakete-gewinnen/": {
 "checked": "2026-12-15T15:28Z",
@@ -26619,7 +27332,30 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Original italienischer Genuss: Gewinne einen Molinari Kaffeevorrat von Tchibo | FUNKE FUN"
+"title_org": "Original italienischer Genuss: Gewinne einen Molinari Kaffeevorrat von Tchibo | FUNKE FUN",
+"bf": 7,
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://www.4kleeblatt.de/funke-fun-gewinnspiel-wohlfuehl-sets-gewinnen/": {
 "checked": "2026-12-15T15:28Z",
@@ -26645,7 +27381,30 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Wärme trifft Bewegung: Gewinne Dein Wohlfühl-Set für entspannte Muskeln und Mobilität | FUNKE FUN"
+"title_org": "Wärme trifft Bewegung: Gewinne Dein Wohlfühl-Set für entspannte Muskeln und Mobilität | FUNKE FUN",
+"bf": 7,
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"value_page": 299
 },
 "https://www.4kleeblatt.de/einfach-sparsam-de-gewinnspiel-dji-neo-2-drohne-gewinnen/": {
 "checked": "2026-12-15T15:28Z",
@@ -26681,6 +27440,14 @@
 "age": {
 "satz": "Ich akzeptiere die Teilnahmebedingungen für „DJI Neo 2 Drohnen Gewinnspiel Dezember 2026“ und bestätige, dass ich mindestens 18 Jahre alt bin und meinen Wohnsitz in Deutschland, Österreich oder der Schweiz habe.",
 "aus": "Bedingungen"
+},
+"freq_daily": {
+"satz": "Empfohlene Gewinnspiele Gewinnspiel vorschlagen . 🎄 Adventskalender 2026 Anleitung zu Filter & Prämienshop 💰 Gewinnspiele melden Tägliche Teilnahme Wöchentliche Teilnahme Monatliche Teilnahme 🐷 Einfach-Sparsam Gewinnspi…",
+"aus": "Bedingungen"
+},
+"freq_weekly": {
+"satz": "Empfohlene Gewinnspiele Gewinnspiel vorschlagen . 🎄 Adventskalender 2026 Anleitung zu Filter & Prämienshop 💰 Gewinnspiele melden Tägliche Teilnahme Wöchentliche Teilnahme Monatliche Teilnahme 🐷 Einfach-Sparsam Gewinnspi…",
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-31",
@@ -26691,7 +27458,36 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "DJI Neo 2 Drohnen Gewinnspiel Dezember 2026 | Einfach-Sparsam.de"
+"title_org": "DJI Neo 2 Drohnen Gewinnspiel Dezember 2026 | Einfach-Sparsam.de",
+"bf": 7,
+"formular": {
+"felder": [
+"name",
+"email"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Teilnahmebedingungen: DJI Neo 2 Drohnen Gewinnspiel Dezember 2026",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ja, ich möchte den Newsletter von einfach-sparsam.de per E-Mail erhalten. Absender ist die 1337 UGC GmbH, Am Sägerhof 3, 90596 Schwanstetten",
+"pflicht": false,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.einfach-sparsam.de/gewinnspiele/es/frage/21935",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://www.4kleeblatt.de/einfach-sparsam-de-gewinnspiel-cosori-airfryer-gewinnen/": {
 "checked": "2026-12-15T15:28Z",
@@ -26727,6 +27523,14 @@
 "age": {
 "satz": "Ich akzeptiere die Teilnahmebedingungen für „COSORI Airfryer Gewinnspiel Dezember 2026“ und bestätige, dass ich mindestens 18 Jahre alt bin und meinen Wohnsitz in Deutschland, Österreich oder der Schweiz habe.",
 "aus": "Bedingungen"
+},
+"freq_daily": {
+"satz": "Empfohlene Gewinnspiele Gewinnspiel vorschlagen . 🎄 Adventskalender 2026 Anleitung zu Filter & Prämienshop 💰 Gewinnspiele melden Tägliche Teilnahme Wöchentliche Teilnahme Monatliche Teilnahme 🐷 Einfach-Sparsam Gewinnspi…",
+"aus": "Bedingungen"
+},
+"freq_weekly": {
+"satz": "Empfohlene Gewinnspiele Gewinnspiel vorschlagen . 🎄 Adventskalender 2026 Anleitung zu Filter & Prämienshop 💰 Gewinnspiele melden Tägliche Teilnahme Wöchentliche Teilnahme Monatliche Teilnahme 🐷 Einfach-Sparsam Gewinnspi…",
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-31",
@@ -26737,7 +27541,36 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "COSORI Airfryer Gewinnspiel Dezember 2026 | Einfach-Sparsam.de"
+"title_org": "COSORI Airfryer Gewinnspiel Dezember 2026 | Einfach-Sparsam.de",
+"bf": 7,
+"formular": {
+"felder": [
+"name",
+"email"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Teilnahmebedingungen: COSORI Airfryer Gewinnspiel Dezember 2026",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ja, ich möchte den Newsletter von einfach-sparsam.de per E-Mail erhalten. Absender ist die 1337 UGC GmbH, Am Sägerhof 3, 90596 Schwanstetten",
+"pflicht": false,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.einfach-sparsam.de/gewinnspiele/es/frage/21805",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://www.4kleeblatt.de/einfach-sparsam-de-gewinnspiel-dji-osmo-pocket-3-gewinnen/": {
 "checked": "2026-12-15T15:28Z",
@@ -26773,6 +27606,14 @@
 "age": {
 "satz": "Ich akzeptiere die Teilnahmebedingungen für „DJI Osmo Pocket 3 Camcorder Gewinnspiel Dezember 2026“ und bestätige, dass ich mindestens 18 Jahre alt bin und meinen Wohnsitz in Deutschland, Österreich oder der Schweiz hab…",
 "aus": "Bedingungen"
+},
+"freq_daily": {
+"satz": "Empfohlene Gewinnspiele Gewinnspiel vorschlagen . 🎄 Adventskalender 2026 Anleitung zu Filter & Prämienshop 💰 Gewinnspiele melden Tägliche Teilnahme Wöchentliche Teilnahme Monatliche Teilnahme 🐷 Einfach-Sparsam Gewinnspi…",
+"aus": "Bedingungen"
+},
+"freq_weekly": {
+"satz": "Empfohlene Gewinnspiele Gewinnspiel vorschlagen . 🎄 Adventskalender 2026 Anleitung zu Filter & Prämienshop 💰 Gewinnspiele melden Tägliche Teilnahme Wöchentliche Teilnahme Monatliche Teilnahme 🐷 Einfach-Sparsam Gewinnspi…",
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-31",
@@ -26783,7 +27624,36 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "DJI Osmo Pocket 3 Camcorder Gewinnspiel Dezember 2026 | Einfach-Sparsam.de"
+"title_org": "DJI Osmo Pocket 3 Camcorder Gewinnspiel Dezember 2026 | Einfach-Sparsam.de",
+"bf": 7,
+"formular": {
+"felder": [
+"name",
+"email"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Teilnahmebedingungen: DJI Osmo Pocket 3 Camcorder Gewinnspiel Dezember 2026",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ja, ich möchte den Newsletter von einfach-sparsam.de per E-Mail erhalten. Absender ist die 1337 UGC GmbH, Am Sägerhof 3, 90596 Schwanstetten",
+"pflicht": false,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.einfach-sparsam.de/gewinnspiele/es/frage/21789",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://www.4kleeblatt.de/einfach-sparsam-de-gewinnspiel-instax-mini-evo-gewinnen/": {
 "checked": "2026-12-15T15:28Z",
@@ -26819,6 +27689,14 @@
 "age": {
 "satz": "Ich akzeptiere die Teilnahmebedingungen für „instax mini Sofortbildkamera Gewinnspiel Dezember 2026“ und bestätige, dass ich mindestens 18 Jahre alt bin und meinen Wohnsitz in Deutschland, Österreich oder der Schweiz ha…",
 "aus": "Bedingungen"
+},
+"freq_daily": {
+"satz": "Empfohlene Gewinnspiele Gewinnspiel vorschlagen . 🎄 Adventskalender 2026 Anleitung zu Filter & Prämienshop 💰 Gewinnspiele melden Tägliche Teilnahme Wöchentliche Teilnahme Monatliche Teilnahme 🐷 Einfach-Sparsam Gewinnspi…",
+"aus": "Bedingungen"
+},
+"freq_weekly": {
+"satz": "Empfohlene Gewinnspiele Gewinnspiel vorschlagen . 🎄 Adventskalender 2026 Anleitung zu Filter & Prämienshop 💰 Gewinnspiele melden Tägliche Teilnahme Wöchentliche Teilnahme Monatliche Teilnahme 🐷 Einfach-Sparsam Gewinnspi…",
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-31",
@@ -26829,7 +27707,36 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "instax mini Sofortbildkamera Gewinnspiel Dezember 2026 | Einfach-Sparsam.de"
+"title_org": "instax mini Sofortbildkamera Gewinnspiel Dezember 2026 | Einfach-Sparsam.de",
+"bf": 7,
+"formular": {
+"felder": [
+"name",
+"email"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Teilnahmebedingungen: instax mini Sofortbildkamera Gewinnspiel Dezember 2026",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ja, ich möchte den Newsletter von einfach-sparsam.de per E-Mail erhalten. Absender ist die 1337 UGC GmbH, Am Sägerhof 3, 90596 Schwanstetten",
+"pflicht": false,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.einfach-sparsam.de/gewinnspiele/es/frage/21446",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://www.4kleeblatt.de/einfach-sparsam-de-gewinnspiel-shark-cryoglow-gewinnen/": {
 "checked": "2026-12-15T15:28Z",
@@ -26865,6 +27772,14 @@
 "age": {
 "satz": "Ich akzeptiere die Teilnahmebedingungen für „Shark CryoGlow Gewinnspiel Dezember 2026“ und bestätige, dass ich mindestens 18 Jahre alt bin und meinen Wohnsitz in Deutschland, Österreich oder der Schweiz habe.",
 "aus": "Bedingungen"
+},
+"freq_daily": {
+"satz": "Empfohlene Gewinnspiele Gewinnspiel vorschlagen . 🎄 Adventskalender 2026 Anleitung zu Filter & Prämienshop 💰 Gewinnspiele melden Tägliche Teilnahme Wöchentliche Teilnahme Monatliche Teilnahme 🐷 Einfach-Sparsam Gewinnspi…",
+"aus": "Bedingungen"
+},
+"freq_weekly": {
+"satz": "Empfohlene Gewinnspiele Gewinnspiel vorschlagen . 🎄 Adventskalender 2026 Anleitung zu Filter & Prämienshop 💰 Gewinnspiele melden Tägliche Teilnahme Wöchentliche Teilnahme Monatliche Teilnahme 🐷 Einfach-Sparsam Gewinnspi…",
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-31",
@@ -26875,7 +27790,36 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Shark CryoGlow Gewinnspiel Dezember 2026 | Einfach-Sparsam.de"
+"title_org": "Shark CryoGlow Gewinnspiel Dezember 2026 | Einfach-Sparsam.de",
+"bf": 7,
+"formular": {
+"felder": [
+"name",
+"email"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Teilnahmebedingungen: Shark CryoGlow Gewinnspiel Dezember 2026",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ja, ich möchte den Newsletter von einfach-sparsam.de per E-Mail erhalten. Absender ist die 1337 UGC GmbH, Am Sägerhof 3, 90596 Schwanstetten",
+"pflicht": false,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.einfach-sparsam.de/gewinnspiele/es/frage/22176",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://www.4kleeblatt.de/einfach-sparsam-de-gewinnspiel-sony-kopfhoerer-gewinnen/": {
 "checked": "2026-12-15T15:28Z",
@@ -26911,6 +27855,14 @@
 "age": {
 "satz": "Ich akzeptiere die Teilnahmebedingungen für „Sony Noise Cancelling Kopfhörer Gewinnspiel Dezember 2026“ und bestätige, dass ich mindestens 18 Jahre alt bin und meinen Wohnsitz in Deutschland, Österreich oder der Schweiz…",
 "aus": "Bedingungen"
+},
+"freq_daily": {
+"satz": "Empfohlene Gewinnspiele Gewinnspiel vorschlagen . 🎄 Adventskalender 2026 Anleitung zu Filter & Prämienshop 💰 Gewinnspiele melden Tägliche Teilnahme Wöchentliche Teilnahme Monatliche Teilnahme 🐷 Einfach-Sparsam Gewinnspi…",
+"aus": "Bedingungen"
+},
+"freq_weekly": {
+"satz": "Empfohlene Gewinnspiele Gewinnspiel vorschlagen . 🎄 Adventskalender 2026 Anleitung zu Filter & Prämienshop 💰 Gewinnspiele melden Tägliche Teilnahme Wöchentliche Teilnahme Monatliche Teilnahme 🐷 Einfach-Sparsam Gewinnspi…",
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-31",
@@ -26921,7 +27873,36 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Sony Noise Cancelling Kopfhörer Gewinnspiel Dezember 2026 | Einfach-Sparsam.de"
+"title_org": "Sony Noise Cancelling Kopfhörer Gewinnspiel Dezember 2026 | Einfach-Sparsam.de",
+"bf": 7,
+"formular": {
+"felder": [
+"name",
+"email"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Teilnahmebedingungen: Sony Noise Cancelling Kopfhörer Gewinnspiel Dezember 2026",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ja, ich möchte den Newsletter von einfach-sparsam.de per E-Mail erhalten. Absender ist die 1337 UGC GmbH, Am Sägerhof 3, 90596 Schwanstetten",
+"pflicht": false,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.einfach-sparsam.de/gewinnspiele/es/frage/21665",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://www.4kleeblatt.de/feiler-gewinnspiel-200-feiler-gutschein-gewinnen/": {
 "checked": "2026-12-16T08:32Z",
@@ -26957,6 +27938,10 @@
 "age": {
 "satz": "Teilnahmeberechtigt sind alle natürlichen Personen ab 18 Jahren mit Wohnsitz in Deutschland.",
 "aus": "Bedingungen"
+},
+"freq_once": {
+"satz": "Jede Person darf nur einmal unter Angabe ihrer Kontaktdaten teilnehmen.",
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-24",
@@ -26967,7 +27952,32 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "AGB Gewinnspiel"
+"title_org": "AGB Gewinnspiel",
+"bf": 7,
+"formular": {
+"felder": [
+"nachname",
+"email"
+],
+"pflicht": 2,
+"checkboxen": [
+{
+"text": "Ich habe die Datenschutzhinweise zur Kenntnis genommen und die AGB gelesen und bin mit ihnen einverstanden.",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.feiler.de/form/newsletter",
+"form_id": "cms-form-additional-newsletter-registration-in-footer-column",
+"aufwand": "gering"
+},
+"value_page": 200
 },
 "https://www.4kleeblatt.de/lecker-gewinnspiel-tchibo-gutschein-gewinnen-5/": {
 "checked": "2026-12-16T08:32Z",
@@ -26993,7 +28003,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": null
+"title_org": null,
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://www.4kleeblatt.de/lecker-gewinnspiel-switch-2-controller-und-spiel-gewinnen/": {
 "checked": "2026-12-16T08:32Z",
@@ -27019,7 +28032,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": null
+"title_org": null,
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://www.4kleeblatt.de/funke-gewinnspiel-bartpflege-set-gewinnen/": {
 "checked": "2026-12-16T08:32Z",
@@ -27045,7 +28061,30 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Das perfekte Geschenk für ihn: Gewinne ein King C. Gillette Premium-Bartpflege-Geschenkset | FUNKE FUN"
+"title_org": "Das perfekte Geschenk für ihn: Gewinne ein King C. Gillette Premium-Bartpflege-Geschenkset | FUNKE FUN",
+"bf": 7,
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"value_page": 224
 },
 "https://www.4kleeblatt.de/funke-gewinnspiel-honor-smartwatch-gewinnen/": {
 "checked": "2026-12-16T08:32Z",
@@ -27071,7 +28110,30 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "HONOR Watch 6 Pro: Gewinne die Premium-Smartwatch | FUNKE FUN"
+"title_org": "HONOR Watch 6 Pro: Gewinne die Premium-Smartwatch | FUNKE FUN",
+"bf": 7,
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://www.4kleeblatt.de/funke-gewinnspiel-nintendo-switch-2-gewinnen/": {
 "checked": "2026-12-16T08:32Z",
@@ -27097,7 +28159,30 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Gewinne eine Nintendo Switch 2 mit The Legend of Zelda: Ocarina of Time | FUNKE FUN"
+"title_org": "Gewinne eine Nintendo Switch 2 mit The Legend of Zelda: Ocarina of Time | FUNKE FUN",
+"bf": 7,
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"value_page": 559
 },
 "https://www.kostenlos.de/adventskalender-tuerchen-16": {
 "checked": "2026-12-16T08:32Z",
@@ -27161,6 +28246,10 @@
 "age": {
 "satz": "3.1 Teilnahmeberechtigt sind natürliche Personen, die zum Zeitpunkt der Teilnahme mindestens 18 Jahre alt sind und ihren Wohnsitz in Deutschland haben.",
 "aus": "Bedingungen"
+},
+"freq_once": {
+"satz": "2.4 Pro Person ist nur eine Teilnahme zulässig.",
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-17",
@@ -27171,7 +28260,33 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Gewinnspiel Dyson Airwrap"
+"title_org": "Gewinnspiel Dyson Airwrap",
+"bf": 7,
+"formular": {
+"felder": [
+"email",
+"vorname",
+"nachname"
+],
+"pflicht": 4,
+"checkboxen": [
+{
+"text": "Ich möchte Ihren Newsletter erhalten und akzeptiere die Datenschutzerklärung.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://84e10e69.sibforms.com/serve/MUIFANxyajd08MqpaMlSYOj2nRdVQ4gV0_-4cNsbEvensXXHjsBVIxCC3HI8UY7FkgLElXenonnyIhvsccb75scuqJElKt_p-UYNj-TdIxkAnT58q1FtAGtDolZbhIaf4_ee9BqmGg2qNies-pMySCI1jmIx9S2BGCH4bhduB5o3LSjsD6SHBj9VTEYpI92lj-kMBNNfuWVTerFv",
+"form_id": "sib-form",
+"aufwand": "mittel"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/3-fanpakete-jumanji-open-world-6951/": {
 "checked": "2026-12-16T08:32Z",
@@ -27208,6 +28323,10 @@
 "age": {
 "satz": "Teilnahme ab 18 Jahren.",
 "aus": "Bedingungen"
+},
+"freq_once": {
+"satz": "Jede teilnahmeberechtigte Person darf nur einmal am Gewinnspiel teilnehmen.",
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-17",
@@ -27218,7 +28337,25 @@
 "https": true,
 "form": false,
 "phone_field": true,
-"title_org": "Gewinne ein Fanpaket zu \"Jumanji: Open World\""
+"title_org": "Gewinne ein Fanpaket zu \"Jumanji: Open World\"",
+"bf": 7,
+"formular": {
+"felder": [
+"antwort",
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": "Party oder Tanztee?",
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.freiepresse.de/wohin/veranstaltungen/",
+"aufwand": "mittel"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/3-dvds-bookish-staffel-2-6952/": {
 "checked": "2026-12-16T08:32Z",
@@ -27255,6 +28392,10 @@
 "age": {
 "satz": "Teilnahme ab 18 Jahren.",
 "aus": "Bedingungen"
+},
+"freq_once": {
+"satz": "Jede teilnahmeberechtigte Person darf nur einmal am Gewinnspiel teilnehmen.",
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-17",
@@ -27265,7 +28406,25 @@
 "https": true,
 "form": false,
 "phone_field": true,
-"title_org": "Gewinne eine DVD von \"Bookish Staffel 2 - Ein Mord spricht Bände\""
+"title_org": "Gewinne eine DVD von \"Bookish Staffel 2 - Ein Mord spricht Bände\"",
+"bf": 7,
+"formular": {
+"felder": [
+"antwort",
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": "Party oder Tanztee?",
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.freiepresse.de/wohin/veranstaltungen/",
+"aufwand": "mittel"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/2x2-tickets-panikorchester-jovel-muenster-6902/": {
 "checked": "2026-12-16T08:32Z",
@@ -27308,6 +28467,14 @@
 "post": {
 "satz": "Alle Gewinner werden per Post und/oder per E-Mail benachrichtigt. d.",
 "aus": "Bedingungen"
+},
+"freq_once": {
+"satz": "Jede Person darf nur einmal am jeweiligen Gewinnspiel teilnehmen.",
+"aus": "Bedingungen"
+},
+"local_only": {
+"satz": "Das Gewinnspiel findet ausschließlich im Verbreitungsgebiet der Zeitungstitel des Veranstalters und der mit ihm verbundenen Unternehmen statt.",
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-18",
@@ -27318,7 +28485,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Gold-Tickets fürs Panikorchester im Jovel zu gewinnen"
+"title_org": "Gold-Tickets fürs Panikorchester im Jovel zu gewinnen",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/1x2-vip-tickets-ehc-red-bull-muenchen-6956/": {
 "checked": "2026-12-16T08:32Z",
@@ -27354,7 +28524,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Großes VIP-Weihnachts-Gewinnspiel: Wir verlosen VIP-Tickets für den EHC Red Bull München gegen die Schwenninger Wild Win"
+"title_org": "Großes VIP-Weihnachts-Gewinnspiel: Wir verlosen VIP-Tickets für den EHC Red Bull München gegen die Schwenninger Wild Win",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/3-signierte-star-trek-cartoonbaende-6953/": {
 "checked": "2026-12-16T08:32Z",
@@ -27396,7 +28569,23 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Star Trek: Drei signierte Cartoonbände zu gewinnen | Kölner Stadt-Anzeiger"
+"title_org": "Star Trek: Drei signierte Cartoonbände zu gewinnen | Kölner Stadt-Anzeiger",
+"bf": 7,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/5x2-tickets-aerm-en-aerm-koeln-6954/": {
 "checked": "2026-12-16T08:32Z",
@@ -27432,7 +28621,23 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Köln: Tickets für Sitzung „Ärm en Ärm“ gewinnen - Rundschau Online"
+"title_org": "Köln: Tickets für Sitzung „Ärm en Ärm“ gewinnen - Rundschau Online",
+"bf": 7,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/creepz-food-bag-anglerboard-6974/": {
 "checked": "2026-12-16T08:32Z",
@@ -27475,7 +28680,30 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "AB-Gewinnspiel: Creepz Food Bag | Anglerboard – Forum mit den besten Tipps zum Angeln"
+"title_org": "AB-Gewinnspiel: Creepz Food Bag | Anglerboard – Forum mit den besten Tipps zum Angeln",
+"bf": 7,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Nur Titel durchsuchen Anmerkung",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.anglerboard.de/search/search",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/branduno-grinch-verlosung-100-preise-6907/": {
 "checked": "2026-12-16T08:32Z",
@@ -27521,7 +28749,39 @@
 "https": true,
 "form": true,
 "phone_field": true,
-"title_org": "Weihnachts - Gewinnspiel 2026 - Finde den Grinch - BRANDUNO - WIR. BIETEN. BRANDSCHUTZ. LÖSUNGEN."
+"title_org": "Weihnachts - Gewinnspiel 2026 - Finde den Grinch - BRANDUNO - WIR. BIETEN. BRANDSCHUTZ. LÖSUNGEN.",
+"bf": 7,
+"formular": {
+"felder": [
+"text",
+"nachricht",
+"name",
+"telefon",
+"email"
+],
+"pflicht": 7,
+"checkboxen": [
+{
+"text": "Ja, ich möchte den BRANDUNO Newsletter abonieren.",
+"pflicht": false,
+"werbung": true
+},
+{
+"text": "Ja, ich habe die Datenschutzerklärung gelesen.",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.branduno.de/checkmail.php",
+"aufwand": "hoch"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/14x-iam-justmyself-hoodie-6905/": {
 "checked": "2026-12-16T08:32Z",
@@ -27567,7 +28827,36 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "10 Jahre iam.justmyself: Gewinne deinen iam.justmyself Hoodie! | PULS"
+"title_org": "10 Jahre iam.justmyself: Gewinne deinen iam.justmyself Hoodie! | PULS",
+"bf": 7,
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"strasse",
+"email",
+"antwort",
+"nachricht"
+],
+"pflicht": 5,
+"checkboxen": [
+{
+"text": "Informationen nach Art. 13 der Datenschutz-Grundverordnung",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": "Freiwillige Angabe Was verbindest du mit „iam.justmyself“ und welchen Moment mit Emi wirst du nie vergessen?",
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.br.de/puls/formular-iam-justmyself-gewinnspiel-100.html#inhalt",
+"form_id": "form_formular-iam-justmyself-gewinnspiel-100",
+"aufwand": "mittel"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/2-brettspiele-3-advent-raetsel-6906/": {
 "checked": "2026-12-16T08:32Z",
@@ -27609,7 +28898,32 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "3. Advent Gewinnspiel - Abenteuer Brettspiele Adventskalender 2026"
+"title_org": "3. Advent Gewinnspiel - Abenteuer Brettspiele Adventskalender 2026",
+"bf": 7,
+"formular": {
+"felder": [
+"name",
+"email",
+"antwort"
+],
+"pflicht": 4,
+"checkboxen": [
+{
+"text": "Mit der Nutzung dieses Formulars erklärst du dich mit der Speicherung und Verarbeitung deiner Daten durch diese Website einverstanden. Die D",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": "Lösungswort des 3. Advent Gewinnspiels*",
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.abenteuer-brettspiele.de/brettspiel-news/3-advent-gewinnspiel-abenteuer-brettspiele-adventskalender-2026#wpcf7-f22981-p22976-o1",
+"aufwand": "mittel"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/dvd-split-6916/": {
 "checked": "2026-12-16T08:32Z",
@@ -27656,7 +28970,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Gewinne eine DVD von \"Split\""
+"title_org": "Gewinne eine DVD von \"Split\"",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/somersby-merch-paket-3-advent-6975/": {
 "checked": "2026-12-16T08:32Z",
@@ -27705,7 +29022,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Gewinnspiel Highfield Festival Tickets - Instagram"
+"title_org": "Gewinnspiel Highfield Festival Tickets - Instagram",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/ndr-kultur-adventsverlosung-ueberraschungspaket-6982/": {
 "checked": "2026-12-16T08:32Z",
@@ -27746,7 +29066,34 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Gewinnspiel im Advent: NDR Kultur verlost Überraschungspakete | ndr.de"
+"title_org": "Gewinnspiel im Advent: NDR Kultur verlost Überraschungspakete | ndr.de",
+"bf": 7,
+"formular": {
+"felder": [
+"name",
+"text",
+"telefon",
+"email"
+],
+"pflicht": 4,
+"checkboxen": [
+{
+"text": "Unsere Datenschutzerklärung, Ihre Rechte und weitere Informationen zum Datenschutz finden Sie unter",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.ndr.de/forms/submitForm",
+"form_id": "article-form",
+"aufwand": "mittel"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/3-wunschbuecher-von-penguin-6930/": {
 "checked": "2026-12-16T08:32Z",
@@ -27829,6 +29176,10 @@
 "age": {
 "satz": "Teilnahmeberechtigt sind natürliche Personen, die zum Zeitpunkt der Teilnahme mindestens 18 Jahre alt sind und ihren Wohnsitz in Deutschland haben.",
 "aus": "Bedingungen"
+},
+"freq_once": {
+"satz": "Pro Person ist nur eine Teilnahme zulässig.",
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-20",
@@ -27839,7 +29190,36 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Gewinnspiel – Wochenende in Nordböhmen gewinnen"
+"title_org": "Gewinnspiel – Wochenende in Nordböhmen gewinnen",
+"bf": 7,
+"formular": {
+"felder": [
+"text",
+"vorname",
+"email",
+"strasse",
+"plz",
+"ort",
+"land"
+],
+"pflicht": 7,
+"checkboxen": [
+{
+"text": "Hiermit bestätige ich, dass ich die Teilnahmebedingungen und die Datenschutzbestimmungen gelesen habe und akzeptiere. Für eine Teilnahme ist",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.nordboehmen-ruft.de/submit.php",
+"aufwand": "hoch"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/2x-blu-ray-xeno-6914/": {
 "checked": "2026-12-16T08:32Z",
@@ -27885,7 +29265,33 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "[Gewinnspiel] XENO - Scary-Movies.de"
+"title_org": "[Gewinnspiel] XENO - Scary-Movies.de",
+"bf": 7,
+"formular": {
+"felder": [
+"vorname",
+"email",
+"text"
+],
+"pflicht": 4,
+"checkboxen": [
+{
+"text": "Wir speichern deine Daten, die du für die Teilnahme an diesem Gewinnspiel in diesem Formular an uns übermittelst, nur für Zeitraum des Gewin",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.scary-movies.de/165372/gewinnspiel-xeno/",
+"form_id": "wpforms-form-44230",
+"aufwand": "mittel"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/5x2-tickets-whisk-e-y-messe-nuernberg-6926/": {
 "checked": "2026-12-16T08:32Z",
@@ -27920,6 +29326,10 @@
 "age": {
 "satz": "Der Zutritt zur Halle ist erst ab 18 Jahren gestattet.",
 "aus": "Aktionsseite"
+},
+"freq_once": {
+"satz": "Jede Person kann nur einmal teilnehmen und einmal zwei Tagestickets gewinnen.",
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-20",
@@ -27930,7 +29340,31 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Gewinnspiel: 5 x 2 Tagestickets für 2027er Whisk(e)y-Messe Nürnberg „The Village“"
+"title_org": "Gewinnspiel: 5 x 2 Tagestickets für 2027er Whisk(e)y-Messe Nürnberg „The Village“",
+"bf": 7,
+"formular": {
+"felder": [
+"email",
+"text"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Spirituosen-Journal.de Newsletter",
+"pflicht": false,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "mc4wp-form-1",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/seagate-5-tb-game-drive-hip-bag-6973/": {
 "checked": "2026-12-16T08:32Z",
@@ -27970,6 +29404,10 @@
 "post": {
 "satz": "Die weiteren Preise, soweit sie bewegliche Sachen darstellen, werden dem Gewinner per Post/DHL/Hermes an die bei der Kontaktaufnahme angegebene Adresse geschickt.",
 "aus": "Bedingungen"
+},
+"freq_once": {
+"satz": "Es ist pro „Teilnehmer“ nur eine Teilnahme möglich.",
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-20",
@@ -27980,7 +29418,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Adventskalender: Wochengewinnspiel – 5 TB Cyberpunk-Gaming-Speicher und mehr von Seagate"
+"title_org": "Adventskalender: Wochengewinnspiel – 5 TB Cyberpunk-Gaming-Speicher und mehr von Seagate",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/tickets-the-gospel-people-antenne-sachsen-6878/": {
 "checked": "2026-12-16T08:33Z",
@@ -28030,7 +29471,56 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Tickets für Gospel People gewinnen - Antenne Sachsen"
+"title_org": "Tickets für Gospel People gewinnen - Antenne Sachsen",
+"bf": 7,
+"formular": {
+"felder": [
+"vorname",
+"name",
+"plz",
+"ort",
+"telefon",
+"email",
+"text"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "29.12.26 Bautzen (Maria&Martha Kirche)",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "02.01.27 Leipzig (Phillipuskirche)",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "03.01.27 Dresden (Himmelfahrtskirche)",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ich bin mit den Teilnahmebedingungen einverstanden und habe die Informationen zum Datenschutz gelesen. Insbesondere meine Betroffenenrechte ",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ich bin damit einverstanden, dass ich bequem per E-Mail über orts- und interessenspezifische Aktionen, Gewinnspiele und Veranstaltungen von ",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.antennesachsen.de/beitrag/tickets-fuer-gospel-people-gewinnen-843457/#form_620",
+"aufwand": "mittel"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/ffxiv-dawntrail-collector-s-box-6901/": {
 "checked": "2026-12-16T08:33Z",
@@ -28071,7 +29561,30 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "Final Fantasy XIV: Gewinnt zum Start von Evercold eine Dawntrail Collector’s Box, die seit über 2 Jahren ausverkauft ist"
+"title_org": "Final Fantasy XIV: Gewinnt zum Start von Evercold eine Dawntrail Collector’s Box, die seit über 2 Jahren ausverkauft ist",
+"bf": 7,
+"formular": {
+"felder": [
+"email",
+"text"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Angemeldet bleiben",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/2x2-tickets-riverdance-muenchen-6955/": {
 "checked": "2026-12-16T08:33Z",
@@ -28107,7 +29620,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Jubiläumstournee 2027: Riverdance 30 - Die neue Generation - wir verlosen Tickets"
+"title_org": "Jubiläumstournee 2027: Riverdance 30 - Die neue Generation - wir verlosen Tickets",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/3x-noah-kahan-doppel-lp-vinyl-6915/": {
 "checked": "2026-12-16T08:33Z",
@@ -28137,7 +29653,7 @@
 },
 "email": {
 "satz": "Dafür braucht es lediglich eine E-Mail an gewinnen@rollingstone.de mit Namen, Telefonnummer, Adresse und dem Betreff „Kahan Live“.",
-"aus": "Aktionsseite"
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-22",
@@ -28148,7 +29664,10 @@
 "https": true,
 "form": false,
 "phone_field": false,
-"title_org": "Noah Kahan Gewinnspiel: „Live From The Great Divide“"
+"title_org": "Noah Kahan Gewinnspiel: „Live From The Great Divide“",
+"bf": 7,
+"formular": null,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/paw-patrol-dinowelt-switch-2-blu-rays-6919/": {
 "checked": "2026-12-16T08:33Z",
@@ -28185,6 +29704,10 @@
 "age": {
 "satz": "Teilnahme ab 18 Jahren.",
 "aus": "Bedingungen"
+},
+"freq_once": {
+"satz": "Jede teilnahmeberechtigte Person darf nur einmal am Gewinnspiel teilnehmen.",
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-22",
@@ -28195,7 +29718,26 @@
 "https": true,
 "form": false,
 "phone_field": true,
-"title_org": "Gewinne ein Nintendo Switch Spiel oder eine Blu-ray von \"PAW Patrol: Die Welpen erobern die Dino-Insel!\""
+"title_org": "Gewinne ein Nintendo Switch Spiel oder eine Blu-ray von \"PAW Patrol: Die Welpen erobern die Dino-Insel!\"",
+"bf": 7,
+"formular": {
+"felder": [
+"plz",
+"email"
+],
+"pflicht": 2,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://nl.freiepresse.de/optin/optin/execute",
+"form_id": "newsletterSingleList",
+"aufwand": "gering"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/angry-birds-3-fanpakete-freikarten-6961/": {
 "checked": "2026-12-16T08:33Z",
@@ -28246,7 +29788,35 @@
 "https": true,
 "form": true,
 "phone_field": false,
-"title_org": "\"Angry Birds 3 – Der Film\" - Fanpakete-Verlosung inkl. Freikarten zum am 23. Dezember im Kino startenden Animationsfilm"
+"title_org": "\"Angry Birds 3 – Der Film\" - Fanpakete-Verlosung inkl. Freikarten zum am 23. Dezember im Kino startenden Animationsfilm",
+"bf": 7,
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"strasse",
+"plz",
+"ort",
+"email"
+],
+"pflicht": 7,
+"checkboxen": [
+{
+"text": "Hiermit bestätige ich, dass ich die Teilnahmebedingungen für Gewinnspiele auf MUCKE UND MEHR gelesen habe und diesen zustimme. Mit der Nutzu",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.mucke-und-mehr.de/film/film-stories/angry-birds-3-gewinnspiel/#wpcf7-f4899-p46391-o1",
+"aufwand": "hoch"
+},
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/ffh-weihnachtsflug-mit-lufthansa-6962/": {
 "checked": "2026-12-16T08:33Z",
@@ -135288,7 +136858,7 @@
 "bf": 7
 },
 "https://www.radiohamburg.de/aktionen/gewinnspiele/Gewinnt-ein-Tchibo-Kaffeepaket-im-Wert-von-über-100-Euro-id1746361.html": {
-"checked": "2026-12-18T19:55Z",
+"checked": "2026-12-19T00:30Z",
 "read": [],
 "errors": [
 "Fundstelle: UnicodeEncodeError"
@@ -135308,6 +136878,819 @@
 "form": false,
 "phone_field": false,
 "title_org": null,
+"formular": null,
+"bf": 7,
+"tries": 2
+},
+"https://www.4kleeblatt.de/men-s-health-gewinnspiel-obi-kinderwerkbank-gewinnen/": {
+"checked": "2026-12-19T00:29Z",
+"read": [
+"https://www.4kleeblatt.de/men-s-health-gewinnspiel-obi-kinderwerkbank-gewinnen/",
+"https://www.menshealth.de/gewinnspiele/obi-kinderwerkbank-gewinnen-5-werkbaenke/"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.menshealth.de/gewinnspiele/obi-kinderwerkbank-gewinnen-5-werkbaenke/",
+"terms_url": null,
+"ev": {
+"age": {
+"satz": "Die Teilnahme ist ab 18 Jahren möglich.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2026-12-20",
+"deadline_satz": "Teilnahmeschluss ist Sonntag, der 20.12.2026, um 23:59 Uhr.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "OBI Kinderwerkbank gewinnen: 5 Werkbänke",
+"formular": null,
+"bf": 7
+},
+"https://www.4kleeblatt.de/beyondpixels-gewinnspiel-harry-potter-book-nook-gewinnen/": {
+"checked": "2026-12-19T00:29Z",
+"read": [
+"https://www.4kleeblatt.de/beyondpixels-gewinnspiel-harry-potter-book-nook-gewinnen/",
+"https://www.beyondpixels.de/xmas-gewinnspiel-wir-verlosen-ein-harry-potter-book-nook-von-revell/"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.beyondpixels.de/xmas-gewinnspiel-wir-verlosen-ein-harry-potter-book-nook-von-revell/",
+"terms_url": null,
+"ev": {},
+"deadline": "2026-12-21",
+"deadline_satz": "Teilnahmeschluss ist der 21.12.2026 um 23:59 Uhr.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "XMAS-Gewinnspiel: Wir verlosen ein Harry Potter Book Nook von Revell - Beyond Pixels",
+"formular": {
+"felder": [
+"name",
+"plz",
+"email",
+"strasse",
+"ort",
+"land"
+],
+"pflicht": 3,
+"checkboxen": [
+{
+"text": "( function() { const style = document.createElement( 'style' ); style.appendChild( document.createTextNode( '#wpforms-151363-field_1-contain",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.beyondpixels.de/xmas-gewinnspiel-wir-verlosen-ein-harry-potter-book-nook-von-revell/",
+"form_id": "wpforms-form-151363",
+"aufwand": "mittel"
+},
+"bf": 7
+},
+"https://www.4kleeblatt.de/green-lifestyle-gewinnspiel-taeglich-neuen-preis-gewinnen/": {
+"checked": "2026-12-19T00:29Z",
+"read": [
+"https://www.4kleeblatt.de/green-lifestyle-gewinnspiel-taeglich-neuen-preis-gewinnen/",
+"https://green-lifestyle-magazin.de/green-lifestyle-adventskalender-2026/"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://green-lifestyle-magazin.de/green-lifestyle-adventskalender-2026/",
+"terms_url": null,
+"ev": {
+"purchase": {
+"satz": "Teilnahme bis 24.12.2026 mit Kaufbeleg.",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2026-12-24",
+"deadline_satz": "Teilnahmeschluss 24.12.2026 · Täglich wechselnde Preise.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "green Lifestyle Adventskalender 2026",
+"formular": null,
+"bf": 7
+},
+"https://www.4kleeblatt.de/men-s-health-gewinnspiel-fc-bayern-funko-set-gewinnen/": {
+"checked": "2026-12-19T00:29Z",
+"read": [
+"https://www.4kleeblatt.de/men-s-health-gewinnspiel-fc-bayern-funko-set-gewinnen/",
+"https://www.menshealth.de/funko-pop-bringt-bayern-stars-im-mini-format/"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.menshealth.de/funko-pop-bringt-bayern-stars-im-mini-format/",
+"terms_url": null,
+"ev": {
+"age": {
+"satz": "Die Teilnahme ist ab 18 Jahren möglich.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2026-12-24",
+"deadline_satz": "Teilnahmeschluss 24.12.2026 · 5 × Funko-POP!-Set FC Bayern.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Funko POP! bringt Bayern-Stars im Mini-Format",
+"formular": null,
+"bf": 7
+},
+"https://www.kostenlos.de/adventskalender-tuerchen-19": {
+"checked": "2026-12-19T00:29Z",
+"read": [
+"https://www.kostenlos.de/adventskalender-tuerchen-19"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": null,
+"terms_url": null,
+"ev": {
+"social_alt": {
+"satz": "Der Versand des Newsletters ist jederzeit widerruflich (Abmeldung über den Abmelden-Link am Ende jedes Newsletters oder per E-Mail an [email protected] ) und erfolgt entsprechend unserer Datenschutzerklärung .",
+"aus": "Fundstelle"
+}
+},
+"deadline": null,
+"deadline_satz": null,
+"org_name": null,
+"imprint": false,
+"privacy": false,
+"https": false,
+"form": false,
+"phone_field": false,
+"title_org": null,
+"formular": null,
+"bf": 7
+},
+"https://www.thienemann.de/gewinnspiele/jahresgewinnspiel": {
+"checked": "2026-12-19T00:29Z",
+"read": [
+"https://www.thienemann.de/gewinnspiele/jahresgewinnspiel",
+"https://www.thienemann.de/gewinnspiele/teilnahmebedingungen/kinderbuch-jahresgewinnspiel-1"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.thienemann.de/gewinnspiele/jahresgewinnspiel",
+"terms_url": "https://www.thienemann.de/gewinnspiele/teilnahmebedingungen/kinderbuch-jahresgewinnspiel-1",
+"ev": {
+"free": {
+"satz": "Folge uns auf. * Versandkostenfrei ab 9,00 € Bestellwert innerhalb Deutschlands . ** Lieferzeit 1-3 Werktage innerhalb Deutschlands .",
+"aus": "Bedingungen"
+},
+"post": {
+"satz": "Folgende Preise werden verlost und den Gewinnern per Post zugeschickt:.",
+"aus": "Bedingungen"
+},
+"email": {
+"satz": "Nimm in diesen Fällen am besten über E-Mail an werbung@thienemann.de Kontakt zu uns auf.",
+"aus": "Bedingungen"
+},
+"age": {
+"satz": "0 - 2 Jahre . ab 2 Jahre . ab 3 Jahre . ab 4 Jahre . ab 5 Jahre . ab 6 Jahre . ab 8 Jahre . ab 10 Jahre.",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2026-12-31",
+"deadline_satz": "2.1 Das Gewinnspiel wird im Zeitraum von 10.01.2026 bis zum 31.12.2026 durchgeführt.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Jahresgewinnspiel | Thienemann Verlage",
+"formular": {
+"felder": [
+"antwort",
+"email",
+"vorname",
+"text",
+"geburtsdatum"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Fantasy",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Liebe",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Pferde",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Romane",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Romantasy",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Science Fiction",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Spannung & Krimi",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Biografien",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ich möchte vom Thienemann-Esslinger Verlag und anderen Verlagen der Bonnier Media GmbH über deren Bücher und Aktionen per E-Mail informiert ",
+"pflicht": false,
+"werbung": true
+},
+{
+"text": "Ich möchte am Gewinnspiel teilnehmen. Ich bin damit einverstanden, dass meine Angaben (z. B. Name, E-Mail-Adresse und meine Antwort) zur Dur",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": "Antwort*",
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.thienemann.de/gewinnspiele/jahresgewinnspiel?tx_salesforcethie_raffle%5Baction%5D=raffle&tx_salesforcethie_raffle%5Bcontroller%5D=Newsletter&cHash=ecf6124dc6c8cd5bc4374a02d0c942a0#form-8549",
+"form_id": "form-8549",
+"aufwand": "mittel"
+},
+"bf": 7
+},
+"https://www.thienemann.de/gewinnspiele/jahresgewinnspiel-jugendbuch": {
+"checked": "2026-12-19T00:29Z",
+"read": [
+"https://www.thienemann.de/gewinnspiele/jahresgewinnspiel-jugendbuch",
+"https://www.thienemann.de/gewinnspiele/teilnahmebedingungen/jugendbuch-jahresgewinnspiel"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.thienemann.de/gewinnspiele/jahresgewinnspiel-jugendbuch",
+"terms_url": "https://www.thienemann.de/gewinnspiele/teilnahmebedingungen/jugendbuch-jahresgewinnspiel",
+"ev": {
+"free": {
+"satz": "Folge uns auf. * Versandkostenfrei ab 9,00 € Bestellwert innerhalb Deutschlands . ** Lieferzeit 1-3 Werktage innerhalb Deutschlands .",
+"aus": "Bedingungen"
+},
+"post": {
+"satz": "Folgende Preise werden verlost und den Gewinnern per Post zugeschickt:.",
+"aus": "Bedingungen"
+},
+"email": {
+"satz": "Nimm in diesen Fällen am besten über E-Mail an werbung@thienemann.de Kontakt zu uns auf.",
+"aus": "Bedingungen"
+},
+"age": {
+"satz": "0 - 2 Jahre . ab 2 Jahre . ab 3 Jahre . ab 4 Jahre . ab 5 Jahre . ab 6 Jahre . ab 8 Jahre . ab 10 Jahre.",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2026-12-31",
+"deadline_satz": "2.1 Das Gewinnspiel wird im Zeitraum von 10.01.2026 bis zum 31.12.2026 durchgeführt.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Jahresgewinnspiel-Aktion | Thienemann Verlage",
+"formular": {
+"felder": [
+"antwort",
+"email",
+"vorname",
+"text",
+"geburtsdatum"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Fantasy",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Liebe",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Pferde",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Romane",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Romantasy",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Science Fiction",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Spannung & Krimi",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Biografien",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ich möchte vom Thienemann-Esslinger Verlag und anderen Verlagen der Bonnier Media GmbH über deren Bücher und Aktionen per E-Mail informiert ",
+"pflicht": false,
+"werbung": true
+},
+{
+"text": "Ich möchte am Gewinnspiel teilnehmen. Ich bin damit einverstanden, dass meine Angaben (z. B. Name, E-Mail-Adresse und meine Antwort) zur Dur",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": "Antwort*",
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.thienemann.de/gewinnspiele/jahresgewinnspiel-jugendbuch?tx_salesforcethie_raffle%5Baction%5D=raffle&tx_salesforcethie_raffle%5Bcontroller%5D=Newsletter&cHash=b158e2a95ade12ef589ed356582c595e#form-3469",
+"form_id": "form-3469",
+"aufwand": "mittel"
+},
+"bf": 7
+},
+"https://www.thienemann.de/gewinnspiele/triceratops-honigpops": {
+"checked": "2026-12-19T00:29Z",
+"read": [
+"https://www.thienemann.de/gewinnspiele/triceratops-honigpops",
+"https://www.thienemann.de/gewinnspiele/allgemeine-teilnahmebedingungen"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.thienemann.de/gewinnspiele/triceratops-honigpops",
+"terms_url": "https://www.thienemann.de/gewinnspiele/allgemeine-teilnahmebedingungen",
+"ev": {
+"social": {
+"satz": "Sämtliche Fragen, Kommentare oder Beschwerden zur Aktion sind nicht an Facebook oder Instagram zu richten, sondern an uns unter werbung@thienemann.de.",
+"aus": "Bedingungen"
+},
+"free": {
+"satz": "Folge uns auf. * Versandkostenfrei ab 9,00 € Bestellwert innerhalb Deutschlands . ** Lieferzeit 1-3 Werktage innerhalb Deutschlands .",
+"aus": "Bedingungen"
+},
+"de": {
+"satz": "Teilnahmeberechtigt sind nur natürliche Personen, die ihren Wohnsitz in Deutschland oder Österreich haben.",
+"aus": "Bedingungen"
+},
+"age": {
+"satz": "0 - 2 Jahre . ab 2 Jahre . ab 3 Jahre . ab 4 Jahre . ab 5 Jahre . ab 6 Jahre . ab 8 Jahre . ab 10 Jahre.",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2026-09-01",
+"deadline_satz": "Teilnahmezeitraum: 01.09.2026 bis 31.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Gewinnspiel Triceratops Honigpops | Thienemann Verlage",
+"formular": {
+"felder": [
+"antwort",
+"email",
+"vorname",
+"text",
+"geburtsdatum"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Fantasy",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Liebe",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Pferde",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Romane",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Romantasy",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Science Fiction",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Spannung & Krimi",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Biografien",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ich möchte vom Thienemann-Esslinger Verlag und anderen Verlagen der Bonnier Media GmbH über deren Bücher und Aktionen per E-Mail informiert ",
+"pflicht": false,
+"werbung": true
+},
+{
+"text": "Ich möchte am Gewinnspiel teilnehmen. Ich bin damit einverstanden, dass meine Angaben (z. B. Name, E-Mail-Adresse und meine Antwort) zur Dur",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": "Antwort*",
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.thienemann.de/gewinnspiele/triceratops-honigpops?tx_salesforcethie_raffle%5Baction%5D=raffle&tx_salesforcethie_raffle%5Bcontroller%5D=Newsletter&cHash=879ec145e5877ec1c790fe1223a6dd9d#form-8615",
+"form_id": "form-8615",
+"aufwand": "mittel"
+},
+"bf": 7
+},
+"https://www.thienemann.de/gewinnspiele/juli-im-land-der-zeitgeister": {
+"checked": "2026-12-19T00:29Z",
+"read": [
+"https://www.thienemann.de/gewinnspiele/juli-im-land-der-zeitgeister",
+"https://www.thienemann.de/gewinnspiele/allgemeine-teilnahmebedingungen"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.thienemann.de/gewinnspiele/juli-im-land-der-zeitgeister",
+"terms_url": "https://www.thienemann.de/gewinnspiele/allgemeine-teilnahmebedingungen",
+"ev": {
+"social": {
+"satz": "Sämtliche Fragen, Kommentare oder Beschwerden zur Aktion sind nicht an Facebook oder Instagram zu richten, sondern an uns unter werbung@thienemann.de.",
+"aus": "Bedingungen"
+},
+"free": {
+"satz": "Folge uns auf. * Versandkostenfrei ab 9,00 € Bestellwert innerhalb Deutschlands . ** Lieferzeit 1-3 Werktage innerhalb Deutschlands .",
+"aus": "Bedingungen"
+},
+"de": {
+"satz": "Teilnahmeberechtigt sind nur natürliche Personen, die ihren Wohnsitz in Deutschland oder Österreich haben.",
+"aus": "Bedingungen"
+},
+"age": {
+"satz": "0 - 2 Jahre . ab 2 Jahre . ab 3 Jahre . ab 4 Jahre . ab 5 Jahre . ab 6 Jahre . ab 8 Jahre . ab 10 Jahre.",
+"aus": "Bedingungen"
+}
+},
+"deadline": null,
+"deadline_satz": null,
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Gewinnspiel Juli im Land der Zeitgeister | Thienemann Verlage",
+"formular": {
+"felder": [
+"antwort",
+"email",
+"vorname",
+"text",
+"geburtsdatum"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Fantasy",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Liebe",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Pferde",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Romane",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Romantasy",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Science Fiction",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Spannung & Krimi",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Biografien",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ich möchte vom Thienemann-Esslinger Verlag und anderen Verlagen der Bonnier Media GmbH über deren Bücher und Aktionen per E-Mail informiert ",
+"pflicht": false,
+"werbung": true
+},
+{
+"text": "Ich möchte am Gewinnspiel teilnehmen. Ich bin damit einverstanden, dass meine Angaben (z. B. Name, E-Mail-Adresse und meine Antwort) zur Dur",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": "Antwort*",
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.thienemann.de/gewinnspiele/juli-im-land-der-zeitgeister?tx_salesforcethie_raffle%5Baction%5D=raffle&tx_salesforcethie_raffle%5Bcontroller%5D=Newsletter&cHash=e8c699d241b8cf64ed6ce8c23b74bf9c#form-8775",
+"form_id": "form-8775",
+"aufwand": "mittel"
+},
+"bf": 7
+},
+"https://www.mucke-und-mehr.de/film/film-stories/jumanji-open-world-gewinnspiel/": {
+"checked": "2026-12-19T00:29Z",
+"read": [
+"https://www.mucke-und-mehr.de/film/film-stories/jumanji-open-world-gewinnspiel/",
+"https://www.mucke-und-mehr.de/verlosungen-teilnahmebedingungen/"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.mucke-und-mehr.de/film/film-stories/jumanji-open-world-gewinnspiel/",
+"terms_url": "https://www.mucke-und-mehr.de/verlosungen-teilnahmebedingungen/",
+"ev": {
+"post": {
+"satz": "Der Gewinn wird dem Gewinner per Post zugeschickt, es sei denn, eine Mitteilung per E-Mail (z.B. bei Gästelisten für Konzerte oder bei Zusendung digitaler Freikarten) reicht aus, dann wird der Gewinner elektronisch bena…",
+"aus": "Bedingungen"
+},
+"age": {
+"satz": "Teilnahmeberechtigt am Gewinnspiel ist jeder ab 14 Jahren, der in Deutschland, Österreich oder der Schweiz lebt und bei dem die Versandadresse für den Gewinn in diesen Ländern liegt.",
+"aus": "Bedingungen"
+}
+},
+"deadline": null,
+"deadline_satz": null,
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "\"Jumanji: Open World\" - Freikarten-Verlosung zum am 23. Dezember im Kino startenden Blockbuster-Trilogie-Abschluss",
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"strasse",
+"plz",
+"ort",
+"email"
+],
+"pflicht": 7,
+"checkboxen": [
+{
+"text": "Hiermit bestätige ich, dass ich die Teilnahmebedingungen für Gewinnspiele auf MUCKE UND MEHR gelesen habe und diesen zustimme. Mit der Nutzu",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.mucke-und-mehr.de/film/film-stories/jumanji-open-world-gewinnspiel/#wpcf7-f5248-p46427-o1",
+"aufwand": "hoch"
+},
+"bf": 7
+},
+"https://eatsmarter.de/gewinnspiele/unser-grosses-weihnachtsgewinnspiel": {
+"checked": "2026-12-19T00:30Z",
+"read": [
+"https://eatsmarter.de/gewinnspiele/unser-grosses-weihnachtsgewinnspiel"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://eatsmarter.de/gewinnspiele/unser-grosses-weihnachtsgewinnspiel",
+"terms_url": null,
+"ev": {},
+"deadline": null,
+"deadline_satz": null,
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Unser großes Weihnachtsgewinnspiel | EAT SMARTER",
+"formular": {
+"felder": [
+"nachricht"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://eatsmarter.de/suche/rezepte",
+"form_id": "eatsmarter-search-search-form",
+"aufwand": "gering"
+},
+"bf": 7
+},
+"https://www.elle.de/gewinnspiel-lautsprecher": {
+"checked": "2026-12-19T00:30Z",
+"read": [
+"https://www.elle.de/gewinnspiel-lautsprecher"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": 4200,
+"org_url": "https://www.elle.de/gewinnspiel-lautsprecher",
+"terms_url": null,
+"ev": {},
+"deadline": null,
+"deadline_satz": null,
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Gewinnspiel: Elle verlost mit Bang & Olufsen einen „Beosound A9“ Lautsprecher",
+"formular": null,
+"bf": 7
+},
+"https://www.elle.de/gewinnspiel-artek": {
+"checked": "2026-12-19T00:30Z",
+"read": [
+"https://www.elle.de/gewinnspiel-artek"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": 483,
+"org_url": "https://www.elle.de/gewinnspiel-artek",
+"terms_url": null,
+"ev": {},
+"deadline": null,
+"deadline_satz": null,
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "ELLE-Gewinnspiel: Artek Zebra Stool 60",
+"formular": null,
+"bf": 7
+},
+"https://www.elle.de/gewinnspiel-wishbone": {
+"checked": "2026-12-19T00:30Z",
+"read": [
+"https://www.elle.de/gewinnspiel-wishbone"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": 645,
+"org_url": "https://www.elle.de/gewinnspiel-wishbone",
+"terms_url": null,
+"ev": {},
+"deadline": null,
+"deadline_satz": null,
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Gewinnspiel: Elle verlost einen Wishbone Chair von Carl Hansen & Søn",
+"formular": null,
+"bf": 7
+},
+"https://www.elle.de/gewinnspiel-seychellen": {
+"checked": "2026-12-19T00:30Z",
+"read": [
+"https://www.elle.de/gewinnspiel-seychellen"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": 10000,
+"org_url": "https://www.elle.de/gewinnspiel-seychellen",
+"terms_url": null,
+"ev": {},
+"deadline": null,
+"deadline_satz": null,
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Gewinnspiel: Elle verlost Seychellen-Urlaub im Wert von 10.000 Euro für Zwei",
 "formular": null,
 "bf": 7
 }
