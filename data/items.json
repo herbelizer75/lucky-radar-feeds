@@ -1,9 +1,33 @@
 {
- "updated": "2026-12-19T23:51:40Z",
+ "updated": "2026-12-20T04:56:25Z",
  "keep_days": 21,
- "count": 2805,
+ "count": 2807,
  "pages": 23,
  "items": [
+  {
+   "title": "Jetzt brauchen wir Licht! Gewinnen Sie die exklusive Original BTCs LED-Leuchte Blossom",
+   "link": "https://www.elle.de/gewinnspiel-ledleuchte",
+   "published": null,
+   "summary": "",
+   "source": "Veranstalter-Beobachtung",
+   "first_seen": "2026-12-20T04:56:25Z",
+   "deadline": null,
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "HARIBO Adventskalender",
+   "link": "https://www.haribo.com/de-de/gewinnen/adventskalender",
+   "published": null,
+   "summary": "",
+   "source": "Veranstalter-Beobachtung",
+   "first_seen": "2026-12-20T04:56:25Z",
+   "deadline": null,
+   "excluded": null,
+   "dup_of": "https://www.gewinnspielwelt.de/gewinnspiel/haribo-adventskalender-2026-5-000-e-aida-reisegutschein-und-340-weitere-preise/",
+   "flags": []
+  },
   {
    "title": "iPhone 16 am 4. Advent beim Kostenlos.de-Adventskalender gewinnen",
    "link": "https://www.kostenlos.de/adventskalender-tuerchen-20",
@@ -28,6 +52,12 @@
    "dup_of": null,
    "flags": [
     "thema_konflikt"
+   ],
+   "also": [
+    {
+     "source": "Veranstalter-Beobachtung",
+     "link": "https://www.haribo.com/de-de/gewinnen/adventskalender"
+    }
    ]
   },
   {
@@ -11386,7 +11416,7 @@
    "first_seen": "2026-12-17T17:55:14Z",
    "deadline": null,
    "excluded": null,
-   "dup_of": "https://gewinnspielchecker.de/gewinnspiel/instax-mini-13-sofortbildkamera-5872/",
+   "dup_of": null,
    "flags": []
   },
   {
@@ -17377,7 +17407,7 @@
    "first_seen": "2026-12-17T01:47:15Z",
    "deadline": null,
    "excluded": null,
-   "dup_of": "https://gewinnspielchecker.de/gewinnspiel/dvd-split-6916/",
+   "dup_of": null,
    "flags": [],
    "topic_drop": "DVD, Blu-ray & Serien"
   },
@@ -25887,7 +25917,7 @@
    "source": "gewinnspielchecker.de",
    "first_seen": "2026-12-16T08:31:55Z",
    "deadline": "2026-12-19",
-   "excluded": null,
+   "excluded": "abgelaufen",
    "dup_of": null,
    "flags": []
   },
@@ -25899,7 +25929,7 @@
    "source": "gewinnspielchecker.de",
    "first_seen": "2026-12-16T08:31:55Z",
    "deadline": "2026-12-19",
-   "excluded": null,
+   "excluded": "abgelaufen",
    "dup_of": null,
    "flags": []
   },
@@ -25911,7 +25941,7 @@
    "source": "gewinnspielchecker.de",
    "first_seen": "2026-12-16T08:31:55Z",
    "deadline": "2026-12-19",
-   "excluded": null,
+   "excluded": "abgelaufen",
    "dup_of": null,
    "flags": []
   },
@@ -25923,16 +25953,9 @@
    "source": "gewinnspielchecker.de",
    "first_seen": "2026-12-16T08:31:55Z",
    "deadline": "2026-12-19",
-   "excluded": null,
+   "excluded": "abgelaufen",
    "dup_of": null,
-   "flags": [],
-   "topic_drop": "DVD, Blu-ray & Serien",
-   "also": [
-    {
-     "source": "Veranstalter-Beobachtung",
-     "link": "https://www.blick.de/gewinnspiele/gewinne-eine-dvd-von-split-artikel14511074"
-    }
-   ]
+   "flags": []
   },
   {
    "title": "1 Somersby-Merch-Paket von @mamigo.originals (T-Shirt, Tasche, Socken)",
@@ -25942,11 +25965,9 @@
    "source": "gewinnspielchecker.de",
    "first_seen": "2026-12-16T08:31:55Z",
    "deadline": "2026-12-19",
-   "excluded": null,
+   "excluded": "abgelaufen",
    "dup_of": null,
-   "flags": [
-    "thema_konflikt"
-   ]
+   "flags": []
   },
   {
    "title": "Überraschungspaket mit Geschenken für Musik- und Literaturbegeisterte, Adventsverlosung im NDR Kultur Newsletter",
@@ -25956,7 +25977,7 @@
    "source": "gewinnspielchecker.de",
    "first_seen": "2026-12-16T08:31:55Z",
    "deadline": "2026-12-19",
-   "excluded": null,
+   "excluded": "abgelaufen",
    "dup_of": null,
    "flags": [
     "newsletter"
@@ -26466,7 +26487,7 @@
    "source": "4kleeblatt.de",
    "first_seen": "2026-12-16T08:31:55Z",
    "deadline": "2026-12-19",
-   "excluded": null,
+   "excluded": "abgelaufen",
    "dup_of": null,
    "flags": []
   },
@@ -31182,7 +31203,7 @@
    "source": "4kleeblatt.de",
    "first_seen": "2026-12-10T02:59:29Z",
    "deadline": "2026-12-19",
-   "excluded": null,
+   "excluded": "abgelaufen",
    "dup_of": null,
    "flags": []
   },
@@ -32312,15 +32333,9 @@
    "source": "gewinnspielchecker.de",
    "first_seen": "2026-12-09T11:16:42Z",
    "deadline": "2026-12-19",
-   "excluded": null,
+   "excluded": "abgelaufen",
    "dup_of": null,
-   "flags": [],
-   "also": [
-    {
-     "source": "gewinnspielchecker.de Listen",
-     "link": "https://gewinnspielchecker.de/gewinnspiel/instax-mini-13-sofortbildkamera-333x-2345/"
-    }
-   ]
+   "flags": []
   },
   {
    "title": "1x DVD „Split“",
@@ -32330,10 +32345,9 @@
    "source": "gewinnspielchecker.de",
    "first_seen": "2026-12-09T11:16:42Z",
    "deadline": "2026-12-19",
-   "excluded": null,
+   "excluded": "abgelaufen",
    "dup_of": null,
-   "flags": [],
-   "topic_drop": "DVD, Blu-ray & Serien"
+   "flags": []
   },
   {
    "title": "Buchgewinn: „Hildur – Das Tal der Schuld“ von Satu Rämö",
@@ -33483,7 +33497,7 @@
    "source": "4kleeblatt.de",
    "first_seen": "2026-12-08T22:00:25Z",
    "deadline": "2026-12-19",
-   "excluded": null,
+   "excluded": "abgelaufen",
    "dup_of": null,
    "flags": []
   },

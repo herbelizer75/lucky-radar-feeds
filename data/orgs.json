@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-19T23:51:40Z",
+ "updated": "2026-12-20T04:56:25Z",
  "orgs": {
+  "elle.de": {
+   "name": "ELLE",
+   "seen": 17,
+   "ok": 4,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 17
+  },
   "haribo.com": {
    "name": "HARIBO Deutschland",
    "seen": 6,
@@ -23,14 +32,14 @@
   },
   "gipfelfieber.com": {
    "name": "Gipfelfieber",
-   "seen": 13,
-   "ok": 9,
-   "raus": 4,
+   "seen": 12,
+   "ok": 7,
+   "raus": 5,
    "gruende": {
-    "abgelaufen": 4
+    "abgelaufen": 5
    },
-   "terms": 13,
-   "imprint": 8
+   "terms": 12,
+   "imprint": 7
   },
   "o2online.de": {
    "name": null,
@@ -88,9 +97,9 @@
    "name": "KOSMOS",
    "seen": 4,
    "ok": 1,
-   "raus": 1,
+   "raus": 2,
    "gruende": {
-    "abgelaufen": 1
+    "abgelaufen": 2
    },
    "terms": 2,
    "imprint": 4
@@ -106,22 +115,13 @@
    "terms": 1,
    "imprint": 2
   },
-  "elle.de": {
-   "name": "ELLE",
-   "seen": 16,
-   "ok": 4,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 16
-  },
   "green-lifestyle-magazin.de": {
    "name": "green Lifestyle (mit Plant-for-the-Planet)",
    "seen": 13,
    "ok": 3,
-   "raus": 1,
+   "raus": 2,
    "gruende": {
-    "abgelaufen": 1
+    "abgelaufen": 2
    },
    "terms": 0,
    "imprint": 13
@@ -251,7 +251,8 @@
    "ok": 0,
    "raus": 1,
    "gruende": {
-    "Social Media": 1
+    "Social Media": 1,
+    "abgelaufen": 1
    },
    "terms": 0,
    "imprint": 5
@@ -342,7 +343,8 @@
    "ok": 0,
    "raus": 2,
    "gruende": {
-    "Aufwand zu groß": 2
+    "Aufwand zu groß": 2,
+    "abgelaufen": 1
    },
    "terms": 0,
    "imprint": 2
@@ -429,23 +431,23 @@
   },
   "freiepresse.de": {
    "name": "Freie Presse",
-   "seen": 13,
+   "seen": 12,
    "ok": 2,
    "raus": 0,
    "gruende": {},
-   "terms": 12,
-   "imprint": 13
+   "terms": 11,
+   "imprint": 12
   },
   "ndr.de": {
    "name": "NDR",
-   "seen": 5,
+   "seen": 4,
    "ok": 2,
    "raus": 1,
    "gruende": {
     "abgelaufen": 1
    },
-   "terms": 4,
-   "imprint": 5
+   "terms": 3,
+   "imprint": 4
   },
   "lexa-pferdefutter.de": {
    "name": "X. Scheule GmbH",
@@ -724,12 +726,12 @@
   "blick.de": {
    "name": "BLICK",
    "seen": 27,
-   "ok": 11,
+   "ok": 10,
    "raus": 5,
    "gruende": {
     "abgelaufen": 5
    },
-   "terms": 23,
+   "terms": 22,
    "imprint": 27
   },
   "hamburg-magazin.de": {
@@ -814,9 +816,11 @@
   "rtl2.de": {
    "name": "RTLZWEI",
    "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 1,
    "imprint": 1
   },
@@ -912,10 +916,10 @@
   "hitchecker.de": {
    "name": "hitchecker",
    "seen": 68,
-   "ok": 55,
-   "raus": 13,
+   "ok": 51,
+   "raus": 17,
    "gruende": {
-    "abgelaufen": 13
+    "abgelaufen": 17
    },
    "terms": 0,
    "imprint": 68
@@ -1442,7 +1446,8 @@
    "ok": 0,
    "raus": 1,
    "gruende": {
-    "Konto nötig": 1
+    "Konto nötig": 1,
+    "abgelaufen": 1
    },
    "terms": 0,
    "imprint": 1
@@ -2757,12 +2762,12 @@
   },
   "unicum.de": {
    "name": "UNICUM",
-   "seen": 2,
-   "ok": 2,
+   "seen": 1,
+   "ok": 1,
    "raus": 0,
    "gruende": {},
-   "terms": 2,
-   "imprint": 2
+   "terms": 1,
+   "imprint": 1
   },
   "vanilla-pepper.de": {
    "name": "VANILLA & PEPPER Marketing GmbH",
@@ -4571,6 +4576,17 @@
    "terms": 0,
    "imprint": 0
   },
+  "dreifreundeweine.de": {
+   "name": "III FREUNDE",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Kauf nötig": 1
+   },
+   "terms": 0,
+   "imprint": 1
+  },
   "gardenplaza.de": {
    "name": "Gardenplaza",
    "seen": 5,
@@ -5152,12 +5168,12 @@
   },
   "br.de": {
    "name": "Bayerischer Rundfunk (Wir in Bayern)",
-   "seen": 2,
-   "ok": 2,
+   "seen": 1,
+   "ok": 1,
    "raus": 0,
    "gruende": {},
    "terms": 0,
-   "imprint": 2
+   "imprint": 1
   },
   "br-klassik.de": {
    "name": "BR-KLASSIK",
@@ -5676,12 +5692,12 @@
   },
   "braut.de": {
    "name": "braut.de",
-   "seen": 4,
+   "seen": 3,
    "ok": 2,
    "raus": 0,
    "gruende": {},
    "terms": 1,
-   "imprint": 4
+   "imprint": 3
   },
   "arte-magazin.de": {
    "name": "ARTE Magazin",
@@ -5803,9 +5819,11 @@
   "gq-magazin.de": {
    "name": "GQ",
    "seen": 2,
-   "ok": 2,
-   "raus": 0,
-   "gruende": {},
+   "ok": 1,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 0,
    "imprint": 2
   },
@@ -7620,15 +7638,15 @@
   },
   "milka.de": {
    "name": "Mondelez (Milka)",
-   "seen": 3,
+   "seen": 2,
    "ok": 0,
-   "raus": 2,
+   "raus": 1,
    "gruende": {
-    "Kauf nötig": 2,
-    "Social Media": 1
+    "Kauf nötig": 1,
+    "abgelaufen": 1
    },
-   "terms": 3,
-   "imprint": 3
+   "terms": 2,
+   "imprint": 2
   },
   "doppelte-freude-rewe.de": {
    "name": "Ferrero",
@@ -9500,9 +9518,11 @@
   "lindt-happy-socks.de": {
    "name": "Lindt & Sprüngli Deutschland",
    "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 1,
    "imprint": 1
   },
@@ -9674,10 +9694,10 @@
   "only-entertainment.de": {
    "name": "ONLY-E.DE",
    "seen": 4,
-   "ok": 3,
-   "raus": 1,
+   "ok": 1,
+   "raus": 3,
    "gruende": {
-    "abgelaufen": 1
+    "abgelaufen": 3
    },
    "terms": 4,
    "imprint": 4
@@ -10973,9 +10993,11 @@
   "bremenvier.de": {
    "name": "Bremen Vier",
    "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 1,
    "imprint": 1
   },
@@ -11190,36 +11212,6 @@
    "raus": 1,
    "gruende": {
     "abgelaufen": 1
-   },
-   "terms": 1,
-   "imprint": 1
-  },
-  "branduno.de": {
-   "name": "BRANDUNO",
-   "seen": 1,
-   "ok": 0,
-   "raus": 0,
-   "gruende": {},
-   "terms": 1,
-   "imprint": 1
-  },
-  "abenteuer-brettspiele.de": {
-   "name": "Abenteuer Brettspiele",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 1
-  },
-  "somersby.com": {
-   "name": "Somersby",
-   "seen": 1,
-   "ok": 0,
-   "raus": 1,
-   "gruende": {
-    "Konto nötig": 1,
-    "Social Media": 1
    },
    "terms": 1,
    "imprint": 1
