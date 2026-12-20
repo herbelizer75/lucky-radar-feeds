@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-20T11:03:12Z",
+ "updated": "2026-12-20T12:10:54Z",
  "orgs": {
+  "game7days.de": {
+   "name": null,
+   "seen": 21,
+   "ok": 17,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
+   "terms": 21,
+   "imprint": 21
+  },
+  "einfach-sparsam.de": {
+   "name": null,
+   "seen": 15,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 14,
+   "imprint": 15
+  },
   "motorradonline.de": {
    "name": "Motor Presse Stuttgart (MOTORRAD Online)",
    "seen": 3,
@@ -327,17 +347,6 @@
    "gruende": {},
    "terms": 1,
    "imprint": 4
-  },
-  "game7days.de": {
-   "name": null,
-   "seen": 20,
-   "ok": 16,
-   "raus": 1,
-   "gruende": {
-    "abgelaufen": 1
-   },
-   "terms": 20,
-   "imprint": 20
   },
   "gipfelfieber.com": {
    "name": "Gipfelfieber",
@@ -7890,7 +7899,7 @@
   "taxfix.de": {
    "name": "Taxfix",
    "seen": 1,
-   "ok": 1,
+   "ok": 0,
    "raus": 0,
    "gruende": {},
    "terms": 1,
@@ -7899,7 +7908,7 @@
   "eismann-gewinnspiel.de": {
    "name": "eismann Gewinnspiel (Crabstone)",
    "seen": 1,
-   "ok": 1,
+   "ok": 0,
    "raus": 0,
    "gruende": {},
    "terms": 1,
@@ -11550,15 +11559,6 @@
    "gruende": {},
    "terms": 0,
    "imprint": 1
-  },
-  "einfach-sparsam.de": {
-   "name": null,
-   "seen": 14,
-   "ok": 0,
-   "raus": 0,
-   "gruende": {},
-   "terms": 14,
-   "imprint": 14
   },
   "qatarairways.com": {
    "name": null,

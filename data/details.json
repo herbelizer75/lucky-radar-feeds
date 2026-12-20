@@ -61016,7 +61016,8 @@
 "phone_field": false,
 "title_org": "LieblingsLaden Adventskalender 2026",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/sachgewinne-im-casamoda-adventskalender-4184/": {
 "checked": "2026-12-16T19:28Z",
@@ -61079,7 +61080,8 @@
 "form_id": "newsletter-form",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/taeglich-01-24-12-1x-ellwanger-4369/": {
 "checked": "2026-12-16T19:28Z",
@@ -61117,7 +61119,8 @@
 "phone_field": false,
 "title_org": "Advents-Gewinnspiel 2026 – Ellwangens beste Seiten",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/6-10-gutscheine-im-vigo-adventskalender-4641/": {
 "checked": "2026-12-16T19:28Z",
@@ -61187,7 +61190,8 @@
 "mailto": "service@vigo-krankenversicherung.de",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/kasuwa-adventskalender-2026-taeglich-geschenk-5122/": {
 "checked": "2026-12-16T19:28Z",
@@ -61250,7 +61254,8 @@
 "form_id": "kwRevocationForm",
 "aufwand": "mittel"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/ntz-adventskalender-einkaufsgutscheine-5273/": {
 "checked": "2026-12-16T19:28Z",
@@ -61296,7 +61301,8 @@
 "phone_field": false,
 "title_org": "Digitaler Adventskalender",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": 100
 },
 "https://gewinnspielchecker.de/gewinnspiel/radio-erft-taeglich-150-gutschein-5485/": {
 "checked": "2026-12-16T19:28Z",
@@ -61347,7 +61353,8 @@
 "phone_field": false,
 "title_org": "Der große Radio Erft Adventskalender - Radio Erft",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": 150
 },
 "https://gewinnspielchecker.de/gewinnspiel/24-schmuckstuecke-im-guldviva-kalender-5503/": {
 "checked": "2026-12-16T19:28Z",
@@ -61394,7 +61401,8 @@
 "phone_field": false,
 "title_org": "Schmuck-Adventskalender 2026 – Guldviva",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/50-gutscheine-bei-den-calenberger-news-5540/": {
 "checked": "2026-12-16T19:28Z",
@@ -61429,6 +61437,10 @@
 "freq_daily": {
 "satz": "Preis Calenberger Online News Adventskalender 2026: täglich mindestens 3 Gutscheine zu je 50 € (nur Region Hannover) Wert 50 € Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Mail Kauf Ohn…",
 "aus": "Fundstelle"
+},
+"local_only": {
+"satz": "Teilnehmen dürfen Menschen mit nachweisbarem Erstwohnsitz in der Region Hannover ab 18 Jahren.",
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-24",
@@ -61456,7 +61468,8 @@
 "form_id": "form_kesearch_pi1",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": 150
 },
 "https://gewinnspielchecker.de/gewinnspiel/radio-saw-adventskalender-5672/": {
 "checked": "2026-12-16T19:28Z",
@@ -61516,7 +61529,8 @@
 "mailto": null,
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/landeszeitung-lueneburg-adventskalender-5693/": {
 "checked": "2026-12-16T19:28Z",
@@ -61562,7 +61576,8 @@
 "phone_field": false,
 "title_org": "Adventskalender 2026",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/radio-frankfurt-adventskalender-5705/": {
 "checked": "2026-12-16T19:28Z",
@@ -61638,7 +61653,8 @@
 "form_id": "bewerbungsformular101",
 "aufwand": "hoch"
 },
-"bf": 3
+"bf": 7,
+"value_page": 200
 },
 "https://gewinnspielchecker.de/gewinnspiel/liebevoll-instagram-adventskalender-5711/": {
 "checked": "2026-12-16T19:28Z",
@@ -61715,7 +61731,8 @@
 "mailto": null,
 "aufwand": "mittel"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/yow-instagram-adventskalender-5722/": {
 "checked": "2026-12-16T19:28Z",
@@ -61795,7 +61812,8 @@
 "action": "https://www.y-o-w.com/de/form/newsletter",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/pyrofighter-adventskalender-5726/": {
 "checked": "2026-12-16T19:28Z",
@@ -61877,7 +61895,8 @@
 "form_id": "entryForm",
 "aufwand": "mittel"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/antenne-1-adventskalender-jackpot-5793/": {
 "checked": "2026-12-16T19:29Z",
@@ -61924,7 +61943,8 @@
 "phone_field": false,
 "title_org": "Der Hitradio antenne 1 Adventskalender-Jackpot - Hitradio antenne 1",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/rsg-adventskalender-5813/": {
 "checked": "2026-12-16T19:29Z",
@@ -61966,7 +61986,8 @@
 "phone_field": false,
 "title_org": "Adventskalender - Radio RSG",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/radio-hamburg-wellness-gutscheine-6162/": {
 "checked": "2026-12-16T19:29Z",
@@ -62014,7 +62035,8 @@
 "phone_field": false,
 "title_org": "Der Radio Hamburg Adventskalender | Radio Hamburg",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/500-euro-gutschein-luxusbetten24-6246/": {
 "checked": "2026-12-16T19:29Z",
@@ -62071,7 +62093,8 @@
 "phone_field": false,
 "title_org": "Einen Gutschein im Wert von 500 € von Luxusbetten24 zu gewinnen - SCHÖNER WOHNEN",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": 500
 },
 "https://gewinnspielchecker.de/gewinnspiel/bgu-fotogewinnspiel-gutscheine-6313/": {
 "checked": "2026-12-16T19:29Z",
@@ -62140,7 +62163,8 @@
 "action": "https://baumarkt-bgu.de/search",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/playboy-500-luxusbetten24-6328/": {
 "checked": "2026-12-16T19:29Z",
@@ -62228,7 +62252,8 @@
 "form_id": "webform-submission-2612-weihnachten-lb24-paragraph-1308814-add-form",
 "aufwand": "hoch"
 },
-"bf": 3
+"bf": 7,
+"value_page": 40000
 },
 "https://gewinnspielchecker.de/gewinnspiel/weiden-taeglich-gutscheine-gewinnen-6497/": {
 "checked": "2026-12-16T19:29Z",
@@ -62277,7 +62302,8 @@
 "phone_field": false,
 "title_org": "Digitaler Adventskalender | Stadtmarketing Weiden",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/junghans-wolle-advent-gutscheine-200-6514/": {
 "checked": "2026-12-16T19:29Z",
@@ -62360,7 +62386,8 @@
 "phone_field": false,
 "title_org": "Der Berliner Rundfunk 91.4 Adventskalender | Berliner Rundfunk",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": 100
 },
 "https://gewinnspielchecker.de/gewinnspiel/taeglich-gutscheine-rund-um-saarbruecken-6524/": {
 "checked": "2026-12-16T19:29Z",
@@ -62426,7 +62453,8 @@
 "action": "https://www.sr.de/sr/suche.jsp",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": 120
 },
 "https://gewinnspielchecker.de/gewinnspiel/bildspielt-adventskalender-2026-10-000-3066/": {
 "checked": "2026-12-16T19:29Z",
@@ -62485,7 +62513,8 @@
 "phone_field": false,
 "title_org": "Online Adventskalender Gewinnspiel 2026 | BILDspielt",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": 22500
 },
 "https://gewinnspielchecker.de/gewinnspiel/5x-1-000-edeka-einkaufsgutschein-lindt-kauf-1163/": {
 "checked": "2026-12-16T19:29Z",
@@ -62520,7 +62549,7 @@
 },
 "email": {
 "satz": "Deine Einwilligung kannst du jederzeit über den Abmeldelink am Ende des Newsletters oder via E-Mail an info@edeka.de widerrufen.",
-"aus": "Aktionsseite"
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-27",
@@ -62552,7 +62581,8 @@
 "mailto": null,
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": 1000
 },
 "https://gewinnspielchecker.de/gewinnspiel/800-geschenkkarten-beim-milka-roten-ticket-1962/": {
 "checked": "2026-12-16T19:29Z",
@@ -62656,7 +62686,8 @@
 "action": "https://www.gewinnspiel.milka.de/",
 "aufwand": "hoch"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/europa-park-gutschein-2708/": {
 "checked": "2026-12-16T19:30Z",
@@ -62703,7 +62734,8 @@
 "phone_field": false,
 "title_org": "Gewinnen Sie ein Europa-Park Gutschein - AUTO BILD CLUB",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/tankgutschein-von-aral-20x-100-euro-2713/": {
 "checked": "2026-12-16T19:30Z",
@@ -62755,7 +62787,8 @@
 "phone_field": false,
 "title_org": "Gewinnen Sie einen Tankgutschein von Aral - AUTO BILD CLUB",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": 100
 },
 "https://gewinnspielchecker.de/gewinnspiel/rewe-ferrero-6-500-preise-5440/": {
 "checked": "2026-12-16T19:30Z",
@@ -62839,7 +62872,8 @@
 "form_id": "participate-form",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": 150000
 },
 "https://gewinnspielchecker.de/gewinnspiel/kreidefarbe-adventskalender-5663/": {
 "checked": "2026-12-16T19:30Z",
@@ -62929,7 +62963,8 @@
 "mailto": null,
 "aufwand": "mittel"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/1x-tchibo-gutschein-ueber-100-fuer-festtage-5577/": {
 "checked": "2026-12-16T19:30Z",
@@ -62991,7 +63026,8 @@
 "action": "https://www.funke.fun/gewinnspiele/newsletter-register",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": 100
 },
 "https://gewinnspielchecker.de/gewinnspiel/7-777-aktion-mensch-lose-als-sofortgewinn-1233/": {
 "checked": "2026-12-16T19:30Z",
@@ -63054,7 +63090,8 @@
 "action": "https://aktion-mensch.coppenrath-gewinnspiel.de/register/code/validate",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/wunschgutschein-kaufen-und-seat-ibiza-2058/": {
 "checked": "2026-12-16T19:30Z",
@@ -63155,7 +63192,8 @@
 "action": "https://filiale.kaufland.de/highlights/gewinnspiele/wunschgutschein.lottery.json",
 "aufwand": "hoch"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/1-von-10-design-paketen-im-wert-von-bis-zu-750-2540/": {
 "checked": "2026-12-16T19:30Z",
@@ -63236,7 +63274,8 @@
 "form_id": "eop-raffle-52267",
 "aufwand": "mittel"
 },
-"bf": 3
+"bf": 7,
+"value_page": 750
 },
 "https://gewinnspielchecker.de/gewinnspiel/77-diamonds-verlosung-2813/": {
 "checked": "2026-12-16T19:30Z",
@@ -63269,7 +63308,7 @@
 },
 "freq_once": {
 "satz": "Für alle Verlosungen wird nur eine Teilnahme pro Person akzeptiert und Mehrfachbewerbungen mit den gleichen Informationen werden wie eine Teilnahme behandelt.",
-"aus": "Aktionsseite"
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-31",
@@ -63296,7 +63335,8 @@
 "mailto": null,
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/taxfix-extra-refund-1000-3305/": {
 "checked": "2026-12-16T19:30Z",
@@ -63347,7 +63387,9 @@
 "phone_field": false,
 "title_org": "Teilnahmebedingungen für das Gewinnspiel „Extra Refund“",
 "formular": null,
-"bf": 3
+"bf": 7,
+"link_hinweis": "nur_bedingungen",
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/eismann-gutscheine-werbe-gewinnspiel-4636/": {
 "checked": "2026-12-16T19:30Z",
@@ -63405,7 +63447,9 @@
 "phone_field": false,
 "title_org": "Teilnahmebedingungen — Crabstone Ltd.",
 "formular": null,
-"bf": 3
+"bf": 7,
+"link_hinweis": "nur_bedingungen",
+"value_page": 1700
 },
 "https://gewinnspielchecker.de/gewinnspiel/200-5-gutscheine-beim-glueckskorb-4789/": {
 "checked": "2026-12-16T19:30Z",
@@ -63493,7 +63537,8 @@
 "form_id": "participation-form",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/frinton-adventskalender-24-gewinne-5401/": {
 "checked": "2026-12-16T19:30Z",
@@ -63552,7 +63597,8 @@
 "phone_field": false,
 "title_org": "Adventskalender - Frinton.de",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": 598
 },
 "https://gewinnspielchecker.de/gewinnspiel/24-amazon-gutscheine-bei-finanzfluss-5602/": {
 "checked": "2026-12-16T19:30Z",
@@ -63603,7 +63649,8 @@
 "phone_field": false,
 "title_org": "Finanzfluss Adventskalender Gewinnspiel 2026",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/15-x-10-000-deutschland-macht-rente-6176/": {
 "checked": "2026-12-16T19:30Z",
@@ -63668,7 +63715,8 @@
 "mailto": null,
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/10-000-fondsanteile-oder-teufel-kopfhoerer-6201/": {
 "checked": "2026-12-16T19:30Z",
@@ -63761,7 +63809,8 @@
 "mailto": null,
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/200-gutschein-tado-bau-welt-6254/": {
 "checked": "2026-12-16T19:30Z",
@@ -63823,11 +63872,11 @@
 "name",
 "strasse",
 "plz",
-"text",
 "ort",
 "land",
 "email",
-"telefon"
+"telefon",
+"text"
 ],
 "pflicht": 9,
 "checkboxen": [
@@ -63852,7 +63901,8 @@
 "form_id": "gewinnspielBasicn8n-66231",
 "aufwand": "hoch"
 },
-"bf": 3
+"bf": 7,
+"value_page": 200
 },
 "https://gewinnspielchecker.de/gewinnspiel/mlp-500-amazon-fuer-medizinstudierende-6325/": {
 "checked": "2026-12-16T19:30Z",
@@ -63895,7 +63945,8 @@
 "phone_field": false,
 "title_org": "Medi-ChanceGewinnspiel",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/neuland-gutscheine-100-75-45-6385/": {
 "checked": "2026-12-16T19:31Z",
@@ -63966,7 +64017,8 @@
 "action": "https://www.iamstudent.de/company/1701/follow/guest",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": 100
 },
 "https://gewinnspielchecker.de/gewinnspiel/10x-50-limbecker-platz-6419/": {
 "checked": "2026-12-16T19:31Z",
@@ -64022,7 +64074,8 @@
 "phone_field": false,
 "title_org": "Gewinnspiel Altersvorsorge-Depot",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/drwho-de-adventskalender-gewinnspiel-2026-6481/": {
 "checked": "2026-12-16T19:31Z",
@@ -64073,7 +64126,8 @@
 "phone_field": false,
 "title_org": "Adventskalender Gewinnspiel 2026 - News - Doctor Who | DrWho.de",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/vivat-500-spende-fuer-deinen-verein-6540/": {
 "checked": "2026-12-16T19:31Z",
@@ -64141,7 +64195,8 @@
 "action": "https://www.nikolausfreu.de/?tx_powermail_pi1%5Baction%5D=create&tx_powermail_pi1%5Bcontroller%5D=Form&cHash=d7e11ae8631a6ffde3fdc0696ebeb916#c4263",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": 500
 },
 "https://gewinnspielchecker.de/gewinnspiel/5x-140-felix-gutschein-zooplus-6618/": {
 "checked": "2026-12-16T19:31Z",
@@ -64183,7 +64238,8 @@
 "phone_field": false,
 "title_org": "zooplus Premium",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": 140
 },
 "https://gewinnspielchecker.de/gewinnspiel/verlosung-zum-altersvorsorgedepot-4877/": {
 "checked": "2026-12-16T19:31Z",
@@ -64249,7 +64305,8 @@
 "action": "https://www.flatex.de/suche/",
 "aufwand": "mittel"
 },
-"bf": 3
+"bf": 7,
+"value_page": 445312
 },
 "https://gewinnspielchecker.de/gewinnspiel/comedy-adventskalender-75-000-5479/": {
 "checked": "2026-12-16T19:31Z",
@@ -64305,7 +64362,8 @@
 "phone_field": false,
 "title_org": "Comedy Adventskalender",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/perwoll-paket-250-mydays-6186/": {
 "checked": "2026-12-16T19:31Z",
@@ -64345,7 +64403,8 @@
 "phone_field": false,
 "title_org": null,
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/3x-100-visit-wales-umfrage-6556/": {
 "checked": "2026-12-16T19:31Z",
@@ -64389,7 +64448,8 @@
 "phone_field": false,
 "title_org": "Umfrage 2026 | visit wales",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/100-tchibo-gutschein-funke-fun-6335/": {
 "checked": "2026-12-16T19:31Z",
@@ -64452,7 +64512,8 @@
 "action": "https://www.funke.fun/gewinnspiele/newsletter-register",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": 100
 },
 "https://gewinnspielchecker.de/gewinnspiel/froli-gutschein-300-euro-6145/": {
 "checked": "2026-12-16T19:31Z",
@@ -64499,7 +64560,8 @@
 "phone_field": false,
 "title_org": "Ein Gutschein von Froli im Wert von 300 € zu gewinnen - SCHÖNER WOHNEN",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": 300
 },
 "https://gewinnspielchecker.de/gewinnspiel/perwoll-paket-mit-mydays-gutschein-6240/": {
 "checked": "2026-12-16T19:31Z",
@@ -64545,7 +64607,8 @@
 "phone_field": false,
 "title_org": "Perwoll Renew 7 und mydays-Gutschein gewinnen",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": 300
 },
 "https://gewinnspielchecker.de/gewinnspiel/primark-100-geschenkkarte-6538/": {
 "checked": "2026-12-16T19:31Z",
@@ -64622,7 +64685,8 @@
 "form_id": "Competition-form",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": 100
 },
 "https://gewinnspielchecker.de/gewinnspiel/50-gutschein-im-vhs-baar-kalender-4195/": {
 "checked": "2026-12-16T19:31Z",
@@ -64677,7 +64741,8 @@
 "phone_field": false,
 "title_org": "„Sternbuchstaben“ Advents-Gewinnspiel auf Facebook & Instagram",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/gutscheine-fuer-app-anmeldung-bei-coop-5623/": {
 "checked": "2026-12-16T19:31Z",
@@ -64751,7 +64816,8 @@
 "form_id": "searchbar",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": 2500
 },
 "https://gewinnspielchecker.de/gewinnspiel/50-wolt-guthaben-frischeparadies-6633/": {
 "checked": "2026-12-16T19:31Z",
@@ -64825,7 +64891,8 @@
 "form_id": "loginForm",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/1x-1-mio-usd-ca-860-000-2x-mercedes-budget-4503/": {
 "checked": "2026-12-16T19:31Z",
@@ -64873,7 +64940,8 @@
 "phone_field": false,
 "title_org": "Microsoft Rewards Total Prize Drop im Wert von 1.720.000 EUR | Hauptpreis: 860.000 EUR • Mercedes‑Benz Fahrzeuge • Tause",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/wisotel-aral-tankgutscheine-1-500-5291/": {
 "checked": "2026-12-16T19:31Z",
@@ -64921,7 +64989,8 @@
 "phone_field": false,
 "title_org": "Wintergewinnspiel",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": 1500
 },
 "https://gewinnspielchecker.de/gewinnspiel/vrm-gutscheine-bis-500-euro-5393/": {
 "checked": "2026-12-16T19:32Z",
@@ -65005,7 +65074,8 @@
 "action": "https://www.meine-vrm.de/gewinnspiele/mv/gutscheine_26581441#form",
 "aufwand": "hoch"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/1-500-aral-tankgutscheine-6190/": {
 "checked": "2026-12-16T19:32Z",
@@ -65050,7 +65120,8 @@
 "phone_field": false,
 "title_org": "Wintergewinnspiel",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": 1500
 },
 "https://gewinnspielchecker.de/gewinnspiel/neues-garagentor-gewinnen-teckentrup-6220/": {
 "checked": "2026-12-16T19:32Z",
@@ -65125,7 +65196,8 @@
 "action": "https://www.teckentrup.biz/suchergebnis",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": 500
 },
 "https://gewinnspielchecker.de/gewinnspiel/100x-50-gutschein-checkforpet-selfie-6430/": {
 "checked": "2026-12-16T19:32Z",
@@ -65184,7 +65256,8 @@
 "phone_field": false,
 "title_org": "Teilnahmebedingungen Santa Dog & Santa Cat Gewinnspiel 2026 · CheckForPet",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": 5000
 },
 "https://gewinnspielchecker.de/gewinnspiel/roeder-feuerwerk-gutscheine-bis-1-000-6719/": {
 "checked": "2026-12-16T19:32Z",
@@ -65222,7 +65295,8 @@
 "phone_field": false,
 "title_org": "Gewinnspiel",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": 4500
 },
 "https://gewinnspielchecker.de/gewinnspiel/10-amazon-gutscheine-in-10-wochen-4800/": {
 "checked": "2026-12-16T19:32Z",
@@ -65303,7 +65377,8 @@
 "form_id": "gs-formular",
 "aufwand": "hoch"
 },
-"bf": 3
+"bf": 7,
+"value_page": 100
 },
 "https://gewinnspielchecker.de/gewinnspiel/10-einkaufsgutscheine-zu-je-100-euro-2064/": {
 "checked": "2026-12-16T19:32Z",
@@ -65353,7 +65428,8 @@
 "phone_field": false,
 "title_org": "Stuttgart Gewinnspiel – COEUR DE LION",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": 100
 },
 "https://gewinnspielchecker.de/gewinnspiel/500-gutschein-billabong-adventure-division-4259/": {
 "checked": "2026-12-16T19:32Z",
@@ -65406,7 +65482,8 @@
 "mailto": null,
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/1x-gutschein-1-000-element-kollektion-4530/": {
 "checked": "2026-12-16T19:32Z",
@@ -65459,7 +65536,8 @@
 "mailto": null,
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/1-000-euro-kalender-2234/": {
 "checked": "2026-12-16T19:32Z",
@@ -65555,7 +65633,8 @@
 "action": "https://harenberg-kalender.de/gewinnspiel/#wpcf7-f529-p530-o1",
 "aufwand": "hoch"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/40x-30-haba-gutschein-monatlich-tempo-6616/": {
 "checked": "2026-12-16T19:32Z",
@@ -65697,7 +65776,8 @@
 "form_id": "promotion-form",
 "aufwand": "hoch"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/20x-25-rewe-gutschein-monatlich-constructa-6615/": {
 "checked": "2026-12-16T19:32Z",
@@ -65808,7 +65888,8 @@
 "mailto": "newsletter@keessmit.de",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": 2000
 },
 "https://gewinnspielchecker.de/gewinnspiel/gold-im-wert-von-1-000-10x-2820/": {
 "checked": "2026-12-16T19:32Z",
@@ -65899,7 +65980,8 @@
 "action": "https://teutoburger-oelmuehle.de/gold/#gold-meldung",
 "aufwand": "hoch"
 },
-"bf": 3
+"bf": 7,
+"value_page": 1000
 },
 "https://gewinnspielchecker.de/gewinnspiel/jever-100-euro-gutschein-3237/": {
 "checked": "2026-12-16T19:32Z",
@@ -66010,7 +66092,8 @@
 "phone_field": false,
 "title_org": "Bus Berlin | Exchange AG",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/250-euro-shopping-gutschein-498/": {
 "checked": "2026-12-16T19:32Z",
@@ -66062,7 +66145,8 @@
 "phone_field": false,
 "title_org": "Shopping-Gutschein Gewinnspiel",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": 1120
 },
 "https://gewinnspielchecker.de/gewinnspiel/biomaris-gutschein-100-euro-5x-2117/": {
 "checked": "2026-12-16T19:32Z",
@@ -66131,7 +66215,8 @@
 "action": "https://www.biomaris.com/swag/cms-extensions/form",
 "aufwand": "hoch"
 },
-"bf": 3
+"bf": 7,
+"value_page": 100
 },
 "https://gewinnspielchecker.de/gewinnspiel/user-deals-challenge-2026-runde-november-2170/": {
 "checked": "2026-12-16T19:33Z",
@@ -66173,7 +66258,8 @@
 "phone_field": false,
 "title_org": "Gewinner stehen fest! 💥 User-Deals-Challenge 2026: Sichert euch BestChoice-Gutscheine!",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/gewinnspiel-black-week-2312/": {
 "checked": "2026-12-16T19:33Z",
@@ -151649,6 +151735,112 @@
 "form": false,
 "phone_field": false,
 "title_org": "Gewinnspiel | Teilnahmebedingungen - Paulaner",
+"formular": null,
+"bf": 7
+},
+"https://www.4kleeblatt.de/einfach-sparsam-gewinnspiel-nintendo-switch-2-gewinnen-2/": {
+"checked": "2026-12-20T12:12Z",
+"read": [
+"https://www.4kleeblatt.de/einfach-sparsam-gewinnspiel-nintendo-switch-2-gewinnen-2/",
+"https://www.einfach-sparsam.de/gewinnspiele/einfach-sparsamde-nintendo-switch-2-gewinnen"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.einfach-sparsam.de/gewinnspiele/einfach-sparsamde-nintendo-switch-2-gewinnen",
+"terms_url": null,
+"ev": {
+"de": {
+"satz": "Wer darf mitmachen ab 18 Jahren, Wohnsitz in Deutschland, Österreich oder der Schweiz .",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Wer darf mitmachen ab 18 Jahren, Wohnsitz in Deutschland, Österreich oder der Schweiz .",
+"aus": "Fundstelle"
+},
+"freq_daily": {
+"satz": "Empfohlene Gewinnspiele Gewinnspiel vorschlagen . 🎄 Adventskalender 2026 Anleitung zu Filter & Prämienshop 💰 Gewinnspiele melden Tägliche Teilnahme Wöchentliche Teilnahme Monatliche Teilnahme 🐷 Einfach-Sparsam Gewinnspi…",
+"aus": "Aktionsseite"
+},
+"freq_weekly": {
+"satz": "Empfohlene Gewinnspiele Gewinnspiel vorschlagen . 🎄 Adventskalender 2026 Anleitung zu Filter & Prämienshop 💰 Gewinnspiele melden Tägliche Teilnahme Wöchentliche Teilnahme Monatliche Teilnahme 🐷 Einfach-Sparsam Gewinnspi…",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2026-12-31",
+"deadline_satz": "Teilnahmeschluss: 31.12.2026.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Einfach-Sparsam.de - Nintendo Switch 2 gewinnen",
+"formular": {
+"felder": [
+"email",
+"text"
+],
+"pflicht": 2,
+"checkboxen": [
+{
+"text": "Anmelden",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.einfach-sparsam.de/community/login",
+"form_id": "community-login-form",
+"aufwand": "gering"
+},
+"bf": 7
+},
+"https://www.4kleeblatt.de/game7days-gewinnspiel-hogwarts-bausatz-gewinnen/": {
+"checked": "2026-12-20T12:12Z",
+"read": [
+"https://www.4kleeblatt.de/game7days-gewinnspiel-hogwarts-bausatz-gewinnen/",
+"https://game7days.de/2026/12/20/adventskalender-2026-tuerchen-20-revell-hogwarts-castle/"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://game7days.de/2026/12/20/adventskalender-2026-tuerchen-20-revell-hogwarts-castle/",
+"terms_url": "https://game7days.de/2026/12/20/adventskalender-2026-tuerchen-20-revell-hogwarts-castle/",
+"ev": {
+"free": {
+"satz": "Die Teilnahme ist kostenlos und nicht an den Erwerb von Waren oder Dienstleistungen gebunden.",
+"aus": "Bedingungen"
+},
+"de": {
+"satz": "Lebensjahr vollendet haben und ihren Wohnsitz in Deutschland haben.",
+"aus": "Bedingungen"
+},
+"ended": {
+"satz": "Weitere Artikel Gewinnspiel: Revelation Online [beendet] .",
+"aus": "Bedingungen"
+},
+"age": {
+"satz": "Altersempfehlung Ab 14 Jahren .",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2027-01-03",
+"deadline_satz": "Teilnahmeschluss 03.01.2027 · 1 × Revell Hogwarts Castle Book Nook.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Adventskalender 2026 Tag 20 – Revell Hogwarts Castle gewinnen",
 "formular": null,
 "bf": 7
 }

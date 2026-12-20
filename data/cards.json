@@ -1,13 +1,160 @@
 {
 "schema": 1,
-"updated": "2026-12-20T11:03:12Z",
-"count": 2425,
+"updated": "2026-12-20T12:10:54Z",
+"count": 2427,
 "urteile": {
 "ok": 1226,
 "raus": 618,
-"unklar": 581
+"unklar": 583
 },
 "cards": [
+{
+"link": "https://www.4kleeblatt.de/game7days-gewinnspiel-hogwarts-bausatz-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-20T12:10:54Z",
+"title": "GAME7DAYS Gewinnspiel: Hogwarts-Bausatz von Revell gewinnen",
+"summary": "Teilnahmeschluss 03.01.2027 · 1 × Revell Hogwarts Castle Book Nook.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://game7days.de/2026/12/20/adventskalender-2026-tuerchen-20-revell-hogwarts-castle/",
+"terms_url": "https://game7days.de/2026/12/20/adventskalender-2026-tuerchen-20-revell-hogwarts-castle/",
+"domain": "game7days.de",
+"page_title": "Adventskalender 2026 Tag 20 – Revell Hogwarts Castle gewinnen",
+"prize": "Hogwarts-Bausatz von Revell – 1 × Revell Hogwarts Castle Book Nook",
+"cat": "Familienerlebnisse",
+"value": null,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-01-03",
+"method": null,
+"minAge": 14,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"ended (Bedingungen): Weitere Artikel Gewinnspiel: Revelation Online [beendet] .",
+"Frist: Teilnahmeschluss 03.01.2027 · 1 × Revell Hogwarts Castle Book Nook."
+],
+"read": [
+"https://www.4kleeblatt.de/game7days-gewinnspiel-hogwarts-bausatz-gewinnen/",
+"https://game7days.de/2026/12/20/adventskalender-2026-tuerchen-20-revell-hogwarts-castle/"
+],
+"errors": [],
+"checked": "2026-12-20T12:12Z",
+"org_memory": {
+"gesehen": 21,
+"ok": 17,
+"raus": 1
+}
+},
+{
+"link": "https://www.4kleeblatt.de/einfach-sparsam-gewinnspiel-nintendo-switch-2-gewinnen-2/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-20T12:10:54Z",
+"title": "Einfach-Sparsam Gewinnspiel: Nintendo Switch 2 im Dezember-Quiz gewinnen",
+"summary": "Teilnahmeschluss 31.12.2026 · 1 × Nintendo Switch 2.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.einfach-sparsam.de/gewinnspiele/einfach-sparsamde-nintendo-switch-2-gewinnen",
+"terms_url": null,
+"domain": "einfach-sparsam.de",
+"page_title": "Einfach-Sparsam.de - Nintendo Switch 2 gewinnen",
+"prize": "Nintendo Switch 2 im Dezember-Quiz – 1 × Nintendo Switch 2",
+"cat": "Technik & Elektronik",
+"value": null,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2026-12-31",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "täglich",
+"freq_satz": "Empfohlene Gewinnspiele Gewinnspiel vorschlagen . 🎄 Adventskalender 2026 Anleitung zu Filter & Prämienshop 💰 Gewinnspiele melden Tägliche Teilnahme Wöchentliche Teilnahme Monatliche Teilnahme 🐷 Einfach-Sparsam Gewinnspi…",
+"formular": {
+"felder": [
+"email",
+"text"
+],
+"pflicht": 2,
+"checkboxen": [
+{
+"text": "Anmelden",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.einfach-sparsam.de/community/login",
+"form_id": "community-login-form",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss: 31.12.2026."
+],
+"read": [
+"https://www.4kleeblatt.de/einfach-sparsam-gewinnspiel-nintendo-switch-2-gewinnen-2/",
+"https://www.einfach-sparsam.de/gewinnspiele/einfach-sparsamde-nintendo-switch-2-gewinnen"
+],
+"errors": [],
+"checked": "2026-12-20T12:12Z",
+"org_memory": {
+"gesehen": 15,
+"ok": 0,
+"raus": 0
+}
+},
 {
 "link": "https://www.4kleeblatt.de/motorsport-aktuell-gewinnspiel-rennsimulator-gewinnen/",
 "source": "4kleeblatt.de",
@@ -5095,8 +5242,8 @@
 "errors": [],
 "checked": "2026-12-19T23:53Z",
 "org_memory": {
-"gesehen": 20,
-"ok": 16,
+"gesehen": 21,
+"ok": 17,
 "raus": 1
 }
 },
@@ -5159,8 +5306,8 @@
 "errors": [],
 "checked": "2026-12-19T23:53Z",
 "org_memory": {
-"gesehen": 20,
-"ok": 16,
+"gesehen": 21,
+"ok": 17,
 "raus": 1
 }
 },
@@ -5220,8 +5367,8 @@
 "errors": [],
 "checked": "2026-12-19T23:53Z",
 "org_memory": {
-"gesehen": 20,
-"ok": 16,
+"gesehen": 21,
+"ok": 17,
 "raus": 1
 }
 },
@@ -55709,8 +55856,8 @@
 "errors": [],
 "checked": "2026-12-17T22:06Z",
 "org_memory": {
-"gesehen": 20,
-"ok": 16,
+"gesehen": 21,
+"ok": 17,
 "raus": 1
 }
 },
@@ -78047,8 +78194,8 @@
 "errors": [],
 "checked": "2026-12-17T18:05Z",
 "org_memory": {
-"gesehen": 20,
-"ok": 16,
+"gesehen": 21,
+"ok": 17,
 "raus": 1
 }
 },
@@ -90235,8 +90382,8 @@
 "errors": [],
 "checked": "2026-12-17T09:54Z",
 "org_memory": {
-"gesehen": 20,
-"ok": 16,
+"gesehen": 21,
+"ok": 17,
 "raus": 1
 }
 },
@@ -90293,8 +90440,8 @@
 "errors": [],
 "checked": "2026-12-17T09:54Z",
 "org_memory": {
-"gesehen": 20,
-"ok": 16,
+"gesehen": 21,
+"ok": 17,
 "raus": 1
 }
 },
@@ -90351,8 +90498,8 @@
 "errors": [],
 "checked": "2026-12-17T09:54Z",
 "org_memory": {
-"gesehen": 20,
-"ok": 16,
+"gesehen": 21,
+"ok": 17,
 "raus": 1
 }
 },
@@ -90409,8 +90556,8 @@
 "errors": [],
 "checked": "2026-12-17T09:54Z",
 "org_memory": {
-"gesehen": 20,
-"ok": 16,
+"gesehen": 21,
+"ok": 17,
 "raus": 1
 }
 },
@@ -101988,8 +102135,8 @@
 "errors": [],
 "checked": "2026-12-17T01:57Z",
 "org_memory": {
-"gesehen": 20,
-"ok": 16,
+"gesehen": 21,
+"ok": 17,
 "raus": 1
 }
 },
@@ -102052,8 +102199,8 @@
 "errors": [],
 "checked": "2026-12-17T01:57Z",
 "org_memory": {
-"gesehen": 20,
-"ok": 16,
+"gesehen": 21,
+"ok": 17,
 "raus": 1
 }
 },
@@ -102110,8 +102257,8 @@
 "errors": [],
 "checked": "2026-12-17T01:57Z",
 "org_memory": {
-"gesehen": 20,
-"ok": 16,
+"gesehen": 21,
+"ok": 17,
 "raus": 1
 }
 },
@@ -102168,8 +102315,8 @@
 "errors": [],
 "checked": "2026-12-17T01:57Z",
 "org_memory": {
-"gesehen": 20,
-"ok": 16,
+"gesehen": 21,
+"ok": 17,
 "raus": 1
 }
 },
@@ -104109,7 +104256,7 @@
 "page_title": "Digitaler Adventskalender",
 "prize": "NTZ Adventskalender: Einkaufsgutscheine",
 "cat": "Einkaufsgutscheine",
-"value": null,
+"value": 100,
 "count": null,
 "about": null,
 "ort": null,
@@ -104168,7 +104315,7 @@
 "page_title": "Der große Radio Erft Adventskalender - Radio Erft",
 "prize": "Radio Erft: täglich 150-€-Gutschein",
 "cat": "Einkaufsgutscheine",
-"value": null,
+"value": 150,
 "count": null,
 "about": null,
 "ort": null,
@@ -104292,7 +104439,7 @@
 "page_title": "con-nect.de - Calenberger Online News: Digitaler Adventskalender 2026 - Heute geht das 1. Türchen auf",
 "prize": "50-€-Gutscheine bei den Calenberger News",
 "cat": "Einkaufsgutscheine",
-"value": null,
+"value": 150,
 "count": null,
 "about": null,
 "ort": null,
@@ -104331,9 +104478,11 @@
 "aufwand": "gering"
 },
 "form_read": true,
-"lokal": false,
+"lokal": true,
 "link_hinweis": null,
-"belege": [],
+"belege": [
+"local_only (Bedingungen): Teilnehmen dürfen Menschen mit nachweisbarem Erstwohnsitz in der Region Hannover ab 18 Jahren."
+],
 "read": [
 "https://gewinnspielchecker.de/gewinnspiel/50-gutscheine-bei-den-calenberger-news-5540/",
 "https://www.con-nect.de/region/nachricht/digitaler-adventskalender-2026-heute-geht-das-1-tuerchen-auf"
@@ -104499,7 +104648,7 @@
 "page_title": "Radio Frankfurt Adventskalender - Radio Frankfurt",
 "prize": "Radio Frankfurt Adventskalender",
 "cat": "Sonstiges",
-"value": null,
+"value": 200,
 "count": null,
 "about": null,
 "ort": null,
@@ -105399,7 +105548,7 @@
 "page_title": "Der Berliner Rundfunk 91.4 Adventskalender | Berliner Rundfunk",
 "prize": "24 Shoppinggutscheine Schönhauser Allee Arcaden",
 "cat": "Einkaufsgutscheine",
-"value": null,
+"value": 100,
 "count": null,
 "about": null,
 "ort": null,
@@ -105461,7 +105610,7 @@
 "page_title": "SR.de: Der SR 1 Adventskalender",
 "prize": "Täglich Gutscheine rund um Saarbrücken",
 "cat": "Einkaufsgutscheine",
-"value": null,
+"value": 120,
 "count": null,
 "about": null,
 "ort": null,
@@ -105655,7 +105804,7 @@
 "Verzeichnis: In dem erfreulichen Fall, dass Sie zu den Gewinnern gehören, fällt hierunter eventuell auch die Weitergabe Ihrer Daten an beteiligte Unternehmen.",
 "purchase (Aktionsseite): Kaufe im Aktionsraum 20.09. - 20.12.2026 einen Lindt Adventskalender in deinem EDEKA Markt und lade deinen Kassenbon hier bis zum 27.12.2026 hoch.",
 "news_req (Fundstelle): Preis 5x 1.000 € EDEKA-Einkaufsgutschein (Lindt-Kauf) Wert 1.000 € pro Gewinner, alle Preise zusammen 5.000 € Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Kassenbon-Upload Kauf Kauf nöt…",
-"email (Aktionsseite): Deine Einwilligung kannst du jederzeit über den Abmeldelink am Ende des Newsletters oder via E-Mail an info@edeka.de widerrufen.",
+"email (Bedingungen): Deine Einwilligung kannst du jederzeit über den Abmeldelink am Ende des Newsletters oder via E-Mail an info@edeka.de widerrufen.",
 "Frist: Teilnahmeschluss 27.12.2026 ."
 ],
 "read": [
@@ -105924,7 +106073,7 @@
 "page_title": "Gewinnspiel \"Teilnehmen lohnt sich doppelt\" von REWE und Ferrero",
 "prize": "REWE-Ferrero: 6.500 Preise",
 "cat": "Reisen, Urlaub & Hotel",
-"value": null,
+"value": 150000,
 "count": 500,
 "about": null,
 "ort": null,
@@ -106528,9 +106677,13 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "ok",
-"why": [],
-"warn": [],
+"verdict": "unklar",
+"why": [
+"Hinweise prüfen"
+],
+"warn": [
+"Link führt nur zu den Teilnahmebedingungen"
+],
 "schwach": false,
 "org": "Taxfix",
 "org_url": "https://taxfix.de/teilnahmebedingungen-fuer-das-gewinnspiel-extra-refund/",
@@ -106564,7 +106717,7 @@
 "formular": null,
 "form_read": true,
 "lokal": false,
-"link_hinweis": null,
+"link_hinweis": "nur_bedingungen",
 "belege": [
 "Frist: Mit Expert übernehmen zertifizierte, unabhängige Steuerexpert*innen deine Erklärung: Fristverlängerung bis 01.03.2027."
 ],
@@ -106577,7 +106730,7 @@
 "checked": "2026-12-16T19:30Z",
 "org_memory": {
 "gesehen": 1,
-"ok": 1,
+"ok": 0,
 "raus": 0
 }
 },
@@ -106590,9 +106743,13 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "ok",
-"why": [],
-"warn": [],
+"verdict": "unklar",
+"why": [
+"Hinweise prüfen"
+],
+"warn": [
+"Link führt nur zu den Teilnahmebedingungen"
+],
 "schwach": false,
 "org": "eismann Gewinnspiel (Crabstone)",
 "org_url": "https://eismann-gewinnspiel.de/teilnahmebedingungen",
@@ -106601,7 +106758,7 @@
 "page_title": "Teilnahmebedingungen — Crabstone Ltd.",
 "prize": "eismann-Gutscheine (Werbe-Gewinnspiel)",
 "cat": "Einkaufsgutscheine",
-"value": null,
+"value": 1700,
 "count": null,
 "about": null,
 "ort": null,
@@ -106626,7 +106783,7 @@
 "formular": null,
 "form_read": true,
 "lokal": false,
-"link_hinweis": null,
+"link_hinweis": "nur_bedingungen",
 "belege": [
 "purchase (Bedingungen): Mindestbestellwert 30 €.",
 "news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
@@ -106641,7 +106798,7 @@
 "checked": "2026-12-16T19:30Z",
 "org_memory": {
 "gesehen": 1,
-"ok": 1,
+"ok": 0,
 "raus": 0
 }
 },
@@ -106758,7 +106915,7 @@
 "page_title": "Adventskalender - Frinton.de",
 "prize": "FRINTON Adventskalender: 24 Gewinne",
 "cat": "Sonstiges",
-"value": null,
+"value": 598,
 "count": 24,
 "about": null,
 "ort": null,
@@ -107067,7 +107224,7 @@
 "page_title": "Gewinnspiel tado: 200 Euro Gutschein gewinnen für smarte Thermostate",
 "prize": "200-€-Gutschein tado° (Bau-Welt)",
 "cat": "Einkaufsgutscheine",
-"value": null,
+"value": 200,
 "count": null,
 "about": null,
 "ort": null,
@@ -107095,11 +107252,11 @@
 "name",
 "strasse",
 "plz",
-"text",
 "ort",
 "land",
 "email",
-"telefon"
+"telefon",
+"text"
 ],
 "pflicht": 9,
 "checkboxen": [
@@ -107528,7 +107685,7 @@
 "page_title": "zooplus Premium",
 "prize": "5x 140-€-Felix-Gutschein (zooplus)",
 "cat": "Einkaufsgutscheine",
-"value": null,
+"value": 140,
 "count": 5,
 "about": null,
 "ort": null,
@@ -107591,7 +107748,7 @@
 "page_title": "Altersvorsorgedepot 2027: Staatlich gefördert investieren | flatex.de",
 "prize": "Verlosung zum Altersvorsorgedepot",
 "cat": "Sonstiges",
-"value": null,
+"value": 445312,
 "count": null,
 "about": null,
 "ort": null,
@@ -108000,7 +108157,7 @@
 "page_title": "Perwoll Renew 7 und mydays-Gutschein gewinnen",
 "prize": "Perwoll-Paket mit mydays-Gutschein",
 "cat": "Einkaufsgutscheine",
-"value": null,
+"value": 300,
 "count": null,
 "about": null,
 "ort": null,
@@ -108215,7 +108372,7 @@
 "page_title": "coop Gewinnspiele | coop",
 "prize": "Gutscheine für App-Anmeldung bei coop",
 "cat": "Einkaufsgutscheine",
-"value": null,
+"value": 2500,
 "count": null,
 "about": null,
 "ort": null,
@@ -108667,7 +108824,7 @@
 "page_title": "Teckentrup Gewinnspiel: Deutschlands hässlichstes Garagentor",
 "prize": "Neues Garagentor gewinnen (Teckentrup)",
 "cat": "Sonstiges",
-"value": null,
+"value": 500,
 "count": null,
 "about": null,
 "ort": null,
@@ -108750,7 +108907,7 @@
 "page_title": "Teilnahmebedingungen Santa Dog & Santa Cat Gewinnspiel 2026 · CheckForPet",
 "prize": "100x 50-€-Gutschein CheckForPet (Selfie)",
 "cat": "Einkaufsgutscheine",
-"value": null,
+"value": 5000,
 "count": 100,
 "about": null,
 "ort": null,
@@ -108879,7 +109036,7 @@
 "page_title": "Gewinnspiel",
 "prize": "10 Amazon-Gutscheine in 10 Wochen",
 "cat": "Einkaufsgutscheine",
-"value": null,
+"value": 100,
 "count": null,
 "about": null,
 "ort": null,
@@ -127299,8 +127456,8 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 20,
-"ok": 16,
+"gesehen": 21,
+"ok": 17,
 "raus": 1
 }
 },
@@ -127357,8 +127514,8 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 20,
-"ok": 16,
+"gesehen": 21,
+"ok": 17,
 "raus": 1
 }
 },
@@ -127415,8 +127572,8 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 20,
-"ok": 16,
+"gesehen": 21,
+"ok": 17,
 "raus": 1
 }
 },
@@ -158099,7 +158256,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 15,
 "ok": 0,
 "raus": 0
 }
@@ -158193,7 +158350,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 15,
 "ok": 0,
 "raus": 0
 }
@@ -158287,7 +158444,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 15,
 "ok": 0,
 "raus": 0
 }
@@ -158381,7 +158538,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 15,
 "ok": 0,
 "raus": 0
 }
@@ -158475,7 +158632,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 15,
 "ok": 0,
 "raus": 0
 }
@@ -158569,7 +158726,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 15,
 "ok": 0,
 "raus": 0
 }
@@ -177670,7 +177827,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 15,
 "ok": 0,
 "raus": 0
 }
@@ -177764,7 +177921,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 15,
 "ok": 0,
 "raus": 0
 }
@@ -177858,7 +178015,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 15,
 "ok": 0,
 "raus": 0
 }
@@ -177952,7 +178109,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 15,
 "ok": 0,
 "raus": 0
 }
@@ -178046,7 +178203,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 15,
 "ok": 0,
 "raus": 0
 }
@@ -178140,7 +178297,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 15,
 "ok": 0,
 "raus": 0
 }
@@ -178265,8 +178422,8 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 20,
-"ok": 16,
+"gesehen": 21,
+"ok": 17,
 "raus": 1
 }
 },
@@ -178331,8 +178488,8 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 20,
-"ok": 16,
+"gesehen": 21,
+"ok": 17,
 "raus": 1
 }
 },
@@ -178342,7 +178499,9 @@
 "first_seen": "2026-12-08T22:00:25Z",
 "title": "GAME7DAYS Gewinnspiel: Codes für World of Tanks: HEAT gewinnen",
 "summary": "Teilnahmeschluss 03.01.2027 · 2 × Spielcode World of Tanks: HEAT.",
-"also": [],
+"also": [
+"https://www.4kleeblatt.de/game7days-gewinnspiel-world-of-tanks-code-gewinnen/"
+],
 "flags": [],
 "topic_drop": null,
 "verdict": "ok",
@@ -178392,8 +178551,8 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 20,
-"ok": 16,
+"gesehen": 21,
+"ok": 17,
 "raus": 1
 }
 },
@@ -178454,8 +178613,8 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 20,
-"ok": 16,
+"gesehen": 21,
+"ok": 17,
 "raus": 1
 }
 },
@@ -179292,7 +179451,7 @@
 "errors": [],
 "checked": "2026-12-14T00:57Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 15,
 "ok": 0,
 "raus": 0
 }
@@ -179388,7 +179547,7 @@
 "errors": [],
 "checked": "2026-12-14T00:57Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 15,
 "ok": 0,
 "raus": 0
 }

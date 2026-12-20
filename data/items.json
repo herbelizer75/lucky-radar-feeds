@@ -1,9 +1,45 @@
 {
- "updated": "2026-12-20T11:03:12Z",
+ "updated": "2026-12-20T12:10:54Z",
  "keep_days": 21,
- "count": 2875,
+ "count": 2878,
  "pages": 24,
  "items": [
+  {
+   "title": "GAME7DAYS Gewinnspiel: Code für World of Tanks gewinnen",
+   "link": "https://www.4kleeblatt.de/game7days-gewinnspiel-world-of-tanks-code-gewinnen/",
+   "published": "2026-12-20T11:07:02Z",
+   "summary": "Teilnahmeschluss 03.01.2027 · 1 × World-of-Tanks-Code.",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-20T12:10:54Z",
+   "deadline": "2027-01-03",
+   "excluded": null,
+   "dup_of": "https://www.4kleeblatt.de/game7days-gewinnspiel-world-of-tanks-heat-gewinnen/",
+   "flags": []
+  },
+  {
+   "title": "GAME7DAYS Gewinnspiel: Hogwarts-Bausatz von Revell gewinnen",
+   "link": "https://www.4kleeblatt.de/game7days-gewinnspiel-hogwarts-bausatz-gewinnen/",
+   "published": "2026-12-20T11:07:02Z",
+   "summary": "Teilnahmeschluss 03.01.2027 · 1 × Revell Hogwarts Castle Book Nook.",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-20T12:10:54Z",
+   "deadline": "2027-01-03",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "Einfach-Sparsam Gewinnspiel: Nintendo Switch 2 im Dezember-Quiz gewinnen",
+   "link": "https://www.4kleeblatt.de/einfach-sparsam-gewinnspiel-nintendo-switch-2-gewinnen-2/",
+   "published": "2026-12-20T11:07:00Z",
+   "summary": "Teilnahmeschluss 31.12.2026 · 1 × Nintendo Switch 2.",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-20T12:10:54Z",
+   "deadline": "2026-12-31",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
   {
    "title": "MOTORSPORT aktuell Gewinnspiel: Rennsimulator im Wert von rund 20.000 Euro gewinnen",
    "link": "https://www.4kleeblatt.de/motorsport-aktuell-gewinnspiel-rennsimulator-gewinnen/",
@@ -34657,7 +34693,13 @@
    "deadline": "2027-01-03",
    "excluded": null,
    "dup_of": null,
-   "flags": []
+   "flags": [],
+   "also": [
+    {
+     "source": "4kleeblatt.de",
+     "link": "https://www.4kleeblatt.de/game7days-gewinnspiel-world-of-tanks-code-gewinnen/"
+    }
+   ]
   },
   {
    "title": "GAME7DAYS Gewinnspiel: Steam-Code für Sudden Strike 5 gewinnen",
