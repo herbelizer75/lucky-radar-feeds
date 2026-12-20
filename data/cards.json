@@ -1,13 +1,459 @@
 {
 "schema": 1,
-"updated": "2026-12-20T17:19:30Z",
-"count": 2440,
+"updated": "2026-12-20T21:34:26Z",
+"count": 2445,
 "urteile": {
 "ok": 1232,
-"unklar": 588,
+"unklar": 593,
 "raus": 620
 },
 "cards": [
+{
+"link": "https://www.4kleeblatt.de/marie-claire-gewinnspiel-haarpflegeset-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-20T21:34:26Z",
+"title": "Marie Claire Gewinnspiel: Kérastase-Genesis-Haarpflegeset gewinnen",
+"summary": "Teilnahmeschluss 06.01.2027 · Kérastase Genesis Set (5 Produkte).",
+"also": [],
+"flags": [],
+"topic_drop": "Rasierer, Haarpflege & Bartpflege",
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://marieclaire.de/beauty/haare/kerastase-genesis-gewinnen/",
+"terms_url": null,
+"domain": "marieclaire.de",
+"page_title": "Kérastase Genesis gewinnen: Pflege für geschwächtes Haar",
+"prize": "Kérastase-Genesis-Haarpflegeset – Kérastase Genesis Set (5 Produkte)",
+"cat": "Familienerlebnisse",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2027-01-06",
+"method": "webformular",
+"minAge": 18,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "wöchentlich",
+"freq_satz": "Masque Reconstituant: Die intensiv pflegende Haarmaske kommt einmal pro Woche zum Einsatz.",
+"formular": {
+"felder": [
+"text",
+"vorname",
+"nachname",
+"email"
+],
+"pflicht": 5,
+"checkboxen": [
+{
+"text": "Ich habe die Allgemeinen Bedingungen und AGB gelesen und stimme zu.",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "Am Gewinnspiel dürfen nur volljährige Nutzerinnen mit Postadresse in D/AT/CH teilnehmen. Eine Barauszahlung ist nicht möglich. Die Gewinner ",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://marieclaire.de/wp-json/mc/v1/gewinnspiel",
+"aufwand": "mittel"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss 06.01.2027 · Kérastase Genesis Set (5 Produkte)."
+],
+"read": [
+"https://www.4kleeblatt.de/marie-claire-gewinnspiel-haarpflegeset-gewinnen/",
+"https://marieclaire.de/beauty/haare/kerastase-genesis-gewinnen/"
+],
+"errors": [],
+"checked": "2026-12-20T21:35Z",
+"org_memory": {
+"gesehen": 21,
+"ok": 2,
+"raus": 0
+}
+},
+{
+"link": "https://www.4kleeblatt.de/moebel-martin-gewinnspiel-fan-couch-tickets-gewinnen-3/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-20T21:34:26Z",
+"title": "Möbel Martin Gewinnspiel: Plätze auf der Fan-Couch beim 1. FC Kaiserslautern",
+"summary": "Teilnahmeschluss 10.01.2027 · 4 × 2 Tickets Fan-Couch.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Teilnahme aus Deutschland nicht belegt",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [
+"Telefonnummer evtl. Pflicht"
+],
+"schwach": false,
+"org": null,
+"org_url": "https://aktuelles.moebel-martin.de/gewinnspiele/?lang=de&id=386",
+"terms_url": null,
+"domain": "moebel-martin.de",
+"page_title": "Fan Couch | MÖBEL MARTIN",
+"prize": "Plätze auf der Fan-Couch beim 1. FC Kaiserslautern – 4 × 2 Tickets Fan-Couch",
+"cat": "Haus & Garten",
+"value": null,
+"count": 4,
+"about": null,
+"ort": null,
+"deadline": "2027-01-10",
+"method": "webformular",
+"minAge": 18,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "einmalig",
+"freq_satz": "Zulässig ist nur eine Teilnahme pro Person.",
+"formular": {
+"felder": [
+"text",
+"anrede",
+"vorname",
+"nachname",
+"strasse",
+"plz",
+"ort",
+"land",
+"geburtsdatum",
+"telefon",
+"email"
+],
+"pflicht": 14,
+"checkboxen": [
+{
+"text": "Teilnahmebedingungen und Datenschutz* Ja, ich habe die Teilnahmebedingungen sowie Informationen zum Datenschutz gelesen und erkläre mich dam",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "Absenden",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://aktuelles.moebel-martin.de/gewinnspiele/?lang=de&id=386#teilnahme",
+"aufwand": "hoch"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"social_alt (Aktionsseite): Als Teilnehmer des Gewinnspiels gilt diejenige Person, deren Name auf der Gewinnspielkarte oder dem Online-Gewinnspielformular angegeben wurde.",
+"phone_req (Aktionsseite): Die Teilnahme am Gewinnspiel erfordert die Angabe bestimmter persönlicher Daten wie Name, Adresse, Geburtsdatum, Telefonnummer und E-Mail-Adresse (Pflichtfelder mit Stern gekennzeichnet).",
+"post (Aktionsseite): Eine Teilnahme am Gewinnspiel erfolgt. bei Nutzung der Gewinnspielpostkarte: durch Angabe der persönlichen Daten, Beantwortung der Gewinnspielfrage und Einwurf in die Gewinnspielbox in einem Ladengeschäft des Veranstalt…",
+"Frist: Der Teilnahmezeitraum endet am 10.01.2027 ."
+],
+"read": [
+"https://www.4kleeblatt.de/moebel-martin-gewinnspiel-fan-couch-tickets-gewinnen-3/",
+"https://aktuelles.moebel-martin.de/gewinnspiele/?lang=de&id=386"
+],
+"errors": [],
+"checked": "2026-12-20T21:35Z",
+"org_memory": {
+"gesehen": 4,
+"ok": 0,
+"raus": 0
+}
+},
+{
+"link": "https://www.4kleeblatt.de/moebel-martin-gewinnspiel-vip-fussballtickets-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-20T21:34:26Z",
+"title": "Möbel Martin Gewinnspiel: VIP-Tickets für Mainz 05 gegen Hoffenheim gewinnen",
+"summary": "Teilnahmeschluss 03.01.2027 · 7 × 2 VIP-Tickets.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Teilnahme aus Deutschland nicht belegt",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [
+"Telefonnummer evtl. Pflicht"
+],
+"schwach": false,
+"org": null,
+"org_url": "https://aktuelles.moebel-martin.de/gewinnspiele/?lang=de&id=382",
+"terms_url": null,
+"domain": "moebel-martin.de",
+"page_title": "VIP Karten | MÖBEL MARTIN",
+"prize": "VIP-Tickets für Mainz 05 gegen Hoffenheim – 7 × 2 VIP-Tickets",
+"cat": "Haus & Garten",
+"value": null,
+"count": 7,
+"about": null,
+"ort": null,
+"deadline": "2027-01-03",
+"method": "webformular",
+"minAge": 18,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "einmalig",
+"freq_satz": "Zulässig ist nur eine Teilnahme pro Person.",
+"formular": {
+"felder": [
+"text",
+"anrede",
+"vorname",
+"nachname",
+"strasse",
+"plz",
+"ort",
+"land",
+"geburtsdatum",
+"telefon",
+"email"
+],
+"pflicht": 14,
+"checkboxen": [
+{
+"text": "Teilnahmebedingungen und Datenschutz* Ja, ich habe die Teilnahmebedingungen sowie Informationen zum Datenschutz gelesen und erkläre mich dam",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "Absenden",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://aktuelles.moebel-martin.de/gewinnspiele/?lang=de&id=382#teilnahme",
+"aufwand": "hoch"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"social_alt (Aktionsseite): Als Teilnehmer des Gewinnspiels gilt diejenige Person, deren Name auf der Gewinnspielkarte oder dem Online-Gewinnspielformular angegeben wurde.",
+"phone_req (Aktionsseite): Die Teilnahme am Gewinnspiel erfordert die Angabe bestimmter persönlicher Daten wie Name, Adresse, Geburtsdatum, Telefonnummer und E-Mail-Adresse (Pflichtfelder mit Stern gekennzeichnet).",
+"post (Aktionsseite): Eine Teilnahme am Gewinnspiel erfolgt. bei Nutzung der Gewinnspielpostkarte: durch Angabe der persönlichen Daten, Beantwortung der Gewinnspielfrage und Einwurf in die Gewinnspielbox in einem Ladengeschäft des Veranstalt…",
+"Frist: Der Teilnahmezeitraum endet am 03.01.2027 ."
+],
+"read": [
+"https://www.4kleeblatt.de/moebel-martin-gewinnspiel-vip-fussballtickets-gewinnen/",
+"https://aktuelles.moebel-martin.de/gewinnspiele/?lang=de&id=382"
+],
+"errors": [],
+"checked": "2026-12-20T21:35Z",
+"org_memory": {
+"gesehen": 4,
+"ok": 0,
+"raus": 0
+}
+},
+{
+"link": "https://www.4kleeblatt.de/hoerzu-gewinnspiel-kaffeevorrat-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-20T21:34:26Z",
+"title": "HÖRZU Gewinnspiel: Tchibo Molinari Kaffeevorrat im HÖRZU-Adventskalender",
+"summary": "Teilnahmeschluss 27.01.2027 · 2 × Molinari Kaffeevorrat (zusammen 250 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Teilnahme aus Deutschland nicht belegt",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [
+"Fundstelle nennt evtl. Kauf"
+],
+"schwach": false,
+"org": null,
+"org_url": "https://www.funke.fun/gewinnspiele/hoerzu/detail-102",
+"terms_url": null,
+"domain": "funke.fun",
+"page_title": "Original italienischer Genuss: Gewinne einen Molinari Kaffeevorrat von Tchibo | HÖRZU",
+"prize": "Tchibo Molinari Kaffeevorrat im HÖRZU-Adventskalender – 2 × Molinari Kaffeevorrat (zusammen 250 €)",
+"cat": "Kulinarik & Restaurants",
+"value": 250,
+"count": 2,
+"about": null,
+"ort": null,
+"deadline": "2027-01-27",
+"method": "webformular",
+"minAge": 18,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"purchase (Fundstelle): Lebensmittel Gewinnspiele KLUTH Gewinnspiel: Garmin vívoactive 6 mit Fit-Food-Kassenbon gewinnen .",
+"Frist: Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 27.01.2027, 23:59 Uhr ."
+],
+"read": [
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-kaffeevorrat-gewinnen/",
+"https://www.funke.fun/gewinnspiele/hoerzu/detail-102"
+],
+"errors": [],
+"checked": "2026-12-20T21:35Z",
+"org_memory": {
+"gesehen": 53,
+"ok": 17,
+"raus": 4
+}
+},
+{
+"link": "https://www.mydealz.de/diskussion/vorankundigung-lorenz-super-bowl-karneval-aktion-2027-1101-14022027-bis-zu-22222eur-gewinnen-bei-kauf-von-2-lorenz-snack-produkten-2899058?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=vorankundigung-lorenz-super-bowl-karneval-aktion-2027-1101-14022027-bis-zu-22222eur-gewinnen-bei-kauf-von-2-lorenz-snack-produkten-2899058",
+"source": "mydealz Gruppe Gewinnspiele",
+"first_seen": "2026-12-20T21:34:26Z",
+"title": "Vorankündigung Lorenz Super Bowl Karneval Aktion 2027 11.01-14.02.2027 Bis zu 22.222€ Gewinnen bei Kauf von 2 Lorenz Snack Produkten",
+"summary": "https://www.lorenz-aktion.de Neues Jahr neues Gewinnspiel von Lorenz und den dazugehörigen Snack Marken. Passend zu Karneval und zum Super Bowl gibt es im Kaufzeitraum vom 11.01.2027 bis zum 14.02.2027 bei Lorenz beim K…",
+"also": [],
+"flags": [
+"thema_konflikt"
+],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Veranstalterseite nicht gelesen",
+"Teilnahme aus Deutschland nicht belegt",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": null,
+"terms_url": null,
+"domain": null,
+"page_title": null,
+"prize": "Vorankündigung Lorenz Super Bowl Karneval Aktion 2027 11.01-14.02.2027 Bis zu 22.222€ Gewinnen bei Kauf von 2 Lorenz Snack Produkten",
+"cat": "Familienerlebnisse",
+"value": 22222,
+"count": null,
+"about": "https://www.lorenz-aktion.de Neues Jahr neues Gewinnspiel von Lorenz und den dazugehörigen Snack Marken. Passend zu Karneval und zum Super Bowl gibt es im Kaufzeitraum vom 11.01.2027 bis zum 14.02.2027 bei Lorenz beim K…",
+"ort": null,
+"deadline": "2027-02-14",
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": false,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [],
+"read": [
+"https://www.mydealz.de/diskussion/vorankundigung-lorenz-super-bowl-karneval-aktion-2027-1101-14022027-bis-zu-22222eur-gewinnen-bei-kauf-von-2-lorenz-snack-produkten-2899058?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=vorankundigung-lorenz-super-bowl-karneval-aktion-2027-1101-14022027-bis-zu-22222eur-gewinnen-bei-kauf-von-2-lorenz-snack-produkten-2899058"
+],
+"errors": [],
+"checked": "2026-12-20T21:35Z",
+"org_memory": null
+},
 {
 "link": "https://www.4kleeblatt.de/genussmaenner-de-gewinnspiel-klipsch-lautsprecher-gewinnen/",
 "source": "4kleeblatt.de",
@@ -433,7 +879,7 @@
 "errors": [],
 "checked": "2026-12-20T17:21Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -6820,7 +7266,7 @@
 "errors": [],
 "checked": "2026-12-19T19:07Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -7732,7 +8178,7 @@
 "errors": [],
 "checked": "2026-12-19T15:01Z",
 "org_memory": {
-"gesehen": 20,
+"gesehen": 21,
 "ok": 2,
 "raus": 0
 }
@@ -8143,7 +8589,7 @@
 "errors": [],
 "checked": "2026-12-19T09:13Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -17288,7 +17734,7 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 20,
+"gesehen": 21,
 "ok": 2,
 "raus": 0
 }
@@ -17379,7 +17825,7 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 20,
+"gesehen": 21,
 "ok": 2,
 "raus": 0
 }
@@ -17470,7 +17916,7 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 20,
+"gesehen": 21,
 "ok": 2,
 "raus": 0
 }
@@ -17561,7 +18007,7 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 20,
+"gesehen": 21,
 "ok": 2,
 "raus": 0
 }
@@ -17656,7 +18102,7 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 20,
+"gesehen": 21,
 "ok": 2,
 "raus": 0
 }
@@ -17751,7 +18197,7 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 20,
+"gesehen": 21,
 "ok": 2,
 "raus": 0
 }
@@ -25737,7 +26183,7 @@
 "errors": [],
 "checked": "2026-12-18T19:52Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -25820,7 +26266,7 @@
 "errors": [],
 "checked": "2026-12-18T19:52Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -27596,7 +28042,7 @@
 "errors": [],
 "checked": "2026-12-18T19:53Z",
 "org_memory": {
-"gesehen": 2,
+"gesehen": 4,
 "ok": 0,
 "raus": 0
 }
@@ -27763,7 +28209,7 @@
 "errors": [],
 "checked": "2026-12-18T19:53Z",
 "org_memory": {
-"gesehen": 2,
+"gesehen": 4,
 "ok": 0,
 "raus": 0
 }
@@ -30812,7 +31258,7 @@
 "errors": [],
 "checked": "2026-12-18T12:43Z",
 "org_memory": {
-"gesehen": 20,
+"gesehen": 21,
 "ok": 2,
 "raus": 0
 }
@@ -33204,7 +33650,7 @@
 "errors": [],
 "checked": "2026-12-18T12:43Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -33618,7 +34064,7 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -34937,7 +35383,7 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -43427,7 +43873,7 @@
 "errors": [],
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -43579,7 +44025,7 @@
 "errors": [],
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
-"gesehen": 20,
+"gesehen": 21,
 "ok": 2,
 "raus": 0
 }
@@ -53034,7 +53480,7 @@
 "errors": [],
 "checked": "2026-12-18T05:25Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -54465,7 +54911,7 @@
 "errors": [],
 "checked": "2026-12-18T05:26Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -55061,7 +55507,7 @@
 "errors": [],
 "checked": "2026-12-18T05:26Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -55763,7 +56209,7 @@
 "errors": [],
 "checked": "2026-12-18T05:26Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -55845,7 +56291,7 @@
 "errors": [],
 "checked": "2026-12-18T05:26Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -56491,7 +56937,7 @@
 "errors": [],
 "checked": "2026-12-18T05:27Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -57173,7 +57619,7 @@
 "errors": [],
 "checked": "2026-12-17T22:06Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -59563,7 +60009,7 @@
 "errors": [],
 "checked": "2026-12-17T22:07Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -64053,7 +64499,7 @@
 "errors": [],
 "checked": "2026-12-17T22:12Z",
 "org_memory": {
-"gesehen": 20,
+"gesehen": 21,
 "ok": 2,
 "raus": 0
 }
@@ -70218,7 +70664,7 @@
 "errors": [],
 "checked": "2026-12-17T17:57Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -81361,7 +81807,7 @@
 "errors": [],
 "checked": "2026-12-18T05:27Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -93679,7 +94125,7 @@
 "page_title": "Der Umfulana Adventskalender 2026",
 "prize": "Umfulana Adventskalender",
 "cat": "Sonstiges",
-"value": null,
+"value": 500,
 "count": null,
 "about": null,
 "ort": null,
@@ -94700,7 +95146,7 @@
 "page_title": "Adventskalender",
 "prize": "PNP: Hotels, Wellness, BYD-Wochenende",
 "cat": "Reisen, Urlaub & Hotel",
-"value": null,
+"value": 200,
 "count": null,
 "about": null,
 "ort": null,
@@ -94773,7 +95219,7 @@
 "page_title": "Adventskalender",
 "prize": "Donaukurier: Hotel, Depot, Gutscheine",
 "cat": "Reisen, Urlaub & Hotel",
-"value": null,
+"value": 200,
 "count": null,
 "about": null,
 "ort": null,
@@ -94850,7 +95296,7 @@
 "page_title": "500 € für Ihre Auszeit im Schmallenberger Sauerland zu gewinnen - SCHÖNER WOHNEN",
 "prize": "Auszeit im Schmallenberger Sauerland",
 "cat": "Outdoor & Wandern",
-"value": null,
+"value": 500,
 "count": null,
 "about": null,
 "ort": null,
@@ -95012,7 +95458,7 @@
 "page_title": "Nimm an unserem Adventskalender-Spiel teil - Viventura",
 "prize": "Viventura Weihnachtsgewinnspiel (Jubiläum): täglic",
 "cat": "Familienerlebnisse",
-"value": null,
+"value": 30000,
 "count": null,
 "about": null,
 "ort": null,
@@ -95072,7 +95518,7 @@
 "page_title": "Bergluft, Bauchkribbeln & Familienglück gewinnen | BRIGITTE.de",
 "prize": "Familienurlaub im Familux Resort Oberjoch",
 "cat": "Reisen, Urlaub & Hotel",
-"value": null,
+"value": 1300,
 "count": null,
 "about": null,
 "ort": null,
@@ -95213,7 +95659,7 @@
 "page_title": "Online Adventskalender Gewinnspiel 2026 | connect",
 "prize": "Kreuzfahrt Mein Schiff Flow für 2 + Tagespreise",
 "cat": "Reisen, Urlaub & Hotel",
-"value": null,
+"value": 27250,
 "count": null,
 "about": null,
 "ort": null,
@@ -95278,7 +95724,7 @@
 "page_title": "Adventskalender-Gewinnspiel 2026: Jetzt mitmachen – kostenlos online",
 "prize": "t-online Adventskalender 2026, Malediven",
 "cat": "Sonstiges",
-"value": null,
+"value": 10000,
 "count": null,
 "about": null,
 "ort": null,
@@ -95344,7 +95790,7 @@
 "page_title": "Online Adventskalender-Gewinnspiel 2026 – 26 Tage, 26 Gewinnchancen",
 "prize": "Tägliche Hotelgutscheine bei schauinsland-reisen",
 "cat": "Reisen, Urlaub & Hotel",
-"value": null,
+"value": 50000,
 "count": null,
 "about": null,
 "ort": null,
@@ -95472,7 +95918,7 @@
 "page_title": "Adventskalender Gewinnspiel 2026 - HolidayCheck",
 "prize": "Reisepreise im HolidayCheck Adventskalender",
 "cat": "Reisen, Urlaub & Hotel",
-"value": null,
+"value": 2500,
 "count": null,
 "about": null,
 "ort": null,
@@ -95661,7 +96107,7 @@
 "page_title": "REWE Kassenbon Gewinnspiel mit Guinness",
 "prize": "Reisegutschein Dublin (Guinness)",
 "cat": "Reisen, Urlaub & Hotel",
-"value": null,
+"value": 4000,
 "count": null,
 "about": null,
 "ort": null,
@@ -95944,7 +96390,7 @@
 "page_title": "Adventskalender Exklusive Reisedeals | REWE Reisen",
 "prize": "24 Reise-Türchen bei REWE Reisen",
 "cat": "Reisen, Urlaub & Hotel",
-"value": null,
+"value": 1000,
 "count": null,
 "about": null,
 "ort": null,
@@ -96108,11 +96554,11 @@
 }
 ],
 "upload": false,
-"frage": "In welcher ARD-Sendung verlosen wir regelmäßig ein Freizeitfahrzeug?",
+"frage": "Wer hat für uns die Caravaning-Tutorial Serie gedreht?",
 "optionen": [
-"Die Sendung mit der Maus",
-"Hart aber fair",
-"ARD Sportschau"
+"Gela & Andi",
+"Lisa & Paul",
+"Victoria & David"
 ],
 "embed": null,
 "embed_url": null,
@@ -96225,7 +96671,7 @@
 "page_title": "LASCANA Weihnachtsmarkt",
 "prize": "70 Preise bei LASCANAs Loszauber",
 "cat": "Reisen, Urlaub & Hotel",
-"value": null,
+"value": 15000,
 "count": 70,
 "about": null,
 "ort": null,
@@ -96331,7 +96777,7 @@
 "felder": [
 "email",
 "text",
-"nachricht"
+"telefon"
 ],
 "pflicht": 3,
 "checkboxen": [
@@ -96391,7 +96837,7 @@
 "page_title": "AIDA Online-Adventskalender 2026 › Jahresrückblick & traumhafte Gewinne",
 "prize": "34 AIDA-Gutscheine im Adventskalender",
 "cat": "Einkaufsgutscheine",
-"value": null,
+"value": 3000,
 "count": null,
 "about": null,
 "ort": null,
@@ -96538,7 +96984,7 @@
 "freq_satz": "Preis 1000things Adventkalender 2026: täglich eine Auszeit in Österreich Teilnahme aus Deutschland ja · Österreich ja · Schweiz ja So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig unklar Konto nötig n…",
 "formular": {
 "felder": [
-"text",
+"telefon",
 "email"
 ],
 "pflicht": 2,
@@ -96893,8 +97339,8 @@
 "anrede",
 "vorname",
 "nachname",
-"text",
-"email"
+"email",
+"text"
 ],
 "pflicht": 5,
 "checkboxen": [
@@ -97142,7 +97588,7 @@
 "embed": null,
 "embed_url": null,
 "mailto": null,
-"action": "https://www.beitune.de/beitune-gewinnspiel-500.html#wpcf7-f94686-p94684-o1",
+"action": "https://www.beitune.de/beitune-gewinnspiel-500.html?utm_source=gewinnspiel.de#wpcf7-f94686-p94684-o1",
 "aufwand": "hoch"
 },
 "form_read": true,
@@ -97309,7 +97755,8 @@
 "formular": {
 "felder": [
 "email",
-"text"
+"text",
+"nachricht"
 ],
 "pflicht": 3,
 "checkboxen": [
@@ -97369,7 +97816,7 @@
 "page_title": "giotto und Raffaello Gewinnspiel zum Kinostart",
 "prize": "Der perfekte Urlaub",
 "cat": "Reisen, Urlaub & Hotel",
-"value": null,
+"value": 4000,
 "count": null,
 "about": null,
 "ort": null,
@@ -97563,7 +98010,7 @@
 "page_title": "Substral® & GLOBUS BAUMARKT: Jeder Kauf gewinnt!",
 "prize": "Kreuzfahrt-Gutschein",
 "cat": "Reisen, Urlaub & Hotel",
-"value": null,
+"value": 5000,
 "count": null,
 "about": null,
 "ort": null,
@@ -97933,7 +98380,7 @@
 "page_title": "Durex x Tomorrowland 2026 - Gewinnspiel",
 "prize": "X Tomorrowland Glücksrad",
 "cat": "Sonstiges",
-"value": null,
+"value": 5000,
 "count": null,
 "about": null,
 "ort": null,
@@ -98129,7 +98576,7 @@
 "page_title": "Stefano Zarrella Gewinnspiel",
 "prize": "Stefano Zarrella Gewinnspiel Freda Pizza",
 "cat": "Familienerlebnisse",
-"value": null,
+"value": 3000,
 "count": null,
 "about": null,
 "ort": null,
@@ -98192,7 +98639,7 @@
 "page_title": "Mastercard GoldCard Reisegewinnspiel - VR-Bank Mitte eG",
 "prize": "Mastercard GoldCard Reisegewinnspiel",
 "cat": "Reisen, Urlaub & Hotel",
-"value": null,
+"value": 100,
 "count": null,
 "about": null,
 "ort": null,
@@ -98283,7 +98730,7 @@
 "link_hinweis": null,
 "belege": [
 "news_req (Fundstelle): Preis Jubiläumsgewinnspiel 35 Jahre Stadtwerke Werdau (Teil 2) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Quiz Kauf Kauf nötig Newsletter nötig unklar Voraussetzung Kauf/Code nötig .",
-"customer_only (Aktionsseite): Zählerstandsmeldung.",
+"customer_only (Bedingungen): Zählerstandsmeldung.",
 "Frist: Das Gewinnspiel beginnt mit Erscheinen des Kundenmagazins, Ausgabe 2/2026, und endet am 31.12.2026 um 23:59 Uhr."
 ],
 "read": [
@@ -98616,7 +99063,7 @@
 "Verzeichnis: Mit Ihrer Teilnahme willigen Sie gleichzeitig ein, unseren Newsletter zu erhalten und stimmen der Bewerbung per Post zu.",
 "social_alt (Aktionsseite): Zur Wahrnehmung Ihrer vorstehenden Rechte wenden Sie sich bitte per Post formfrei an die genannte Adresse von Hapag-Lloyd Cruises oder per E-Mail an datenschutz@hl-cruises.com .",
 "post (Aktionsseite): Mit Ihrer Teilnahme willigen Sie gleichzeitig ein, unseren Newsletter zu erhalten und stimmen der Bewerbung per Post zu.",
-"email (Aktionsseite): Zur Wahrnehmung Ihrer vorstehenden Rechte wenden Sie sich bitte per Post formfrei an die genannte Adresse von Hapag-Lloyd Cruises oder per E-Mail an datenschutz@hl-cruises.com .",
+"email (Bedingungen): Zur Wahrnehmung Ihrer vorstehenden Rechte wenden Sie sich bitte per Post formfrei an die genannte Adresse von Hapag-Lloyd Cruises oder per E-Mail an datenschutz@hl-cruises.com .",
 "Frist: Lebensjahr bis zum 31.12.2026 vollendet hat."
 ],
 "read": [
@@ -98714,7 +99161,7 @@
 "lokal": false,
 "link_hinweis": null,
 "belege": [
-"email (Aktionsseite): Sie können Ihre Einwilligung jederzeit für die Zukunft per E-Mail an info@hotel-apollo.de widerrufen.",
+"email (Bedingungen): Sie können Ihre Einwilligung jederzeit für die Zukunft per E-Mail an info@hotel-apollo.de widerrufen.",
 "Frist: Einsendeschluss: 31.12.2026 über unser Kontaktformular (siehe unten)."
 ],
 "read": [
@@ -98751,7 +99198,7 @@
 "page_title": "Adventskalender – F.A.Z. Selection",
 "prize": "10.000-€-Reisegutschein im F.A.Z.-Adventskalender",
 "cat": "Reisen, Urlaub & Hotel",
-"value": null,
+"value": 10000,
 "count": null,
 "about": null,
 "ort": null,
@@ -98805,7 +99252,7 @@
 "link_hinweis": null,
 "belege": [
 "news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
-"email (Aktionsseite): Ja, ich möchte per E-Mail Informationen zu Verlagsprodukten, Events, Umfragen oder Gewinnspielen der F.A.Z. bis auf Widerruf, jederzeit z.B. per E-Mail an vertrieb@faz.de, erhalten."
+"email (Bedingungen): Ja, ich möchte per E-Mail Informationen zu Verlagsprodukten, Events, Umfragen oder Gewinnspielen der F.A.Z. bis auf Widerruf, jederzeit z.B. per E-Mail an vertrieb@faz.de, erhalten."
 ],
 "read": [
 "https://gewinnspielchecker.de/gewinnspiel/10-000-reisegutschein-im-f-a-z-adventskalender-4255/",
@@ -98925,6 +99372,7 @@
 "Hinweise prüfen"
 ],
 "warn": [
+"Link führt nur zu den Teilnahmebedingungen",
 "Newsletter/Werbeeinwilligung evtl. Pflicht"
 ],
 "schwach": false,
@@ -98960,7 +99408,7 @@
 "formular": null,
 "form_read": true,
 "lokal": false,
-"link_hinweis": null,
+"link_hinweis": "nur_bedingungen",
 "belege": [],
 "read": [
 "https://gewinnspielchecker.de/gewinnspiel/aufenthalt-fuer-2-im-zillertal-bei-fischer-4567/",
@@ -99073,7 +99521,7 @@
 "page_title": "Gewinnspiel - Hafenliebe",
 "prize": "Traumreise beim Hafenliebe-Reisegewinnspiel",
 "cat": "Reisen, Urlaub & Hotel",
-"value": null,
+"value": 2170,
 "count": null,
 "about": null,
 "ort": null,
@@ -99123,9 +99571,13 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "ok",
-"why": [],
-"warn": [],
+"verdict": "unklar",
+"why": [
+"Hinweise prüfen"
+],
+"warn": [
+"Link führt nur zu den Teilnahmebedingungen"
+],
 "schwach": false,
 "org": "Weingut Schloss Ortenberg",
 "org_url": "https://wso-wein.de/pages/teilnahmebedingungen-gewinnspiel",
@@ -99172,7 +99624,7 @@
 },
 "form_read": true,
 "lokal": false,
-"link_hinweis": null,
+"link_hinweis": "nur_bedingungen",
 "belege": [
 "news_req (Fundstelle): Preis Übernachtung für 2 am Weingut (900 €) Wert 900 € Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Kauf/Code-Eingabe Kauf Kauf nötig Newsletter nötig nein Voraussetzung Kauf/Code nötig…",
 "post (Bedingungen): Der Gutschein wird per Post oder E-Mail zugestellt."
@@ -99185,7 +99637,7 @@
 "checked": "2026-12-17T01:54Z",
 "org_memory": {
 "gesehen": 1,
-"ok": 1,
+"ok": 0,
 "raus": 0
 }
 },
@@ -99213,7 +99665,7 @@
 "page_title": "Gewinnspiel: Auszeit in der Südsteiermark | Jonelia",
 "prize": "Jonelia: Auszeit Südsteiermark",
 "cat": "Sonstiges",
-"value": null,
+"value": 3150,
 "count": null,
 "about": null,
 "ort": null,
@@ -107252,7 +107704,7 @@
 "errors": [],
 "checked": "2026-12-16T19:30Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -109010,7 +109462,7 @@
 "errors": [],
 "checked": "2026-12-16T19:31Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -127458,7 +127910,7 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -128018,7 +128470,7 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -129732,7 +130184,7 @@
 "errors": [],
 "checked": "2026-12-16T10:41Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -151805,7 +152257,7 @@
 "errors": [],
 "checked": "2026-12-16T08:32Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -151889,7 +152341,7 @@
 "errors": [],
 "checked": "2026-12-16T08:32Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -151975,7 +152427,7 @@
 "errors": [],
 "checked": "2026-12-16T08:32Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -156555,7 +157007,7 @@
 "errors": [],
 "checked": "2026-12-15T15:26Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -158725,7 +159177,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -158809,7 +159261,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -158893,7 +159345,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -158977,7 +159429,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -159061,7 +159513,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -159145,7 +159597,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -159854,7 +160306,7 @@
 "errors": [],
 "checked": "2026-12-14T19:09Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -160927,7 +161379,7 @@
 "errors": [],
 "checked": "2026-12-14T00:53Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -160938,7 +161390,9 @@
 "first_seen": "2026-12-14T00:53:15Z",
 "title": "Wellnessfinder Gewinnspiel: Wellnessurlaub im Hotel Fürstenhof Bad Bertrich gewinnen",
 "summary": "Teilnahmeschluss 31.12.2026 · 2 Nächte für 2 mit Halbpension und Massage.",
-"also": [],
+"also": [
+"https://www.4kleeblatt.de/wellnessfinder-gewinnspiel-wellnessurlaub-gewinnen/"
+],
 "flags": [],
 "topic_drop": null,
 "verdict": "unklar",
@@ -163150,7 +163604,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -163234,7 +163688,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -163318,7 +163772,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -163402,7 +163856,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -164886,7 +165340,7 @@
 "errors": [],
 "checked": "2026-12-13T11:00Z",
 "org_memory": {
-"gesehen": 20,
+"gesehen": 21,
 "ok": 2,
 "raus": 0
 }
@@ -165864,7 +166318,7 @@
 "errors": [],
 "checked": "2026-12-13T11:00Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -166444,7 +166898,7 @@
 "errors": [],
 "checked": "2026-12-13T11:00Z",
 "org_memory": {
-"gesehen": 20,
+"gesehen": 21,
 "ok": 2,
 "raus": 0
 }
@@ -166535,7 +166989,7 @@
 "errors": [],
 "checked": "2026-12-13T11:00Z",
 "org_memory": {
-"gesehen": 20,
+"gesehen": 21,
 "ok": 2,
 "raus": 0
 }
@@ -166626,7 +167080,7 @@
 "errors": [],
 "checked": "2026-12-13T11:00Z",
 "org_memory": {
-"gesehen": 20,
+"gesehen": 21,
 "ok": 2,
 "raus": 0
 }
@@ -166717,7 +167171,7 @@
 "errors": [],
 "checked": "2026-12-13T11:00Z",
 "org_memory": {
-"gesehen": 20,
+"gesehen": 21,
 "ok": 2,
 "raus": 0
 }
@@ -166808,7 +167262,7 @@
 "errors": [],
 "checked": "2026-12-13T11:01Z",
 "org_memory": {
-"gesehen": 20,
+"gesehen": 21,
 "ok": 2,
 "raus": 0
 }
@@ -166899,7 +167353,7 @@
 "errors": [],
 "checked": "2026-12-13T11:01Z",
 "org_memory": {
-"gesehen": 20,
+"gesehen": 21,
 "ok": 2,
 "raus": 0
 }
@@ -166990,7 +167444,7 @@
 "errors": [],
 "checked": "2026-12-13T11:01Z",
 "org_memory": {
-"gesehen": 20,
+"gesehen": 21,
 "ok": 2,
 "raus": 0
 }
@@ -170134,7 +170588,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 20,
+"gesehen": 21,
 "ok": 2,
 "raus": 0
 }
@@ -170301,7 +170755,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -170384,7 +170838,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -170467,7 +170921,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -170550,7 +171004,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -171568,7 +172022,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -178007,7 +178461,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -178090,7 +178544,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -178173,7 +178627,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -178256,7 +178710,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -178339,7 +178793,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -178422,7 +178876,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 52,
+"gesehen": 53,
 "ok": 17,
 "raus": 4
 }
@@ -179816,7 +180270,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 20,
+"gesehen": 21,
 "ok": 2,
 "raus": 0
 }

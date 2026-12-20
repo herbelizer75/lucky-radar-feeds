@@ -1,6 +1,37 @@
 {
- "updated": "2026-12-20T17:19:30Z",
+ "updated": "2026-12-20T21:34:26Z",
  "orgs": {
+  "marieclaire.de": {
+   "name": "Marie Claire Deutschland",
+   "seen": 21,
+   "ok": 2,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 21
+  },
+  "moebel-martin.de": {
+   "name": "Möbel Martin",
+   "seen": 4,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 4
+  },
+  "funke.fun": {
+   "name": "myself",
+   "seen": 53,
+   "ok": 17,
+   "raus": 4,
+   "gruende": {
+    "abgelaufen": 3,
+    "beendet": 1,
+    "Konto nötig": 1
+   },
+   "terms": 0,
+   "imprint": 53
+  },
   "genussmaenner.de": {
    "name": "Genussmänner",
    "seen": 11,
@@ -43,19 +74,6 @@
    "gruende": {},
    "terms": 1,
    "imprint": 2
-  },
-  "funke.fun": {
-   "name": "myself",
-   "seen": 52,
-   "ok": 17,
-   "raus": 4,
-   "gruende": {
-    "abgelaufen": 3,
-    "beendet": 1,
-    "Konto nötig": 1
-   },
-   "terms": 0,
-   "imprint": 52
   },
   "lecker.de": {
    "name": "LECKER",
@@ -513,15 +531,6 @@
    },
    "terms": 0,
    "imprint": 13
-  },
-  "marieclaire.de": {
-   "name": "Marie Claire Deutschland",
-   "seen": 20,
-   "ok": 2,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 20
   },
   "choices.de": {
    "name": "choices",
@@ -1828,15 +1837,6 @@
    },
    "terms": 1,
    "imprint": 1
-  },
-  "moebel-martin.de": {
-   "name": "Möbel Martin",
-   "seen": 2,
-   "ok": 0,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 2
   },
   "fahrrad-xxl.de": {
    "name": "Fahrrad XXL",
@@ -7352,7 +7352,7 @@
   "wso-wein.de": {
    "name": "Weingut Schloss Ortenberg",
    "seen": 1,
-   "ok": 1,
+   "ok": 0,
    "raus": 0,
    "gruende": {},
    "terms": 1,

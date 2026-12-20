@@ -1,9 +1,84 @@
 {
- "updated": "2026-12-20T17:19:30Z",
+ "updated": "2026-12-20T21:34:26Z",
  "keep_days": 21,
- "count": 2893,
+ "count": 2899,
  "pages": 24,
  "items": [
+  {
+   "title": "Marie Claire Gewinnspiel: Kérastase-Genesis-Haarpflegeset gewinnen",
+   "link": "https://www.4kleeblatt.de/marie-claire-gewinnspiel-haarpflegeset-gewinnen/",
+   "published": "2026-12-20T20:13:21Z",
+   "summary": "Teilnahmeschluss 06.01.2027 · Kérastase Genesis Set (5 Produkte).",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-20T21:34:26Z",
+   "deadline": "2027-01-06",
+   "excluded": null,
+   "dup_of": null,
+   "flags": [],
+   "topic_drop": "Rasierer, Haarpflege & Bartpflege"
+  },
+  {
+   "title": "Möbel Martin Gewinnspiel: Plätze auf der Fan-Couch beim 1. FC Kaiserslautern",
+   "link": "https://www.4kleeblatt.de/moebel-martin-gewinnspiel-fan-couch-tickets-gewinnen-3/",
+   "published": "2026-12-20T20:13:21Z",
+   "summary": "Teilnahmeschluss 10.01.2027 · 4 × 2 Tickets Fan-Couch.",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-20T21:34:26Z",
+   "deadline": "2027-01-10",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "Möbel Martin Gewinnspiel: VIP-Tickets für Mainz 05 gegen Hoffenheim gewinnen",
+   "link": "https://www.4kleeblatt.de/moebel-martin-gewinnspiel-vip-fussballtickets-gewinnen/",
+   "published": "2026-12-20T20:13:21Z",
+   "summary": "Teilnahmeschluss 03.01.2027 · 7 × 2 VIP-Tickets.",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-20T21:34:26Z",
+   "deadline": "2027-01-03",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "HÖRZU Gewinnspiel: Tchibo Molinari Kaffeevorrat im HÖRZU-Adventskalender",
+   "link": "https://www.4kleeblatt.de/hoerzu-gewinnspiel-kaffeevorrat-gewinnen/",
+   "published": "2026-12-20T20:13:21Z",
+   "summary": "Teilnahmeschluss 27.01.2027 · 2 × Molinari Kaffeevorrat (zusammen 250 €).",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-20T21:34:26Z",
+   "deadline": "2027-01-27",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "Wellnessfinder Gewinnspiel: Wellnessurlaub mit Massage im Hotel Fürstenhof gewinnen",
+   "link": "https://www.4kleeblatt.de/wellnessfinder-gewinnspiel-wellnessurlaub-gewinnen/",
+   "published": "2026-12-20T18:41:15Z",
+   "summary": "Teilnahmeschluss 31.12.2026 · 1 × 2 Nächte Wellnessurlaub für 2.",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-20T21:34:26Z",
+   "deadline": "2026-12-31",
+   "excluded": null,
+   "dup_of": "https://www.4kleeblatt.de/wellnessfinder-gewinnspiel-wellnessurlaub-fuer-zwei-gewinnen/",
+   "flags": []
+  },
+  {
+   "title": "Vorankündigung Lorenz Super Bowl Karneval Aktion 2027 11.01-14.02.2027 Bis zu 22.222€ Gewinnen bei Kauf von 2 Lorenz Snack Produkten",
+   "link": "https://www.mydealz.de/diskussion/vorankundigung-lorenz-super-bowl-karneval-aktion-2027-1101-14022027-bis-zu-22222eur-gewinnen-bei-kauf-von-2-lorenz-snack-produkten-2899058?utm_source=rss&utm_medium=rss&utm_campaign=group-gewinnspiele&utm_content=vorankundigung-lorenz-super-bowl-karneval-aktion-2027-1101-14022027-bis-zu-22222eur-gewinnen-bei-kauf-von-2-lorenz-snack-produkten-2899058",
+   "published": "2026-12-20T16:36:53Z",
+   "summary": "https://www.lorenz-aktion.de Neues Jahr neues Gewinnspiel von Lorenz und den dazugehörigen Snack Marken. Passend zu Karneval und zum Super Bowl gibt es im Kaufzeitraum vom 11.01.2027 bis zum 14.02.2027 bei Lorenz beim K…",
+   "source": "mydealz Gruppe Gewinnspiele",
+   "first_seen": "2026-12-20T21:34:26Z",
+   "deadline": "2027-02-14",
+   "excluded": null,
+   "dup_of": null,
+   "flags": [
+    "thema_konflikt"
+   ]
+  },
   {
    "title": "genussmaenner.de Gewinnspiel: Klipsch-Lautsprecher Nashville gewinnen",
    "link": "https://www.4kleeblatt.de/genussmaenner-de-gewinnspiel-klipsch-lautsprecher-gewinnen/",
@@ -29084,7 +29159,13 @@
    "deadline": "2026-12-31",
    "excluded": null,
    "dup_of": null,
-   "flags": []
+   "flags": [],
+   "also": [
+    {
+     "source": "4kleeblatt.de",
+     "link": "https://www.4kleeblatt.de/wellnessfinder-gewinnspiel-wellnessurlaub-gewinnen/"
+    }
+   ]
   },
   {
    "title": "Stiftung Warentest Gewinnspiel: Getestete Technik und Bücher in der Adventsverlosung gewinnen",
