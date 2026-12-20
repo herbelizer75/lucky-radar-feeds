@@ -1,6 +1,107 @@
 {
- "updated": "2026-12-20T12:10:54Z",
+ "updated": "2026-12-20T17:19:30Z",
  "orgs": {
+  "genussmaenner.de": {
+   "name": "Genussmänner",
+   "seen": 11,
+   "ok": 9,
+   "raus": 1,
+   "gruende": {
+    "Aufwand zu groß": 1
+   },
+   "terms": 0,
+   "imprint": 11
+  },
+  "saturn.de": {
+   "name": "Saturn",
+   "seen": 2,
+   "ok": 0,
+   "raus": 2,
+   "gruende": {
+    "Konto nötig": 2,
+    "Aufwand zu groß": 1
+   },
+   "terms": 2,
+   "imprint": 2
+  },
+  "connect.de": {
+   "name": "connect",
+   "seen": 4,
+   "ok": 1,
+   "raus": 1,
+   "gruende": {
+    "Konto nötig": 1
+   },
+   "terms": 1,
+   "imprint": 4
+  },
+  "famila-nordost.de": {
+   "name": "famila Nordost",
+   "seen": 2,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 2
+  },
+  "funke.fun": {
+   "name": "myself",
+   "seen": 52,
+   "ok": 17,
+   "raus": 4,
+   "gruende": {
+    "abgelaufen": 3,
+    "beendet": 1,
+    "Konto nötig": 1
+   },
+   "terms": 0,
+   "imprint": 52
+  },
+  "lecker.de": {
+   "name": "LECKER",
+   "seen": 26,
+   "ok": 12,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 0
+  },
+  "leben-und-erziehen.de": {
+   "name": "Leben & erziehen",
+   "seen": 4,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 0
+  },
+  "foodandtravelgermany.de": {
+   "name": null,
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 0
+  },
+  "dcs.travel": {
+   "name": "DCS-Touristik GmbH",
+   "seen": 2,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 2
+  },
+  "braut.de": {
+   "name": "braut.de",
+   "seen": 5,
+   "ok": 2,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 5
+  },
   "game7days.de": {
    "name": null,
    "seen": 21,
@@ -251,15 +352,6 @@
    "terms": 0,
    "imprint": 3
   },
-  "famila-nordost.de": {
-   "name": "famila Nordost",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 1
-  },
   "eatsmarter.de": {
    "name": "EAT SMARTER",
    "seen": 7,
@@ -379,28 +471,6 @@
    "gruende": {},
    "terms": 3,
    "imprint": 3
-  },
-  "leben-und-erziehen.de": {
-   "name": "Leben & erziehen",
-   "seen": 2,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 0
-  },
-  "funke.fun": {
-   "name": "myself",
-   "seen": 51,
-   "ok": 17,
-   "raus": 4,
-   "gruende": {
-    "abgelaufen": 3,
-    "beendet": 1,
-    "Konto nötig": 1
-   },
-   "terms": 0,
-   "imprint": 51
   },
   "beyondpixels.de": {
    "name": null,
@@ -1360,17 +1430,6 @@
    "terms": 0,
    "imprint": 1
   },
-  "genussmaenner.de": {
-   "name": "Genussmänner",
-   "seen": 10,
-   "ok": 9,
-   "raus": 1,
-   "gruende": {
-    "Aufwand zu groß": 1
-   },
-   "terms": 0,
-   "imprint": 10
-  },
   "gaumenfreundin.de": {
    "name": "Gaumenfreundin",
    "seen": 1,
@@ -1559,15 +1618,6 @@
    "gruende": {},
    "terms": 0,
    "imprint": 7
-  },
-  "lecker.de": {
-   "name": "LECKER",
-   "seen": 25,
-   "ok": 12,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 0
   },
   "cosmopolitan.de": {
    "name": "COSMOPOLITAN",
@@ -4768,17 +4818,6 @@
    "terms": 0,
    "imprint": 1
   },
-  "connect.de": {
-   "name": "connect",
-   "seen": 3,
-   "ok": 1,
-   "raus": 1,
-   "gruende": {
-    "Konto nötig": 1
-   },
-   "terms": 0,
-   "imprint": 3
-  },
   "hengstenberg-aktion.de": {
    "name": "Hengstenberg",
    "seen": 1,
@@ -5902,15 +5941,6 @@
    "terms": 1,
    "imprint": 1
   },
-  "braut.de": {
-   "name": "braut.de",
-   "seen": 3,
-   "ok": 2,
-   "raus": 0,
-   "gruende": {},
-   "terms": 1,
-   "imprint": 3
-  },
   "lascana.de": {
    "name": "LASCANA",
    "seen": 3,
@@ -5971,15 +6001,6 @@
    },
    "terms": 4,
    "imprint": 4
-  },
-  "dcs.travel": {
-   "name": "DCS-Touristik GmbH",
-   "seen": 1,
-   "ok": 0,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 1
   },
   "manner.com": {
    "name": "Manner",
@@ -8564,8 +8585,10 @@
    "name": "Floating Village Brombachsee",
    "seen": 1,
    "ok": 0,
-   "raus": 0,
-   "gruende": {},
+   "raus": 1,
+   "gruende": {
+    "Aufwand zu groß": 1
+   },
    "terms": 0,
    "imprint": 0
   },
@@ -10408,18 +10431,6 @@
    "gruende": {},
    "terms": 0,
    "imprint": 0
-  },
-  "saturn.de": {
-   "name": "Saturn",
-   "seen": 1,
-   "ok": 0,
-   "raus": 1,
-   "gruende": {
-    "Konto nötig": 1,
-    "Aufwand zu groß": 1
-   },
-   "terms": 1,
-   "imprint": 1
   },
   "soliva.de": {
    "name": "Soliva GmbH",

@@ -66296,7 +66296,8 @@
 "phone_field": false,
 "title_org": "Gewinnspiel Black Week",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/bis-zu-500-fuer-den-eigenen-verein-2356/": {
 "checked": "2026-12-16T19:33Z",
@@ -66388,7 +66389,8 @@
 "action": "https://newsletter.schuhplus.com/78/6785/fbac17e169/subscribe/form.html?_g=1796374655",
 "aufwand": "mittel"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/produkte-bewerten-und-gutschein-2793/": {
 "checked": "2026-12-16T19:33Z",
@@ -66443,7 +66445,8 @@
 "phone_field": false,
 "title_org": "Produkte bewerten und Gutschein gewinnen ▷ Jetzt mitmachen!",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": 1000
 },
 "https://gewinnspielchecker.de/gewinnspiel/rechnung-bis-2-500-bezahlt-2818/": {
 "checked": "2026-12-16T19:33Z",
@@ -66475,7 +66478,7 @@
 },
 "freq_daily": {
 "satz": "Dann heißt es endlich wieder: dreimal täglich gewinnen!.",
-"aus": "Aktionsseite"
+"aus": "Bedingungen"
 }
 },
 "deadline": null,
@@ -66488,7 +66491,8 @@
 "phone_field": false,
 "title_org": "DIE NEUE 107.7 zahlt Deine Rechnung - Hier mitmachen! | DIE NEUE 107.7",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/taeglich-1-000-zum-teilen-radio-psr-2998/": {
 "checked": "2026-12-16T19:33Z",
@@ -66543,7 +66547,8 @@
 "phone_field": false,
 "title_org": "50.000 Euro zum Teilen! | RADIO PSR",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": 50000
 },
 "https://gewinnspielchecker.de/gewinnspiel/bezahlte-rechnung-betrag-variabel-3019/": {
 "checked": "2026-12-16T19:33Z",
@@ -66629,7 +66634,8 @@
 "phone_field": false,
 "title_org": "5 Tchibo Gutscheine im Wert von jeweils 100 Euro zu gewinnen",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": 100
 },
 "https://gewinnspielchecker.de/gewinnspiel/2x-250-takko-gutschein-desired-de-6676/": {
 "checked": "2026-12-16T19:33Z",
@@ -66671,7 +66677,8 @@
 "phone_field": false,
 "title_org": "Einen Moment bitte …",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/200-knuspr-gutschein-t-online-6679/": {
 "checked": "2026-12-16T19:33Z",
@@ -66713,7 +66720,8 @@
 "phone_field": false,
 "title_org": "Gewinnen Sie einen 200-Euro-Einkaufsgutschein von Knuspr",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/dfb-fanshop-einkauf-bis-500-6700/": {
 "checked": "2026-12-16T19:33Z",
@@ -66797,7 +66805,8 @@
 "form_id": "webform-submission-2612-weihnachten-gewinnspiel-iga-node-38291-add-form",
 "aufwand": "mittel"
 },
-"bf": 3
+"bf": 7,
+"value_page": 500
 },
 "https://gewinnspielchecker.de/gewinnspiel/erkrath-keulchen-suche-gutscheine-6701/": {
 "checked": "2026-12-16T19:33Z",
@@ -66843,7 +66852,8 @@
 "phone_field": false,
 "title_org": "Erkrath: „Keulchen“ entdecken und Preise gewinnen",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/6x-100-bio-hotels-gutschein-6314/": {
 "checked": "2026-12-16T19:33Z",
@@ -66870,6 +66880,10 @@
 "free": {
 "satz": "Preis 6x 100-€-Gutschein für BIO HOTELS (BIO COMPANY) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Social Kauf Ohne Kauf bestätigt Newsletter nötig nein .",
 "aus": "Fundstelle"
+},
+"freq_once": {
+"satz": "Jede Person kann nur einmal gewinnen.",
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-17",
@@ -66881,8 +66895,25 @@
 "form": false,
 "phone_field": false,
 "title_org": "Einen Moment bitte …",
-"formular": null,
-"bf": 3
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 1,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.biocompany.de/suchergebnisse.html",
+"form_id": "sitesearch",
+"aufwand": "gering"
+},
+"bf": 7,
+"link_hinweis": "nur_bedingungen",
+"value_page": 100
 },
 "https://gewinnspielchecker.de/gewinnspiel/2-naechte-in-st-peter-ording-von-jever-5257/": {
 "checked": "2026-12-16T19:33Z",
@@ -66970,7 +67001,8 @@
 "formular": {
 "felder": [
 "email",
-"text"
+"text",
+"nachname"
 ],
 "pflicht": 3,
 "checkboxen": [
@@ -66989,7 +67021,8 @@
 "form_id": "cf13",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/2-000-aida-kreuzfahrt-raum-fulda-6182/": {
 "checked": "2026-12-16T19:33Z",
@@ -67078,7 +67111,8 @@
 "action": "https://www.meinefz.de/reisen/",
 "aufwand": "mittel"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/1x-dertour-reisegutschein-5-000-25x-4469/": {
 "checked": "2026-12-16T19:33Z",
@@ -67130,7 +67164,8 @@
 "phone_field": false,
 "title_org": "REWE Kassenbon Gewinnspiel mit SPRIZZLE",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": 5000
 },
 "https://gewinnspielchecker.de/gewinnspiel/edeka-birne-rouge-wellness-auszeit-bodensee-5147/": {
 "checked": "2026-12-16T19:33Z",
@@ -67159,7 +67194,7 @@
 },
 "email": {
 "satz": "Deine Einwilligung kannst du jederzeit über den Abmeldelink am Ende des Newsletters oder via E-Mail an info@edeka.de widerrufen.",
-"aus": "Aktionsseite"
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-20",
@@ -67191,7 +67226,8 @@
 "mailto": null,
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": 1000
 },
 "https://gewinnspielchecker.de/gewinnspiel/berchtesgaden-auszeit-gutscheine-fuer-2-5551/": {
 "checked": "2026-12-16T19:34Z",
@@ -67257,7 +67293,8 @@
 "action": "https://www.berchtesgaden.de/volltextsuche",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/wellness-wochenende-fuer-2-ac-o-5566/": {
 "checked": "2026-12-16T19:34Z",
@@ -67300,7 +67337,8 @@
 "phone_field": false,
 "title_org": "dm-drogerie markt - dauerhaft günstig online kaufen",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/newsletter-verlosung-kurzurlaub-in-einem-von-100-2252/": {
 "checked": "2026-12-16T19:34Z",
@@ -67346,7 +67384,8 @@
 "phone_field": false,
 "title_org": "Newsletter",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/alpen-wochenende-im-skigebiet-ratschings-4633/": {
 "checked": "2026-12-16T19:34Z",
@@ -67429,7 +67468,8 @@
 "mailto": null,
 "aufwand": "mittel"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/backstage-fuehrung-fuer-2-durchs-ruegeneum-2027-1261/": {
 "checked": "2026-12-16T19:34Z",
@@ -67481,7 +67521,8 @@
 "phone_field": false,
 "title_org": "Gewinnspiel",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/designhotel-aui-suedtirol-2-naechte-5357/": {
 "checked": "2026-12-16T19:34Z",
@@ -67538,7 +67579,8 @@
 "action": "https://www.abendzeitung-muenchen.de/suche/",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/touridat-adventskalender-300-reisepreise-4022/": {
 "checked": "2026-12-16T19:34Z",
@@ -67589,7 +67631,8 @@
 "phone_field": false,
 "title_org": "Reisegutscheine und Hotelgutscheine günstig kaufen & verschenken | touriDat.com",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/tagespreise-vom-niederrhein-4159/": {
 "checked": "2026-12-16T19:34Z",
@@ -67631,7 +67674,8 @@
 "phone_field": false,
 "title_org": "Adventskalender",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/familienreise-2327/": {
 "checked": "2026-12-16T19:34Z",
@@ -67700,7 +67744,8 @@
 "form_id": "kt-gwe-form",
 "aufwand": "mittel"
 },
-"bf": 3
+"bf": 7,
+"value_page": 3500
 },
 "https://gewinnspielchecker.de/gewinnspiel/holiday-extras-adventskalender-2026-3331/": {
 "checked": "2026-12-16T19:34Z",
@@ -67744,7 +67789,8 @@
 "phone_field": false,
 "title_org": "Holiday Extras | Adventskalender 2026",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/thomas-philipps-adventskalender-2026-3751/": {
 "checked": "2026-12-16T19:34Z",
@@ -67854,7 +67900,8 @@
 "action": "https://www.thomas-philipps.de/form/newsletter",
 "aufwand": "mittel"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/24-sylt-preise-im-adventskalender-4096/": {
 "checked": "2026-12-16T19:34Z",
@@ -67891,7 +67938,7 @@
 },
 "freq_daily": {
 "satz": "Einleitung ✨ Jetzt täglich mitmachen! ✨.",
-"aus": "Aktionsseite"
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-24",
@@ -67928,7 +67975,8 @@
 "form_id": "form_newsletter",
 "aufwand": "mittel"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/24-preise-bei-faehren-net-4125/": {
 "checked": "2026-12-16T19:34Z",
@@ -67982,7 +68030,8 @@
 "phone_field": false,
 "title_org": "Adventskalender 2026 ››› faehren.net Adventsgewinnspiele",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": 1000
 },
 "https://gewinnspielchecker.de/gewinnspiel/hotel-und-db-gutschein-bei-bahnland-bayern-4130/": {
 "checked": "2026-12-16T19:34Z",
@@ -68033,7 +68082,8 @@
 "phone_field": false,
 "title_org": "Bahnland Bayern Adventskalender 2026 - BEG Adventskalender 2026",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": 750
 },
 "https://gewinnspielchecker.de/gewinnspiel/24-preise-im-chiemgau-adventskalender-4131/": {
 "checked": "2026-12-16T19:34Z",
@@ -68104,7 +68154,8 @@
 "form_id": "pageFooter__newsletter",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/tagesgewinne-aus-der-wartburg-hainich-region-4132/": {
 "checked": "2026-12-16T19:34Z",
@@ -68158,7 +68209,8 @@
 "phone_field": false,
 "title_org": "Adventskalender - Welterberegion Wartburg Hainich - Urlaub, Reisen, Tagen",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/24-preise-im-havelland-adventskalender-4146/": {
 "checked": "2026-12-16T19:34Z",
@@ -68213,7 +68265,8 @@
 "phone_field": false,
 "title_org": "Adventskalender Havelland – 24 Türchen voller Regionalfreude",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/urlaubsgutschein-in-trassenheide-4147/": {
 "checked": "2026-12-16T19:34Z",
@@ -68256,7 +68309,8 @@
 "phone_field": false,
 "title_org": "Weihnachtsgewinnspiel – Ostseebad Trassenheide",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": 5163
 },
 "https://gewinnspielchecker.de/gewinnspiel/campingpreise-bei-fritz-berger-4161/": {
 "checked": "2026-12-16T19:35Z",
@@ -68317,7 +68371,8 @@
 "form_id": "newsletterForm",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/tagespreise-im-edelsteinland-4164/": {
 "checked": "2026-12-16T19:35Z",
@@ -68373,7 +68428,8 @@
 "action": "https://www.edelsteinland.de/de/suchergebnisse/suchergebnisse.html",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/24-preise-im-enschede-adventskalender-4173/": {
 "checked": "2026-12-16T19:35Z",
@@ -68450,7 +68506,8 @@
 "form_id": "formie-adventskalenderDagPrijs11-782d70bbe7-1",
 "aufwand": "mittel"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/24-preise-beim-resort-zum-kurfuersten-4186/": {
 "checked": "2026-12-16T19:35Z",
@@ -68530,7 +68587,8 @@
 "form_id": "sib-form",
 "aufwand": "mittel"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/24-preise-im-harzer-adventskalender-4188/": {
 "checked": "2026-12-16T19:35Z",
@@ -68574,7 +68632,8 @@
 "phone_field": false,
 "title_org": "Harz Adventskalender 2026",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/500-gutschein-im-ramsauer-adventskalender-4233/": {
 "checked": "2026-12-16T19:35Z",
@@ -68617,7 +68676,7 @@
 },
 "email": {
 "satz": "Bei technischen Problemen können Sie die richtige Antwort auch per E-Mail an advent@ramsau-tourismus.de senden.",
-"aus": "Aktionsseite"
+"aus": "Bedingungen"
 },
 "freq_daily": {
 "satz": "Preis Ramsauer Adventsrätsel 2026: Tagespreise, Beherbergungsgutscheine 500/300/200 € Wert 500 € Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Quiz Kauf Kein Kauf erwähnt Newsletter nöti…",
@@ -68645,7 +68704,8 @@
 "mailto": "advent@ramsau-tourismus.de",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/uebernachtungen-im-motel-one-adventskalender-4237/": {
 "checked": "2026-12-16T19:35Z",
@@ -68696,7 +68756,8 @@
 "phone_field": false,
 "title_org": "Adventskalender",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/tagesgewinne-im-kisssalis-adventskalender-4241/": {
 "checked": "2026-12-16T19:35Z",
@@ -68746,7 +68807,8 @@
 "phone_field": false,
 "title_org": "Kisssalis Therme › Online-Adventskalender - täglich tolle Gewinne von 1. bis 24. Dezember",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/4-naechte-in-einer-wasservilla-am-brombachsee-4336/": {
 "checked": "2026-12-16T19:35Z",
@@ -68776,6 +68838,10 @@
 "freq_daily": {
 "satz": "Preis 4 Nächte in einer Wasservilla am Brombachsee Wert Geschätzter Wert: 1.200 € Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Kein Kauf erwähnt Newsletter nötig ja Mehrfa…",
 "aus": "Fundstelle"
+},
+"effort": {
+"satz": "Gäste schreiben in ihren Bewertungen, dass es allein wegen des Blicks auch bei schlechtem Wetter schön ist.",
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-24",
@@ -68788,7 +68854,8 @@
 "phone_field": false,
 "title_org": "Einen Moment bitte …",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/tagespreise-im-kreuzfahrten-de-adventskalender-4337/": {
 "checked": "2026-12-16T19:35Z",
@@ -68908,7 +68975,8 @@
 "mailto": null,
 "aufwand": "mittel"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/hotelgutscheine-im-aja-a-rosa-adventskalender-4969/": {
 "checked": "2026-12-16T19:35Z",
@@ -68959,7 +69027,8 @@
 "phone_field": false,
 "title_org": "Adventskalender - Gewinnspiele",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/preise-von-24-hoefen-im-bauernhof-adventkalender-5063/": {
 "checked": "2026-12-16T19:35Z",
@@ -69014,7 +69083,8 @@
 "phone_field": false,
 "title_org": "Gewinnspiel Adventkalender | BIG 5 am Bauernhof in Oberösterreich, Salzburg & Tirol",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/urlaubspreise-im-niedersachsen-adventskalender-5072/": {
 "checked": "2026-12-16T19:35Z",
@@ -69088,7 +69158,8 @@
 "mailto": null,
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/vebego-adventskalender-2026-quiz-5130/": {
 "checked": "2026-12-16T19:35Z",
@@ -69164,7 +69235,8 @@
 "form_id": "advent-form-3",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/ahoi-schiff-adventskalender-2026-5138/": {
 "checked": "2026-12-16T19:35Z",
@@ -69231,7 +69303,8 @@
 "form_id": "advent-form",
 "aufwand": "mittel"
 },
-"bf": 3
+"bf": 7,
+"value_page": 10000
 },
 "https://gewinnspielchecker.de/gewinnspiel/buesum-adventskalender-2026-5139/": {
 "checked": "2026-12-16T19:35Z",
@@ -69279,7 +69352,8 @@
 "phone_field": false,
 "title_org": "Büsum Adventskalender 2026",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/adventskalender-hotels-bad-griesbach-2026-5174/": {
 "checked": "2026-12-16T19:36Z",
@@ -69320,8 +69394,30 @@
 "form": false,
 "phone_field": false,
 "title_org": "Einen Moment bitte …",
-"formular": null,
-"bf": 3
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 2,
+"checkboxen": [
+{
+"text": "ANMELDEN",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.sportresortludwig.com/adventskalender/#gf_4",
+"form_id": "gform_4",
+"aufwand": "gering"
+},
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/campnetic-adventskalender-vw-t7-camper-5176/": {
 "checked": "2026-12-16T19:36Z",
@@ -69405,7 +69501,8 @@
 "form_id": "cn-av-form",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/ahorn-hotels-adventskalender-2026-5181/": {
 "checked": "2026-12-16T19:36Z",
@@ -69449,7 +69546,8 @@
 "phone_field": false,
 "title_org": "Adventskalender | Mitmachen & gewinnen",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/bostalsee-adventskalender-2026-5183/": {
 "checked": "2026-12-16T19:36Z",
@@ -69506,7 +69604,8 @@
 "form_id": "tx_indexedsearch_quick",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/ostfriesland-adventskalender-2026-5185/": {
 "checked": "2026-12-16T19:36Z",
@@ -69549,7 +69648,8 @@
 "phone_field": false,
 "title_org": "Ostfriesland",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://hellas-bote.de/mitmachen-gewinnen-conni-feiert-weltkindertag/": {
 "checked": "2026-12-16T19:36Z",
@@ -69577,7 +69677,8 @@
 "phone_field": false,
 "title_org": "Mitmachen & gewinnen: Conni feiert Weltkindertag! - Hellas Bote",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://www.kreisbote.de/lokales/landsberg/adventskalender-landsberg-tuerchen-11-dezember-94607311.html": {
 "checked": "2026-12-16T19:36Z",
@@ -69604,7 +69705,8 @@
 "phone_field": false,
 "title_org": "Adventskalender Landsberg: Türchen 11. Dezember",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://www.kreisbote.de/lokales/landsberg/adventskalender-landsberg-tuerchen-15-dezember-94607275.html": {
 "checked": "2026-12-16T19:36Z",
@@ -69631,7 +69733,8 @@
 "phone_field": false,
 "title_org": "Adventskalender Landsberg: Türchen 15. Dezember",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://kultur-macht.de/wir-verlosen-unseren-spieletipp-hutan-ein-wald-voller-leben/": {
 "checked": "2026-12-16T19:36Z",
@@ -69670,7 +69773,8 @@
 "mailto": "gewinnen@kultur-macht.de",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://www.blick.de/gewinnspiele/gewinne-eine-dvd-von-das-ende-der-sterne-artikel14514057": {
 "checked": "2026-12-16T19:36Z",
@@ -69702,7 +69806,8 @@
 "phone_field": false,
 "title_org": "Gewinne eine DVD von \"Das Ende der Sterne\"",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://www.blick.de/gewinnspiele/gewinne-ein-nintendo-switch-spiel-oder-eine-blu-ray-von-paw-patrol-die-welpen-erobern-die-dino-insel-artikel14514006": {
 "checked": "2026-12-16T19:36Z",
@@ -69734,7 +69839,8 @@
 "phone_field": false,
 "title_org": "Gewinne ein Nintendo Switch Spiel oder eine Blu-ray von \"PAW Patrol: Die Welpen erobern die Dino-Insel!\"",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://www.blick.de/gewinnspiele/gewinne-ein-fanpaket-zu-jumanji-open-world-artikel14511192": {
 "checked": "2026-12-16T19:36Z",
@@ -69766,7 +69872,8 @@
 "phone_field": false,
 "title_org": "Gewinne ein Fanpaket zu \"Jumanji: Open World\"",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://www.kostenlos.de/adventskalender-tuerchen-17": {
 "checked": "2026-12-17T01:48Z",
@@ -69843,7 +69950,8 @@
 "phone_field": false,
 "title_org": "Adventskalender",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/biohotels-adventskalender-2026-5251/": {
 "checked": "2026-12-17T01:48Z",
@@ -69894,7 +70002,8 @@
 "phone_field": false,
 "title_org": "adventskalender - Biohotels.de",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/gapa-adventskalender-garmisch-5270/": {
 "checked": "2026-12-17T01:48Z",
@@ -69942,7 +70051,8 @@
 "phone_field": false,
 "title_org": "Dein GaPa-Adventskalender 2026",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/reisenaktuell-adventskalender-reisen-5272/": {
 "checked": "2026-12-17T01:48Z",
@@ -70002,7 +70112,8 @@
 "mailto": null,
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/usedom-adventskalender-urlaubsgutscheine-5293/": {
 "checked": "2026-12-17T01:48Z",
@@ -70051,7 +70162,8 @@
 "phone_field": false,
 "title_org": "Usedom Adventskalender 2026 – Türchen öffnen & gewinnen",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/22-5-000-reisegutschein-edeka-ferrero-5331/": {
 "checked": "2026-12-17T01:48Z",
@@ -70122,7 +70234,8 @@
 "mailto": "service@edeka-ferrero-gewinnspiel.de",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": 5000
 },
 "https://gewinnspielchecker.de/gewinnspiel/bodenmaiser-hof-2-naechte-zu-zweit-5353/": {
 "checked": "2026-12-17T01:48Z",
@@ -70179,7 +70292,8 @@
 "action": "https://www.abendzeitung-muenchen.de/suche/",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/waidlerei-frauenau-2-naechte-zu-zweit-5354/": {
 "checked": "2026-12-17T01:48Z",
@@ -70236,7 +70350,8 @@
 "action": "https://www.abendzeitung-muenchen.de/suche/",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/gutsgasthof-stangl-2-naechte-zu-zweit-5356/": {
 "checked": "2026-12-17T01:48Z",
@@ -70293,7 +70408,8 @@
 "action": "https://www.abendzeitung-muenchen.de/suche/",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/hotel-gassner-neukirchen-2-naechte-5358/": {
 "checked": "2026-12-17T01:48Z",
@@ -70350,7 +70466,8 @@
 "action": "https://www.abendzeitung-muenchen.de/suche/",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/spa-hotel-d-vin-700-euro-gutschein-5359/": {
 "checked": "2026-12-17T01:48Z",
@@ -70407,7 +70524,8 @@
 "action": "https://www.abendzeitung-muenchen.de/suche/",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": 700
 },
 "https://gewinnspielchecker.de/gewinnspiel/hotel-der-loewe-leogang-2-naechte-5360/": {
 "checked": "2026-12-17T01:48Z",
@@ -70464,7 +70582,8 @@
 "action": "https://www.abendzeitung-muenchen.de/suche/",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/koos-hotel-muenchen-2-naechte-zu-zweit-5361/": {
 "checked": "2026-12-17T01:49Z",
@@ -70521,7 +70640,8 @@
 "action": "https://www.abendzeitung-muenchen.de/suche/",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/mondi-resort-oberstaufen-familie-5362/": {
 "checked": "2026-12-17T01:49Z",
@@ -70578,7 +70698,8 @@
 "action": "https://www.abendzeitung-muenchen.de/suche/",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/ensana-fuerstenhof-2-naechte-wellness-5363/": {
 "checked": "2026-12-17T01:49Z",
@@ -70635,7 +70756,8 @@
 "action": "https://www.abendzeitung-muenchen.de/suche/",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/iglu-nacht-auf-der-zugspitze-5364/": {
 "checked": "2026-12-17T01:49Z",
@@ -70692,7 +70814,8 @@
 "action": "https://www.abendzeitung-muenchen.de/suche/",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/bio-berghotel-ifenblick-2-naechte-5365/": {
 "checked": "2026-12-17T01:49Z",
@@ -70749,7 +70872,8 @@
 "action": "https://www.abendzeitung-muenchen.de/suche/",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/carasana-adventskalender-baden-baden-5484/": {
 "checked": "2026-12-17T01:49Z",
@@ -70805,7 +70929,8 @@
 "phone_field": false,
 "title_org": "Adventskalender | » Caracalla Therme",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/aida-gutschein-5-000-im-haribo-kalender-5497/": {
 "checked": "2026-12-17T01:49Z",
@@ -70851,7 +70976,8 @@
 "phone_field": false,
 "title_org": "HARIBO Adventskalender",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/kreuzfahrtberater-adventskalender-5679/": {
 "checked": "2026-12-17T01:49Z",
@@ -151842,6 +151968,506 @@
 "phone_field": false,
 "title_org": "Adventskalender 2026 Tag 20 – Revell Hogwarts Castle gewinnen",
 "formular": null,
+"bf": 7
+},
+"https://www.4kleeblatt.de/leben-erziehen-gewinnspiel-philips-oneup-gewinnen/": {
+"checked": "2026-12-20T17:21Z",
+"read": [
+"https://www.4kleeblatt.de/leben-erziehen-gewinnspiel-philips-oneup-gewinnen/",
+"https://www.leben-und-erziehen.de/gewinnspiele/21-dezember-adventskalender-tuerchen-15837.html"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": 180,
+"org_url": "https://www.leben-und-erziehen.de/gewinnspiele/21-dezember-adventskalender-tuerchen-15837.html",
+"terms_url": null,
+"ev": {},
+"deadline": "2026-12-21",
+"deadline_satz": "Teilnahmeschluss 21.12.2026 · 2 × Philips OneUp (180 €).",
+"org_name": null,
+"imprint": false,
+"privacy": false,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "21. Dezember: Gewinne einen elektrischen Wischmopp OneUp von Philips!",
+"formular": null,
+"bf": 7
+},
+"https://www.4kleeblatt.de/leben-erziehen-gewinnspiel-make-up-paket-gewinnen/": {
+"checked": "2026-12-20T17:21Z",
+"read": [
+"https://www.4kleeblatt.de/leben-erziehen-gewinnspiel-make-up-paket-gewinnen/",
+"https://www.leben-und-erziehen.de/gewinnspiele/22-dezember-adventskalender-tuerchen-15838.html"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.leben-und-erziehen.de/gewinnspiele/22-dezember-adventskalender-tuerchen-15838.html",
+"terms_url": null,
+"ev": {},
+"deadline": "2026-12-22",
+"deadline_satz": "Teilnahmeschluss 22.12.2026 · 3 × SHEGLAM Make-up-Paket (je ca.",
+"org_name": null,
+"imprint": false,
+"privacy": false,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Türchen 22: Festtags-Glam für Mamas – gewinnt eines von drei Make-up-Paketen von SHEGLAM!",
+"formular": null,
+"bf": 7
+},
+"https://www.4kleeblatt.de/mytischtennis-gewinnspiel-joola-schlaeger-gewinnen/": {
+"checked": "2026-12-20T17:21Z",
+"read": [
+"https://www.4kleeblatt.de/mytischtennis-gewinnspiel-joola-schlaeger-gewinnen/"
+],
+"errors": [
+"Aktion: HTTP 429"
+],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": null,
+"terms_url": null,
+"ev": {},
+"deadline": "2026-12-31",
+"deadline_satz": "Teilnahmeschluss 31.12.2026 · 1 × JOOLA-Schläger mit Belägen + Tagespreise.",
+"org_name": null,
+"imprint": false,
+"privacy": false,
+"https": false,
+"form": false,
+"phone_field": false,
+"title_org": null,
+"formular": null,
+"bf": 7
+},
+"https://www.4kleeblatt.de/food-and-travel-gewinnspiel-wellness-auszeit-gewinnen/": {
+"checked": "2026-12-20T17:21Z",
+"read": [
+"https://www.4kleeblatt.de/food-and-travel-gewinnspiel-wellness-auszeit-gewinnen/",
+"https://www.foodandtravelgermany.de/gewinnspiele/competition/gewinnen-sie-drei-uebernachtungen-im-naturresort-spa-schindelbruch"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.foodandtravelgermany.de/gewinnspiele/competition/gewinnen-sie-drei-uebernachtungen-im-naturresort-spa-schindelbruch",
+"terms_url": null,
+"ev": {},
+"deadline": "2026-12-31",
+"deadline_satz": "Teilnahmeschluss 31.12.2026 · 1 × 3 Übernachtungen für 2 Personen mit Gourmet-Dinner.",
+"org_name": null,
+"imprint": false,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "GEWINNEN Sie einen genussvollen Aufenthalt im Naturresort & Spa Schindelbruch | Food and Travel Magazine DE",
+"formular": {
+"felder": [
+"email",
+"vorname",
+"nachname",
+"text"
+],
+"pflicht": 4,
+"checkboxen": [
+{
+"text": "Sie können sich jederzeit abmelden, indem Sie auf den Link in der Fußzeile unserer E-Mails klicken.",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://foodandtravelgermany.us22.list-manage.com/subscribe/post-json?u=6a88e129eb8783c91cc818c97&id=1ffe20708c&v_id=31&f_id=0040c2e1f0",
+"form_id": "mc-embedded-subscribe-form",
+"aufwand": "mittel"
+},
+"bf": 7
+},
+"https://www.4kleeblatt.de/genussmaenner-de-gewinnspiel-klipsch-lautsprecher-gewinnen/": {
+"checked": "2026-12-20T17:21Z",
+"read": [
+"https://www.4kleeblatt.de/genussmaenner-de-gewinnspiel-klipsch-lautsprecher-gewinnen/",
+"https://genussmaenner.de/aid=93018.phtml"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://genussmaenner.de/aid=93018.phtml",
+"terms_url": null,
+"ev": {},
+"deadline": "2027-01-01",
+"deadline_satz": "Teilnahmeschluss 01.01.2027 · 1 × Klipsch Nashville (129 €).",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Weihnachtsgeschenke mit besonderem Sound von Klipsch und Onkyo | Gewinnspiele | genussmaenner.de",
+"formular": null,
+"bf": 7
+},
+"https://gewinnspiellotse.de/audio-stereoplay-gewinnspiel-leserwahl-75000-euro/": {
+"checked": "2026-12-20T17:21Z",
+"read": [
+"https://gewinnspiellotse.de/audio-stereoplay-gewinnspiel-leserwahl-75000-euro/",
+"https://www.connect.de/bildergalerie/leserwahl-audio-stereoplay-2027-hifi-175000-euro-gewinnspiel-alle-preise-3214213.html",
+"https://www.connect.de/ratgeber/leserwahl-audio-stereoplay-2027-preise-gesamtwert-75000-euro-hifi-3214216.html"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": 75000,
+"org_url": "https://www.connect.de/bildergalerie/leserwahl-audio-stereoplay-2027-hifi-175000-euro-gewinnspiel-alle-preise-3214213.html",
+"terms_url": "https://www.connect.de/ratgeber/leserwahl-audio-stereoplay-2027-preise-gesamtwert-75000-euro-hifi-3214216.html",
+"ev": {
+"post": {
+"satz": "Teilnehmer müssen sich zur Teilnahme online registrieren, dabei Vor- und Nachnamen sowie E-Mail-Adresse angeben oder eine Postkarte einsenden und dabei eine Absender- und E-Mail-Adresse angeben.",
+"aus": "Bedingungen"
+},
+"age": {
+"satz": "Teilnahmeberechtigt sind alle volljährigen Personen außer Mitarbeiter der beteiligten Firmen und deren Angehörige.",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2027-01-11",
+"deadline_satz": "Das Gewinnspiel beginnt am 06.11.2026 und endet mit Teilnahmeschluss am 11.01.2027 .",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Leserwahl AUDIO+stereoplay 2027: Das können Sie gewinnen - connect",
+"formular": null,
+"bf": 7
+},
+"https://gewinnspiellotse.de/mastercard-gewinnspiel-mini-aceman-mediamarkt-saturn/": {
+"checked": "2026-12-20T17:21Z",
+"read": [
+"https://gewinnspiellotse.de/mastercard-gewinnspiel-mini-aceman-mediamarkt-saturn/",
+"https://www.saturn.de/de/specials/mastercard-click-to-pay",
+"https://www.saturn.de/de/legal/teilnahmebedingungen-my-saturn+"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": 500,
+"org_url": "https://www.saturn.de/de/specials/mastercard-click-to-pay",
+"terms_url": "https://www.saturn.de/de/legal/teilnahmebedingungen-my-saturn+",
+"ev": {
+"login": {
+"satz": "Registrierung beim Ausrichter der Aktion erforderlich.",
+"aus": "Bedingungen"
+},
+"de": {
+"satz": "Lebensjahr vollendet und einen Wohnsitz in Deutschland haben.",
+"aus": "Bedingungen"
+},
+"post": {
+"satz": "Rückgabe ohne Angabe von Gründen möglich, per Post an MediaMarktSaturn Logistik Erfurt GmbH, Bei den Froschäckern 300, 99098 Erfurt, oder in jedem deutschen MediaMarkt oder Saturn-Markt; zur Fristwahrung genügt die rech…",
+"aus": "Bedingungen"
+},
+"age": {
+"satz": "Gültig für volljährige Verbraucher mit Wohnsitz in Deutschland, gültigem Personalausweis oder Reisepass (Nicht-EU-Bürger i.",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2026-12-21",
+"deadline_satz": "Bis 21.12., bestellen – pünktlich zum Fest geliefert¹¹. aktuelle Seite: Teilnahmebedingungen mySaturn+ Deutschland.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Mastercard Click to Pay Gewinnspiel | Saturn",
+"formular": null,
+"bf": 7
+},
+"https://gewinnspiellotse.de/famila-gewinnspiel-iphone-17-rudergeraet-fibo/": {
+"checked": "2026-12-20T17:21Z",
+"read": [
+"https://gewinnspiellotse.de/famila-gewinnspiel-iphone-17-rudergeraet-fibo/",
+"https://www.famila-nordost.de/gewinnspiel/sport/",
+"https://www.famila-nordost.de/gewinnspiel/sport/"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.famila-nordost.de/gewinnspiel/sport/",
+"terms_url": "https://www.famila-nordost.de/gewinnspiel/sport/",
+"ev": {
+"free": {
+"satz": "Die Teilnahme ist kostenlos und unabhängig von einem Einkauf.",
+"aus": "Bedingungen"
+},
+"post": {
+"satz": "Der Versand der Tickets erfolgt kostenfrei per Post.",
+"aus": "Bedingungen"
+},
+"age": {
+"satz": "Teilnehmen dürfen alle Personen ab 18 Jahren, ausgenommen Mitarbeiter aller beteiligten Unternehmen sowie ihre Angehörigen.",
+"aus": "Bedingungen"
+},
+"freq_once": {
+"satz": "Pro Person ist nur eine Teilnahme zulässig.",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2027-01-23",
+"deadline_satz": "Noch 34 Tage · Läuft bis 23.01.2027 .",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Gewinnspiel famila Sport | famila Nordost",
+"formular": {
+"felder": [
+"anrede",
+"text",
+"vorname",
+"nachname"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Ich habe die Datenschutzbestimmungen gelesen und akzeptiere diese.*",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://login.mailingwork.de/optin/optin/execute",
+"form_id": "optin_form",
+"aufwand": "gering"
+},
+"bf": 7
+},
+"https://www.4kleeblatt.de/lecker-gewinnspiel-hotelauszeit-fuer-zwei-gewinnen/": {
+"checked": "2026-12-20T17:21Z",
+"read": [
+"https://www.4kleeblatt.de/lecker-gewinnspiel-hotelauszeit-fuer-zwei-gewinnen/",
+"https://www.lecker.de/gewinnspiele/ein-ort-zum-durchatmen-und-krafttanken"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.lecker.de/gewinnspiele/ein-ort-zum-durchatmen-und-krafttanken",
+"terms_url": null,
+"ev": {
+"de": {
+"satz": "Wer darf mitmachen über 18 Jahre, Wohnsitz in Deutschland .",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-01-30",
+"deadline_satz": "Teilnahmeschluss 30.01.2027 · 1 × 3 Nächte für 2 im Hotel Lindenwirt (1.360 €).",
+"org_name": null,
+"imprint": false,
+"privacy": false,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": null,
+"formular": null,
+"bf": 7
+},
+"https://www.4kleeblatt.de/klack-gewinnspiel-dm-gutschein-gewinnen/": {
+"checked": "2026-12-20T17:21Z",
+"read": [
+"https://www.4kleeblatt.de/klack-gewinnspiel-dm-gutschein-gewinnen/",
+"https://www.funke.fun/gewinnspiele/klack/detail-17"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.funke.fun/gewinnspiele/klack/detail-17",
+"terms_url": null,
+"ev": {
+"de": {
+"satz": "Wer darf mitmachen ab 18 Jahren, Wohnsitz in Deutschland .",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Die Teilnahme ist nur aus Deutschland und für Teilnehmer ab 18 Jahren möglich.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-02-05",
+"deadline_satz": "Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 05.02.2027, 23:59 Uhr .",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Gewinnspiel: Deine Chance auf strahlend weiße Zähne – dein Leben lang! | Klack",
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"bf": 7
+},
+"https://www.4kleeblatt.de/braut-de-gewinnspiel-malediven-woche-gewinnen/": {
+"checked": "2026-12-20T17:21Z",
+"read": [
+"https://www.4kleeblatt.de/braut-de-gewinnspiel-malediven-woche-gewinnen/",
+"https://braut.de/mehr-als-zweisamkeit/"
+],
+"errors": [
+"Bedingungen: kein HTML (application/pdf)"
+],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://braut.de/mehr-als-zweisamkeit/",
+"terms_url": null,
+"ev": {},
+"deadline": "2027-02-26",
+"deadline_satz": "Einsendeschluss ist der 26.02.2027.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Mehr als Zweisamkeit - Heiraten mit braut.de",
+"formular": null,
+"bf": 7
+},
+"https://www.4kleeblatt.de/braut-de-gewinnspiel-saint-lucia-reise-gewinnen/": {
+"checked": "2026-12-20T17:21Z",
+"read": [
+"https://www.4kleeblatt.de/braut-de-gewinnspiel-saint-lucia-reise-gewinnen/",
+"https://braut.de/gewinnt-eure-traum-hochzeitsreise-nach-saint-lucia/"
+],
+"errors": [
+"Bedingungen: kein HTML (application/pdf)"
+],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://braut.de/gewinnt-eure-traum-hochzeitsreise-nach-saint-lucia/",
+"terms_url": null,
+"ev": {},
+"deadline": "2027-03-26",
+"deadline_satz": "Teilnahmeschluss 26.03.2027 · 1 × 7 Nächte Saint Lucia für 2 (ohne Flug).",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Gewinnt eure Traum-Hochzeitsreise nach Saint Lucia - Heiraten mit braut.de",
+"formular": null,
+"bf": 7
+},
+"https://www.4kleeblatt.de/dcs-touristik-gewinnspiel-kreuzfahrt-fuer-zwei-gewinnen/": {
+"checked": "2026-12-20T17:21Z",
+"read": [
+"https://www.4kleeblatt.de/dcs-touristik-gewinnspiel-kreuzfahrt-fuer-zwei-gewinnen/",
+"https://dcs.travel/gewinnspiel"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://dcs.travel/gewinnspiel",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Ja, ich möchte den kostenfreien Newsletter von Schiffsreisen & mehr Passau abonnieren und einen 30 € Reisegutschein erhalten (einlösbar in der Saison 2027 bei DCS-Touristik GmbH ab einer Reisedauer von 3 Tagen).",
+"aus": "Aktionsseite"
+},
+"age": {
+"satz": "Absenden. * Diese Eingaben sind erforderlich. ** Teilnahme ab 18 Jahren, ausgenommen sind Mitarbeiter von Schiffsreisen & mehr sowie deren Verwandte und Angehörige.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-03-31",
+"deadline_satz": "Der Teilnahmezeitraum ist vom 01.11.2026 bis 31.03.2027.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": true,
+"title_org": "Gewinnspiel | DCS-Touristik",
+"formular": {
+"felder": [
+"anrede",
+"vorname",
+"nachname",
+"strasse",
+"plz",
+"ort",
+"email",
+"telefon",
+"geburtsdatum"
+],
+"pflicht": 12,
+"checkboxen": [
+{
+"text": "Ich willige in die Nutzung meiner Daten gemäß der Datenschutzerklärung des Schiffsreisen & mehr ein.",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "Absenden",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "contact-form",
+"aufwand": "hoch"
+},
 "bf": 7
 }
 }

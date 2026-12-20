@@ -1,13 +1,953 @@
 {
 "schema": 1,
-"updated": "2026-12-20T12:10:54Z",
-"count": 2427,
+"updated": "2026-12-20T17:19:30Z",
+"count": 2440,
 "urteile": {
-"ok": 1226,
-"raus": 618,
-"unklar": 583
+"ok": 1232,
+"unklar": 588,
+"raus": 620
 },
 "cards": [
+{
+"link": "https://www.4kleeblatt.de/genussmaenner-de-gewinnspiel-klipsch-lautsprecher-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-20T17:19:30Z",
+"title": "genussmaenner.de Gewinnspiel: Klipsch-Lautsprecher Nashville gewinnen",
+"summary": "Teilnahmeschluss 01.01.2027 · 1 × Klipsch Nashville (129 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://genussmaenner.de/aid=93018.phtml",
+"terms_url": null,
+"domain": "genussmaenner.de",
+"page_title": "Weihnachtsgeschenke mit besonderem Sound von Klipsch und Onkyo | Gewinnspiele | genussmaenner.de",
+"prize": "Klipsch-Lautsprecher Nashville – 1 × Klipsch Nashville (129 €)",
+"cat": "Technik & Elektronik",
+"value": 129,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-01-01",
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss 01.01.2027 · 1 × Klipsch Nashville (129 €)."
+],
+"read": [
+"https://www.4kleeblatt.de/genussmaenner-de-gewinnspiel-klipsch-lautsprecher-gewinnen/",
+"https://genussmaenner.de/aid=93018.phtml"
+],
+"errors": [],
+"checked": "2026-12-20T17:21Z",
+"org_memory": {
+"gesehen": 11,
+"ok": 9,
+"raus": 1
+}
+},
+{
+"link": "https://www.4kleeblatt.de/mytischtennis-gewinnspiel-joola-schlaeger-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-20T17:19:30Z",
+"title": "myTischtennis Gewinnspiel: JOOLA-Schläger und Tischtennis-Preise gewinnen",
+"summary": "Teilnahmeschluss 31.12.2026 · 1 × JOOLA-Schläger mit Belägen + Tagespreise.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Veranstalterseite nicht gelesen",
+"Teilnahme aus Deutschland nicht belegt",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": null,
+"terms_url": null,
+"domain": null,
+"page_title": null,
+"prize": "JOOLA-Schläger und Tischtennis-Preise – 1 × JOOLA-Schläger mit Belägen + Tagespreise",
+"cat": "Reisen, Urlaub & Hotel",
+"value": null,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2026-12-31",
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": false,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss 31.12.2026 · 1 × JOOLA-Schläger mit Belägen + Tagespreise."
+],
+"read": [
+"https://www.4kleeblatt.de/mytischtennis-gewinnspiel-joola-schlaeger-gewinnen/"
+],
+"errors": [
+"Aktion: HTTP 429"
+],
+"checked": "2026-12-20T17:21Z",
+"org_memory": null
+},
+{
+"link": "https://gewinnspiellotse.de/mastercard-gewinnspiel-mini-aceman-mediamarkt-saturn/",
+"source": "gewinnspiellotse.de",
+"first_seen": "2026-12-20T17:19:30Z",
+"title": "Mastercard Gewinnspiel: MINI JCW Aceman E und 500-€-Gutscheine gewinnen",
+"summary": "Beim Mastercard Gewinnspiel kannst du einen MINI JCW Aceman E oder 500-€-Gutscheine gewinnen. Teilnahme bis 19.01.2027. Der Beitrag Mastercard Gewinnspiel: MINI JCW Aceman E und 500-€-Gutscheine gewinnen erschien zuerst…",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "raus",
+"why": [
+"Konto nötig"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://www.saturn.de/de/specials/mastercard-click-to-pay",
+"terms_url": "https://www.saturn.de/de/legal/teilnahmebedingungen-my-saturn+",
+"domain": "saturn.de",
+"page_title": "Mastercard Click to Pay Gewinnspiel | Saturn",
+"prize": "MINI JCW Aceman E und 500-€-Gutscheine",
+"cat": "Einkaufsgutscheine",
+"value": 500,
+"count": null,
+"about": "Beim Mastercard Gewinnspiel kannst du einen MINI JCW Aceman E oder 500-€-Gutscheine gewinnen. Teilnahme bis 19.01.2027.",
+"ort": null,
+"deadline": "2026-12-21",
+"method": "post",
+"minAge": 18,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "ja",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"login (Bedingungen): Registrierung beim Ausrichter der Aktion erforderlich.",
+"post (Bedingungen): Rückgabe ohne Angabe von Gründen möglich, per Post an MediaMarktSaturn Logistik Erfurt GmbH, Bei den Froschäckern 300, 99098 Erfurt, oder in jedem deutschen MediaMarkt oder Saturn-Markt; zur Fristwahrung genügt die rech…",
+"Frist: Bis 21.12., bestellen – pünktlich zum Fest geliefert¹¹. aktuelle Seite: Teilnahmebedingungen mySaturn+ Deutschland."
+],
+"read": [
+"https://gewinnspiellotse.de/mastercard-gewinnspiel-mini-aceman-mediamarkt-saturn/",
+"https://www.saturn.de/de/specials/mastercard-click-to-pay",
+"https://www.saturn.de/de/legal/teilnahmebedingungen-my-saturn+"
+],
+"errors": [],
+"checked": "2026-12-20T17:21Z",
+"org_memory": {
+"gesehen": 2,
+"ok": 0,
+"raus": 2
+}
+},
+{
+"link": "https://gewinnspiellotse.de/audio-stereoplay-gewinnspiel-leserwahl-75000-euro/",
+"source": "gewinnspiellotse.de",
+"first_seen": "2026-12-20T17:19:30Z",
+"title": "AUDIO+stereoplay Gewinnspiel: HiFi-Preise im Wert von 75.000 € gewinnen",
+"summary": "Beim AUDIO+stereoplay Gewinnspiel warten HiFi-Geräte im Gesamtwert von 75.000 €. Kostenlos abstimmen bis 11.01.2027. Der Beitrag AUDIO+stereoplay Gewinnspiel: HiFi-Preise im Wert von 75.000 € gewinnen erschien zuerst au…",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.connect.de/bildergalerie/leserwahl-audio-stereoplay-2027-hifi-175000-euro-gewinnspiel-alle-preise-3214213.html",
+"terms_url": "https://www.connect.de/ratgeber/leserwahl-audio-stereoplay-2027-preise-gesamtwert-75000-euro-hifi-3214216.html",
+"domain": "connect.de",
+"page_title": "Leserwahl AUDIO+stereoplay 2027: Das können Sie gewinnen - connect",
+"prize": "HiFi-Preise im Wert von 75.000 €",
+"cat": "Reisen, Urlaub & Hotel",
+"value": 75000,
+"count": null,
+"about": "Beim AUDIO+stereoplay Gewinnspiel warten HiFi-Geräte im Gesamtwert von 75.000 €. Kostenlos abstimmen bis 11.01.2027.",
+"ort": null,
+"deadline": "2027-01-11",
+"method": "post",
+"minAge": 18,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"post (Bedingungen): Teilnehmer müssen sich zur Teilnahme online registrieren, dabei Vor- und Nachnamen sowie E-Mail-Adresse angeben oder eine Postkarte einsenden und dabei eine Absender- und E-Mail-Adresse angeben.",
+"Frist: Das Gewinnspiel beginnt am 06.11.2026 und endet mit Teilnahmeschluss am 11.01.2027 ."
+],
+"read": [
+"https://gewinnspiellotse.de/audio-stereoplay-gewinnspiel-leserwahl-75000-euro/",
+"https://www.connect.de/bildergalerie/leserwahl-audio-stereoplay-2027-hifi-175000-euro-gewinnspiel-alle-preise-3214213.html",
+"https://www.connect.de/ratgeber/leserwahl-audio-stereoplay-2027-preise-gesamtwert-75000-euro-hifi-3214216.html"
+],
+"errors": [],
+"checked": "2026-12-20T17:21Z",
+"org_memory": {
+"gesehen": 4,
+"ok": 1,
+"raus": 1
+}
+},
+{
+"link": "https://gewinnspiellotse.de/famila-gewinnspiel-iphone-17-rudergeraet-fibo/",
+"source": "gewinnspiellotse.de",
+"first_seen": "2026-12-20T17:19:30Z",
+"title": "famila Gewinnspiel: 6 iPhone 17, Rudergerät und FIBO-Tickets gewinnen",
+"summary": "Beim famila Gewinnspiel warten 6 iPhone 17, ein Concept2-Rudergerät und FIBO-Tickets. Kostenlos teilnehmen bis 23.01.2027. Der Beitrag famila Gewinnspiel: 6 iPhone 17, Rudergerät und FIBO-Tickets gewinnen erschien zuers…",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Teilnahme aus Deutschland nicht belegt"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://www.famila-nordost.de/gewinnspiel/sport/",
+"terms_url": "https://www.famila-nordost.de/gewinnspiel/sport/",
+"domain": "famila-nordost.de",
+"page_title": "Gewinnspiel famila Sport | famila Nordost",
+"prize": "6 iPhone 17, Rudergerät und FIBO-Tickets",
+"cat": "Technik & Elektronik",
+"value": null,
+"count": null,
+"about": "Beim famila Gewinnspiel warten 6 iPhone 17, ein Concept2-Rudergerät und FIBO-Tickets. Kostenlos teilnehmen bis 23.01.2027.",
+"ort": null,
+"deadline": "2027-01-23",
+"method": "webformular",
+"minAge": 18,
+"de": "unbekannt",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "einmalig",
+"freq_satz": "Pro Person ist nur eine Teilnahme zulässig.",
+"formular": {
+"felder": [
+"anrede",
+"text",
+"vorname",
+"nachname"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Ich habe die Datenschutzbestimmungen gelesen und akzeptiere diese.*",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://login.mailingwork.de/optin/optin/execute",
+"form_id": "optin_form",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"post (Bedingungen): Der Versand der Tickets erfolgt kostenfrei per Post.",
+"Frist: Noch 34 Tage · Läuft bis 23.01.2027 ."
+],
+"read": [
+"https://gewinnspiellotse.de/famila-gewinnspiel-iphone-17-rudergeraet-fibo/",
+"https://www.famila-nordost.de/gewinnspiel/sport/",
+"https://www.famila-nordost.de/gewinnspiel/sport/"
+],
+"errors": [],
+"checked": "2026-12-20T17:21Z",
+"org_memory": {
+"gesehen": 2,
+"ok": 1,
+"raus": 0
+}
+},
+{
+"link": "https://www.4kleeblatt.de/klack-gewinnspiel-dm-gutschein-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-20T17:19:30Z",
+"title": "KLACK Gewinnspiel: dm-Gutschein über 50 Euro und PERLWEISS-Paket gewinnen",
+"summary": "Teilnahmeschluss 05.02.2027 · 5 × dm-Gutschein (je 50 €) und Produktpakete.",
+"also": [],
+"flags": [
+"thema_konflikt"
+],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.funke.fun/gewinnspiele/klack/detail-17",
+"terms_url": null,
+"domain": "funke.fun",
+"page_title": "Gewinnspiel: Deine Chance auf strahlend weiße Zähne – dein Leben lang! | Klack",
+"prize": "dm-Gutschein über 50 Euro und PERLWEISS-Paket – 5 × dm-Gutschein (je 50 €) und Produktpakete",
+"cat": "Einkaufsgutscheine",
+"value": 50,
+"count": 5,
+"about": null,
+"ort": null,
+"deadline": "2027-02-05",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 05.02.2027, 23:59 Uhr ."
+],
+"read": [
+"https://www.4kleeblatt.de/klack-gewinnspiel-dm-gutschein-gewinnen/",
+"https://www.funke.fun/gewinnspiele/klack/detail-17"
+],
+"errors": [],
+"checked": "2026-12-20T17:21Z",
+"org_memory": {
+"gesehen": 52,
+"ok": 17,
+"raus": 4
+}
+},
+{
+"link": "https://www.4kleeblatt.de/lecker-gewinnspiel-hotelauszeit-fuer-zwei-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-20T17:19:30Z",
+"title": "LECKER Gewinnspiel: Hotelauszeit für zwei im Wert von 1.360 Euro gewinnen",
+"summary": "Teilnahmeschluss 30.01.2027 · 1 × 3 Nächte für 2 im Hotel Lindenwirt (1.360 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Veranstalter bewährt (12 von 26 Aktionen unauffällig)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.lecker.de/gewinnspiele/ein-ort-zum-durchatmen-und-krafttanken",
+"terms_url": null,
+"domain": "lecker.de",
+"page_title": null,
+"prize": "Hotelauszeit für zwei im Wert von 1.360 Euro – 1 × 3 Nächte für 2 im Hotel Lindenwirt (1.360 €)",
+"cat": "Reisen, Urlaub & Hotel",
+"value": 1360,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-01-30",
+"method": null,
+"minAge": null,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss 30.01.2027 · 1 × 3 Nächte für 2 im Hotel Lindenwirt (1.360 €)."
+],
+"read": [
+"https://www.4kleeblatt.de/lecker-gewinnspiel-hotelauszeit-fuer-zwei-gewinnen/",
+"https://www.lecker.de/gewinnspiele/ein-ort-zum-durchatmen-und-krafttanken"
+],
+"errors": [],
+"checked": "2026-12-20T17:21Z",
+"org_memory": {
+"gesehen": 26,
+"ok": 12,
+"raus": 0
+},
+"aus_gedaechtnis": true
+},
+{
+"link": "https://www.4kleeblatt.de/leben-erziehen-gewinnspiel-make-up-paket-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-20T17:19:30Z",
+"title": "Leben & erziehen Gewinnspiel: Make-up-Paket von SHEGLAM im Wert von rund 130 Euro gewinnen",
+"summary": "Teilnahmeschluss 22.12.2026 · 3 × SHEGLAM Make-up-Paket (je ca. 130 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Teilnahme aus Deutschland nicht belegt",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://www.leben-und-erziehen.de/gewinnspiele/22-dezember-adventskalender-tuerchen-15838.html",
+"terms_url": null,
+"domain": "leben-und-erziehen.de",
+"page_title": "Türchen 22: Festtags-Glam für Mamas – gewinnt eines von drei Make-up-Paketen von SHEGLAM!",
+"prize": "Make-up-Paket von SHEGLAM im Wert von rund 130 Euro – 3 × SHEGLAM Make-up-Paket (je ca. 130 €)",
+"cat": "Familienerlebnisse",
+"value": 130,
+"count": 3,
+"about": null,
+"ort": null,
+"deadline": "2026-12-22",
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss 22.12.2026 · 3 × SHEGLAM Make-up-Paket (je ca."
+],
+"read": [
+"https://www.4kleeblatt.de/leben-erziehen-gewinnspiel-make-up-paket-gewinnen/",
+"https://www.leben-und-erziehen.de/gewinnspiele/22-dezember-adventskalender-tuerchen-15838.html"
+],
+"errors": [],
+"checked": "2026-12-20T17:21Z",
+"org_memory": {
+"gesehen": 4,
+"ok": 1,
+"raus": 0
+}
+},
+{
+"link": "https://www.4kleeblatt.de/leben-erziehen-gewinnspiel-philips-oneup-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-20T17:19:30Z",
+"title": "Leben & erziehen Gewinnspiel: Philips OneUp Wischmopp im Wert von 180 Euro gewinnen",
+"summary": "Teilnahmeschluss 21.12.2026 · 2 × Philips OneUp (180 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Teilnahme aus Deutschland nicht belegt",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://www.leben-und-erziehen.de/gewinnspiele/21-dezember-adventskalender-tuerchen-15837.html",
+"terms_url": null,
+"domain": "leben-und-erziehen.de",
+"page_title": "21. Dezember: Gewinne einen elektrischen Wischmopp OneUp von Philips!",
+"prize": "Philips OneUp Wischmopp im Wert von 180 Euro – 2 × Philips OneUp (180 €)",
+"cat": "Familienerlebnisse",
+"value": 180,
+"count": 2,
+"about": null,
+"ort": null,
+"deadline": "2026-12-21",
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss 21.12.2026 · 2 × Philips OneUp (180 €)."
+],
+"read": [
+"https://www.4kleeblatt.de/leben-erziehen-gewinnspiel-philips-oneup-gewinnen/",
+"https://www.leben-und-erziehen.de/gewinnspiele/21-dezember-adventskalender-tuerchen-15837.html"
+],
+"errors": [],
+"checked": "2026-12-20T17:21Z",
+"org_memory": {
+"gesehen": 4,
+"ok": 1,
+"raus": 0
+}
+},
+{
+"link": "https://www.4kleeblatt.de/food-and-travel-gewinnspiel-wellness-auszeit-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-20T17:19:30Z",
+"title": "Food and Travel Gewinnspiel: Drei Nächte im Naturresort Schindelbruch gewinnen",
+"summary": "Teilnahmeschluss 31.12.2026 · 1 × 3 Übernachtungen für 2 Personen mit Gourmet-Dinner.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Teilnahme aus Deutschland nicht belegt",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://www.foodandtravelgermany.de/gewinnspiele/competition/gewinnen-sie-drei-uebernachtungen-im-naturresort-spa-schindelbruch",
+"terms_url": null,
+"domain": "foodandtravelgermany.de",
+"page_title": "GEWINNEN Sie einen genussvollen Aufenthalt im Naturresort & Spa Schindelbruch | Food and Travel Magazine DE",
+"prize": "Drei Nächte im Naturresort Schindelbruch – 1 × 3 Übernachtungen für 2 Personen mit Gourmet-Dinner",
+"cat": "Reisen, Urlaub & Hotel",
+"value": null,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2026-12-31",
+"method": "webformular",
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email",
+"vorname",
+"nachname",
+"text"
+],
+"pflicht": 4,
+"checkboxen": [
+{
+"text": "Sie können sich jederzeit abmelden, indem Sie auf den Link in der Fußzeile unserer E-Mails klicken.",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://foodandtravelgermany.us22.list-manage.com/subscribe/post-json?u=6a88e129eb8783c91cc818c97&id=1ffe20708c&v_id=31&f_id=0040c2e1f0",
+"form_id": "mc-embedded-subscribe-form",
+"aufwand": "mittel"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss 31.12.2026 · 1 × 3 Übernachtungen für 2 Personen mit Gourmet-Dinner."
+],
+"read": [
+"https://www.4kleeblatt.de/food-and-travel-gewinnspiel-wellness-auszeit-gewinnen/",
+"https://www.foodandtravelgermany.de/gewinnspiele/competition/gewinnen-sie-drei-uebernachtungen-im-naturresort-spa-schindelbruch"
+],
+"errors": [],
+"checked": "2026-12-20T17:21Z",
+"org_memory": {
+"gesehen": 1,
+"ok": 0,
+"raus": 0
+}
+},
+{
+"link": "https://www.4kleeblatt.de/dcs-touristik-gewinnspiel-kreuzfahrt-fuer-zwei-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-20T17:19:30Z",
+"title": "DCS Touristik Gewinnspiel: Kreuzfahrt für zwei Personen gewinnen",
+"summary": "Teilnahmeschluss 31.03.2027 · 3 × Kreuzfahrt für 2, 1 × Reisegutschein (50 €).",
+"also": [],
+"flags": [
+"thema_konflikt"
+],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Teilnahme aus Deutschland nicht belegt"
+],
+"warn": [
+"Telefonnummer evtl. Pflicht"
+],
+"schwach": false,
+"org": null,
+"org_url": "https://dcs.travel/gewinnspiel",
+"terms_url": null,
+"domain": "dcs.travel",
+"page_title": "Gewinnspiel | DCS-Touristik",
+"prize": "Kreuzfahrt für zwei Personen – 3 × Kreuzfahrt für 2, 1 × Reisegutschein (50 €)",
+"cat": "Reisen, Urlaub & Hotel",
+"value": 50,
+"count": 3,
+"about": null,
+"ort": null,
+"deadline": "2027-03-31",
+"method": "webformular",
+"minAge": 18,
+"de": "unbekannt",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"anrede",
+"vorname",
+"nachname",
+"strasse",
+"plz",
+"ort",
+"email",
+"telefon",
+"geburtsdatum"
+],
+"pflicht": 12,
+"checkboxen": [
+{
+"text": "Ich willige in die Nutzung meiner Daten gemäß der Datenschutzerklärung des Schiffsreisen & mehr ein.",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "Absenden",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "contact-form",
+"aufwand": "hoch"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Der Teilnahmezeitraum ist vom 01.11.2026 bis 31.03.2027."
+],
+"read": [
+"https://www.4kleeblatt.de/dcs-touristik-gewinnspiel-kreuzfahrt-fuer-zwei-gewinnen/",
+"https://dcs.travel/gewinnspiel"
+],
+"errors": [],
+"checked": "2026-12-20T17:21Z",
+"org_memory": {
+"gesehen": 2,
+"ok": 0,
+"raus": 0
+}
+},
+{
+"link": "https://www.4kleeblatt.de/braut-de-gewinnspiel-malediven-woche-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-20T17:19:30Z",
+"title": "braut.de Gewinnspiel: Eine Woche im ROBINSON NOONU auf den Malediven gewinnen",
+"summary": "Teilnahmeschluss 26.02.2027 · 1 × Woche im ROBINSON NOONU (Malediven).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://braut.de/mehr-als-zweisamkeit/",
+"terms_url": null,
+"domain": "braut.de",
+"page_title": "Mehr als Zweisamkeit - Heiraten mit braut.de",
+"prize": "Eine Woche im ROBINSON NOONU auf den Malediven – 1 × Woche im ROBINSON NOONU (Malediven)",
+"cat": "Familienerlebnisse",
+"value": null,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-02-26",
+"method": "webformular",
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Einsendeschluss ist der 26.02.2027."
+],
+"read": [
+"https://www.4kleeblatt.de/braut-de-gewinnspiel-malediven-woche-gewinnen/",
+"https://braut.de/mehr-als-zweisamkeit/"
+],
+"errors": [
+"Bedingungen: kein HTML (application/pdf)"
+],
+"checked": "2026-12-20T17:21Z",
+"org_memory": {
+"gesehen": 5,
+"ok": 2,
+"raus": 0
+}
+},
+{
+"link": "https://www.4kleeblatt.de/braut-de-gewinnspiel-saint-lucia-reise-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-20T17:19:30Z",
+"title": "braut.de Gewinnspiel: Hochzeitsreise nach Saint Lucia gewinnen",
+"summary": "Teilnahmeschluss 26.03.2027 · 1 × 7 Nächte Saint Lucia für 2 (ohne Flug).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://braut.de/gewinnt-eure-traum-hochzeitsreise-nach-saint-lucia/",
+"terms_url": null,
+"domain": "braut.de",
+"page_title": "Gewinnt eure Traum-Hochzeitsreise nach Saint Lucia - Heiraten mit braut.de",
+"prize": "Hochzeitsreise nach Saint Lucia – 1 × 7 Nächte Saint Lucia für 2 (ohne Flug)",
+"cat": "Reisen, Urlaub & Hotel",
+"value": null,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-03-26",
+"method": "webformular",
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss 26.03.2027 · 1 × 7 Nächte Saint Lucia für 2 (ohne Flug)."
+],
+"read": [
+"https://www.4kleeblatt.de/braut-de-gewinnspiel-saint-lucia-reise-gewinnen/",
+"https://braut.de/gewinnt-eure-traum-hochzeitsreise-nach-saint-lucia/"
+],
+"errors": [
+"Bedingungen: kein HTML (application/pdf)"
+],
+"checked": "2026-12-20T17:21Z",
+"org_memory": {
+"gesehen": 5,
+"ok": 2,
+"raus": 0
+}
+},
 {
 "link": "https://www.4kleeblatt.de/game7days-gewinnspiel-hogwarts-bausatz-gewinnen/",
 "source": "4kleeblatt.de",
@@ -3222,7 +4162,7 @@
 "errors": [],
 "checked": "2026-12-20T11:07Z",
 "org_memory": {
-"gesehen": 1,
+"gesehen": 2,
 "ok": 1,
 "raus": 0
 }
@@ -5795,7 +6735,7 @@
 "errors": [],
 "checked": "2026-12-19T19:07Z",
 "org_memory": {
-"gesehen": 2,
+"gesehen": 4,
 "ok": 1,
 "raus": 0
 }
@@ -5880,7 +6820,7 @@
 "errors": [],
 "checked": "2026-12-19T19:07Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -7203,7 +8143,7 @@
 "errors": [],
 "checked": "2026-12-19T09:13Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -21776,7 +22716,7 @@
 "errors": [],
 "checked": "2026-12-18T19:49Z",
 "org_memory": {
-"gesehen": 10,
+"gesehen": 11,
 "ok": 9,
 "raus": 1
 }
@@ -24382,7 +25322,7 @@
 "errors": [],
 "checked": "2026-12-18T19:52Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 12,
 "raus": 0
 }
@@ -24443,7 +25383,7 @@
 "errors": [],
 "checked": "2026-12-18T19:52Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 12,
 "raus": 0
 }
@@ -24797,7 +25737,7 @@
 "errors": [],
 "checked": "2026-12-18T19:52Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -24880,7 +25820,7 @@
 "errors": [],
 "checked": "2026-12-18T19:52Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -29132,7 +30072,7 @@
 "topic_drop": null,
 "verdict": "ok",
 "why": [
-"Veranstalter bewährt (12 von 25 Aktionen unauffällig)"
+"Veranstalter bewährt (12 von 26 Aktionen unauffällig)"
 ],
 "warn": [],
 "schwach": true,
@@ -29177,7 +30117,7 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 12,
 "raus": 0
 },
@@ -29644,7 +30584,7 @@
 "topic_drop": "Smartwatch & Wearables",
 "verdict": "ok",
 "why": [
-"Veranstalter bewährt (12 von 25 Aktionen unauffällig)"
+"Veranstalter bewährt (12 von 26 Aktionen unauffällig)"
 ],
 "warn": [],
 "schwach": true,
@@ -29691,7 +30631,7 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 12,
 "raus": 0
 },
@@ -32264,7 +33204,7 @@
 "errors": [],
 "checked": "2026-12-18T12:43Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -32678,7 +33618,7 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -33138,7 +34078,7 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 12,
 "raus": 0
 }
@@ -33465,7 +34405,7 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 12,
 "raus": 0
 }
@@ -33734,7 +34674,7 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 12,
 "raus": 0
 }
@@ -33997,7 +34937,7 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -42487,7 +43427,7 @@
 "errors": [],
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -51889,7 +52829,7 @@
 "errors": [],
 "checked": "2026-12-18T05:24Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 12,
 "raus": 0
 }
@@ -52094,7 +53034,7 @@
 "errors": [],
 "checked": "2026-12-18T05:25Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -53525,7 +54465,7 @@
 "errors": [],
 "checked": "2026-12-18T05:26Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -54121,7 +55061,7 @@
 "errors": [],
 "checked": "2026-12-18T05:26Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -54559,7 +55499,7 @@
 "errors": [],
 "checked": "2026-12-18T05:26Z",
 "org_memory": {
-"gesehen": 10,
+"gesehen": 11,
 "ok": 9,
 "raus": 1
 }
@@ -54823,7 +55763,7 @@
 "errors": [],
 "checked": "2026-12-18T05:26Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -54905,7 +55845,7 @@
 "errors": [],
 "checked": "2026-12-18T05:26Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -55174,7 +56114,7 @@
 "errors": [],
 "checked": "2026-12-18T05:27Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 12,
 "raus": 0
 }
@@ -55298,7 +56238,7 @@
 "errors": [],
 "checked": "2026-12-18T05:27Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 12,
 "raus": 0
 }
@@ -55469,7 +56409,7 @@
 "errors": [],
 "checked": "2026-12-18T05:27Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 12,
 "raus": 0
 }
@@ -55551,7 +56491,7 @@
 "errors": [],
 "checked": "2026-12-18T05:27Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -56233,7 +57173,7 @@
 "errors": [],
 "checked": "2026-12-17T22:06Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -58623,7 +59563,7 @@
 "errors": [],
 "checked": "2026-12-17T22:07Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -62315,7 +63255,7 @@
 "errors": [],
 "checked": "2026-12-17T22:11Z",
 "org_memory": {
-"gesehen": 2,
+"gesehen": 4,
 "ok": 1,
 "raus": 0
 }
@@ -62374,7 +63314,7 @@
 "errors": [],
 "checked": "2026-12-17T22:12Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 12,
 "raus": 0
 }
@@ -68319,7 +69259,7 @@
 "errors": [],
 "checked": "2026-12-17T17:56Z",
 "org_memory": {
-"gesehen": 3,
+"gesehen": 4,
 "ok": 1,
 "raus": 1
 }
@@ -69278,7 +70218,7 @@
 "errors": [],
 "checked": "2026-12-17T17:57Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -71171,7 +72111,7 @@
 "errors": [],
 "checked": "2026-12-17T17:59Z",
 "org_memory": {
-"gesehen": 10,
+"gesehen": 11,
 "ok": 9,
 "raus": 1
 }
@@ -80421,7 +81361,7 @@
 "errors": [],
 "checked": "2026-12-18T05:27Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -81897,7 +82837,7 @@
 ],
 "checked": "2026-12-17T09:48Z",
 "org_memory": {
-"gesehen": 3,
+"gesehen": 5,
 "ok": 2,
 "raus": 0
 }
@@ -82774,7 +83714,7 @@
 ],
 "checked": "2026-12-17T09:48Z",
 "org_memory": {
-"gesehen": 3,
+"gesehen": 5,
 "ok": 2,
 "raus": 0
 }
@@ -82937,7 +83877,7 @@
 "errors": [],
 "checked": "2026-12-17T09:48Z",
 "org_memory": {
-"gesehen": 1,
+"gesehen": 2,
 "ok": 0,
 "raus": 0
 }
@@ -91223,7 +92163,7 @@
 "page_title": "Gewinnspiel von EDEKA & Ferrero",
 "prize": "22× 5.000-€-Reisegutschein (EDEKA/Ferrero)",
 "cat": "Reisen, Urlaub & Hotel",
-"value": null,
+"value": 5000,
 "count": 22,
 "about": null,
 "ort": null,
@@ -91603,7 +92543,7 @@
 "page_title": "Eine Auszeit im Spa Hotel Děvin in der traditionsreichen Kurstadt Marienbad gewinnen | Abendzeitung München",
 "prize": "Spa Hotel Děvin: 700-Euro-Gutschein",
 "cat": "Reisen, Urlaub & Hotel",
-"value": null,
+"value": 700,
 "count": null,
 "about": null,
 "ort": null,
@@ -94311,7 +95251,7 @@
 "errors": [],
 "checked": "2026-12-17T01:51Z",
 "org_memory": {
-"gesehen": 3,
+"gesehen": 4,
 "ok": 1,
 "raus": 1
 }
@@ -106059,7 +106999,9 @@
 "first_seen": "2026-12-16T19:26:58Z",
 "title": "REWE-Ferrero: 6.500 Preise",
 "summary": "",
-"also": [],
+"also": [
+"https://www.kostenlos.de/rewe-ferrero-gewinnspiel"
+],
 "flags": [],
 "topic_drop": null,
 "verdict": "ok",
@@ -106310,7 +107252,7 @@
 "errors": [],
 "checked": "2026-12-16T19:30Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -108068,7 +109010,7 @@
 "errors": [],
 "checked": "2026-12-16T19:31Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -110349,7 +111291,7 @@
 "page_title": "Produkte bewerten und Gutschein gewinnen ▷ Jetzt mitmachen!",
 "prize": "Produkte bewerten und Gutschein",
 "cat": "Einkaufsgutscheine",
-"value": null,
+"value": 1000,
 "count": null,
 "about": null,
 "ort": null,
@@ -110924,7 +111866,9 @@
 "why": [
 "abgelaufen"
 ],
-"warn": [],
+"warn": [
+"Link führt nur zu den Teilnahmebedingungen"
+],
 "schwach": false,
 "org": "BIO COMPANY",
 "org_url": "https://www.biocompany.de/rechtliches/teilnahmebedingungen-gewinnspiel-bio-hotels-2026.html",
@@ -110953,12 +111897,27 @@
 },
 "ampel": "Gelb",
 "mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": null,
+"freq": "einmalig",
+"freq_satz": "Jede Person kann nur einmal gewinnen.",
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 1,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.biocompany.de/suchergebnisse.html",
+"form_id": "sitesearch",
+"aufwand": "gering"
+},
 "form_read": true,
 "lokal": false,
-"link_hinweis": null,
+"link_hinweis": "nur_bedingungen",
 "belege": [
 "Verzeichnis: Im Falle eines Gewinns werden der Name und die Postanschrift der Gewinner*innen an BIO HOTELS weitergegeben."
 ],
@@ -111083,7 +112042,8 @@
 "formular": {
 "felder": [
 "email",
-"text"
+"text",
+"nachname"
 ],
 "pflicht": 3,
 "checkboxen": [
@@ -111321,7 +112281,7 @@
 "page_title": "Birne Rouge",
 "prize": "EDEKA Birne Rouge: Wellness-Auszeit Bodensee",
 "cat": "Reisen, Urlaub & Hotel",
-"value": null,
+"value": 1000,
 "count": null,
 "about": null,
 "ort": null,
@@ -111367,7 +112327,7 @@
 "lokal": false,
 "link_hinweis": null,
 "belege": [
-"email (Aktionsseite): Deine Einwilligung kannst du jederzeit über den Abmeldelink am Ende des Newsletters oder via E-Mail an info@edeka.de widerrufen.",
+"email (Bedingungen): Deine Einwilligung kannst du jederzeit über den Abmeldelink am Ende des Newsletters oder via E-Mail an info@edeka.de widerrufen.",
 "Frist: Teilnahmeschluss 20.12.2026 ."
 ],
 "read": [
@@ -111959,7 +112919,7 @@
 "page_title": "Weihnachts-Gewinnspiel: Familienreise gewinnen - Kinder Tipps",
 "prize": "Familienreise",
 "cat": "Reisen, Urlaub & Hotel",
-"value": null,
+"value": 3500,
 "count": null,
 "about": null,
 "ort": null,
@@ -112310,7 +113270,7 @@
 "page_title": "Adventskalender 2026 ››› faehren.net Adventsgewinnspiele",
 "prize": "24 Preise bei faehren.net",
 "cat": "Reisen, Urlaub & Hotel",
-"value": null,
+"value": 1000,
 "count": 24,
 "about": null,
 "ort": null,
@@ -112372,7 +113332,7 @@
 "page_title": "Bahnland Bayern Adventskalender 2026 - BEG Adventskalender 2026",
 "prize": "Hotel- und DB-Gutschein bei Bahnland Bayern",
 "cat": "Reisen, Urlaub & Hotel",
-"value": null,
+"value": 750,
 "count": null,
 "about": null,
 "ort": null,
@@ -112633,7 +113593,7 @@
 "page_title": "Weihnachtsgewinnspiel – Ostseebad Trassenheide",
 "prize": "Urlaubsgutschein in Trassenheide",
 "cat": "Reisen, Urlaub & Hotel",
-"value": null,
+"value": 5163,
 "count": null,
 "about": null,
 "ort": null,
@@ -113139,7 +114099,7 @@
 "belege": [
 "social_alt (Aktionsseite): Bei technischen Problemen können Sie die richtige Antwort auch per E-Mail an advent@ramsau-tourismus.de senden.",
 "news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
-"email (Aktionsseite): Bei technischen Problemen können Sie die richtige Antwort auch per E-Mail an advent@ramsau-tourismus.de senden."
+"email (Bedingungen): Bei technischen Problemen können Sie die richtige Antwort auch per E-Mail an advent@ramsau-tourismus.de senden."
 ],
 "read": [
 "https://gewinnspielchecker.de/gewinnspiel/500-gutschein-im-ramsauer-adventskalender-4233/",
@@ -113288,9 +114248,9 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "unklar",
+"verdict": "raus",
 "why": [
-"Hinweise prüfen"
+"Aufwand zu groß"
 ],
 "warn": [
 "Newsletter/Werbeeinwilligung evtl. Pflicht"
@@ -113329,7 +114289,9 @@
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
-"belege": [],
+"belege": [
+"effort (Bedingungen): Gäste schreiben in ihren Bewertungen, dass es allein wegen des Blicks auch bei schlechtem Wetter schön ist."
+],
 "read": [
 "https://gewinnspielchecker.de/gewinnspiel/4-naechte-in-einer-wasservilla-am-brombachsee-4336/",
 "https://floating-village.de/adventskalender/"
@@ -113339,7 +114301,7 @@
 "org_memory": {
 "gesehen": 1,
 "ok": 0,
-"raus": 0
+"raus": 1
 }
 },
 {
@@ -113796,7 +114758,7 @@
 "page_title": "Ahoi-Schiff Adventskalender: Täglich Türchen öffnen & gewinnen",
 "prize": "Ahoi-Schiff Adventskalender 2026",
 "cat": "Sonstiges",
-"value": null,
+"value": 10000,
 "count": null,
 "about": null,
 "ort": null,
@@ -113965,7 +114927,28 @@
 "mehrfach": null,
 "freq": "täglich",
 "freq_satz": "Preis Adventskalender 2026 Grand Hotel Maximilian & Das Ludwig: Hotelgewinne (Pflicht-Newsletter) Teilnahme aus Deutschland ja · Österreich ja · Schweiz ja So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter n…",
-"formular": null,
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 2,
+"checkboxen": [
+{
+"text": "ANMELDEN",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.sportresortludwig.com/adventskalender/#gf_4",
+"form_id": "gform_4",
+"aufwand": "gering"
+},
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -126475,7 +127458,7 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -127035,7 +128018,7 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -128749,7 +129732,7 @@
 "errors": [],
 "checked": "2026-12-16T10:41Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -133252,7 +134235,7 @@
 "errors": [],
 "checked": "2026-12-16T10:44Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 12,
 "raus": 0
 }
@@ -133937,7 +134920,7 @@
 "errors": [],
 "checked": "2026-12-16T10:45Z",
 "org_memory": {
-"gesehen": 3,
+"gesehen": 5,
 "ok": 2,
 "raus": 0
 }
@@ -135142,9 +136125,9 @@
 "errors": [],
 "checked": "2026-12-16T10:46Z",
 "org_memory": {
-"gesehen": 1,
+"gesehen": 2,
 "ok": 0,
-"raus": 1
+"raus": 2
 }
 },
 {
@@ -141970,7 +142953,7 @@
 "errors": [],
 "checked": "2026-12-16T10:05Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 12,
 "raus": 0
 }
@@ -150626,7 +151609,7 @@
 "topic_drop": null,
 "verdict": "ok",
 "why": [
-"Veranstalter bewährt (12 von 25 Aktionen unauffällig)"
+"Veranstalter bewährt (12 von 26 Aktionen unauffällig)"
 ],
 "warn": [],
 "schwach": true,
@@ -150673,7 +151656,7 @@
 "errors": [],
 "checked": "2026-12-16T08:32Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 12,
 "raus": 0
 },
@@ -150690,7 +151673,7 @@
 "topic_drop": null,
 "verdict": "ok",
 "why": [
-"Veranstalter bewährt (12 von 25 Aktionen unauffällig)"
+"Veranstalter bewährt (12 von 26 Aktionen unauffällig)"
 ],
 "warn": [],
 "schwach": true,
@@ -150737,7 +151720,7 @@
 "errors": [],
 "checked": "2026-12-16T08:32Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 12,
 "raus": 0
 },
@@ -150822,7 +151805,7 @@
 "errors": [],
 "checked": "2026-12-16T08:32Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -150906,7 +151889,7 @@
 "errors": [],
 "checked": "2026-12-16T08:32Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -150992,7 +151975,7 @@
 "errors": [],
 "checked": "2026-12-16T08:32Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -153540,7 +154523,7 @@
 "errors": [],
 "checked": "2026-12-16T08:34Z",
 "org_memory": {
-"gesehen": 3,
+"gesehen": 4,
 "ok": 1,
 "raus": 1
 }
@@ -154291,7 +155274,7 @@
 "errors": [],
 "checked": "2026-12-15T15:25Z",
 "org_memory": {
-"gesehen": 10,
+"gesehen": 11,
 "ok": 9,
 "raus": 1
 }
@@ -154448,7 +155431,7 @@
 "errors": [],
 "checked": "2026-12-15T15:26Z",
 "org_memory": {
-"gesehen": 10,
+"gesehen": 11,
 "ok": 9,
 "raus": 1
 }
@@ -154510,7 +155493,7 @@
 "errors": [],
 "checked": "2026-12-15T15:26Z",
 "org_memory": {
-"gesehen": 10,
+"gesehen": 11,
 "ok": 9,
 "raus": 1
 }
@@ -154572,7 +155555,7 @@
 "errors": [],
 "checked": "2026-12-15T15:26Z",
 "org_memory": {
-"gesehen": 10,
+"gesehen": 11,
 "ok": 9,
 "raus": 1
 }
@@ -154722,7 +155705,7 @@
 "errors": [],
 "checked": "2026-12-15T15:26Z",
 "org_memory": {
-"gesehen": 10,
+"gesehen": 11,
 "ok": 9,
 "raus": 1
 }
@@ -155239,7 +156222,7 @@
 "errors": [],
 "checked": "2026-12-15T15:26Z",
 "org_memory": {
-"gesehen": 10,
+"gesehen": 11,
 "ok": 9,
 "raus": 1
 }
@@ -155572,7 +156555,7 @@
 "errors": [],
 "checked": "2026-12-15T15:26Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -155737,7 +156720,7 @@
 "errors": [],
 "checked": "2026-12-15T15:26Z",
 "org_memory": {
-"gesehen": 10,
+"gesehen": 11,
 "ok": 9,
 "raus": 1
 }
@@ -157742,7 +158725,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -157826,7 +158809,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -157910,7 +158893,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -157994,7 +158977,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -158078,7 +159061,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -158162,7 +159145,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -158871,7 +159854,7 @@
 "errors": [],
 "checked": "2026-12-14T19:09Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -159733,7 +160716,7 @@
 "errors": [],
 "checked": "2026-12-14T00:53Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 12,
 "raus": 0
 }
@@ -159944,7 +160927,7 @@
 "errors": [],
 "checked": "2026-12-14T00:53Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -162167,7 +163150,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -162251,7 +163234,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -162335,7 +163318,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -162419,7 +163402,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -162538,7 +163521,7 @@
 "topic_drop": null,
 "verdict": "ok",
 "why": [
-"Veranstalter bewährt (12 von 25 Aktionen unauffällig)"
+"Veranstalter bewährt (12 von 26 Aktionen unauffällig)"
 ],
 "warn": [],
 "schwach": true,
@@ -162585,7 +163568,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 12,
 "raus": 0
 },
@@ -162652,7 +163635,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 12,
 "raus": 0
 }
@@ -162718,7 +163701,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 12,
 "raus": 0
 }
@@ -162734,7 +163717,7 @@
 "topic_drop": null,
 "verdict": "ok",
 "why": [
-"Veranstalter bewährt (12 von 25 Aktionen unauffällig)"
+"Veranstalter bewährt (12 von 26 Aktionen unauffällig)"
 ],
 "warn": [],
 "schwach": true,
@@ -162781,7 +163764,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 12,
 "raus": 0
 },
@@ -162798,7 +163781,7 @@
 "topic_drop": null,
 "verdict": "ok",
 "why": [
-"Veranstalter bewährt (12 von 25 Aktionen unauffällig)"
+"Veranstalter bewährt (12 von 26 Aktionen unauffällig)"
 ],
 "warn": [],
 "schwach": true,
@@ -162845,7 +163828,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 12,
 "raus": 0
 },
@@ -164881,7 +165864,7 @@
 "errors": [],
 "checked": "2026-12-13T11:00Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -169059,7 +170042,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 12,
 "raus": 0
 }
@@ -169318,7 +170301,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -169401,7 +170384,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -169484,7 +170467,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -169567,7 +170550,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -170585,7 +171568,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -177024,7 +178007,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -177107,7 +178090,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -177190,7 +178173,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -177273,7 +178256,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -177356,7 +178339,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -177439,7 +178422,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 51,
+"gesehen": 52,
 "ok": 17,
 "raus": 4
 }
@@ -178313,7 +179296,7 @@
 "topic_drop": null,
 "verdict": "ok",
 "why": [
-"Veranstalter bewährt (12 von 25 Aktionen unauffällig)"
+"Veranstalter bewährt (12 von 26 Aktionen unauffällig)"
 ],
 "warn": [],
 "schwach": true,
@@ -178360,7 +179343,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 12,
 "raus": 0
 },
@@ -179818,7 +180801,7 @@
 "topic_drop": null,
 "verdict": "ok",
 "why": [
-"Veranstalter bewährt (12 von 25 Aktionen unauffällig)"
+"Veranstalter bewährt (12 von 26 Aktionen unauffällig)"
 ],
 "warn": [],
 "schwach": true,
@@ -179863,7 +180846,7 @@
 "errors": [],
 "checked": "2026-12-14T00:57Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 12,
 "raus": 0
 },
