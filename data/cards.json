@@ -1,13 +1,4789 @@
 {
 "schema": 1,
-"updated": "2026-12-20T04:56:25Z",
-"count": 2364,
+"updated": "2026-12-20T11:03:12Z",
+"count": 2425,
 "urteile": {
-"ok": 1186,
-"unklar": 571,
-"raus": 607
+"ok": 1226,
+"raus": 618,
+"unklar": 581
 },
 "cards": [
+{
+"link": "https://www.4kleeblatt.de/motorsport-aktuell-gewinnspiel-rennsimulator-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "MOTORSPORT aktuell Gewinnspiel: Rennsimulator im Wert von rund 20.000 Euro gewinnen",
+"summary": "Teilnahmeschluss 25.01.2027 · 1 × TrackTime SERIES ONE Rennsimulator (rund 20.000 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.motorradonline.de/szene-motorsport/leserwahl-motorsport-aktuell-racer-des-jahres-2026/",
+"terms_url": null,
+"domain": "motorradonline.de",
+"page_title": "Leserwahl MOTORSPORT aktuell: Racer des Jahres 2026",
+"prize": "Rennsimulator im Wert von rund 20.000 Euro – 1 × TrackTime SERIES ONE Rennsimulator (rund 20.000 €)",
+"cat": "Familienerlebnisse",
+"value": 20000,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-01-25",
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss 25.01.2027 · 1 × TrackTime SERIES ONE Rennsimulator (rund 20.000 €)."
+],
+"read": [
+"https://www.4kleeblatt.de/motorsport-aktuell-gewinnspiel-rennsimulator-gewinnen/",
+"https://www.motorradonline.de/szene-motorsport/leserwahl-motorsport-aktuell-racer-des-jahres-2026/"
+],
+"errors": [],
+"checked": "2026-12-20T11:07Z",
+"org_memory": {
+"gesehen": 3,
+"ok": 1,
+"raus": 0
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/5-geschenkboxen-fangst-lachsdosen-7203/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "5 Geschenkboxen FANGST (Färöer-Lachs und Überraschungsdosen, je 25 Euro)",
+"summary": "5 Geschenkboxen FANGST (Färöer-Lachs und Überraschungsdosen, je 25 Euro). Von Nordische Esskultur, Teilnahme bis 21.12.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "Nordische Esskultur",
+"org_url": "https://www.nordische-esskultur.de/verlosung-183/",
+"terms_url": null,
+"domain": "nordische-esskultur.de",
+"page_title": "VERLOSUNG - Nordische Esskultur",
+"prize": "5 Geschenkboxen FANGST Lachsdosen",
+"cat": "Sonstiges",
+"value": 25,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2026-12-21",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "nein",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Grün",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"text",
+"email",
+"nachricht"
+],
+"pflicht": 2,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "CF6197bd82391ef_1",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Verzeichnis: Wir senden Ihnen keine Werbung und geben Ihre Daten auch nicht weiter."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/5-geschenkboxen-fangst-lachsdosen-7203/",
+"https://www.nordische-esskultur.de/verlosung-183/"
+],
+"errors": [],
+"checked": "2026-12-20T11:05Z",
+"org_memory": {
+"gesehen": 1,
+"ok": 1,
+"raus": 0
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/tchibo-gutschein-100-eur-7233/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "Tchibo-Gutschein im Wert von 100 EUR (Astrowoche)",
+"summary": "Tchibo-Gutschein im Wert von 100 EUR (Astrowoche). Von Astrowoche, Teilnahme bis 21.12.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "Astrowoche",
+"org_url": "https://www.astrowoche.de/gewinnspiele/zeit-fur-gemutlichkeit-mit-tchibo",
+"terms_url": null,
+"domain": "astrowoche.de",
+"page_title": null,
+"prize": "Tchibo-Gutschein 100 EUR",
+"cat": "Einkaufsgutscheine",
+"value": 100,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2026-12-21",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": true,
+"terms": false
+},
+"ampel": "Gelb",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Verzeichnis: Die Gewinner sind damit einverstanden, dass die Heinrich Bauer Verlag KG ihre persönlichen Daten an den Kooperationspartner übermittelt, um so die Auslieferung des Gewinns zu ermöglichen.",
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post)."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/tchibo-gutschein-100-eur-7233/",
+"https://www.astrowoche.de/gewinnspiele/zeit-fur-gemutlichkeit-mit-tchibo"
+],
+"errors": [],
+"checked": "2026-12-20T11:05Z",
+"org_memory": {
+"gesehen": 3,
+"ok": 3,
+"raus": 0
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/posthotel-achenkirch-auszeit-instyle-7242/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "2 Nächte für 2 Personen mit Halbpension im Posthotel Achenkirch, Tirol (InStyle)",
+"summary": "2 Nächte für 2 Personen mit Halbpension im Posthotel Achenkirch, Tirol (InStyle). Von InStyle, Teilnahme bis 21.12.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "InStyle",
+"org_url": "https://www.instyle.de/lifestyle/gift-guide-weihnachtsgeschenke-2026",
+"terms_url": null,
+"domain": "instyle.de",
+"page_title": "InStyle Gift Guide: Die schönsten Weihnachtsgeschenke 2026",
+"prize": "Posthotel Achenkirch Auszeit (InStyle)",
+"cat": "Reisen, Urlaub & Hotel",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2026-12-21",
+"method": null,
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post)."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/posthotel-achenkirch-auszeit-instyle-7242/",
+"https://www.instyle.de/lifestyle/gift-guide-weihnachtsgeschenke-2026"
+],
+"errors": [],
+"checked": "2026-12-20T11:05Z",
+"org_memory": {
+"gesehen": 1,
+"ok": 1,
+"raus": 0
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/2-tickets-let-s-dance-kennenlernshow-2027-7204/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "1x2 Tickets Let's Dance Kennenlernshow 2027, Köln (RTL News, Instagram)",
+"summary": "1x2 Tickets Let's Dance Kennenlernshow 2027, Köln (RTL News, Instagram). Von RTL News, Teilnahme bis 22.12.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "raus",
+"why": [
+"Konto nötig",
+"Social Media"
+],
+"warn": [],
+"schwach": false,
+"org": "RTL News",
+"org_url": "https://www.rtl.de/cms/service/gewinnspielbeschreibung-id31655134.html",
+"terms_url": null,
+"domain": "rtl.de",
+"page_title": "Gewinnspielbeschreibung",
+"prize": "2 Tickets Let's Dance Kennenlernshow 2027",
+"cat": "Kultur & Events",
+"value": null,
+"count": 2,
+"about": null,
+"ort": null,
+"deadline": "2026-12-22",
+"method": null,
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "nein",
+"konto": "ja",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "einmalig",
+"freq_satz": "Jeder Teilnehmer darf nur einmal am Gewinnspiel teilnehmen. § 3 Teilnehmer .",
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Die RTL News GmbH („RTL News“) veranstaltet in der Zeit vom 20.12.2026 bis zum 22.12.2026 ein Gewinnspiel mit folgendem Inhalt:."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/2-tickets-let-s-dance-kennenlernshow-2027-7204/",
+"https://www.rtl.de/cms/service/gewinnspielbeschreibung-id31655134.html"
+],
+"errors": [],
+"checked": "2026-12-20T11:05Z",
+"org_memory": {
+"gesehen": 1,
+"ok": 0,
+"raus": 1
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/3x-150-euro-silberthal-gutschein-7207/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "3 Gutscheine à 150 Euro für den SILBERTHAL Online-Shop (Schneemann-Suche)",
+"summary": "3 Gutscheine à 150 Euro für den SILBERTHAL Online-Shop (Schneemann-Suche). Von SILBERTHAL, Teilnahme bis 22.12.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "SILBERTHAL",
+"org_url": "https://www.silberthal.de/pages/schneemann-suche",
+"terms_url": "https://www.silberthal.de/pages/schneemann-suche",
+"domain": "silberthal.de",
+"page_title": "Schneemann Suche",
+"prize": "3x 150 Euro SILBERTHAL-Gutschein",
+"cat": "Einkaufsgutscheine",
+"value": 150,
+"count": 3,
+"about": null,
+"ort": null,
+"deadline": "2026-12-22",
+"method": null,
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "nein",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": "Grün",
+"mehrfach": null,
+"freq": "einmalig",
+"freq_satz": "Preis 3 Gutscheine à 150 Euro für den SILBERTHAL Online-Shop (Schneemann-Suche) Wert 150 € Teilnahme aus Deutschland ja · Österreich ja · Schweiz nein So machst du mit Sonstiges Kauf Ohne Kauf bestätigt Newsletter nötig…",
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Verzeichnis: Wir nutzen deine E-Mail-Adresse nicht für Werbung und geben sie nicht an Dritte weiter.",
+"Frist: Die Aktion geht bis zum 22.12.2026."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/3x-150-euro-silberthal-gutschein-7207/",
+"https://www.silberthal.de/pages/schneemann-suche"
+],
+"errors": [],
+"checked": "2026-12-20T11:05Z",
+"org_memory": {
+"gesehen": 1,
+"ok": 1,
+"raus": 0
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/2x2-kinokarten-wir-das-orchester-7217/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "2x2 Kinokarten für \"Wir, das Orchester\" (Moviebreak)",
+"summary": "2x2 Kinokarten für \"Wir, das Orchester\" (Moviebreak). Von Moviebreak, Teilnahme bis 22.12.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": "Klassik, Jazz & Neujahrskonzerte",
+"verdict": "raus",
+"why": [
+"Konto nötig"
+],
+"warn": [
+"Teilnahme per Kommentar"
+],
+"schwach": false,
+"org": "Moviebreak",
+"org_url": "https://www.moviebreak.de/gewinnspiele/die-magie-der-musik-hautnah-erleben-gewinnt-2-x-2-kinokarten-fuer-wir-das-orchester",
+"terms_url": null,
+"domain": "moviebreak.de",
+"page_title": "Die Magie der Musik hautnah erleben: Gewinnt 2 × 2 | Moviebreak.de",
+"prize": "2x2 Kinokarten \"Wir, das Orchester\"",
+"cat": "Kultur & Events",
+"value": null,
+"count": 2,
+"about": null,
+"ort": null,
+"deadline": "2026-12-22",
+"method": "sonstiges",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "ja",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"news_req (Fundstelle): Preis 2x2 Kinokarten für \"Wir, das Orchester\" (Moviebreak) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Kommentar Kauf Ohne Kauf bestätigt Newsletter nötig nein Voraussetzung Konto nöti…",
+"Frist: Das Gewinnspiel läuft bis einschließlich 26.12.2026 ."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/2x2-kinokarten-wir-das-orchester-7217/",
+"https://www.moviebreak.de/gewinnspiele/die-magie-der-musik-hautnah-erleben-gewinnt-2-x-2-kinokarten-fuer-wir-das-orchester"
+],
+"errors": [],
+"checked": "2026-12-20T11:05Z",
+"org_memory": {
+"gesehen": 16,
+"ok": 1,
+"raus": 15
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/the-chosen-staffel-5-dvd-hitchecker-de-7243/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "1 DVD-Box Staffel 5 „The Chosen“ (hitchecker.de)",
+"summary": "1 DVD-Box Staffel 5 „The Chosen“ (hitchecker.de). Von hitchecker, Teilnahme bis 22.12.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": "DVD, Blu-ray & Serien",
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "hitchecker",
+"org_url": "https://www.hitchecker.de/tv-film/neuigkeiten/the-chosen-start-der-sechsten-staffel.html",
+"terms_url": null,
+"domain": "hitchecker.de",
+"page_title": "The Chosen: Start der sechsten Staffel bei Prime Video",
+"prize": "The Chosen Staffel 5 DVD (hitchecker.de)",
+"cat": "Bücher & Medien",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2026-12-22",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email",
+"text"
+],
+"pflicht": 3,
+"checkboxen": [
+{
+"text": "Abschicken",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cf13",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"Frist: Teilnahmeschluss: 22.12.2026."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/the-chosen-staffel-5-dvd-hitchecker-de-7243/",
+"https://www.hitchecker.de/tv-film/neuigkeiten/the-chosen-start-der-sechsten-staffel.html"
+],
+"errors": [],
+"checked": "2026-12-20T11:05Z",
+"org_memory": {
+"gesehen": 78,
+"ok": 61,
+"raus": 17
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/mehlmaster-mehldose-7248/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "1 Mehldose von MehlMaster aus „Die Millionenidee“ (BASIC thinking)",
+"summary": "1 Mehldose von MehlMaster aus „Die Millionenidee“ (BASIC thinking). Von BASIC thinking, Teilnahme bis 23.12.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Hinweise prüfen"
+],
+"warn": [
+"Newsletter/Werbeeinwilligung evtl. Pflicht",
+"Teilnahme per Kommentar"
+],
+"schwach": false,
+"org": "BASIC thinking",
+"org_url": "https://www.basicthinking.de/blog/2026/12/13/mehldose-die-millionenidee-mehlmaster/",
+"terms_url": null,
+"domain": "basicthinking.de",
+"page_title": "Mehldose aus „Die Millionenidee“: 9 Fragen an MehlMaster",
+"prize": "MehlMaster Mehldose",
+"cat": "Sonstiges",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2026-12-23",
+"method": "sonstiges",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "einmalig",
+"freq_satz": "Jeder Teilnehmer kann nur einmal mitmachen.",
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 2,
+"checkboxen": [
+{
+"text": "Remember me",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.basicthinking.de/blog/wp-login.php",
+"form_id": "popup-form",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post)."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/mehlmaster-mehldose-7248/",
+"https://www.basicthinking.de/blog/2026/12/13/mehldose-die-millionenidee-mehlmaster/"
+],
+"errors": [],
+"checked": "2026-12-20T11:05Z",
+"org_memory": {
+"gesehen": 1,
+"ok": 0,
+"raus": 0
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/2x-amazon-echo-dot-papenmeier-7209/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "2x1 Amazon Echo Dot (Papenmeier Weihnachtsgewinnspiel 2026)",
+"summary": "2x1 Amazon Echo Dot (Papenmeier Weihnachtsgewinnspiel 2026). Von Papenmeier, Teilnahme bis 23.12.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "Papenmeier",
+"org_url": "https://www.papenmeier.de/nikolaus-gewinnspiel/",
+"terms_url": null,
+"domain": "papenmeier.de",
+"page_title": "Nikolaus-Gewinnspiel - Papenmeier",
+"prize": "2x Amazon Echo Dot (Papenmeier)",
+"cat": "Familienerlebnisse",
+"value": null,
+"count": 2,
+"about": null,
+"ort": null,
+"deadline": "2026-12-23",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "nein",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"text",
+"name",
+"email",
+"antwort"
+],
+"pflicht": 3,
+"checkboxen": [
+{
+"text": "Contact me by fax only",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": "Welches Jubiläum feiert Papenmeier 2026? *",
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "greyd-form-5",
+"aufwand": "mittel"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"email (Aktionsseite): Papenmeier GmbH & Co.KG, Talweg 2, 58239 Schwerte oder via Mail an info@papenmeier.de zu richten.",
+"Frist: Teilnahmezeitraum: 04.12.2026 – 23.12.2026 (23:59 Uhr)."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/2x-amazon-echo-dot-papenmeier-7209/",
+"https://www.papenmeier.de/nikolaus-gewinnspiel/"
+],
+"errors": [],
+"checked": "2026-12-20T11:05Z",
+"org_memory": {
+"gesehen": 1,
+"ok": 1,
+"raus": 0
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/runner-dvd-und-hoodie-entertainment-base-7214/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "1x DVD „RUNNER“ und 1 Hoodie (Entertainment Base)",
+"summary": "1x DVD „RUNNER“ und 1 Hoodie (Entertainment Base). Von Entertainment Base, Teilnahme bis 24.12.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": "DVD, Blu-ray & Serien",
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "Entertainment Base",
+"org_url": "https://www.entertainment-base.de/2026/12/17/gewinnt-zum-home-entertainment-start-von-runner-1x-eine-dvd-und-1x-einen-hoodie/",
+"terms_url": null,
+"domain": "entertainment-base.de",
+"page_title": "Gewinnt zum Home Entertainment Start von RUNNER 1x eine DVD und 1x einen HOODIE – ENTERTAINMENT BASE – Life & Style Maga",
+"prize": "RUNNER DVD und Hoodie (Entertainment Base)",
+"cat": "Bücher & Medien",
+"value": null,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2026-12-24",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "nein",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Grün",
+"mehrfach": null,
+"freq": "einmalig",
+"freq_satz": "Preis 1x DVD „RUNNER“ und 1 Hoodie (Entertainment Base) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig nein Konto nötig nein Mehrfach te…",
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"email",
+"strasse",
+"plz",
+"name",
+"text"
+],
+"pflicht": 7,
+"checkboxen": [
+{
+"text": "Ich habe die Datenschutzerklärung gelesen und stimme der Verarbeitung meiner persönlichen Daten zu.",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.entertainment-base.de/2026/12/17/gewinnt-zum-home-entertainment-start-von-runner-1x-eine-dvd-und-1x-einen-hoodie/",
+"form_id": "wpforms-form-120356",
+"aufwand": "hoch"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Verzeichnis: Adressangaben werden nicht an Dritte weitergegeben.",
+"Frist: Einsendeschluss ist der 24.12.2026 | Der Rechtsweg ist ausgeschlossen."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/runner-dvd-und-hoodie-entertainment-base-7214/",
+"https://www.entertainment-base.de/2026/12/17/gewinnt-zum-home-entertainment-start-von-runner-1x-eine-dvd-und-1x-einen-hoodie/"
+],
+"errors": [],
+"checked": "2026-12-20T11:06Z",
+"org_memory": {
+"gesehen": 1,
+"ok": 1,
+"raus": 0
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/herbertz-kindertaschenmesser-dinosaurier-7227/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "1x Herbertz Kindertaschenmesser mit Dinosaurier-Motiv (CityGuide Rhein-Neckar)",
+"summary": "1x Herbertz Kindertaschenmesser mit Dinosaurier-Motiv (CityGuide Rhein-Neckar). Von CityGuide Rhein-Neckar, Teilnahme bis 24.12.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "CityGuide Rhein-Neckar",
+"org_url": "https://cityguide-rhein-neckar.de/herbertz-kindertaschenmesser-dinosaurier/",
+"terms_url": null,
+"domain": "cityguide-rhein-neckar.de",
+"page_title": "Herbertz Kindertaschenmesser, Dinosaurier | CityGuide",
+"prize": "Herbertz Kindertaschenmesser Dinosaurier",
+"cat": "Familienerlebnisse",
+"value": null,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2026-12-24",
+"method": "email",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"name",
+"ort",
+"geburtsdatum",
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cg-news-test-form",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"Frist: Teilnahmeschluss ist der 24.12.2026."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/herbertz-kindertaschenmesser-dinosaurier-7227/",
+"https://cityguide-rhein-neckar.de/herbertz-kindertaschenmesser-dinosaurier/"
+],
+"errors": [],
+"checked": "2026-12-20T11:06Z",
+"org_memory": {
+"gesehen": 15,
+"ok": 14,
+"raus": 1
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/5-funko-pop-fc-bayern-sets-7228/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "5 Funko POP! FC Bayern München Sets mit je 5 Figuren (Men's Health)",
+"summary": "5 Funko POP! FC Bayern München Sets mit je 5 Figuren (Men's Health). Von Men's Health, Teilnahme bis 24.12.. Kein Kauf nötig.",
+"also": [],
+"flags": [
+"thema_konflikt"
+],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "Men's Health",
+"org_url": "https://www.menshealth.de/funko-pop-bringt-bayern-stars-im-mini-format/",
+"terms_url": null,
+"domain": "menshealth.de",
+"page_title": "Funko POP! bringt Bayern-Stars im Mini-Format",
+"prize": "5 Funko POP! FC Bayern Sets",
+"cat": "Sonstiges",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2026-12-24",
+"method": null,
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post)."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/5-funko-pop-fc-bayern-sets-7228/",
+"https://www.menshealth.de/funko-pop-bringt-bayern-stars-im-mini-format/"
+],
+"errors": [],
+"checked": "2026-12-20T11:06Z",
+"org_memory": {
+"gesehen": 7,
+"ok": 4,
+"raus": 0
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/herbertz-multitool-7230/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "1x Herbertz Multitool mit Nylon-Etui (CityGuide Rhein-Neckar)",
+"summary": "1x Herbertz Multitool mit Nylon-Etui (CityGuide Rhein-Neckar). Von CityGuide Rhein-Neckar, Teilnahme bis 24.12.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "CityGuide Rhein-Neckar",
+"org_url": "https://cityguide-rhein-neckar.de/herbertz-multitool-edelstahl-nylon-etui/",
+"terms_url": null,
+"domain": "cityguide-rhein-neckar.de",
+"page_title": "Herbertz Multitool, Edelstahl, Nylon-Etui | CityGuide",
+"prize": "Herbertz Multitool",
+"cat": "Sonstiges",
+"value": null,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2026-12-24",
+"method": "email",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"name",
+"ort",
+"geburtsdatum",
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cg-news-test-form",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"Frist: Teilnahmeschluss ist der 24.12.2026."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/herbertz-multitool-7230/",
+"https://cityguide-rhein-neckar.de/herbertz-multitool-edelstahl-nylon-etui/"
+],
+"errors": [],
+"checked": "2026-12-20T11:06Z",
+"org_memory": {
+"gesehen": 15,
+"ok": 14,
+"raus": 1
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/2-blu-rays-deep-water-7231/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "2x Blu-ray „Deep Water – Umringt von Haien“ (CityGuide Rhein-Neckar)",
+"summary": "2x Blu-ray „Deep Water – Umringt von Haien“ (CityGuide Rhein-Neckar). Von CityGuide Rhein-Neckar, Teilnahme bis 24.12.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": "DVD, Blu-ray & Serien",
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "CityGuide Rhein-Neckar",
+"org_url": "https://cityguide-rhein-neckar.de/deep-water-umringt-von-haien-2/",
+"terms_url": null,
+"domain": "cityguide-rhein-neckar.de",
+"page_title": "Deep Water - Umringt von Haien | CityGuide",
+"prize": "2 Blu-rays Deep Water",
+"cat": "Bücher & Medien",
+"value": null,
+"count": 2,
+"about": null,
+"ort": null,
+"deadline": "2026-12-24",
+"method": "email",
+"minAge": 16,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"name",
+"ort",
+"geburtsdatum",
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cg-news-test-form",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"Frist: Teilnahmeschluss ist der 24.12.2026."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/2-blu-rays-deep-water-7231/",
+"https://cityguide-rhein-neckar.de/deep-water-umringt-von-haien-2/"
+],
+"errors": [],
+"checked": "2026-12-20T11:06Z",
+"org_memory": {
+"gesehen": 15,
+"ok": 14,
+"raus": 1
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/herbertz-santoku-kochmesser-7232/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "1x Herbertz Japanisches Kochmesser Santoku (CityGuide Rhein-Neckar)",
+"summary": "1x Herbertz Japanisches Kochmesser Santoku (CityGuide Rhein-Neckar). Von CityGuide Rhein-Neckar, Teilnahme bis 24.12.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "CityGuide Rhein-Neckar",
+"org_url": "https://cityguide-rhein-neckar.de/herbertz-japanisches-kochmesser-santoku/",
+"terms_url": null,
+"domain": "cityguide-rhein-neckar.de",
+"page_title": "Herbertz Japanisches Kochmesser Santoku | CityGuide",
+"prize": "Herbertz Santoku-Kochmesser",
+"cat": "Sonstiges",
+"value": null,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2026-12-24",
+"method": "email",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"name",
+"ort",
+"geburtsdatum",
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cg-news-test-form",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"Frist: Teilnahmeschluss ist der 24.12.2026."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/herbertz-santoku-kochmesser-7232/",
+"https://cityguide-rhein-neckar.de/herbertz-japanisches-kochmesser-santoku/"
+],
+"errors": [],
+"checked": "2026-12-20T11:06Z",
+"org_memory": {
+"gesehen": 15,
+"ok": 14,
+"raus": 1
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/dvd-blu-ray-lucky-strike-7236/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "1x DVD und 1x Blu-ray „Lucky Strike“ (CityGuide Rhein-Neckar)",
+"summary": "1x DVD und 1x Blu-ray „Lucky Strike“ (CityGuide Rhein-Neckar). Von CityGuide Rhein-Neckar, Teilnahme bis 24.12.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": "DVD, Blu-ray & Serien",
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "CityGuide Rhein-Neckar",
+"org_url": "https://cityguide-rhein-neckar.de/lucky-strike-2/",
+"terms_url": null,
+"domain": "cityguide-rhein-neckar.de",
+"page_title": "Wir verlosen: 1x DVD und 1x Blu-ray Lucky Strike | CityGuide",
+"prize": "DVD + Blu-ray „Lucky Strike“",
+"cat": "Bücher & Medien",
+"value": null,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2026-12-24",
+"method": "email",
+"minAge": 16,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"name",
+"ort",
+"geburtsdatum",
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cg-news-test-form",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"Frist: Teilnahmeschluss ist der 24.12.2026."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/dvd-blu-ray-lucky-strike-7236/",
+"https://cityguide-rhein-neckar.de/lucky-strike-2/"
+],
+"errors": [],
+"checked": "2026-12-20T11:06Z",
+"org_memory": {
+"gesehen": 15,
+"ok": 14,
+"raus": 1
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/carcassonne-labyrinth-signiert-7237/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "1x „Carcassonne Labyrinth“ von Ravensburger, signiert (CityGuide Rhein-Neckar)",
+"summary": "1x „Carcassonne Labyrinth“ von Ravensburger, signiert (CityGuide Rhein-Neckar). Von CityGuide Rhein-Neckar, Teilnahme bis 24.12.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": "Brett- & Kartenspiele, Puzzle",
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "CityGuide Rhein-Neckar",
+"org_url": "https://cityguide-rhein-neckar.de/ravensburger-spiele-carcassonne-labyrinth-2/",
+"terms_url": null,
+"domain": "cityguide-rhein-neckar.de",
+"page_title": "Ravensburger Spiele - Carcassonne Labyrinth | CityGuide",
+"prize": "Carcassonne Labyrinth signiert",
+"cat": "Sonstiges",
+"value": null,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2026-12-24",
+"method": "email",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"name",
+"ort",
+"geburtsdatum",
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cg-news-test-form",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"Frist: Teilnahmeschluss ist der 24.12.2026."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/carcassonne-labyrinth-signiert-7237/",
+"https://cityguide-rhein-neckar.de/ravensburger-spiele-carcassonne-labyrinth-2/"
+],
+"errors": [],
+"checked": "2026-12-20T11:06Z",
+"org_memory": {
+"gesehen": 15,
+"ok": 14,
+"raus": 1
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/2x2-tickets-the-black-dahlia-murder-7240/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "2x2 Tickets The Black Dahlia Murder, Batschkapp Frankfurt, 14.01.2027 (CityGuide Rhein-Neckar)",
+"summary": "2x2 Tickets The Black Dahlia Murder, Batschkapp Frankfurt, 14.01.2027 (CityGuide Rhein-Neckar). Von CityGuide Rhein-Neckar, Teilnahme bis 24.12.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "CityGuide Rhein-Neckar",
+"org_url": "https://cityguide-rhein-neckar.de/the-black-dahlia-murder/",
+"terms_url": null,
+"domain": "cityguide-rhein-neckar.de",
+"page_title": "THE BLACK DAHLIA MURDER | CityGuide",
+"prize": "2x2 Tickets The Black Dahlia Murder",
+"cat": "Kultur & Events",
+"value": null,
+"count": 2,
+"about": null,
+"ort": null,
+"deadline": "2026-12-24",
+"method": "email",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"name",
+"ort",
+"geburtsdatum",
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cg-news-test-form",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"Frist: Teilnahmeschluss ist der 24.12.2026."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/2x2-tickets-the-black-dahlia-murder-7240/",
+"https://cityguide-rhein-neckar.de/the-black-dahlia-murder/"
+],
+"errors": [],
+"checked": "2026-12-20T11:06Z",
+"org_memory": {
+"gesehen": 15,
+"ok": 14,
+"raus": 1
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/aldiana-cluburlaub-fuer-2-sports-illustrated-7241/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "1 Woche Cluburlaub für 2 Personen in einem Aldiana Club Resort nach Wahl (Sports Illustrated)",
+"summary": "1 Woche Cluburlaub für 2 Personen in einem Aldiana Club Resort nach Wahl (Sports Illustrated). Von Sports Illustrated Deutschland, Teilnahme bis 24.12.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "Sports Illustrated Deutschland",
+"org_url": "https://www.sportsillustrated.de/gewinnspiele/sport-sonne-auszeit-gewinne-deinen-aldiana-urlaub",
+"terms_url": "https://www.sportsillustrated.de/gewinnspiele/sport-sonne-auszeit-gewinne-deinen-aldiana-urlaub",
+"domain": "sportsillustrated.de",
+"page_title": "Sport. Sonne. Auszeit. Gewinne deinen Aldiana Urlaub | Sports Illustrated",
+"prize": "Aldiana Cluburlaub für 2 (Sports Illustrated)",
+"cat": "Reisen, Urlaub & Hotel",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2026-12-24",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": "Gelb",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"anrede",
+"vorname",
+"nachname",
+"ort",
+"land",
+"email"
+],
+"pflicht": 6,
+"checkboxen": [
+{
+"text": "Ihre Einwilligung ist jederzeit mit Wirkung für die Zukunft widerruflich per E-Mail an",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.sportsillustrated.de/antibot",
+"form_id": "webform-submission-2612-weihnachten-gewinnspiel-ald-node-38290-add-form",
+"aufwand": "mittel"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Verzeichnis: Die Gewinne werden vom Gewinnspielpartner oder von einem von ihm beauftragten Dritten an die Gewinner versendet.",
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"post (Bedingungen): Alternativ können Sie mit gleichen Gewinnchancen schriftlich ohne die Erteilung von Einwilligungen oder der Newsletter-Bestellung an dem Gewinnspiel teilnehmen, indem Sie eine Postkarte mit dem Stichwort „2612-Gewinnspi…",
+"email (Bedingungen): Falls Sie Fragen oder Anmerkungen haben, senden Sie bitte eine E-Mail an info@sportsillustrated.de mit dem Betreff „Frage zum Gewinnspiel“."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/aldiana-cluburlaub-fuer-2-sports-illustrated-7241/",
+"https://www.sportsillustrated.de/gewinnspiele/sport-sonne-auszeit-gewinne-deinen-aldiana-urlaub"
+],
+"errors": [],
+"checked": "2026-12-20T11:06Z",
+"org_memory": {
+"gesehen": 8,
+"ok": 1,
+"raus": 0
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/2-jahresvorraete-krombacher-spezi-zero-7246/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "2 Jahresvorräte Krombacher Spezi Zero (je 12 Kästen) (Sports Illustrated)",
+"summary": "2 Jahresvorräte Krombacher Spezi Zero (je 12 Kästen) (Sports Illustrated). Von Sports Illustrated Deutschland, Teilnahme bis 24.12.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Hinweise prüfen"
+],
+"warn": [
+"Newsletter/Werbeeinwilligung evtl. Pflicht"
+],
+"schwach": false,
+"org": "Sports Illustrated Deutschland",
+"org_url": "https://www.sportsillustrated.de/gewinnspiele/dein-advent-dein-krombacher-spezi-zero-moment",
+"terms_url": "https://www.sportsillustrated.de/gewinnspiele/dein-advent-dein-krombacher-spezi-zero-moment",
+"domain": "sportsillustrated.de",
+"page_title": "Dein Advent, dein Krombacher Spezi-Zero-Moment! | Sports Illustrated",
+"prize": "2 Jahresvorräte Krombacher Spezi Zero",
+"cat": "Sonstiges",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2026-12-24",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"anrede",
+"vorname",
+"nachname",
+"ort",
+"land",
+"email"
+],
+"pflicht": 6,
+"checkboxen": [
+{
+"text": "Ihre Einwilligung ist jederzeit mit Wirkung für die Zukunft widerruflich per E-Mail an",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.sportsillustrated.de/antibot",
+"form_id": "webform-submission-2612-weihnachten-gewinnspiel-kro-node-38292-add-form",
+"aufwand": "mittel"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"post (Bedingungen): Alternativ können Sie mit gleichen Gewinnchancen schriftlich ohne die Erteilung von Einwilligungen oder der Newsletter-Bestellung an dem Gewinnspiel teilnehmen, indem Sie eine Postkarte mit dem Stichwort „2612-Gewinnspi…",
+"email (Bedingungen): Falls Sie Fragen oder Anmerkungen haben, senden Sie bitte eine E-Mail an info@sportsillustrated.de mit dem Betreff „Frage zum Gewinnspiel“."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/2-jahresvorraete-krombacher-spezi-zero-7246/",
+"https://www.sportsillustrated.de/gewinnspiele/dein-advent-dein-krombacher-spezi-zero-moment"
+],
+"errors": [],
+"checked": "2026-12-20T11:06Z",
+"org_memory": {
+"gesehen": 8,
+"ok": 1,
+"raus": 0
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/lee-1889-duefte-geniesserinnen-de-7239/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "Je 1 Duft LEE 1889 MORNING ROSE und VANILLA DUSK (geniesserinnen.de)",
+"summary": "Je 1 Duft LEE 1889 MORNING ROSE und VANILLA DUSK (geniesserinnen.de). Von geniesserinnen.de, Teilnahme bis 27.12.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": "Kosmetik, Parfum & Pflege",
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "geniesserinnen.de",
+"org_url": "https://www.geniesserinnen.de/das-leben-besteht-aus-duft-momenten/",
+"terms_url": null,
+"domain": "geniesserinnen.de",
+"page_title": "Das Leben besteht aus (Duft-)Momenten - geniesserinnen.de",
+"prize": "LEE 1889 Düfte (geniesserinnen.de)",
+"cat": "Kosmetik & Pflege",
+"value": null,
+"count": null,
+"about": "Je 1 Duft LEE 1889 MORNING ROSE und VANILLA DUSK (geniesserinnen.de). Von geniesserinnen.de, Teilnahme bis 27.12.. Kein Kauf nötig.",
+"ort": null,
+"deadline": "2026-12-27",
+"method": "email",
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"Frist: Die Ver­losung endet am 27.12.2026, die Aus­lo­sung der Gewin­ner­in erfol­gt am Fol­ge­tag."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/lee-1889-duefte-geniesserinnen-de-7239/",
+"https://www.geniesserinnen.de/das-leben-besteht-aus-duft-momenten/"
+],
+"errors": [],
+"checked": "2026-12-20T11:06Z",
+"org_memory": {
+"gesehen": 4,
+"ok": 2,
+"raus": 2
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/disney-paket-4-advent-7251/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "Großes Disney-Paket mit sechs Teilen, 4. Advent-Verlosung (grossvater.de)",
+"summary": "Großes Disney-Paket mit sechs Teilen, 4. Advent-Verlosung (grossvater.de). Von grossvater.de, Teilnahme bis 27.12.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "raus",
+"why": [
+"beendet"
+],
+"warn": [],
+"schwach": false,
+"org": "grossvater.de",
+"org_url": "https://grossvater.de/gewinnspiele/adventsgewinnspiel-2026/",
+"terms_url": "https://grossvater.de/gewinnspiele/teilnahmebedingungen/",
+"domain": "grossvater.de",
+"page_title": "Adventsgewinnspiel 2026: vier Verlosungen für Oma und Opa | grossvater.de",
+"prize": "Disney-Paket 4. Advent",
+"cat": "Sonstiges",
+"value": null,
+"count": null,
+"about": "Großes Disney-Paket mit sechs Teilen, 4. Advent-Verlosung (grossvater.de). Von grossvater.de, Teilnahme bis 27.12.. Kein Kauf nötig.",
+"ort": null,
+"deadline": "2026-12-27",
+"method": "email",
+"minAge": 14,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://0acb977a.sibforms.com/serve/MUIFAGj0U90CSFCFztgFdZe4sEeQDpJ7-si37K4YOTMs",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"ended (Aktionsseite): Zum Nachlesen — diese Verlosungen sind beendet:.",
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"email (Bedingungen): Du kannst bei unseren Gewinnspielen immer per E-Mail an gewinnspiele@grossvater.de teilnehmen, mit dem im jeweiligen Gewinnspiel genannten Kennwort."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/disney-paket-4-advent-7251/",
+"https://grossvater.de/gewinnspiele/adventsgewinnspiel-2026/",
+"https://grossvater.de/gewinnspiele/teilnahmebedingungen/"
+],
+"errors": [],
+"checked": "2026-12-20T11:06Z",
+"org_memory": {
+"gesehen": 1,
+"ok": 0,
+"raus": 1
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/sitzsack-bis-150-euro-sitzsack-de-7202/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "1 individuell konfigurierbarer Sitzsack bis 150 Euro (Weihnachtsgewinnspiel, nur Newsletter-Abonnenten)",
+"summary": "1 individuell konfigurierbarer Sitzsack bis 150 Euro (Weihnachtsgewinnspiel, nur Newsletter-Abonnenten). Von sitzsack.de, Teilnahme bis 28.12.. Kein Kauf nötig.",
+"also": [],
+"flags": [
+"newsletter"
+],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Hinweise prüfen"
+],
+"warn": [
+"Newsletter/Werbeeinwilligung evtl. Pflicht"
+],
+"schwach": false,
+"org": "sitzsack.de",
+"org_url": "https://www.sitzsack.de/gewinnspiel/",
+"terms_url": "https://www.sitzsack.de/gewinnspiel/",
+"domain": "sitzsack.de",
+"page_title": "Gewinnspiel",
+"prize": "Sitzsack bis 150 Euro, sitzsack.de",
+"cat": "Familienerlebnisse",
+"value": 150,
+"count": null,
+"about": "1 individuell konfigurierbarer Sitzsack bis 150 Euro (Weihnachtsgewinnspiel, nur Newsletter-Abonnenten). Von sitzsack.de, Teilnahme bis 28.12.. Kein Kauf nötig.",
+"ort": null,
+"deadline": "2026-12-28",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "einmalig",
+"freq_satz": "Jede Person kann nur einmal teilnehmen.",
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"email"
+],
+"pflicht": 3,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.sitzsack.de/index.php",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"social_alt (Bedingungen): Die Einwilligung kann jederzeit mit Wirkung für die Zukunft über den Abmeldelink in jeder Newsletter-E-Mail oder per E-Mail an service@sitzsack.de widerrufen werden.",
+"news_req (Bedingungen): Eine erneute Newsletter-Einwilligung ist nicht erforderlich.",
+"email (Bedingungen): Die Einwilligung kann jederzeit mit Wirkung für die Zukunft über den Abmeldelink in jeder Newsletter-E-Mail oder per E-Mail an service@sitzsack.de widerrufen werden."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/sitzsack-bis-150-euro-sitzsack-de-7202/",
+"https://www.sitzsack.de/gewinnspiel/"
+],
+"errors": [],
+"checked": "2026-12-20T11:06Z",
+"org_memory": {
+"gesehen": 1,
+"ok": 0,
+"raus": 0
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/tickets-don-kosaken-chor-muenchen-7238/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "Eintrittskarten Don Kosaken Chor, Herkulessaal München, 05.01. (Münchner Wochenanzeiger)",
+"summary": "Eintrittskarten Don Kosaken Chor, Herkulessaal München, 05.01. (Münchner Wochenanzeiger). Von Münchner Wochenanzeiger, Teilnahme bis 28.12.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "Münchner Wochenanzeiger",
+"org_url": "https://www.wochenanzeiger.de/don-kosaken-chor-das-original/cnt-id-ps-bc6cd3c9-9cce-4614-8e3d-c86e1a661d7e",
+"terms_url": null,
+"domain": "wochenanzeiger.de",
+"page_title": "Don Kosaken Chor - das Original | Wochenanzeiger",
+"prize": "Tickets Don Kosaken Chor München",
+"cat": "Kultur & Events",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2026-12-28",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Datenschutzrechtlicher Hinweis:",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"post (Aktionsseite): Dezember, auf www.wochenanzeiger.de/gewinnspiele oder per Postkarte mit Stichwort »Don Kosaken«."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/tickets-don-kosaken-chor-muenchen-7238/",
+"https://www.wochenanzeiger.de/don-kosaken-chor-das-original/cnt-id-ps-bc6cd3c9-9cce-4614-8e3d-c86e1a661d7e"
+],
+"errors": [],
+"checked": "2026-12-20T11:06Z",
+"org_memory": {
+"gesehen": 1,
+"ok": 1,
+"raus": 0
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/paw-patrol-dino-film-fanpakete-7250/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "2 Fanpakete mit „PAW Patrol: Der Dino Film“ auf Blu-ray und Videospiel für Nintendo Switch (Spielfilm.de)",
+"summary": "2 Fanpakete mit „PAW Patrol: Der Dino Film“ auf Blu-ray und Videospiel für Nintendo Switch (Spielfilm.de). Von spielfilm.de, Teilnahme bis 28.12.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": "DVD, Blu-ray & Serien",
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "spielfilm.de",
+"org_url": "https://www.spielfilm.de/gewinnspiele/2296/paw-patrol-der-dino-film/teilnahme",
+"terms_url": null,
+"domain": "spielfilm.de",
+"page_title": "PAW Patrol: Der Dino Film",
+"prize": "PAW Patrol Dino Film Fanpakete",
+"cat": "Technik & Elektronik",
+"value": null,
+"count": null,
+"about": "2 Fanpakete mit „PAW Patrol: Der Dino Film“ auf Blu-ray und Videospiel für Nintendo Switch (Spielfilm.de). Von spielfilm.de, Teilnahme bis 28.12.. Kein Kauf nötig.",
+"ort": null,
+"deadline": "2026-12-28",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Grün",
+"mehrfach": null,
+"freq": "täglich",
+"freq_satz": "An den Gewinnspielen teilnehmen kann jeder, jeden Tag von neuem.",
+"formular": {
+"felder": [
+"text",
+"name",
+"email",
+"strasse",
+"plz"
+],
+"pflicht": 4,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "gspiel",
+"aufwand": "mittel"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Verzeichnis: Wir geben prinzipiell keine Adressen an Dritte weiter, brauchen Deine Adresse aber natürlich, um Dir die Gewinne zu schicken.",
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post)."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/paw-patrol-dino-film-fanpakete-7250/",
+"https://www.spielfilm.de/gewinnspiele/2296/paw-patrol-der-dino-film/teilnahme"
+],
+"errors": [],
+"checked": "2026-12-20T11:06Z",
+"org_memory": {
+"gesehen": 2,
+"ok": 2,
+"raus": 0
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/blu-ray-marsupilami-moviebreak-7211/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "1 Blu-ray „Marsupilami“ (Splendid Film) (Moviebreak)",
+"summary": "1 Blu-ray „Marsupilami“ (Splendid Film) (Moviebreak). Von Moviebreak, Teilnahme bis 30.12.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": "DVD, Blu-ray & Serien",
+"verdict": "raus",
+"why": [
+"Konto nötig"
+],
+"warn": [
+"Teilnahme per Kommentar"
+],
+"schwach": false,
+"org": "Moviebreak",
+"org_url": "https://www.moviebreak.de/gewinnspiele/huba-huba-wir-verlosen-das-turbulente-familienabenteuer-marsupilami-auf-blu-ray",
+"terms_url": null,
+"domain": "moviebreak.de",
+"page_title": "Huba Huba! Wir verlosen das turbulente | Moviebreak.de",
+"prize": "Blu-ray Marsupilami (Moviebreak)",
+"cat": "Bücher & Medien",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2026-12-30",
+"method": "sonstiges",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "ja",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"news_req (Fundstelle): Preis 1 Blu-ray „Marsupilami“ (Splendid Film) (Moviebreak) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Kommentar Kauf Ohne Kauf bestätigt Newsletter nötig nein Voraussetzung Konto nöti…",
+"Frist: Das Gewinnspiel läuft bis einschließlich 30.12.2026 ."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/blu-ray-marsupilami-moviebreak-7211/",
+"https://www.moviebreak.de/gewinnspiele/huba-huba-wir-verlosen-das-turbulente-familienabenteuer-marsupilami-auf-blu-ray"
+],
+"errors": [],
+"checked": "2026-12-20T11:06Z",
+"org_memory": {
+"gesehen": 16,
+"ok": 1,
+"raus": 15
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/2-blu-rays-noble-house-freie-presse-7225/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "2 Blu-rays \"Noble House\" (Freie Presse)",
+"summary": "2 Blu-rays \"Noble House\" (Freie Presse). Von Freie Presse, Teilnahme bis 30.12.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": "DVD, Blu-ray & Serien",
+"verdict": "unklar",
+"why": [
+"Hinweise prüfen"
+],
+"warn": [
+"Telefonnummer evtl. Pflicht"
+],
+"schwach": false,
+"org": "Freie Presse",
+"org_url": "https://www.freiepresse.de/freizeit/gewinne-eine-blu-ray-von-noble-house-artikel14517455",
+"terms_url": "https://www.freiepresse.de/service/teilnahmebedingungen-gewinnspiele-artikel9811289",
+"domain": "freiepresse.de",
+"page_title": "Gewinne eine Blu-ray von \"Noble House\"",
+"prize": "2 Blu-rays \"Noble House\" (Freie Presse)",
+"cat": "Bücher & Medien",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2026-12-30",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "einmalig",
+"freq_satz": "Jede teilnahmeberechtigte Person darf nur einmal am Gewinnspiel teilnehmen.",
+"formular": {
+"felder": [
+"plz",
+"email"
+],
+"pflicht": 2,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://nl.freiepresse.de/optin/optin/execute",
+"form_id": "newsletterSingleList",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post)."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/2-blu-rays-noble-house-freie-presse-7225/",
+"https://www.freiepresse.de/freizeit/gewinne-eine-blu-ray-von-noble-house-artikel14517455",
+"https://www.freiepresse.de/service/teilnahmebedingungen-gewinnspiele-artikel9811289"
+],
+"errors": [],
+"checked": "2026-12-20T11:06Z",
+"org_memory": {
+"gesehen": 13,
+"ok": 2,
+"raus": 0
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/4-reisen-malediven-mallorca-u-a-7206/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "Verlosung von 4 Reisen zu Weihnachten, u. a. Kuda Villingili Malediven, Kimpton Aysla Mallorca, Lake Spa Hotel Seeleiten (Madame)",
+"summary": "Verlosung von 4 Reisen zu Weihnachten, u. a. Kuda Villingili Malediven, Kimpton Aysla Mallorca, Lake Spa Hotel Seeleiten (Madame). Von Madame, Teilnahme bis 31.12.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Hinweise prüfen"
+],
+"warn": [
+"Telefonnummer evtl. Pflicht"
+],
+"schwach": false,
+"org": "Madame",
+"org_url": "https://link.madame.de/widget/form/x26aS82NCSnybdn2sTnS",
+"terms_url": null,
+"domain": "madame.de",
+"page_title": null,
+"prize": "4 Reisen (Malediven, Mallorca u.a.)",
+"cat": "Reisen, Urlaub & Hotel",
+"value": null,
+"count": 4,
+"about": null,
+"ort": null,
+"deadline": "2026-12-31",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss: 31.12.2026."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/4-reisen-malediven-mallorca-u-a-7206/",
+"https://link.madame.de/widget/form/x26aS82NCSnybdn2sTnS"
+],
+"errors": [
+"Bedingungen: HTTP 404"
+],
+"checked": "2026-12-20T11:06Z",
+"org_memory": {
+"gesehen": 1,
+"ok": 0,
+"raus": 0
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/teeling-whiskey-newsletter-gewinnspiel-7245/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "Monatsgewinn Whisky (Teeling Santa Teresa Rum Casks) bei Newsletter-Anmeldung (Whisky Erlebnis)",
+"summary": "Monatsgewinn Whisky (Teeling Santa Teresa Rum Casks) bei Newsletter-Anmeldung (Whisky Erlebnis). Von Whisky Erlebnis, Teilnahme bis 31.12.. Kein Kauf nötig.",
+"also": [],
+"flags": [
+"newsletter"
+],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Hinweise prüfen"
+],
+"warn": [
+"Newsletter/Werbeeinwilligung evtl. Pflicht"
+],
+"schwach": false,
+"org": "Whisky Erlebnis",
+"org_url": "https://www.whisky-erlebnis-ol.de/i/newsletter-gewinnspiel",
+"terms_url": null,
+"domain": "whisky-erlebnis-ol.de",
+"page_title": "Newsletter Gewinnspiel - Whisky Erlebnis",
+"prize": "Teeling Whiskey, Newsletter-Gewinnspiel",
+"cat": "Familienerlebnisse",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2026-12-31",
+"method": "email",
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"news_req (Fundstelle): Preis Monatsgewinn Whisky (Teeling Santa Teresa Rum Casks) bei Newsletter-Anmeldung (Whisky Erlebnis) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Mail Kauf Ohne Kauf bestätigt Newslett…",
+"Frist: Teilnahmeschluss: 31.12.2026."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/teeling-whiskey-newsletter-gewinnspiel-7245/",
+"https://www.whisky-erlebnis-ol.de/i/newsletter-gewinnspiel"
+],
+"errors": [],
+"checked": "2026-12-20T11:06Z",
+"org_memory": {
+"gesehen": 1,
+"ok": 0,
+"raus": 0
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/angry-birds-3-fanpakete-kinokarten-7249/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "2 Fanpakete (Slinky, Anger Management Kit, 2 Kinofreikarten) zu „Angry Birds 3 - Der Film“ (Spielfilm.de)",
+"summary": "2 Fanpakete (Slinky, Anger Management Kit, 2 Kinofreikarten) zu „Angry Birds 3 - Der Film“ (Spielfilm.de). Von spielfilm.de, Teilnahme bis 31.12.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": "Kino & Filmevents",
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "spielfilm.de",
+"org_url": "https://www.spielfilm.de/gewinnspiele/2297/angry-birds-3-der-film/teilnahme",
+"terms_url": null,
+"domain": "spielfilm.de",
+"page_title": "Angry Birds 3 - Der Film",
+"prize": "Angry Birds 3 Fanpakete + Kinokarten",
+"cat": "Kultur & Events",
+"value": null,
+"count": null,
+"about": "2 Fanpakete (Slinky, Anger Management Kit, 2 Kinofreikarten) zu „Angry Birds 3 - Der Film“ (Spielfilm.de). Von spielfilm.de, Teilnahme bis 31.12.. Kein Kauf nötig.",
+"ort": null,
+"deadline": "2026-12-31",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Grün",
+"mehrfach": null,
+"freq": "täglich",
+"freq_satz": "An den Gewinnspielen teilnehmen kann jeder, jeden Tag von neuem.",
+"formular": {
+"felder": [
+"text",
+"name",
+"email",
+"strasse",
+"plz"
+],
+"pflicht": 4,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "gspiel",
+"aufwand": "mittel"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Verzeichnis: Wir geben prinzipiell keine Adressen an Dritte weiter, brauchen Deine Adresse aber natürlich, um Dir die Gewinne zu schicken.",
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post)."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/angry-birds-3-fanpakete-kinokarten-7249/",
+"https://www.spielfilm.de/gewinnspiele/2297/angry-birds-3-der-film/teilnahme"
+],
+"errors": [],
+"checked": "2026-12-20T11:06Z",
+"org_memory": {
+"gesehen": 2,
+"ok": 2,
+"raus": 0
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/2-fanpakete-avengers-doomsday-7218/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "2 Fanpakete zu \"Avengers: Doomsday\" (Poster, T-Shirt, Beanie) (Moviebreak)",
+"summary": "2 Fanpakete zu \"Avengers: Doomsday\" (Poster, T-Shirt, Beanie) (Moviebreak). Von Moviebreak, Teilnahme bis 02.01.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": "Spielzeug, LEGO & Fanpakete",
+"verdict": "raus",
+"why": [
+"Konto nötig"
+],
+"warn": [
+"Teilnahme per Kommentar"
+],
+"schwach": false,
+"org": "Moviebreak",
+"org_url": "https://www.moviebreak.de/gewinnspiele/das-multiversum-steht-vor-dem-untergang-gewinnt-zwei-exklusive-fanpakete-zu-avengers-doomsday",
+"terms_url": null,
+"domain": "moviebreak.de",
+"page_title": "Das Multiversum steht vor dem Untergang: Gewinnt zwei | Moviebreak.de",
+"prize": "2 Fanpakete \"Avengers: Doomsday\"",
+"cat": "Sonstiges",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2027-01-02",
+"method": "sonstiges",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "ja",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"news_req (Fundstelle): Preis 2 Fanpakete zu \"Avengers: Doomsday\" (Poster, T-Shirt, Beanie) (Moviebreak) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Kommentar Kauf Ohne Kauf bestätigt Newsletter nötig nein Vo…",
+"Frist: Das Gewinnspiel läuft bis einschließlich 02.01.2027 ."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/2-fanpakete-avengers-doomsday-7218/",
+"https://www.moviebreak.de/gewinnspiele/das-multiversum-steht-vor-dem-untergang-gewinnt-zwei-exklusive-fanpakete-zu-avengers-doomsday"
+],
+"errors": [],
+"checked": "2026-12-20T11:07Z",
+"org_memory": {
+"gesehen": 16,
+"ok": 1,
+"raus": 15
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/3-disney-pixar-marvel-fanpakete-7219/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "3 Disney-Fanpakete (LEGO, Toy Story 5, Spider-Man, Funko) (Moviebreak)",
+"summary": "3 Disney-Fanpakete (LEGO, Toy Story 5, Spider-Man, Funko) (Moviebreak). Von Moviebreak, Teilnahme bis 02.01.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": "Spielzeug, LEGO & Fanpakete",
+"verdict": "raus",
+"why": [
+"Konto nötig"
+],
+"warn": [
+"Teilnahme per Kommentar"
+],
+"schwach": false,
+"org": "Moviebreak",
+"org_url": "https://www.moviebreak.de/gewinnspiele/grosses-weihnachtsgewinnspiel-gewinnt-fantastische-geschenke-von-disney-pixar-und-marvel",
+"terms_url": null,
+"domain": "moviebreak.de",
+"page_title": "Großes Weihnachtsgewinnspiel: Gewinnt fantastische | Moviebreak.de",
+"prize": "3 Disney/Pixar/Marvel-Fanpakete",
+"cat": "Familienerlebnisse",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2027-01-02",
+"method": "sonstiges",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "ja",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"news_req (Fundstelle): Preis 3 Disney-Fanpakete (LEGO, Toy Story 5, Spider-Man, Funko) (Moviebreak) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Kommentar Kauf Ohne Kauf bestätigt Newsletter nötig nein Voraus…",
+"Frist: Das Gewinnspiel läuft bis einschließlich 02.01.2027 ."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/3-disney-pixar-marvel-fanpakete-7219/",
+"https://www.moviebreak.de/gewinnspiele/grosses-weihnachtsgewinnspiel-gewinnt-fantastische-geschenke-von-disney-pixar-und-marvel"
+],
+"errors": [],
+"checked": "2026-12-20T11:07Z",
+"org_memory": {
+"gesehen": 16,
+"ok": 1,
+"raus": 15
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/2-buecher-papayas-grosse-reise-7220/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "2 Bücher zum Kinostart von \"Papayas große Reise\" (Moviebreak)",
+"summary": "2 Bücher zum Kinostart von \"Papayas große Reise\" (Moviebreak). Von Moviebreak, Teilnahme bis 02.01.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": "Romane, Krimis & Sachbücher",
+"verdict": "raus",
+"why": [
+"Konto nötig"
+],
+"warn": [
+"Teilnahme per Kommentar"
+],
+"schwach": false,
+"org": "Moviebreak",
+"org_url": "https://www.moviebreak.de/gewinnspiele/eine-kunterbunte-entdeckungsreise-gewinnt-zwei-tolle-buecher-zum-kinostart-von-papayas-grosse-reise",
+"terms_url": null,
+"domain": "moviebreak.de",
+"page_title": "Eine kunterbunte Entdeckungsreise: Gewinnt zwei tolle | Moviebreak.de",
+"prize": "2 Bücher \"Papayas große Reise\"",
+"cat": "Reisen, Urlaub & Hotel",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2027-01-02",
+"method": "sonstiges",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "ja",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"news_req (Fundstelle): Preis 2 Bücher zum Kinostart von \"Papayas große Reise\" (Moviebreak) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Kommentar Kauf Ohne Kauf bestätigt Newsletter nötig nein Voraussetzung K…",
+"Frist: Das Gewinnspiel läuft bis einschließlich 02.01.2027 ."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/2-buecher-papayas-grosse-reise-7220/",
+"https://www.moviebreak.de/gewinnspiele/eine-kunterbunte-entdeckungsreise-gewinnt-zwei-tolle-buecher-zum-kinostart-von-papayas-grosse-reise"
+],
+"errors": [],
+"checked": "2026-12-20T11:07Z",
+"org_memory": {
+"gesehen": 16,
+"ok": 1,
+"raus": 15
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/dutton-ranch-staffel-1-auf-dvd-und-blu-ray-7221/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "DVD- und Blu-ray-Box \"Dutton Ranch\" Staffel 1 (Moviebreak)",
+"summary": "DVD- und Blu-ray-Box \"Dutton Ranch\" Staffel 1 (Moviebreak). Von Moviebreak, Teilnahme bis 02.01.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": "DVD, Blu-ray & Serien",
+"verdict": "raus",
+"why": [
+"Konto nötig"
+],
+"warn": [
+"Teilnahme per Kommentar"
+],
+"schwach": false,
+"org": "Moviebreak",
+"org_url": "https://www.moviebreak.de/gewinnspiele/die-yellowstone-saga-geht-weiter-gewinnt-dutton-ranch-staffel-1-auf-dvd-und-blu-ray",
+"terms_url": null,
+"domain": "moviebreak.de",
+"page_title": "Die Yellowstone-Saga geht weiter: Gewinnt \"Dutton | Moviebreak.de",
+"prize": "„Dutton Ranch\" Staffel 1 auf DVD und Blu-ray",
+"cat": "Bücher & Medien",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2027-01-02",
+"method": "sonstiges",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "ja",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"news_req (Fundstelle): Preis DVD- und Blu-ray-Box \"Dutton Ranch\" Staffel 1 (Moviebreak) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Kommentar Kauf Ohne Kauf bestätigt Newsletter nötig nein Voraussetzung Kont…",
+"Frist: Das Gewinnspiel läuft bis einschließlich 02.01.2027 ."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/dutton-ranch-staffel-1-auf-dvd-und-blu-ray-7221/",
+"https://www.moviebreak.de/gewinnspiele/die-yellowstone-saga-geht-weiter-gewinnt-dutton-ranch-staffel-1-auf-dvd-und-blu-ray"
+],
+"errors": [],
+"checked": "2026-12-20T11:07Z",
+"org_memory": {
+"gesehen": 16,
+"ok": 1,
+"raus": 15
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/mick-flannery-cds-und-lps-7226/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "2x CD und 2x Vinyl-LP „The House Must Win“ von Mick Flannery (MUCKE UND MEHR)",
+"summary": "2x CD und 2x Vinyl-LP „The House Must Win“ von Mick Flannery (MUCKE UND MEHR). Von Mucke und mehr, Teilnahme bis 02.01.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": "Musik (CD, Vinyl, Merch)",
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "Mucke und mehr",
+"org_url": "https://www.mucke-und-mehr.de/musik/musik-stories/mick-flannery-2026-deluxe/",
+"terms_url": "https://www.mucke-und-mehr.de/verlosungen-teilnahmebedingungen/",
+"domain": "mucke-und-mehr.de",
+"page_title": "Mick Flannery hat eine Deluxe-Edition seines Doppelalbums \"The House Must Win\" veröffentlicht und kommt auf Tour (mit Ge",
+"prize": "Mick Flannery CDs und LPs",
+"cat": "Bücher & Medien",
+"value": null,
+"count": 2,
+"about": null,
+"ort": null,
+"deadline": "2027-01-02",
+"method": "webformular",
+"minAge": 14,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": "Grün",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"strasse",
+"plz",
+"ort",
+"email"
+],
+"pflicht": 7,
+"checkboxen": [
+{
+"text": "Hiermit bestätige ich, dass ich die Teilnahmebedingungen für Gewinnspiele auf MUCKE UND MEHR gelesen habe und diesen zustimme. Mit der Nutzu",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.mucke-und-mehr.de/musik/musik-stories/mick-flannery-2026-deluxe/#wpcf7-f41378-p46182-o1",
+"aufwand": "hoch"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Verzeichnis: Die Daten werden nur zum Zweck des Gewinnspiels genutzt und niemals an Dritte weiter geleitet.",
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"post (Bedingungen): Der Gewinn wird dem Gewinner per Post zugeschickt, es sei denn, eine Mitteilung per E-Mail (z.B. bei Gästelisten für Konzerte oder bei Zusendung digitaler Freikarten) reicht aus, dann wird der Gewinner elektronisch bena…"
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/mick-flannery-cds-und-lps-7226/",
+"https://www.mucke-und-mehr.de/musik/musik-stories/mick-flannery-2026-deluxe/",
+"https://www.mucke-und-mehr.de/verlosungen-teilnahmebedingungen/"
+],
+"errors": [],
+"checked": "2026-12-20T11:07Z",
+"org_memory": {
+"gesehen": 10,
+"ok": 7,
+"raus": 0
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/3-happy-dog-verwoehnpakete-7235/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "1 von 3 Happy Dog Verwöhnpaketen (DER HUND Waunachtsverlosung)",
+"summary": "1 von 3 Happy Dog Verwöhnpaketen (DER HUND Waunachtsverlosung). Von DER HUND, Teilnahme bis 06.01.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": "Hund & Katze (Futter, Zubehör)",
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "DER HUND",
+"org_url": "https://www.derhund.de/waunachtsverlosung-happy-dog/",
+"terms_url": null,
+"domain": "derhund.de",
+"page_title": "Waunachtsverlosung 2026 🎁 Happy Dog",
+"prize": "3 Happy Dog Verwöhnpakete",
+"cat": "Sonstiges",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2027-01-06",
+"method": "webformular",
+"minAge": 16,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Gelb",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"text",
+"anrede",
+"vorname",
+"nachname",
+"strasse",
+"plz",
+"ort",
+"email",
+"antwort"
+],
+"pflicht": 12,
+"checkboxen": [
+{
+"text": "Ja",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "Produktneuheiten & Aktionen",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Aktuelle Hunde-News",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Alles über das Hunde-Business",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Hundeerziehung & Training",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ich stimme den AGB zu",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": "Besitzt du einen Hund oder führst ein Hunde-Unternehmen? *",
+"optionen": [
+"Hundebesitzer/interessierter",
+"Hunde Unternehmen",
+"Hundeschule/Trainer",
+"Hundezüchter",
+"Sonstiges"
+],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "form_cos_waunachten_2026_happy-dog",
+"aufwand": "hoch"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Verzeichnis: Die Gewinner-Adresse wird zur Aussendung des Gewinns an das Unternehmen weitergeleitet, das diesen bereitstellt.",
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"Frist: Einsendeschluss ist der 06.01.2027."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/3-happy-dog-verwoehnpakete-7235/",
+"https://www.derhund.de/waunachtsverlosung-happy-dog/"
+],
+"errors": [],
+"checked": "2026-12-20T11:07Z",
+"org_memory": {
+"gesehen": 3,
+"ok": 1,
+"raus": 0
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/dvd-box-jenseits-der-spree-7244/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "DVD-Box Staffel 5 „Jenseits der Spree“ (hitchecker.de)",
+"summary": "DVD-Box Staffel 5 „Jenseits der Spree“ (hitchecker.de). Von hitchecker, Teilnahme bis 12.01.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": "DVD, Blu-ray & Serien",
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "hitchecker",
+"org_url": "https://www.hitchecker.de/tv-film/neuigkeiten/jenseits-der-spree-finale-der-sechsten-staffel.html",
+"terms_url": null,
+"domain": "hitchecker.de",
+"page_title": "Jenseits der Spree: Vorerst letzte Folge im ZDF",
+"prize": "DVD-Box Jenseits der Spree",
+"cat": "Bücher & Medien",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2027-01-12",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Gelb",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email",
+"text",
+"telefon"
+],
+"pflicht": 3,
+"checkboxen": [
+{
+"text": "Abschicken",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cf13",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Verzeichnis: hitchecker.de ist berechtigt, die Daten des Gewinners an Kooperationspartner / Preissponsoren zu übermitteln, um so die Auslieferung des Gewinns zu ermöglichen.",
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"Frist: Teilnahmeschluss: 12.01.2027."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/dvd-box-jenseits-der-spree-7244/",
+"https://www.hitchecker.de/tv-film/neuigkeiten/jenseits-der-spree-finale-der-sechsten-staffel.html"
+],
+"errors": [],
+"checked": "2026-12-20T11:07Z",
+"org_memory": {
+"gesehen": 78,
+"ok": 61,
+"raus": 17
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/rudergeraet-iphone-17-fibo-karten-famila-7215/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "concept 2 Rudergerät RowErg PM5, 6x iPhone 17 und 2x2 FIBO-Karten (famila)",
+"summary": "concept 2 Rudergerät RowErg PM5, 6x iPhone 17 und 2x2 FIBO-Karten (famila). Von famila Nordost, Teilnahme bis 23.01.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "famila Nordost",
+"org_url": "https://www.famila-nordost.de/gewinnspiel/sport/",
+"terms_url": null,
+"domain": "famila-nordost.de",
+"page_title": "Gewinnspiel famila Sport | famila Nordost",
+"prize": "Rudergerät, iPhone 17, FIBO-Karten (famila)",
+"cat": "Technik & Elektronik",
+"value": null,
+"count": 6,
+"about": null,
+"ort": null,
+"deadline": "2027-01-23",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "nein",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "einmalig",
+"freq_satz": "Pro Person ist nur eine Teilnahme zulässig.",
+"formular": {
+"felder": [
+"anrede",
+"text",
+"vorname",
+"nachname"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Ich habe die Datenschutzbestimmungen gelesen und akzeptiere diese.*",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://login.mailingwork.de/optin/optin/execute",
+"form_id": "optin_form",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"post (Aktionsseite): Der Versand der Tickets erfolgt kostenfrei per Post."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/rudergeraet-iphone-17-fibo-karten-famila-7215/",
+"https://www.famila-nordost.de/gewinnspiel/sport/"
+],
+"errors": [],
+"checked": "2026-12-20T11:07Z",
+"org_memory": {
+"gesehen": 1,
+"ok": 1,
+"raus": 0
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/tulsa-king-staffel-3-dvd-box-7259/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "DVD-Box mit Staffel 3 von „Tulsa King“ (hitchecker.de)",
+"summary": "DVD-Box mit Staffel 3 von „Tulsa King“ (hitchecker.de). Von hitchecker, Teilnahme bis 25.01.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": "DVD, Blu-ray & Serien",
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "hitchecker",
+"org_url": "https://www.hitchecker.de/tv-film/neuigkeiten/frisco-king-start-der-serie-mit-samuel-l-jackson.html",
+"terms_url": null,
+"domain": "hitchecker.de",
+"page_title": "Samuel L. Jackson wird für Paramount+ zum „Frisco King“",
+"prize": "Tulsa King Staffel 3 DVD-Box",
+"cat": "Bücher & Medien",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2027-01-25",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Gelb",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email",
+"text",
+"nachname"
+],
+"pflicht": 3,
+"checkboxen": [
+{
+"text": "Abschicken",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cf13",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Verzeichnis: hitchecker.de ist berechtigt, die Daten des Gewinners an Kooperationspartner / Preissponsoren zu übermitteln, um so die Auslieferung des Gewinns zu ermöglichen.",
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"Frist: Teilnahmeschluss: 25.01.2027."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/tulsa-king-staffel-3-dvd-box-7259/",
+"https://www.hitchecker.de/tv-film/neuigkeiten/frisco-king-start-der-serie-mit-samuel-l-jackson.html"
+],
+"errors": [],
+"checked": "2026-12-20T11:07Z",
+"org_memory": {
+"gesehen": 78,
+"ok": 61,
+"raus": 17
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/muenchen-mord-das-recht-auf-glueck-dvd-7257/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "Krimi „München Mord: Das Recht auf Glück“ auf DVD (hitchecker.de)",
+"summary": "Krimi „München Mord: Das Recht auf Glück“ auf DVD (hitchecker.de). Von hitchecker, Teilnahme bis 26.01.. Kein Kauf nötig.",
+"also": [],
+"flags": [
+"thema_konflikt"
+],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "hitchecker",
+"org_url": "https://www.hitchecker.de/tv-film/neuigkeiten/muenchen-mord-letzte-folge-mit-alexander-held.html",
+"terms_url": null,
+"domain": "hitchecker.de",
+"page_title": "München Mord: Letzte Folge mit Alexander Held als Kommissar Schaller",
+"prize": "München Mord: Das Recht auf Glück DVD",
+"cat": "Bücher & Medien",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2027-01-26",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Gelb",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email",
+"text",
+"name"
+],
+"pflicht": 3,
+"checkboxen": [
+{
+"text": "Abschicken",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cf13",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Verzeichnis: hitchecker.de ist berechtigt, die Daten des Gewinners an Kooperationspartner / Preissponsoren zu übermitteln, um so die Auslieferung des Gewinns zu ermöglichen.",
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"Frist: Teilnahmeschluss: 26.01.2027."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/muenchen-mord-das-recht-auf-glueck-dvd-7257/",
+"https://www.hitchecker.de/tv-film/neuigkeiten/muenchen-mord-letzte-folge-mit-alexander-held.html"
+],
+"errors": [],
+"checked": "2026-12-20T11:07Z",
+"org_memory": {
+"gesehen": 78,
+"ok": 61,
+"raus": 17
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/fremde-erde-von-jhumpa-lahiri-7258/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "Kurzgeschichtensammlung „Fremde Erde“ von Jhumpa Lahiri (hitchecker.de)",
+"summary": "Kurzgeschichtensammlung „Fremde Erde“ von Jhumpa Lahiri (hitchecker.de). Von hitchecker, Teilnahme bis 26.01.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "hitchecker",
+"org_url": "https://www.hitchecker.de/tv-film/neuigkeiten/fremde-erde-serienstart-bei-netflix.html",
+"terms_url": null,
+"domain": "hitchecker.de",
+"page_title": "Fremde Erde: Neue Netflix-Serie nach dem Bestseller von Jhumpa Lahiri",
+"prize": "„Fremde Erde“ von Jhumpa Lahiri",
+"cat": "Sonstiges",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2027-01-26",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Gelb",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email",
+"text"
+],
+"pflicht": 3,
+"checkboxen": [
+{
+"text": "Abschicken",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cf13",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Verzeichnis: hitchecker.de ist berechtigt, die Daten des Gewinners an Kooperationspartner / Preissponsoren zu übermitteln, um so die Auslieferung des Gewinns zu ermöglichen.",
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"Frist: Teilnahmeschluss: 26.01.2027."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/fremde-erde-von-jhumpa-lahiri-7258/",
+"https://www.hitchecker.de/tv-film/neuigkeiten/fremde-erde-serienstart-bei-netflix.html"
+],
+"errors": [],
+"checked": "2026-12-20T11:07Z",
+"org_memory": {
+"gesehen": 78,
+"ok": 61,
+"raus": 17
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/ghostbusters-frozen-empire-dvd-7255/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "„Ghostbusters: Frozen Empire“ auf DVD (hitchecker.de)",
+"summary": "„Ghostbusters: Frozen Empire“ auf DVD (hitchecker.de). Von hitchecker, Teilnahme bis 27.01.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": "DVD, Blu-ray & Serien",
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "hitchecker",
+"org_url": "https://www.hitchecker.de/tv-film/neuigkeiten/ghostbusters-frozen-empire-im-zdf-montagskino.html",
+"terms_url": null,
+"domain": "hitchecker.de",
+"page_title": "Erstmals im Free-TV: „Ghostbusters: Frozen Empire“ mit Carrie Coon und Paul Rudd",
+"prize": "Ghostbusters: Frozen Empire DVD",
+"cat": "Bücher & Medien",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2027-01-27",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Gelb",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email",
+"text",
+"name"
+],
+"pflicht": 3,
+"checkboxen": [
+{
+"text": "Abschicken",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cf13",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Verzeichnis: hitchecker.de ist berechtigt, die Daten des Gewinners an Kooperationspartner / Preissponsoren zu übermitteln, um so die Auslieferung des Gewinns zu ermöglichen.",
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"Frist: Teilnahmeschluss: 27.01.2027."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/ghostbusters-frozen-empire-dvd-7255/",
+"https://www.hitchecker.de/tv-film/neuigkeiten/ghostbusters-frozen-empire-im-zdf-montagskino.html"
+],
+"errors": [],
+"checked": "2026-12-20T11:07Z",
+"org_memory": {
+"gesehen": 78,
+"ok": 61,
+"raus": 17
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/friesland-dvd-7252/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "„Friesland“-DVD mit den Folgen „Der letzte Häuptling“ und „Friesische Verhältnisse“ (hitchecker.de)",
+"summary": "„Friesland“-DVD mit den Folgen „Der letzte Häuptling“ und „Friesische Verhältnisse“ (hitchecker.de). Von hitchecker, Teilnahme bis 28.01.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": "DVD, Blu-ray & Serien",
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "hitchecker",
+"org_url": "https://www.hitchecker.de/tv-film/neuigkeiten/friesland-moerderische-bescherung.html",
+"terms_url": null,
+"domain": "hitchecker.de",
+"page_title": "Neue Folge von „Friesland“: Weihnachten mit Hindernissen in Leer",
+"prize": "Friesland-DVD",
+"cat": "Bücher & Medien",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2027-01-28",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Gelb",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email",
+"text",
+"telefon"
+],
+"pflicht": 3,
+"checkboxen": [
+{
+"text": "Abschicken",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cf13",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Verzeichnis: hitchecker.de ist berechtigt, die Daten des Gewinners an Kooperationspartner / Preissponsoren zu übermitteln, um so die Auslieferung des Gewinns zu ermöglichen.",
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"Frist: Teilnahmeschluss: 28.01.2027."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/friesland-dvd-7252/",
+"https://www.hitchecker.de/tv-film/neuigkeiten/friesland-moerderische-bescherung.html"
+],
+"errors": [],
+"checked": "2026-12-20T11:07Z",
+"org_memory": {
+"gesehen": 78,
+"ok": 61,
+"raus": 17
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/emily-in-paris-kochbuch-7253/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "„Emily In Paris: Das offizielle Kochbuch“ (hitchecker.de)",
+"summary": "„Emily In Paris: Das offizielle Kochbuch“ (hitchecker.de). Von hitchecker, Teilnahme bis 28.01.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "hitchecker",
+"org_url": "https://www.hitchecker.de/tv-film/neuigkeiten/serien-der-woche-ab-21-dezember-2026.html",
+"terms_url": null,
+"domain": "hitchecker.de",
+"page_title": "Serien in der Weihnachtswoche: „Harry Potter“, „Emily In Paris“, „Ms. X“, „The Lowdown“ und weitere Tipps",
+"prize": "Emily-In-Paris-Kochbuch",
+"cat": "Sonstiges",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2027-01-28",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Gelb",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email",
+"text",
+"vorname"
+],
+"pflicht": 3,
+"checkboxen": [
+{
+"text": "Abschicken",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cf13",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Verzeichnis: hitchecker.de ist berechtigt, die Daten des Gewinners an Kooperationspartner / Preissponsoren zu übermitteln, um so die Auslieferung des Gewinns zu ermöglichen.",
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"Frist: Teilnahmeschluss: 28.01.2027."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/emily-in-paris-kochbuch-7253/",
+"https://www.hitchecker.de/tv-film/neuigkeiten/serien-der-woche-ab-21-dezember-2026.html"
+],
+"errors": [],
+"checked": "2026-12-20T11:07Z",
+"org_memory": {
+"gesehen": 78,
+"ok": 61,
+"raus": 17
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/5-gefu-nativo-fermentier-sets-eat-smarter-7224/",
+"source": "gewinnspielchecker.de Listen",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "5 GEFU NATIVO Fermentier-Sets (EAT SMARTER)",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "EAT SMARTER",
+"org_url": "https://eatsmarter.de/gewinnspiele/keep-calm-and-kimchi-on-der-supertrend-fermentieren",
+"terms_url": null,
+"domain": "eatsmarter.de",
+"page_title": "Keep calm and kimchi on: der Supertrend Fermentieren | EAT SMARTER",
+"prize": "5 GEFU NATIVO Fermentier-Sets (EAT SMARTER)",
+"cat": "Sonstiges",
+"value": 250,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2027-01-31",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"nachricht"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://eatsmarter.de/suche/rezepte",
+"form_id": "eatsmarter-search-search-form",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"Frist: Nehmen Sie jetzt bis zum 31.01.2027 an unserem Gewinnspiel teil und sichern Sie sich die Chance auf eines von fünf NATIVO-Sets im Gesamtwert von circa 250 Euro."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/5-gefu-nativo-fermentier-sets-eat-smarter-7224/",
+"https://eatsmarter.de/gewinnspiele/keep-calm-and-kimchi-on-der-supertrend-fermentieren"
+],
+"errors": [],
+"checked": "2026-12-20T11:07Z",
+"org_memory": {
+"gesehen": 7,
+"ok": 6,
+"raus": 0
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/charit-1831-dvd-box-7254/",
+"source": "gewinnspielchecker.de Listen",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "Charité 1831 DVD-Box",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": "DVD, Blu-ray & Serien",
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "hitchecker",
+"org_url": "https://www.hitchecker.de/tv-film/neuigkeiten/charite-1831-neu-in-der-ard-mediathek.html",
+"terms_url": null,
+"domain": "hitchecker.de",
+"page_title": "Charité: Streaming-Premiere der fünften Staffel in der ARD Mediathek",
+"prize": "Charité 1831 DVD-Box",
+"cat": "Bücher & Medien",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2027-02-12",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Gelb",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email",
+"text",
+"name"
+],
+"pflicht": 3,
+"checkboxen": [
+{
+"text": "Abschicken",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cf13",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Verzeichnis: hitchecker.de ist berechtigt, die Daten des Gewinners an Kooperationspartner / Preissponsoren zu übermitteln, um so die Auslieferung des Gewinns zu ermöglichen.",
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"Frist: Teilnahmeschluss: 12.02.2027."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/charit-1831-dvd-box-7254/",
+"https://www.hitchecker.de/tv-film/neuigkeiten/charite-1831-neu-in-der-ard-mediathek.html"
+],
+"errors": [],
+"checked": "2026-12-20T11:07Z",
+"org_memory": {
+"gesehen": 78,
+"ok": 61,
+"raus": 17
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/kulturreise-champagne-fuer-zwei-arte-magazin-7210/",
+"source": "gewinnspielchecker.de Listen",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "Kulturreise Champagne für zwei (ARTE Magazin)",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "ARTE Magazin",
+"org_url": "https://www.arte-magazin.de/ihre-teilnahme-herbst-2026/",
+"terms_url": "https://www.arte-magazin.de/teilnahmebedingungen/",
+"domain": "arte-magazin.de",
+"page_title": "Beilagenwelle Herbst 2026 | A1FW1058 | PRINT | ohne Umfrage – ARTE Magazin Aboshop",
+"prize": "Kulturreise Champagne für zwei (ARTE Magazin)",
+"cat": "Reisen, Urlaub & Hotel",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2027-02-28",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "nein",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": "Gelb",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"text",
+"vorname",
+"nachname",
+"land",
+"strasse",
+"plz",
+"ort",
+"email",
+"telefon"
+],
+"pflicht": 16,
+"checkboxen": [
+{
+"text": "Abweichende Lieferanschrift",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Bitte stimmen sie den Bedingungen zu.",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "hoch"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Verzeichnis: Für die genannten Zwecke können Dritte beauftragt werden.",
+"Frist: Teilnahmeschluss ist der 28.2.2027 ."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/kulturreise-champagne-fuer-zwei-arte-magazin-7210/",
+"https://www.arte-magazin.de/ihre-teilnahme-herbst-2026/",
+"https://www.arte-magazin.de/teilnahmebedingungen/"
+],
+"errors": [],
+"checked": "2026-12-20T11:07Z",
+"org_memory": {
+"gesehen": 2,
+"ok": 2,
+"raus": 0
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/bosch-mum-5-kuechenmaschine-eat-smarter-7223/",
+"source": "gewinnspielchecker.de Listen",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "Bosch MUM 5 Küchenmaschine (EAT SMARTER)",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "EAT SMARTER",
+"org_url": "https://eatsmarter.de/gewinnspiele/kleine-routinen-statt-grosser-vorsaetze-mit-deli-reform-omega-3-daily-bewusst-ins-neue",
+"terms_url": null,
+"domain": "eatsmarter.de",
+"page_title": "Kleine Routinen statt großer Vorsätze: Mit Deli Reform Omega-3 Daily bewusst ins neue Jahr starten | EAT SMARTER",
+"prize": "Bosch MUM 5 Küchenmaschine (EAT SMARTER)",
+"cat": "Kulinarik & Restaurants",
+"value": 360,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2027-02-28",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"nachricht"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://eatsmarter.de/suche/rezepte",
+"form_id": "eatsmarter-search-search-form",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"Frist: Einfach bis zum 28.02.2027 unser Formular ausfüllen, um in den Lostopf zu hüpfen."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/bosch-mum-5-kuechenmaschine-eat-smarter-7223/",
+"https://eatsmarter.de/gewinnspiele/kleine-routinen-statt-grosser-vorsaetze-mit-deli-reform-omega-3-daily-bewusst-ins-neue"
+],
+"errors": [],
+"checked": "2026-12-20T11:07Z",
+"org_memory": {
+"gesehen": 7,
+"ok": 6,
+"raus": 0
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/dvd-zur-ard-reihe-der-usedom-krimi-2414/",
+"source": "gewinnspielchecker.de Listen",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "DVD zur ARD-Reihe „Der Usedom-Krimi“",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": "DVD, Blu-ray & Serien",
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "hitchecker",
+"org_url": "https://www.hitchecker.de/tv-film/neuigkeiten/der-usedom-krimi-drei-neue-filme-mit-katrin-sass.html",
+"terms_url": null,
+"domain": "hitchecker.de",
+"page_title": "Der Usedom-Krimi: Drei neue Filme mit Katrin Sass im Ersten",
+"prize": "DVD zur ARD-Reihe „Der Usedom-Krimi“",
+"cat": "Bücher & Medien",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2026-12-20",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Gelb",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email",
+"text",
+"telefon"
+],
+"pflicht": 3,
+"checkboxen": [
+{
+"text": "Abschicken",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cf13",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Verzeichnis: Die Daten werden ausschließlich für die Gewinnspielabwicklung genutzt. […] hitchecker.de ist berechtigt, die Daten des Gewinners an Kooperationspartner / Preissponsoren zu übermitteln, um so die Auslieferung des Gewinns…",
+"Frist: Teilnahmeschluss: 20.12.2026."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/dvd-zur-ard-reihe-der-usedom-krimi-2414/",
+"https://www.hitchecker.de/tv-film/neuigkeiten/der-usedom-krimi-drei-neue-filme-mit-katrin-sass.html"
+],
+"errors": [],
+"checked": "2026-12-20T11:08Z",
+"org_memory": {
+"gesehen": 78,
+"ok": 61,
+"raus": 17
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/2-tickets-boppin-b-rockabilly-x-mas-wipe-out-2636/",
+"source": "gewinnspielchecker.de Listen",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "2 Tickets BOPPIN‘ B ROCKABILLY X-MAS WIPE-OUT",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "CityGuide Rhein-Neckar",
+"org_url": "https://cityguide-rhein-neckar.de/boppin-b-rockabilly-x-mas-wipe-out-special-guests-sons-of-a-gun/",
+"terms_url": null,
+"domain": "cityguide-rhein-neckar.de",
+"page_title": "BOPPIN‘ B ROCKABILLY X-MAS WIPE-OUT | CityGuide",
+"prize": "2 Tickets BOPPIN‘ B ROCKABILLY X-MAS WIPE-OUT",
+"cat": "Kultur & Events",
+"value": null,
+"count": 2,
+"about": null,
+"ort": null,
+"deadline": "2026-12-20",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Gelb",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"name",
+"ort",
+"geburtsdatum",
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cg-news-test-form",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Verzeichnis: Zu diesem Zweck leiten wir ausschließlich den Vor- und Nachnamen der Gewinner an den jeweiligen Konzertveranstalter weiter.",
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"Frist: Teilnahmeschluss ist der 20.12.2026."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/2-tickets-boppin-b-rockabilly-x-mas-wipe-out-2636/",
+"https://cityguide-rhein-neckar.de/boppin-b-rockabilly-x-mas-wipe-out-special-guests-sons-of-a-gun/"
+],
+"errors": [],
+"checked": "2026-12-20T11:08Z",
+"org_memory": {
+"gesehen": 15,
+"ok": 14,
+"raus": 1
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/2-tickets-die-apokalyptischen-reiter-2638/",
+"source": "gewinnspielchecker.de Listen",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "2 Tickets DIE APOKALYPTISCHEN REITER",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": "Pferd & Reiten",
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "CityGuide Rhein-Neckar",
+"org_url": "https://cityguide-rhein-neckar.de/die-apokalyptischen-reiter-schreinachten-2026/",
+"terms_url": null,
+"domain": "cityguide-rhein-neckar.de",
+"page_title": "DIE APOKALYPTISCHEN REITER - SUPP.: ROBSE | CityGuide",
+"prize": "2 Tickets DIE APOKALYPTISCHEN REITER",
+"cat": "Kultur & Events",
+"value": null,
+"count": 2,
+"about": null,
+"ort": null,
+"deadline": "2026-12-20",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Gelb",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"name",
+"ort",
+"geburtsdatum",
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cg-news-test-form",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Verzeichnis: Zu diesem Zweck leiten wir ausschließlich den Vor- und Nachnamen der Gewinner an den jeweiligen Konzertveranstalter weiter.",
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"Frist: Teilnahmeschluss ist der 20.12.2026."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/2-tickets-die-apokalyptischen-reiter-2638/",
+"https://cityguide-rhein-neckar.de/die-apokalyptischen-reiter-schreinachten-2026/"
+],
+"errors": [],
+"checked": "2026-12-20T11:08Z",
+"org_memory": {
+"gesehen": 15,
+"ok": 14,
+"raus": 1
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/2-tickets-motoerblast-supp-rocky-lewis-20th-2639/",
+"source": "gewinnspielchecker.de Listen",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "2 Tickets MOTÖRBLAST – SUPP.: ROCKY LEWIS 20th",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "CityGuide Rhein-Neckar",
+"org_url": "https://cityguide-rhein-neckar.de/motoerblast-supp-rocky-lewis-20th-anniversary/",
+"terms_url": null,
+"domain": "cityguide-rhein-neckar.de",
+"page_title": "MOTÖRBLAST - SUPP.: ROCKY LEWIS | CityGuide",
+"prize": "2 Tickets MOTÖRBLAST – SUPP.: ROCKY LEWIS 20th",
+"cat": "Kultur & Events",
+"value": null,
+"count": 2,
+"about": null,
+"ort": null,
+"deadline": "2026-12-20",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Gelb",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"name",
+"ort",
+"geburtsdatum",
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cg-news-test-form",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Verzeichnis: Zu diesem Zweck leiten wir ausschließlich den Vor- und Nachnamen der Gewinner an den jeweiligen Konzertveranstalter weiter.",
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"Frist: Teilnahmeschluss ist der 20.12.2026."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/2-tickets-motoerblast-supp-rocky-lewis-20th-2639/",
+"https://cityguide-rhein-neckar.de/motoerblast-supp-rocky-lewis-20th-anniversary/"
+],
+"errors": [],
+"checked": "2026-12-20T11:08Z",
+"org_memory": {
+"gesehen": 15,
+"ok": 14,
+"raus": 1
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/2-2-karten-u-bahn-kontrolloere-4669/",
+"source": "gewinnspielchecker.de Listen",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "2×2 Karten „U-Bahn Kontrollöre“",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "CityGuide",
+"org_url": "https://cityguide-rhein-neckar.de/u-bahn-kontrolloere-in-tiefgefrorenen-frauenkleidern/",
+"terms_url": null,
+"domain": "cityguide-rhein-neckar.de",
+"page_title": "U-BAHN KONTROLLÖRE IN | CityGuide",
+"prize": "2×2 Karten „U-Bahn Kontrollöre“",
+"cat": "Sonstiges",
+"value": null,
+"count": 2,
+"about": null,
+"ort": null,
+"deadline": "2026-12-20",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "nein",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"name",
+"ort",
+"geburtsdatum",
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cg-news-test-form",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss ist der 20.12.2026."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/2-2-karten-u-bahn-kontrolloere-4669/",
+"https://cityguide-rhein-neckar.de/u-bahn-kontrolloere-in-tiefgefrorenen-frauenkleidern/"
+],
+"errors": [],
+"checked": "2026-12-20T11:08Z",
+"org_memory": {
+"gesehen": 15,
+"ok": 14,
+"raus": 1
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/2x2-tickets-haensel-gretel-in-muenchen-6072/",
+"source": "gewinnspielchecker.de Listen",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "2x2 Tickets Hänsel & Gretel (IN München)",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Veranstalterseite nicht gelesen"
+],
+"warn": [],
+"schwach": false,
+"org": "IN München",
+"org_url": null,
+"terms_url": null,
+"domain": null,
+"page_title": null,
+"prize": "2x2 Tickets Hänsel & Gretel (IN München)",
+"cat": "Kultur & Events",
+"value": null,
+"count": 2,
+"about": null,
+"ort": null,
+"deadline": "2026-12-20",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": false,
+"terms": false
+},
+"ampel": "Gelb",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Verzeichnis: werden die zur Einlösung erforderlichen Daten (z. B. Name, Kontaktdaten, ggf. Geburtsdatum) an diesen Partner übermittelt."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/2x2-tickets-haensel-gretel-in-muenchen-6072/"
+],
+"errors": [
+"Aktion: HTTP 403"
+],
+"checked": "2026-12-20T11:08Z",
+"org_memory": null
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/kalender-notes-of-berlin-2027-6341/",
+"source": "gewinnspielchecker.de Listen",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "Kalender Notes of Berlin 2027",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "Berliner Morgenpost",
+"org_url": "https://www.morgenpost.de/club/gewinnspiele/kalenderverlosung-notes-of-berlin-2027/",
+"terms_url": null,
+"domain": "morgenpost.de",
+"page_title": "Kalender Notes of Berlin 2027",
+"prize": "Kalender Notes of Berlin 2027",
+"cat": "Sonstiges",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2026-12-20",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Bis zum 20.12.2026 Gewinnen Sie einen Notes of Berlin 2027 Kalender!."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/kalender-notes-of-berlin-2027-6341/",
+"https://www.morgenpost.de/club/gewinnspiele/kalenderverlosung-notes-of-berlin-2027/"
+],
+"errors": [],
+"checked": "2026-12-20T11:08Z",
+"org_memory": {
+"gesehen": 5,
+"ok": 5,
+"raus": 0
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/blue-lights-dvd-box-3x-6407/",
+"source": "gewinnspielchecker.de Listen",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "„Blue Lights“ DVD-Box (3x)",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": "DVD, Blu-ray & Serien",
+"verdict": "raus",
+"why": [
+"Konto nötig"
+],
+"warn": [],
+"schwach": false,
+"org": "AXN",
+"org_url": "https://axn.de/black/news/blue-lights-gewinnspiel/",
+"terms_url": null,
+"domain": "axn.de",
+"page_title": "\"Blue Lights\"-Gewinnspiel - AXN",
+"prize": "„Blue Lights“ DVD-Box (3x)",
+"cat": "Bücher & Medien",
+"value": null,
+"count": 3,
+"about": null,
+"ort": null,
+"deadline": "2026-12-20",
+"method": null,
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "ja",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"news_req (Fundstelle): Preis 3 DVD-Boxen der ersten Staffel „Blue Lights“ (AXN Black) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Social Kauf Ohne Kauf bestätigt Newsletter nötig nein Voraussetzung Konto nöt…"
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/blue-lights-dvd-box-3x-6407/",
+"https://axn.de/black/news/blue-lights-gewinnspiel/"
+],
+"errors": [],
+"checked": "2026-12-20T11:08Z",
+"org_memory": {
+"gesehen": 1,
+"ok": 0,
+"raus": 1
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/3x2-karten-podcastkonzert-auftakt-6429/",
+"source": "gewinnspielchecker.de Listen",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "3x2 Karten Podcastkonzert „AufTakt“",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "raus",
+"why": [
+"Konto nötig"
+],
+"warn": [
+"Link führt nur zu den Teilnahmebedingungen"
+],
+"schwach": false,
+"org": "Bad Reichenhaller Philharmoniker",
+"org_url": "https://www.brphil.de/teilnahmebedingungen-gewinnspiel-podcastkonzert/",
+"terms_url": "https://www.brphil.de/teilnahmebedingungen-gewinnspiel-podcastkonzert/",
+"domain": "brphil.de",
+"page_title": "Teilnahmebedingungen Gewinnspiel “Podcastkonzert” – Bad Reichenhaller Philharmoniker",
+"prize": "3x2 Karten Podcastkonzert „AufTakt“",
+"cat": "Kultur & Events",
+"value": null,
+"count": 3,
+"about": null,
+"ort": null,
+"deadline": "2026-12-20",
+"method": "webformular",
+"minAge": 14,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "ja",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "einmalig",
+"freq_satz": "Pro Person ist nur eine Teilnahme insgesamt möglich.",
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://eu2.cleverreach.com/f/225770-219957/wcs/",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": "nur_bedingungen",
+"belege": [
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"Frist: Das Gewinnspiel beginnt am Mittwoch, 09.12.2026 um 10:00 Uhr und endet am Sonntag, 20.12.2026 um 23:59 Uhr."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/3x2-karten-podcastkonzert-auftakt-6429/",
+"https://www.brphil.de/teilnahmebedingungen-gewinnspiel-podcastkonzert/"
+],
+"errors": [],
+"checked": "2026-12-20T11:08Z",
+"org_memory": {
+"gesehen": 1,
+"ok": 0,
+"raus": 1
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/breuninger-jewelry-leaf-kette-3211/",
+"source": "gewinnspielchecker.de Listen",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "Breuninger Jewelry-Leaf-Kette",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Hinweise prüfen"
+],
+"warn": [
+"Link führt nur zu den Teilnahmebedingungen"
+],
+"schwach": false,
+"org": "E. Breuninger GmbH & Co.",
+"org_url": "https://www.e-breuninger.de/de/teilnahmebedingungen-mit-datenschutzhinweisen-fuer-das-jewelry-leaf-gewinnspiel/",
+"terms_url": "https://www.e-breuninger.de/de/teilnahmebedingungen-mit-datenschutzhinweisen-fuer-das-jewelry-leaf-gewinnspiel/",
+"domain": "e-breuninger.de",
+"page_title": "Teilnahmebedingungen mit Datenschutzhinweisen für das Jewelry Leaf Gewinnspiel",
+"prize": "Breuninger Jewelry-Leaf-Kette",
+"cat": "Sonstiges",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2026-12-27",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "nein",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "einmalig",
+"freq_satz": "Eine Teilnahme am Gewinnspiel ist nur einmal möglich.",
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": "nur_bedingungen",
+"belege": [
+"Frist: Der Teilnahmezeitraum des Gewinnspiels ist vom 20.12.2026 bis zum 27.12.2026 um 23.59 Uhr (nachstehend „Teilnahmezeitraum“ genannt)."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/breuninger-jewelry-leaf-kette-3211/",
+"https://www.e-breuninger.de/de/teilnahmebedingungen-mit-datenschutzhinweisen-fuer-das-jewelry-leaf-gewinnspiel/",
+"https://www.e-breuninger.de/de/teilnahmebedingungen-mit-datenschutzhinweisen-fuer-das-jewelry-leaf-gewinnspiel/"
+],
+"errors": [],
+"checked": "2026-12-20T11:08Z",
+"org_memory": {
+"gesehen": 1,
+"ok": 0,
+"raus": 0
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/let-s-sing-2027-fuer-playstation-5-5807/",
+"source": "gewinnspielchecker.de Listen",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "Let’s Sing 2027 für PlayStation 5",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Veranstalterseite nicht gelesen"
+],
+"warn": [],
+"schwach": false,
+"org": "Cerealkillerz",
+"org_url": null,
+"terms_url": null,
+"domain": null,
+"page_title": null,
+"prize": "Let’s Sing 2027 für PlayStation 5",
+"cat": "Technik & Elektronik",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2026-12-30",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": false,
+"terms": false
+},
+"ampel": "Grün",
+"mehrfach": null,
+"freq": "täglich",
+"freq_satz": "Preis Cerealkillerz Adventskalender 2026, Türchen 20: Let’s Sing 2027 für PlayStation 5 Teilnahme aus Deutschland ja · Österreich ja · Schweiz ja So machst du mit Quiz Kauf Kein Kauf erwähnt Newsletter nötig unklar Mehr…",
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Verzeichnis: Eine Weitergabe an Dritte erfolgt dadurch nicht."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/let-s-sing-2027-fuer-playstation-5-5807/"
+],
+"errors": [
+"Aktion: URLError"
+],
+"checked": "2026-12-20T11:08Z",
+"org_memory": null
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/paulaner-jahresvorrat-adventscode-6611/",
+"source": "gewinnspielchecker.de Listen",
+"first_seen": "2026-12-20T11:03:12Z",
+"title": "Paulaner-Jahresvorrat (Adventscode)",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "raus",
+"why": [
+"Konto nötig",
+"Social Media"
+],
+"warn": [],
+"schwach": false,
+"org": "Paulaner Brauerei Gruppe GmbH & Co. KG",
+"org_url": "https://www.paulaner.de/gewinnspiel",
+"terms_url": "https://www.paulaner.de/teilnahmebedingungen/uebersicht",
+"domain": "paulaner.de",
+"page_title": "Gewinnspiel | Teilnahmebedingungen - Paulaner",
+"prize": "Paulaner-Jahresvorrat (Adventscode)",
+"cat": "Kulinarik & Restaurants",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2026-12-22",
+"method": null,
+"minAge": 16,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "ja",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": "Gelb",
+"mehrfach": null,
+"freq": "einmalig",
+"freq_satz": "Jeder Teilnehmer nimmt nur einmal an dem Gewinnspiel teil.",
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Verzeichnis: Die Daten werden im Rahmen des Erforderlichen an zwei mit der Unterstützung des Veranstalters bei der Durchführung beauftragte Dienstleister übermittelt.",
+"social (Aktionsseite): Gewertet wird ausschließlich der erste Kommentar je Instagram-Profil unter dem Gewinnspiel-Posting, weitere Kommentare desselben Profils werden nicht berücksichtigt.",
+"Frist: Die Dauer des Gewinnspiels erstreckt sich vom 20.12.2026 ab Veröffentlichung des Gewinnspiel-Postings bis zum 22.12.2026 um 23:59 Uhr MEZ."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/paulaner-jahresvorrat-adventscode-6611/",
+"https://www.paulaner.de/gewinnspiel",
+"https://www.paulaner.de/teilnahmebedingungen/uebersicht"
+],
+"errors": [],
+"checked": "2026-12-20T11:08Z",
+"org_memory": {
+"gesehen": 1,
+"ok": 0,
+"raus": 1
+}
+},
 {
 "link": "https://www.elle.de/gewinnspiel-ledleuchte",
 "source": "Veranstalter-Beobachtung",
@@ -4829,7 +9605,7 @@
 "errors": [],
 "checked": "2026-12-19T09:13Z",
 "org_memory": {
-"gesehen": 12,
+"gesehen": 13,
 "ok": 2,
 "raus": 0
 }
@@ -7575,8 +12351,8 @@
 "errors": [],
 "checked": "2026-12-19T09:16Z",
 "org_memory": {
-"gesehen": 4,
-"ok": 4,
+"gesehen": 5,
+"ok": 5,
 "raus": 0
 }
 },
@@ -7636,8 +12412,8 @@
 "errors": [],
 "checked": "2026-12-19T09:16Z",
 "org_memory": {
-"gesehen": 4,
-"ok": 4,
+"gesehen": 5,
+"ok": 5,
 "raus": 0
 }
 },
@@ -7697,8 +12473,8 @@
 "errors": [],
 "checked": "2026-12-19T09:16Z",
 "org_memory": {
-"gesehen": 4,
-"ok": 4,
+"gesehen": 5,
+"ok": 5,
 "raus": 0
 }
 },
@@ -7858,7 +12634,7 @@
 "errors": [],
 "checked": "2026-12-19T09:16Z",
 "org_memory": {
-"gesehen": 12,
+"gesehen": 13,
 "ok": 2,
 "raus": 0
 }
@@ -8322,8 +13098,8 @@
 "errors": [],
 "checked": "2026-12-19T09:16Z",
 "org_memory": {
-"gesehen": 4,
-"ok": 4,
+"gesehen": 5,
+"ok": 5,
 "raus": 0
 }
 },
@@ -10241,8 +15017,8 @@
 "errors": [],
 "checked": "2026-12-19T00:29Z",
 "org_memory": {
-"gesehen": 6,
-"ok": 3,
+"gesehen": 7,
+"ok": 4,
 "raus": 0
 }
 },
@@ -10304,8 +15080,8 @@
 "errors": [],
 "checked": "2026-12-19T00:29Z",
 "org_memory": {
-"gesehen": 6,
-"ok": 3,
+"gesehen": 7,
+"ok": 4,
 "raus": 0
 }
 },
@@ -11019,8 +15795,8 @@
 "errors": [],
 "checked": "2026-12-19T00:29Z",
 "org_memory": {
-"gesehen": 9,
-"ok": 6,
+"gesehen": 10,
+"ok": 7,
 "raus": 0
 }
 },
@@ -11094,8 +15870,8 @@
 "errors": [],
 "checked": "2026-12-19T00:30Z",
 "org_memory": {
-"gesehen": 5,
-"ok": 4,
+"gesehen": 7,
+"ok": 6,
 "raus": 0
 }
 },
@@ -12116,8 +16892,8 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -12200,8 +16976,8 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -12284,8 +17060,8 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -12791,8 +17567,8 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -13580,8 +18356,8 @@
 "errors": [],
 "checked": "2026-12-18T19:47Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -13666,8 +18442,8 @@
 "errors": [],
 "checked": "2026-12-18T19:47Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -13754,8 +18530,8 @@
 "errors": [],
 "checked": "2026-12-18T19:47Z",
 "org_memory": {
-"gesehen": 9,
-"ok": 6,
+"gesehen": 10,
+"ok": 7,
 "raus": 0
 }
 },
@@ -13839,8 +18615,8 @@
 "errors": [],
 "checked": "2026-12-18T19:47Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -13923,8 +18699,8 @@
 "errors": [],
 "checked": "2026-12-18T19:47Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -14007,8 +18783,8 @@
 "errors": [],
 "checked": "2026-12-18T19:47Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -14247,8 +19023,8 @@
 "errors": [],
 "checked": "2026-12-18T19:47Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -14330,8 +19106,8 @@
 "errors": [],
 "checked": "2026-12-18T19:47Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -14414,8 +19190,8 @@
 "errors": [],
 "checked": "2026-12-18T19:48Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -14557,8 +19333,8 @@
 "errors": [],
 "checked": "2026-12-18T19:48Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -14640,8 +19416,8 @@
 "errors": [],
 "checked": "2026-12-18T19:48Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -14724,8 +19500,8 @@
 "errors": [],
 "checked": "2026-12-18T19:48Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -14808,8 +19584,8 @@
 "errors": [],
 "checked": "2026-12-18T19:48Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -14892,8 +19668,8 @@
 "errors": [],
 "checked": "2026-12-18T19:48Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -14976,8 +19752,8 @@
 "errors": [],
 "checked": "2026-12-18T19:48Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -15059,8 +19835,8 @@
 "errors": [],
 "checked": "2026-12-18T19:48Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -17589,8 +22365,8 @@
 "errors": [],
 "checked": "2026-12-18T19:50Z",
 "org_memory": {
-"gesehen": 6,
-"ok": 0,
+"gesehen": 8,
+"ok": 1,
 "raus": 0
 }
 },
@@ -18835,8 +23611,8 @@
 "errors": [],
 "checked": "2026-12-18T19:51Z",
 "org_memory": {
-"gesehen": 2,
-"ok": 0,
+"gesehen": 3,
+"ok": 1,
 "raus": 0
 }
 },
@@ -19581,8 +24357,8 @@
 "errors": [],
 "checked": "2026-12-18T19:52Z",
 "org_memory": {
-"gesehen": 2,
-"ok": 2,
+"gesehen": 3,
+"ok": 3,
 "raus": 0
 }
 },
@@ -23200,8 +27976,8 @@
 "errors": [],
 "checked": "2026-12-18T19:54Z",
 "org_memory": {
-"gesehen": 6,
-"ok": 0,
+"gesehen": 8,
+"ok": 1,
 "raus": 0
 }
 },
@@ -24074,8 +28850,8 @@
 "errors": [],
 "checked": "2026-12-18T19:55Z",
 "org_memory": {
-"gesehen": 6,
-"ok": 3,
+"gesehen": 7,
+"ok": 4,
 "raus": 0
 }
 },
@@ -25028,9 +29804,9 @@
 "errors": [],
 "checked": "2026-12-18T12:42Z",
 "org_memory": {
-"gesehen": 10,
+"gesehen": 16,
 "ok": 1,
-"raus": 9
+"raus": 15
 }
 },
 {
@@ -25573,9 +30349,9 @@
 "errors": [],
 "checked": "2026-12-18T12:42Z",
 "org_memory": {
-"gesehen": 10,
+"gesehen": 16,
 "ok": 1,
-"raus": 9
+"raus": 15
 }
 },
 {
@@ -26777,7 +31553,7 @@
 "errors": [],
 "checked": "2026-12-18T12:43Z",
 "org_memory": {
-"gesehen": 12,
+"gesehen": 13,
 "ok": 2,
 "raus": 0
 }
@@ -28091,8 +32867,8 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 9,
-"ok": 6,
+"gesehen": 10,
+"ok": 7,
 "raus": 0
 }
 },
@@ -28626,8 +33402,8 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -28887,8 +33663,8 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 5,
-"ok": 4,
+"gesehen": 7,
+"ok": 6,
 "raus": 0
 }
 },
@@ -28998,7 +33774,9 @@
 "first_seen": "2026-12-18T12:41:07Z",
 "title": "5 dm-Gutscheine + PERLWEISS",
 "summary": "",
-"also": [],
+"also": [
+"https://gewinnspielchecker.de/gewinnspiel/5-dm-gutscheine-perlweiss-pakete-7229/"
+],
 "flags": [
 "thema_konflikt"
 ],
@@ -29249,8 +34027,8 @@
 "errors": [],
 "checked": "2026-12-18T12:45Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -29336,8 +34114,8 @@
 "errors": [],
 "checked": "2026-12-18T12:45Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -29422,8 +34200,8 @@
 "errors": [],
 "checked": "2026-12-18T12:45Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -29507,8 +34285,8 @@
 "errors": [],
 "checked": "2026-12-18T12:45Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -29571,8 +34349,8 @@
 "errors": [],
 "checked": "2026-12-18T12:45Z",
 "org_memory": {
-"gesehen": 3,
-"ok": 1,
+"gesehen": 4,
+"ok": 2,
 "raus": 2
 }
 },
@@ -29649,9 +34427,9 @@
 "errors": [],
 "checked": "2026-12-18T12:45Z",
 "org_memory": {
-"gesehen": 10,
+"gesehen": 16,
 "ok": 1,
-"raus": 9
+"raus": 15
 }
 },
 {
@@ -32058,8 +36836,8 @@
 "errors": [],
 "checked": "2026-12-18T12:47Z",
 "org_memory": {
-"gesehen": 6,
-"ok": 3,
+"gesehen": 7,
+"ok": 4,
 "raus": 0
 }
 },
@@ -32233,8 +37011,8 @@
 "errors": [],
 "checked": "2026-12-18T12:47Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -33234,8 +38012,8 @@
 "errors": [],
 "checked": "2026-12-18T12:48Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -34832,7 +39610,7 @@
 "errors": [],
 "checked": "2026-12-18T12:49Z",
 "org_memory": {
-"gesehen": 12,
+"gesehen": 13,
 "ok": 2,
 "raus": 0
 }
@@ -37806,8 +42584,8 @@
 "errors": [],
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
-"gesehen": 6,
-"ok": 0,
+"gesehen": 8,
+"ok": 1,
 "raus": 0
 }
 },
@@ -37891,8 +42669,8 @@
 "errors": [],
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -37977,8 +42755,8 @@
 "errors": [],
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -38062,8 +42840,8 @@
 "errors": [],
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -38145,8 +42923,8 @@
 "errors": [],
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -38229,8 +43007,8 @@
 "errors": [],
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -38409,8 +43187,8 @@
 "errors": [],
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -38493,8 +43271,8 @@
 "errors": [],
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -38577,8 +43355,8 @@
 "errors": [],
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -38661,8 +43439,8 @@
 "errors": [],
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -38745,8 +43523,8 @@
 "errors": [],
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -38829,8 +43607,8 @@
 "errors": [],
 "checked": "2026-12-18T12:52Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -38917,8 +43695,8 @@
 "errors": [],
 "checked": "2026-12-18T12:52Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -39001,8 +43779,8 @@
 "errors": [],
 "checked": "2026-12-18T12:52Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -39084,8 +43862,8 @@
 "errors": [],
 "checked": "2026-12-18T12:52Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -39167,8 +43945,8 @@
 "errors": [],
 "checked": "2026-12-18T12:52Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -39251,8 +44029,8 @@
 "errors": [],
 "checked": "2026-12-18T12:52Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -39334,8 +44112,8 @@
 "errors": [],
 "checked": "2026-12-18T12:52Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -39418,8 +44196,8 @@
 "errors": [],
 "checked": "2026-12-18T12:52Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -39502,8 +44280,8 @@
 "errors": [],
 "checked": "2026-12-18T12:52Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -39586,8 +44364,8 @@
 "errors": [],
 "checked": "2026-12-18T12:52Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -46289,8 +51067,8 @@
 "errors": [],
 "checked": "2026-12-18T05:24Z",
 "org_memory": {
-"gesehen": 5,
-"ok": 4,
+"gesehen": 7,
+"ok": 6,
 "raus": 0
 }
 },
@@ -50041,8 +54819,8 @@
 "errors": [],
 "checked": "2026-12-18T05:27Z",
 "org_memory": {
-"gesehen": 3,
-"ok": 1,
+"gesehen": 4,
+"ok": 2,
 "raus": 2
 }
 },
@@ -57216,7 +61994,8 @@
 "summary": "",
 "also": [
 "https://gewinnspielchecker.de/gewinnspiel/mf-sondermodell-und-smartwatch-bei-top-agrar-5089/",
-"https://gewinnspielchecker.de/gewinnspiel/fliegl-fanpaket-bei-top-agrar-5089/"
+"https://gewinnspielchecker.de/gewinnspiel/fliegl-fanpaket-bei-top-agrar-5089/",
+"https://gewinnspielchecker.de/gewinnspiel/lampe-zb3h-von-zweibrueder-bei-top-agrar-5089/"
 ],
 "flags": [],
 "topic_drop": null,
@@ -59135,8 +63914,8 @@
 "errors": [],
 "checked": "2026-12-17T22:13Z",
 "org_memory": {
-"gesehen": 6,
-"ok": 3,
+"gesehen": 7,
+"ok": 4,
 "raus": 0
 }
 },
@@ -59327,9 +64106,9 @@
 "errors": [],
 "checked": "2026-12-17T22:13Z",
 "org_memory": {
-"gesehen": 10,
+"gesehen": 16,
 "ok": 1,
-"raus": 9
+"raus": 15
 }
 },
 {
@@ -59857,7 +64636,8 @@
 "title": "Öffnen : MyTopDeals →",
 "summary": "",
 "also": [
-"https://gewinnspielchecker.de/gewinnspiel/9-waipu-tv-sticks-bei-mytopdeals-5543/"
+"https://gewinnspielchecker.de/gewinnspiel/9-waipu-tv-sticks-bei-mytopdeals-5543/",
+"https://gewinnspielchecker.de/gewinnspiel/1-apple-iphone-16-bei-mytopdeals-5543/"
 ],
 "flags": [],
 "topic_drop": null,
@@ -63404,7 +68184,8 @@
 "title": "Sennheiser MOMENTUM True Wireless 5",
 "summary": "",
 "also": [
-"https://gewinnspielchecker.de/gewinnspiel/sennheiser-momentum-true-wireless-5-7040/"
+"https://gewinnspielchecker.de/gewinnspiel/sennheiser-momentum-true-wireless-5-7040/",
+"https://gewinnspielchecker.de/gewinnspiel/sennheiser-momentum-true-wireless-5-7234/"
 ],
 "flags": [],
 "topic_drop": null,
@@ -66335,8 +71116,8 @@
 "errors": [],
 "checked": "2026-12-17T17:59Z",
 "org_memory": {
-"gesehen": 6,
-"ok": 0,
+"gesehen": 8,
+"ok": 1,
 "raus": 0
 }
 },
@@ -68253,8 +73034,8 @@
 "errors": [],
 "checked": "2026-12-17T18:00Z",
 "org_memory": {
-"gesehen": 2,
-"ok": 2,
+"gesehen": 3,
+"ok": 3,
 "raus": 0
 }
 },
@@ -73354,8 +78135,8 @@
 "errors": [],
 "checked": "2026-12-17T18:05Z",
 "org_memory": {
-"gesehen": 9,
-"ok": 6,
+"gesehen": 10,
+"ok": 7,
 "raus": 0
 }
 },
@@ -74337,8 +79118,8 @@
 "errors": [],
 "checked": "2026-12-17T09:46Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -74423,8 +79204,8 @@
 "errors": [],
 "checked": "2026-12-17T09:46Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -74791,8 +79572,8 @@
 "errors": [],
 "checked": "2026-12-17T09:46Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -74939,8 +79720,8 @@
 "errors": [],
 "checked": "2026-12-17T09:46Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -75016,9 +79797,9 @@
 "errors": [],
 "checked": "2026-12-17T09:46Z",
 "org_memory": {
-"gesehen": 10,
+"gesehen": 16,
 "ok": 1,
-"raus": 9
+"raus": 15
 }
 },
 {
@@ -75093,9 +79874,9 @@
 "errors": [],
 "checked": "2026-12-17T09:46Z",
 "org_memory": {
-"gesehen": 10,
+"gesehen": 16,
 "ok": 1,
-"raus": 9
+"raus": 15
 }
 },
 {
@@ -75170,9 +79951,9 @@
 "errors": [],
 "checked": "2026-12-17T09:46Z",
 "org_memory": {
-"gesehen": 10,
+"gesehen": 16,
 "ok": 1,
-"raus": 9
+"raus": 15
 }
 },
 {
@@ -75247,9 +80028,9 @@
 "errors": [],
 "checked": "2026-12-17T09:46Z",
 "org_memory": {
-"gesehen": 10,
+"gesehen": 16,
 "ok": 1,
-"raus": 9
+"raus": 15
 }
 },
 {
@@ -75324,9 +80105,9 @@
 "errors": [],
 "checked": "2026-12-17T09:46Z",
 "org_memory": {
-"gesehen": 10,
+"gesehen": 16,
 "ok": 1,
-"raus": 9
+"raus": 15
 }
 },
 {
@@ -77105,8 +81886,8 @@
 "errors": [],
 "checked": "2026-12-17T09:48Z",
 "org_memory": {
-"gesehen": 1,
-"ok": 1,
+"gesehen": 2,
+"ok": 2,
 "raus": 0
 }
 },
@@ -82252,8 +87033,8 @@
 "errors": [],
 "checked": "2026-12-17T09:52Z",
 "org_memory": {
-"gesehen": 6,
-"ok": 0,
+"gesehen": 8,
+"ok": 1,
 "raus": 0
 }
 },
@@ -82988,8 +87769,8 @@
 "errors": [],
 "checked": "2026-12-17T09:53Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -85148,8 +89929,8 @@
 "errors": [],
 "checked": "2026-12-17T09:54Z",
 "org_memory": {
-"gesehen": 9,
-"ok": 6,
+"gesehen": 10,
+"ok": 7,
 "raus": 0
 }
 },
@@ -90496,8 +95277,8 @@
 "errors": [],
 "checked": "2026-12-17T01:52Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -91474,8 +96255,8 @@
 "errors": [],
 "checked": "2026-12-17T01:52Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -94988,8 +99769,8 @@
 "errors": [],
 "checked": "2026-12-17T01:55Z",
 "org_memory": {
-"gesehen": 2,
-"ok": 0,
+"gesehen": 3,
+"ok": 1,
 "raus": 0
 }
 },
@@ -98760,11 +103541,11 @@
 "freq_satz": null,
 "formular": {
 "felder": [
-"strasse",
 "vorname",
 "nachname",
 "email",
-"text"
+"text",
+"strasse"
 ],
 "pflicht": 4,
 "checkboxen": [
@@ -105907,8 +110688,8 @@
 "errors": [],
 "checked": "2026-12-16T19:33Z",
 "org_memory": {
-"gesehen": 6,
-"ok": 0,
+"gesehen": 8,
+"ok": 1,
 "raus": 0
 }
 },
@@ -106178,8 +110959,8 @@
 "errors": [],
 "checked": "2026-12-16T19:33Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -117280,7 +122061,7 @@
 "page_title": "Gewinne mit Doritos",
 "prize": "Ninja Küchengeräte",
 "cat": "Haus & Garten",
-"value": null,
+"value": 1000,
 "count": null,
 "about": null,
 "ort": null,
@@ -117307,8 +122088,7 @@
 "vorname",
 "nachname",
 "email",
-"text",
-"telefon"
+"text"
 ],
 "pflicht": 5,
 "checkboxen": [
@@ -117725,7 +122505,7 @@
 "page_title": "Rätsel-Adventskalender 2026 – Cultimatum",
 "prize": "Cultimatum Rätsel-Adventskalender",
 "cat": "Sonstiges",
-"value": null,
+"value": 443,
 "count": null,
 "about": null,
 "ort": null,
@@ -117843,7 +122623,7 @@
 "link_hinweis": null,
 "belege": [
 "Verzeichnis: Eine Weitergabe an Dritte erfolgt nicht, außer an technische Dienstleister für Hosting und E-Mail-Versand.",
-"email (Aktionsseite): Abmelden kannst du dich jederzeit über den Link in jedem Newsletter oder per Mail an info@escapium.de.",
+"email (Bedingungen): Abmelden kannst du dich jederzeit über den Link in jedem Newsletter oder per Mail an info@escapium.de.",
 "Frist: Teilnahmeschluss: 31.12.2026, 23:59 Uhr · Teilnahme ab 16 Jahren."
 ],
 "read": [
@@ -118129,9 +122909,13 @@
 "also": [],
 "flags": [],
 "topic_drop": "Konzerte Pop/Rock & Festivals",
-"verdict": "ok",
-"why": [],
-"warn": [],
+"verdict": "unklar",
+"why": [
+"Hinweise prüfen"
+],
+"warn": [
+"Link führt nur zu den Teilnahmebedingungen"
+],
 "schwach": false,
 "org": "RNN",
 "org_url": "https://www.rnn.info/en/gewinnspielbedingungen/",
@@ -118165,7 +122949,7 @@
 "formular": null,
 "form_read": true,
 "lokal": false,
-"link_hinweis": null,
+"link_hinweis": "nur_bedingungen",
 "belege": [
 "Verzeichnis: Eine Weitergabe an Dritte erfolgt nicht.",
 "Frist: Das Gewinnspiel beginnt mit Veröffentlichung auf der Webseite und endet am 31.12.2026, 23:59 Uhr."
@@ -118179,7 +122963,7 @@
 "checked": "2026-12-16T11:08Z",
 "org_memory": {
 "gesehen": 1,
-"ok": 1,
+"ok": 0,
 "raus": 0
 }
 },
@@ -118348,7 +123132,9 @@
 "why": [
 "Konto nötig"
 ],
-"warn": [],
+"warn": [
+"Link führt nur zu den Teilnahmebedingungen"
+],
 "schwach": false,
 "org": "Canon",
 "org_url": "https://www.canon.at/gewinnspiele/canonclub-prizedraw-dec2026/terms-and-conditions/",
@@ -118395,7 +123181,7 @@
 },
 "form_read": true,
 "lokal": false,
-"link_hinweis": null,
+"link_hinweis": "nur_bedingungen",
 "belege": [
 "Verzeichnis: Alle personenbezogenen Daten, die Canon übermittelt werden, werden von Canon und seinen Vertretern oder verbundenen Unternehmen ausschließlich zur Durchführung dieser Canon Club Verlosung verarbeitet.",
 "news_req (Fundstelle): (5 Preise) Wert 3.299 € Teilnahme aus Deutschland ja · Österreich ja · Schweiz ja So machst du mit Formular (nach Login) Kauf Ohne Kauf bestätigt Newsletter nötig nein Konto nötig ja Voraussetzung Konto nötig ."
@@ -118486,8 +123272,8 @@
 "errors": [],
 "checked": "2026-12-16T11:08Z",
 "org_memory": {
-"gesehen": 5,
-"ok": 4,
+"gesehen": 7,
+"ok": 6,
 "raus": 0
 }
 },
@@ -118890,7 +123676,7 @@
 "page_title": "Wagner-Big-City-Pizza-GS | Mitmachen",
 "prize": "Super Bowl-Ticket",
 "cat": "Kultur & Events",
-"value": null,
+"value": 8000,
 "count": null,
 "about": null,
 "ort": null,
@@ -119551,7 +124337,7 @@
 "page_title": "Winter Gewinnspiel: adidas Sport Eyewear Kentro",
 "prize": "3 adidas Kentro Sportsonnenbrillen",
 "cat": "Mode & Lifestyle",
-"value": null,
+"value": 195,
 "count": null,
 "about": null,
 "ort": null,
@@ -119729,7 +124515,7 @@
 "page_title": "Bike&Travel Award 2027 – Jetzt abstimmen & Traumurlaub gewinnen!",
 "prize": "4 Nächte Tirol für zwei (Bike&Travel)",
 "cat": "Sonstiges",
-"value": null,
+"value": 2700,
 "count": null,
 "about": null,
 "ort": null,
@@ -120118,7 +124904,7 @@
 "page_title": "Rindchen's Knobeln für Genussmomente",
 "prize": "5x Weinpaket (Rindchen's Rätsel)",
 "cat": "Kulinarik & Restaurants",
-"value": null,
+"value": 106,
 "count": 5,
 "about": null,
 "ort": null,
@@ -120286,7 +125072,7 @@
 "page_title": "Jostal Uhren Gewinnspiel: Black Forest Tool Watch im Wert von 750 € gewinnen",
 "prize": "Jostal Black Forest Tool Watch",
 "cat": "Sonstiges",
-"value": null,
+"value": 750,
 "count": null,
 "about": null,
 "ort": null,
@@ -120561,7 +125347,7 @@
 "page_title": "Teilnahme Konsumenten | Schweizer Käse",
 "prize": "Sachpreise Emmentaler-Aktion (Kauf)",
 "cat": "Reisen, Urlaub & Hotel",
-"value": null,
+"value": 460,
 "count": null,
 "about": null,
 "ort": null,
@@ -120802,35 +125588,7 @@
 "mehrfach": null,
 "freq": "einmalig",
 "freq_satz": "Preis Urlaubsgutschein 1.000 € Pension-Biobauernhof Hagenhof (Scheffau) plus weitere Preise Wert 1.000 € Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Quiz Kauf Ohne Kauf bestätigt Newsl…",
-"formular": {
-"felder": [
-"antwort",
-"anrede",
-"vorname",
-"nachname",
-"strasse",
-"plz",
-"ort",
-"email",
-"telefon",
-"nachricht"
-],
-"pflicht": 12,
-"checkboxen": [],
-"upload": false,
-"frage": "1. Wohin führt dich der Hauptgewinn unseres Gewinnspiels? *",
-"optionen": [
-"Bitte auswählen",
-"A) Mit neuen Wanderschuhen",
-"B) Mit buntem Christbaumschmuck",
-"C) Mit ausgewählten regionalen Produkten"
-],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"form_id": "cf69",
-"aufwand": "hoch"
-},
+"formular": null,
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -120869,7 +125627,7 @@
 "page_title": "Gewinnspiel \"AboCard / Musical Starlight Express\" bis 15.01.2027 - Move – Dein neuer Verbundtarif",
 "prize": "Move verlost Musicalbesuch Starlight Express für zwei",
 "cat": "Kultur & Events",
-"value": null,
+"value": 400,
 "count": null,
 "about": null,
 "ort": null,
@@ -121102,7 +125860,7 @@
 "warn": [],
 "schwach": false,
 "org": "Falschangaben gehen allein zu seinen Lasten. Die Bel Brands Deutschland GmbH",
-"org_url": "https://www.kiri-kiri.de/aktion/frozen_terms/",
+"org_url": "https://www.kiri-kiri.de/aktion/",
 "terms_url": "https://www.kiri-kiri.de/aktion/frozen_terms/",
 "domain": "kiri-kiri.de",
 "page_title": "Teilnahmebedingungen: „Kiri® & World of Frozen Gewinnspiel 2026“ – Kiri DE",
@@ -121133,7 +125891,7 @@
 "formular": null,
 "form_read": true,
 "lokal": false,
-"link_hinweis": null,
+"link_hinweis": "gefunden",
 "belege": [
 "Verzeichnis: Die Bel Brands Deutschland GmbH kooperiert bei der Durchführung und Abwicklung des Gewinnspiels mit der Agentur REINBOLDROST GmbH & Co. KG, Joseph-Beuys-Allee 6, 53113 Bonn.",
 "purchase (Bedingungen): Während des Aktionszeitraums vom 02.11.2026-31.01.2027 können Teilnehmer, die im Handel ein Kiri® Produkt kaufen, den Kassenbon online auf der Aktionswebsite hochladen und ihre persönlichen Daten eingeben, eine Reise na…",
@@ -121174,7 +125932,7 @@
 "page_title": "Zewa Gewinnspiel \"Glücksmomente\" - Zewa",
 "prize": "Glücksmomente-Preise (siehe Seite)",
 "cat": "Reisen, Urlaub & Hotel",
-"value": null,
+"value": 5000,
 "count": null,
 "about": null,
 "ort": null,
@@ -121338,7 +126096,9 @@
 "why": [
 "Aufwand zu groß"
 ],
-"warn": [],
+"warn": [
+"Link führt nur zu den Teilnahmebedingungen"
+],
 "schwach": false,
 "org": "Deutscher Alpenverein e.V.",
 "org_url": "https://www.alpenverein.de/artikel/teilnahmebedingungen-gewinnspiel-eoft-2026-27_fd56411b-08a2-4dc6-b382-dba19e3aa57d",
@@ -121372,7 +126132,7 @@
 "formular": null,
 "form_read": true,
 "lokal": false,
-"link_hinweis": null,
+"link_hinweis": "nur_bedingungen",
 "belege": [
 "Verzeichnis: Es werden keine Daten an Dritte weitergegeben.",
 "email (Bedingungen): Für die Geltendmachung der vorstehend genannten Rechte genügt eine formlose E-Mail an marketing@alpenverein.de.",
@@ -121587,7 +126347,7 @@
 "page_title": "Ferrero Gewinnspiel",
 "prize": "Ferrero: home24-Gutscheine und Pralinen",
 "cat": "Einkaufsgutscheine",
-"value": null,
+"value": 100,
 "count": null,
 "about": null,
 "ort": null,
@@ -121609,25 +126369,7 @@
 "mehrfach": null,
 "freq": "einmalig",
 "freq_satz": "Preis 10 home24-Gutscheine zu je 100 Euro und 10 Ferrero-Rocher-Produkte (Praline Saison) Wert 100 € Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Quiz Kauf Ohne Kauf bestätigt Newslette…",
-"formular": {
-"felder": [
-"anrede",
-"vorname",
-"nachname",
-"email"
-],
-"pflicht": 3,
-"checkboxen": [],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://gewinnspiel.mein-ferrero.de/ferrero-pralinen-weihnachten/",
-"form_id": "app_form",
-"aufwand": "gering"
-},
+"formular": null,
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -121671,7 +126413,7 @@
 "page_title": "Lindt - Happy Socks Gewinnspiel",
 "prize": "10.000 Happy Socks x Lindt Sockenpaare plus",
 "cat": "Sonstiges",
-"value": null,
+"value": 200,
 "count": null,
 "about": null,
 "ort": null,
@@ -121693,39 +126435,7 @@
 "mehrfach": null,
 "freq": "einmalig",
 "freq_satz": "Jeder Kassenbon kann allerdings nur einmal teilnehmen.",
-"formular": {
-"felder": [
-"vorname",
-"nachname",
-"strasse",
-"plz",
-"ort",
-"email",
-"text",
-"datei"
-],
-"pflicht": 0,
-"checkboxen": [
-{
-"text": "Ich habe die Teilnahmebedingungen sowie Datenschutzhinweise gelesen und bestätige hiermit, dass ich diese akzeptiere.",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Entdecke hier die zauberhafte Weihnachtswelt von Lindt und lass dich inspirieren:",
-"pflicht": false,
-"werbung": false
-}
-],
-"upload": true,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://www.lindt-happy-socks.de/assets/servlets/ajax.do",
-"aufwand": "hoch"
-},
+"formular": null,
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -121792,48 +126502,7 @@
 "mehrfach": null,
 "freq": "einmalig",
 "freq_satz": "Pro Kaufbeleg ist nur eine Teilnahme möglich.",
-"formular": {
-"felder": [
-"anrede",
-"vorname",
-"nachname",
-"email",
-"text",
-"datei",
-"antwort"
-],
-"pflicht": 0,
-"checkboxen": [
-{
-"text": "Milka Account anlegen",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Ich habe die Teilnahmebedingungen gelesen und akzeptiert.*",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Ich habe die Datenschutzerklärung gelesen.*",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Ich möchte den regelmäßigen Newsletter mit zukünftigen Neuigkeiten, Gewinnspielen und Angeboten von Milka per E-Mail erhalten, dessen Bezug ",
-"pflicht": false,
-"werbung": true
-}
-],
-"upload": true,
-"frage": "Hast du schon einmal einen Kaffee oder eine Kaffeespezialität bei McCafé bzw. McDonald’s gekauft?",
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://goldenernachmittag.milka.de/",
-"aufwand": "hoch"
-},
+"formular": null,
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -122152,7 +126821,7 @@
 "page_title": "Oh, du stylische Weihnachtszeit - mit Tchibo! | FUNKE FUN",
 "prize": "100-€-Tchibo-Gutschein „stylische Weihnacht“",
 "cat": "Einkaufsgutscheine",
-"value": null,
+"value": 100,
 "count": null,
 "about": null,
 "ort": null,
@@ -122331,13 +127000,13 @@
 "warn": [],
 "schwach": false,
 "org": "Abendzeitung München",
-"org_url": "https://www.abendzeitung-muenchen.de/mehr/vorteilswelt/gewinnen/teilnahmebedingungen-adventskalender-2026-art-771163",
+"org_url": "https://www.abendzeitung-muenchen.de/mehr/vorteilswelt/gewinnen/",
 "terms_url": "https://www.abendzeitung-muenchen.de/mehr/vorteilswelt/gewinnen/teilnahmebedingungen-adventskalender-2026-art-771163,PRINT?_FRAME=33",
 "domain": "abendzeitung-muenchen.de",
 "page_title": "Teilnahmebedingungen Adventskalender 2026 | Abendzeitung München",
 "prize": "24 Geschenkkarten im AZ-Adventskalender",
 "cat": "Einkaufsgutscheine",
-"value": null,
+"value": 150,
 "count": null,
 "about": null,
 "ort": null,
@@ -122376,7 +127045,7 @@
 },
 "form_read": true,
 "lokal": false,
-"link_hinweis": null,
+"link_hinweis": "gefunden",
 "belege": [
 "Verzeichnis: Die Veranstalter übermitteln die im Rahmen der Teilnahme erhobenen personenbezogenen Daten der Gewinner:innen an den Gewinnaktionspartner und in dem Umfang weiter, der für die Durchführung der Gewinnaktion, insbesondere…",
 "login (Bedingungen): Für die Teilnahme ist eine Registrierung erforderlich und ein Benutzeraccount anzulegen, über den die Teilnahme an der Gewinnaktion erklärt werden kann.",
@@ -122418,7 +127087,7 @@
 "page_title": "Adventskalender: 27 Türchen & tolle Gewinne – BLICK.de",
 "prize": "27 Türchen, tolle Gewinne: Jetzt beim Adventskalender mitmachen!",
 "cat": "Sonstiges",
-"value": null,
+"value": 139,
 "count": null,
 "about": null,
 "ort": null,
@@ -122773,7 +127442,7 @@
 "page_title": "Outdoor Adventskalender 2026: Merino-Paket von Wundersocks",
 "prize": "Outdoor Adventskalender 2026: 12. Türchen",
 "cat": "Outdoor & Wandern",
-"value": null,
+"value": 150,
 "count": null,
 "about": null,
 "ort": null,
@@ -122847,7 +127516,7 @@
 "page_title": "Outdoor Adventskalender 2026: Merino-Gutschein von Kaipara",
 "prize": "Outdoor Adventskalender 2026: 13. Türchen",
 "cat": "Outdoor & Wandern",
-"value": null,
+"value": 100,
 "count": null,
 "about": null,
 "ort": null,
@@ -122995,7 +127664,7 @@
 "page_title": "Outdoor Adventskalender 2026: Outdoor-Kochset von Katadyn",
 "prize": "Outdoor Adventskalender 2026: 15. Türchen",
 "cat": "Outdoor & Wandern",
-"value": null,
+"value": 100,
 "count": null,
 "about": null,
 "ort": null,
@@ -123337,39 +128006,7 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": {
-"felder": [
-"vorname",
-"nachname",
-"strasse",
-"plz",
-"ort",
-"email",
-"telefon",
-"geburtsdatum"
-],
-"pflicht": 7,
-"checkboxen": [
-{
-"text": "Ich habe die Teilnahmebedingungen für Gewinnspiele und Verlosungen und die Datenschutzerklärung gelesen und akzeptiere sie.",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Ich möchte den wöchentlichen IN München-Newsletter erhalten. Um die Anmeldung abzuschließen, klicken Sie bitte auf den Link in der Bestätigu",
-"pflicht": false,
-"werbung": true
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://www.in-muenchen.de/verlosungen/sarre-musikprojekte-haensel-und-gretel.html#wpcf7-f1125168-p1125128-o1",
-"aufwand": "hoch"
-},
+"formular": null,
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -123434,39 +128071,7 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": {
-"felder": [
-"vorname",
-"nachname",
-"strasse",
-"plz",
-"ort",
-"email",
-"telefon",
-"geburtsdatum"
-],
-"pflicht": 7,
-"checkboxen": [
-{
-"text": "Ich habe die Teilnahmebedingungen für Gewinnspiele und Verlosungen und die Datenschutzerklärung gelesen und akzeptiere sie.",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Ich möchte den wöchentlichen IN München-Newsletter erhalten. Um die Anmeldung abzuschließen, klicken Sie bitte auf den Link in der Bestätigu",
-"pflicht": false,
-"werbung": true
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://www.in-muenchen.de/verlosungen/silvesterkonzert-bergson-jazz-orchestra-glen-miller.html#wpcf7-f1167690-p1167642-o1",
-"aufwand": "hoch"
-},
+"formular": null,
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -123531,39 +128136,7 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": {
-"felder": [
-"vorname",
-"nachname",
-"strasse",
-"plz",
-"ort",
-"email",
-"telefon",
-"geburtsdatum"
-],
-"pflicht": 7,
-"checkboxen": [
-{
-"text": "Ich habe die Teilnahmebedingungen für Gewinnspiele und Verlosungen und die Datenschutzerklärung gelesen und akzeptiere sie.",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Ich möchte den wöchentlichen IN München-Newsletter erhalten. Um die Anmeldung abzuschließen, klicken Sie bitte auf den Link in der Bestätigu",
-"pflicht": false,
-"werbung": true
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://www.in-muenchen.de/verlosungen/die-grosse-tollwood-silvester-party-am-31-12-26-auf-der-theresienwiese.html#wpcf7-f1214172-p1214176-o1",
-"aufwand": "hoch"
-},
+"formular": null,
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -126892,7 +131465,7 @@
 "errors": [],
 "checked": "2026-12-16T10:43Z",
 "org_memory": {
-"gesehen": 12,
+"gesehen": 13,
 "ok": 2,
 "raus": 0
 }
@@ -128674,8 +133247,8 @@
 "errors": [],
 "checked": "2026-12-16T10:45Z",
 "org_memory": {
-"gesehen": 5,
-"ok": 4,
+"gesehen": 7,
+"ok": 6,
 "raus": 0
 }
 },
@@ -132783,7 +137356,7 @@
 "errors": [],
 "checked": "2026-12-16T10:48Z",
 "org_memory": {
-"gesehen": 12,
+"gesehen": 13,
 "ok": 2,
 "raus": 0
 }
@@ -137011,8 +141584,8 @@
 "errors": [],
 "checked": "2026-12-16T10:05Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -137095,8 +141668,8 @@
 "errors": [],
 "checked": "2026-12-16T10:05Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -137179,8 +141752,8 @@
 "errors": [],
 "checked": "2026-12-16T10:05Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -138461,8 +143034,8 @@
 "errors": [],
 "checked": "2026-12-16T10:06Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -138526,8 +143099,8 @@
 "errors": [],
 "checked": "2026-12-16T10:06Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -138537,7 +143110,9 @@
 "first_seen": "2026-12-16T10:03:41Z",
 "title": "DVD-Box zu „Dr. Nice“",
 "summary": "",
-"also": [],
+"also": [
+"https://gewinnspielchecker.de/gewinnspiel/dr-nice-dvd-box-7256/"
+],
 "flags": [],
 "topic_drop": "DVD, Blu-ray & Serien",
 "verdict": "raus",
@@ -138591,8 +143166,8 @@
 "errors": [],
 "checked": "2026-12-16T10:06Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -138656,8 +143231,8 @@
 "errors": [],
 "checked": "2026-12-16T10:06Z",
 "org_memory": {
-"gesehen": 4,
-"ok": 3,
+"gesehen": 15,
+"ok": 14,
 "raus": 1
 }
 },
@@ -138980,8 +143555,8 @@
 "errors": [],
 "checked": "2026-12-16T10:06Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -139044,8 +143619,8 @@
 "errors": [],
 "checked": "2026-12-16T10:06Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -139181,9 +143756,9 @@
 "errors": [],
 "checked": "2026-12-16T10:07Z",
 "org_memory": {
-"gesehen": 10,
+"gesehen": 16,
 "ok": 1,
-"raus": 9
+"raus": 15
 }
 },
 {
@@ -140287,8 +144862,8 @@
 "errors": [],
 "checked": "2026-12-16T10:08Z",
 "org_memory": {
-"gesehen": 3,
-"ok": 1,
+"gesehen": 4,
+"ok": 2,
 "raus": 2
 }
 },
@@ -141333,7 +145908,8 @@
 "title": "DVD „Drei Männer für Vilma“",
 "summary": "",
 "also": [
-"https://gewinnspielchecker.de/gewinnspiel/dvd-drei-maenner-fuer-vilma-6428/"
+"https://gewinnspielchecker.de/gewinnspiel/dvd-drei-maenner-fuer-vilma-6428/",
+"https://gewinnspielchecker.de/gewinnspiel/dvd-drei-maenner-fuer-vilma-7222/"
 ],
 "flags": [],
 "topic_drop": "DVD, Blu-ray & Serien",
@@ -142007,8 +146583,8 @@
 "errors": [],
 "checked": "2026-12-16T10:09Z",
 "org_memory": {
-"gesehen": 4,
-"ok": 3,
+"gesehen": 15,
+"ok": 14,
 "raus": 1
 }
 },
@@ -142086,8 +146662,8 @@
 "errors": [],
 "checked": "2026-12-16T10:09Z",
 "org_memory": {
-"gesehen": 4,
-"ok": 3,
+"gesehen": 15,
+"ok": 14,
 "raus": 1
 }
 },
@@ -144597,7 +149173,7 @@
 "errors": [],
 "checked": "2026-12-16T10:11Z",
 "org_memory": {
-"gesehen": 2,
+"gesehen": 3,
 "ok": 1,
 "raus": 0
 }
@@ -145398,8 +149974,8 @@
 "errors": [],
 "checked": "2026-12-16T10:11Z",
 "org_memory": {
-"gesehen": 4,
-"ok": 3,
+"gesehen": 15,
+"ok": 14,
 "raus": 1
 }
 },
@@ -147097,7 +151673,7 @@
 "errors": [],
 "checked": "2026-12-16T08:33Z",
 "org_memory": {
-"gesehen": 12,
+"gesehen": 13,
 "ok": 2,
 "raus": 0
 }
@@ -147186,8 +151762,8 @@
 "errors": [],
 "checked": "2026-12-16T08:33Z",
 "org_memory": {
-"gesehen": 9,
-"ok": 6,
+"gesehen": 10,
+"ok": 7,
 "raus": 0
 }
 },
@@ -147871,7 +152447,7 @@
 "errors": [],
 "checked": "2026-12-16T08:34Z",
 "org_memory": {
-"gesehen": 12,
+"gesehen": 13,
 "ok": 2,
 "raus": 0
 }
@@ -147955,7 +152531,7 @@
 "errors": [],
 "checked": "2026-12-16T08:34Z",
 "org_memory": {
-"gesehen": 12,
+"gesehen": 13,
 "ok": 2,
 "raus": 0
 }
@@ -150593,8 +155169,8 @@
 "errors": [],
 "checked": "2026-12-15T15:26Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -151087,8 +155663,8 @@
 "errors": [],
 "checked": "2026-12-15T15:27Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -151171,8 +155747,8 @@
 "errors": [],
 "checked": "2026-12-15T15:27Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -151440,8 +156016,8 @@
 "errors": [],
 "checked": "2026-12-15T15:27Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -151528,8 +156104,8 @@
 "errors": [],
 "checked": "2026-12-15T15:27Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -151612,8 +156188,8 @@
 "errors": [],
 "checked": "2026-12-15T15:27Z",
 "org_memory": {
-"gesehen": 68,
-"ok": 51,
+"gesehen": 78,
+"ok": 61,
 "raus": 17
 }
 },
@@ -166917,7 +171493,7 @@
 "errors": [],
 "checked": "2026-12-13T11:05Z",
 "org_memory": {
-"gesehen": 12,
+"gesehen": 13,
 "ok": 2,
 "raus": 0
 }
@@ -166999,7 +171575,7 @@
 "errors": [],
 "checked": "2026-12-13T11:05Z",
 "org_memory": {
-"gesehen": 12,
+"gesehen": 13,
 "ok": 2,
 "raus": 0
 }
@@ -167312,7 +171888,7 @@
 "errors": [],
 "checked": "2026-12-13T11:05Z",
 "org_memory": {
-"gesehen": 12,
+"gesehen": 13,
 "ok": 2,
 "raus": 0
 }
@@ -167728,8 +172304,8 @@
 "errors": [],
 "checked": "2026-12-13T11:06Z",
 "org_memory": {
-"gesehen": 9,
-"ok": 6,
+"gesehen": 10,
+"ok": 7,
 "raus": 0
 }
 },
@@ -168074,8 +172650,8 @@
 "errors": [],
 "checked": "2026-12-13T11:06Z",
 "org_memory": {
-"gesehen": 9,
-"ok": 6,
+"gesehen": 10,
+"ok": 7,
 "raus": 0
 }
 },
@@ -168166,8 +172742,8 @@
 "errors": [],
 "checked": "2026-12-13T11:06Z",
 "org_memory": {
-"gesehen": 9,
-"ok": 6,
+"gesehen": 10,
+"ok": 7,
 "raus": 0
 }
 },
@@ -174161,7 +178737,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 2,
+"gesehen": 3,
 "ok": 1,
 "raus": 0
 }
@@ -176014,8 +180590,8 @@
 "errors": [],
 "checked": "2026-12-14T00:57Z",
 "org_memory": {
-"gesehen": 6,
-"ok": 3,
+"gesehen": 7,
+"ok": 4,
 "raus": 0
 }
 },

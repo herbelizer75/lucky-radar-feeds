@@ -1,6 +1,315 @@
 {
- "updated": "2026-12-20T04:56:25Z",
+ "updated": "2026-12-20T11:03:12Z",
  "orgs": {
+  "motorradonline.de": {
+   "name": "Motor Presse Stuttgart (MOTORRAD Online)",
+   "seen": 3,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 3
+  },
+  "nordische-esskultur.de": {
+   "name": "Nordische Esskultur",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "astrowoche.de": {
+   "name": "Astrowoche",
+   "seen": 3,
+   "ok": 3,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 0
+  },
+  "instyle.de": {
+   "name": "InStyle",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "rtl.de": {
+   "name": "RTL News",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Konto nötig": 1,
+    "Social Media": 1
+   },
+   "terms": 0,
+   "imprint": 1
+  },
+  "silberthal.de": {
+   "name": "SILBERTHAL",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "moviebreak.de": {
+   "name": "Moviebreak",
+   "seen": 16,
+   "ok": 1,
+   "raus": 15,
+   "gruende": {
+    "Konto nötig": 9,
+    "abgelaufen": 7
+   },
+   "terms": 0,
+   "imprint": 16
+  },
+  "hitchecker.de": {
+   "name": "hitchecker",
+   "seen": 78,
+   "ok": 61,
+   "raus": 17,
+   "gruende": {
+    "abgelaufen": 17
+   },
+   "terms": 0,
+   "imprint": 78
+  },
+  "basicthinking.de": {
+   "name": "BASIC thinking",
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "papenmeier.de": {
+   "name": "Papenmeier",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "entertainment-base.de": {
+   "name": "Entertainment Base",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "cityguide-rhein-neckar.de": {
+   "name": "CityGuide Rhein-Neckar",
+   "seen": 15,
+   "ok": 14,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
+   "terms": 0,
+   "imprint": 15
+  },
+  "menshealth.de": {
+   "name": "Men's Health",
+   "seen": 7,
+   "ok": 4,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 7
+  },
+  "sportsillustrated.de": {
+   "name": "Sports Illustrated Deutschland",
+   "seen": 8,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 8,
+   "imprint": 8
+  },
+  "geniesserinnen.de": {
+   "name": "geniesserinnen.de",
+   "seen": 4,
+   "ok": 2,
+   "raus": 2,
+   "gruende": {
+    "abgelaufen": 2
+   },
+   "terms": 0,
+   "imprint": 4
+  },
+  "grossvater.de": {
+   "name": "grossvater.de",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "beendet": 1
+   },
+   "terms": 1,
+   "imprint": 1
+  },
+  "sitzsack.de": {
+   "name": "sitzsack.de",
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "wochenanzeiger.de": {
+   "name": "Münchner Wochenanzeiger",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "spielfilm.de": {
+   "name": "spielfilm.de",
+   "seen": 2,
+   "ok": 2,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 2
+  },
+  "freiepresse.de": {
+   "name": "Freie Presse",
+   "seen": 13,
+   "ok": 2,
+   "raus": 0,
+   "gruende": {},
+   "terms": 12,
+   "imprint": 13
+  },
+  "madame.de": {
+   "name": "Madame",
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 0
+  },
+  "whisky-erlebnis-ol.de": {
+   "name": "Whisky Erlebnis",
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "mucke-und-mehr.de": {
+   "name": "Mucke und mehr",
+   "seen": 10,
+   "ok": 7,
+   "raus": 0,
+   "gruende": {},
+   "terms": 7,
+   "imprint": 7
+  },
+  "derhund.de": {
+   "name": "DER HUND",
+   "seen": 3,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 3
+  },
+  "famila-nordost.de": {
+   "name": "famila Nordost",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "eatsmarter.de": {
+   "name": "EAT SMARTER",
+   "seen": 7,
+   "ok": 6,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 7
+  },
+  "arte-magazin.de": {
+   "name": "ARTE Magazin",
+   "seen": 2,
+   "ok": 2,
+   "raus": 0,
+   "gruende": {},
+   "terms": 2,
+   "imprint": 2
+  },
+  "morgenpost.de": {
+   "name": "Berliner Morgenpost",
+   "seen": 5,
+   "ok": 5,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 5
+  },
+  "axn.de": {
+   "name": "AXN",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Konto nötig": 1
+   },
+   "terms": 0,
+   "imprint": 1
+  },
+  "brphil.de": {
+   "name": "Bad Reichenhaller Philharmoniker",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Konto nötig": 1
+   },
+   "terms": 1,
+   "imprint": 1
+  },
+  "e-breuninger.de": {
+   "name": "E. Breuninger GmbH & Co.",
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "paulaner.de": {
+   "name": "Paulaner Brauerei Gruppe GmbH & Co. KG",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Konto nötig": 1,
+    "Social Media": 1
+   },
+   "terms": 1,
+   "imprint": 1
+  },
   "elle.de": {
    "name": "ELLE",
    "seen": 17,
@@ -429,15 +738,6 @@
    "terms": 1,
    "imprint": 3
   },
-  "freiepresse.de": {
-   "name": "Freie Presse",
-   "seen": 12,
-   "ok": 2,
-   "raus": 0,
-   "gruende": {},
-   "terms": 11,
-   "imprint": 12
-  },
   "ndr.de": {
    "name": "NDR",
    "seen": 4,
@@ -692,15 +992,6 @@
    "terms": 2,
    "imprint": 2
   },
-  "morgenpost.de": {
-   "name": "Berliner Morgenpost",
-   "seen": 4,
-   "ok": 4,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 4
-  },
   "kiel-magazin.de": {
    "name": "kiel-magazin.de",
    "seen": 1,
@@ -853,15 +1144,6 @@
    "terms": 10,
    "imprint": 10
   },
-  "menshealth.de": {
-   "name": "Men's Health (Motor Presse)",
-   "seen": 6,
-   "ok": 3,
-   "raus": 0,
-   "gruende": {},
-   "terms": 1,
-   "imprint": 6
-  },
   "thienemann.de": {
    "name": "Thienemann-Esslinger Verlag",
    "seen": 12,
@@ -873,24 +1155,6 @@
    },
    "terms": 12,
    "imprint": 12
-  },
-  "mucke-und-mehr.de": {
-   "name": "Mucke und mehr",
-   "seen": 9,
-   "ok": 6,
-   "raus": 0,
-   "gruende": {},
-   "terms": 6,
-   "imprint": 6
-  },
-  "eatsmarter.de": {
-   "name": "EAT SMARTER",
-   "seen": 5,
-   "ok": 4,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 5
   },
   "aldiventskalender.de": {
    "name": "ALDI Nord Deutschland Stiftung & Co. KG",
@@ -912,17 +1176,6 @@
    "gruende": {},
    "terms": 1,
    "imprint": 1
-  },
-  "hitchecker.de": {
-   "name": "hitchecker",
-   "seen": 68,
-   "ok": 51,
-   "raus": 17,
-   "gruende": {
-    "abgelaufen": 17
-   },
-   "terms": 0,
-   "imprint": 68
   },
   "fischerverlage.de": {
    "name": "S. Fischer Verlage",
@@ -1158,15 +1411,6 @@
    "terms": 12,
    "imprint": 12
   },
-  "sportsillustrated.de": {
-   "name": "Sports Illustrated",
-   "seen": 6,
-   "ok": 0,
-   "raus": 0,
-   "gruende": {},
-   "terms": 6,
-   "imprint": 6
-  },
   "servicebund.de": {
    "name": "Service-Bund",
    "seen": 1,
@@ -1289,15 +1533,6 @@
    "terms": 1,
    "imprint": 1
   },
-  "derhund.de": {
-   "name": "DER HUND",
-   "seen": 2,
-   "ok": 0,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 2
-  },
   "ep.de": {
    "name": "EP:",
    "seen": 2,
@@ -1320,15 +1555,6 @@
    "name": "LECKER",
    "seen": 25,
    "ok": 12,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 0
-  },
-  "astrowoche.de": {
-   "name": "Astrowoche",
-   "seen": 2,
-   "ok": 2,
    "raus": 0,
    "gruende": {},
    "terms": 0,
@@ -1641,18 +1867,6 @@
    "terms": 1,
    "imprint": 2
   },
-  "moviebreak.de": {
-   "name": "Moviebreak",
-   "seen": 10,
-   "ok": 1,
-   "raus": 9,
-   "gruende": {
-    "Konto nötig": 3,
-    "abgelaufen": 7
-   },
-   "terms": 0,
-   "imprint": 10
-  },
   "berliner-lokalnachrichten.de": {
    "name": "Berliner Lokalnachrichten",
    "seen": 1,
@@ -1859,17 +2073,6 @@
    "gruende": {},
    "terms": 0,
    "imprint": 1
-  },
-  "geniesserinnen.de": {
-   "name": "geniesserinnen.de",
-   "seen": 3,
-   "ok": 1,
-   "raus": 2,
-   "gruende": {
-    "abgelaufen": 2
-   },
-   "terms": 0,
-   "imprint": 3
   },
   "semperopernball.de": {
    "name": "SemperOpernball e.V.",
@@ -5699,15 +5902,6 @@
    "terms": 1,
    "imprint": 3
   },
-  "arte-magazin.de": {
-   "name": "ARTE Magazin",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 1,
-   "imprint": 1
-  },
   "lascana.de": {
    "name": "LASCANA",
    "seen": 3,
@@ -9368,7 +9562,7 @@
   "rnn.info": {
    "name": "RNN",
    "seen": 1,
-   "ok": 1,
+   "ok": 0,
    "raus": 0,
    "gruende": {},
    "terms": 1,
@@ -10743,17 +10937,6 @@
    "terms": 0,
    "imprint": 2
   },
-  "cityguide-rhein-neckar.de": {
-   "name": "CityGuide Rhein-Neckar",
-   "seen": 4,
-   "ok": 3,
-   "raus": 1,
-   "gruende": {
-    "abgelaufen": 1
-   },
-   "terms": 0,
-   "imprint": 4
-  },
   "haltiworld.de": {
    "name": "Halti",
    "seen": 1,
@@ -11121,15 +11304,6 @@
    "gruende": {},
    "terms": 0,
    "imprint": 1
-  },
-  "motorradonline.de": {
-   "name": "Motor Presse Stuttgart (MOTORRAD Online)",
-   "seen": 2,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 2
   },
   "gebers.de": {
    "name": "Gebers",
