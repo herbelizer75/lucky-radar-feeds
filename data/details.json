@@ -160573,5 +160573,196 @@
 "title_org": null,
 "formular": null,
 "bf": 7
+},
+"https://www.4kleeblatt.de/in-muenchen-gewinnspiel-wellnesstag-fuer-zwei-gewinnen/": {
+"checked": "2026-12-21T22:39Z",
+"read": [
+"https://www.4kleeblatt.de/in-muenchen-gewinnspiel-wellnesstag-fuer-zwei-gewinnen/"
+],
+"errors": [
+"Aktion: HTTP 403"
+],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": null,
+"terms_url": null,
+"ev": {},
+"deadline": "2026-12-22",
+"deadline_satz": "Teilnahmeschluss 22.12.2026 · 1 × Wellnesstag Premium für 2 (299 €).",
+"org_name": null,
+"imprint": false,
+"privacy": false,
+"https": false,
+"form": false,
+"phone_field": false,
+"title_org": null,
+"formular": null,
+"bf": 7
+},
+"https://www.4kleeblatt.de/in-muenchen-gewinnspiel-variete-abend-mit-menue-gewinnen/": {
+"checked": "2026-12-21T22:39Z",
+"read": [
+"https://www.4kleeblatt.de/in-muenchen-gewinnspiel-variete-abend-mit-menue-gewinnen/"
+],
+"errors": [
+"Aktion: HTTP 403"
+],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": null,
+"terms_url": null,
+"ev": {},
+"deadline": "2026-12-23",
+"deadline_satz": "Teilnahmeschluss 23.12.2026 · 1 × 2 Tickets GOP Varieté inkl.",
+"org_name": null,
+"imprint": false,
+"privacy": false,
+"https": false,
+"form": false,
+"phone_field": false,
+"title_org": null,
+"formular": null,
+"bf": 7
+},
+"https://www.4kleeblatt.de/marie-claire-gewinnspiel-naturkosmetik-box-gewinnen/": {
+"checked": "2026-12-21T22:39Z",
+"read": [
+"https://www.4kleeblatt.de/marie-claire-gewinnspiel-naturkosmetik-box-gewinnen/",
+"https://marieclaire.de/beauty/hautpflege/tautropfen-vitality-boost-gewinnen/"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://marieclaire.de/beauty/hautpflege/tautropfen-vitality-boost-gewinnen/",
+"terms_url": null,
+"ev": {
+"age": {
+"satz": "Am Gewinnspiel dürfen nur volljährige Nutzerinnen mit Postadresse in D/AT/CH teilnehmen.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-01-06",
+"deadline_satz": "Teilnahmeschluss 06.01.2027 · 1 × Tautropfen Vitality-Boost-Box.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Tautropfen Vitality Boost: Pflegebox gewinnen",
+"formular": {
+"felder": [
+"text",
+"vorname",
+"nachname",
+"email"
+],
+"pflicht": 5,
+"checkboxen": [
+{
+"text": "Ich habe die Allgemeinen Bedingungen und AGB gelesen und stimme zu.",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "Am Gewinnspiel dürfen nur volljährige Nutzerinnen mit Postadresse in D/AT/CH teilnehmen. Eine Barauszahlung ist nicht möglich. Die Gewinner ",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://marieclaire.de/wp-json/mc/v1/gewinnspiel",
+"aufwand": "mittel"
+},
+"bf": 7
+},
+"https://www.gewinnspielwelt.de/gewinnspiel/sonnenklar-tv-adventsgewinnspiel-16-taegige-indien-rundreise-fuer-2-personen-gewinnen/": {
+"checked": "2026-12-21T22:39Z",
+"read": [
+"https://www.gewinnspielwelt.de/gewinnspiel/sonnenklar-tv-adventsgewinnspiel-16-taegige-indien-rundreise-fuer-2-personen-gewinnen/"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": null,
+"terms_url": null,
+"ev": {},
+"deadline": "2026-12-24",
+"deadline_satz": "Dezember 2026 | von: Gewinnspielwelt-Team | läuft bis 24.12.2026 | verfügbar.",
+"org_name": null,
+"imprint": false,
+"privacy": false,
+"https": false,
+"form": false,
+"phone_field": false,
+"title_org": null,
+"formular": null,
+"bf": 7
+},
+"https://www.gewinnspielwelt.de/gewinnspiel/rewe-duracell-gewinnspiel-50-fussballtrikots-von-real-madrid-und-fc-barcelona-gewinnen/": {
+"checked": "2026-12-21T22:39Z",
+"read": [
+"https://www.gewinnspielwelt.de/gewinnspiel/rewe-duracell-gewinnspiel-50-fussballtrikots-von-real-madrid-und-fc-barcelona-gewinnen/"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": null,
+"terms_url": null,
+"ev": {},
+"deadline": "2026-12-31",
+"deadline_satz": "Dezember 2026 | von: Gewinnspielwelt-Team | läuft bis 31.12.2026 | verfügbar.",
+"org_name": null,
+"imprint": false,
+"privacy": false,
+"https": false,
+"form": false,
+"phone_field": false,
+"title_org": null,
+"formular": null,
+"bf": 7
+},
+"https://www.gewinnspielwelt.de/gewinnspiel/flixbus-gewinnspiel-vip-fussballtickets-inklusive-anreise-gewinnen/": {
+"checked": "2026-12-21T22:39Z",
+"read": [
+"https://www.gewinnspielwelt.de/gewinnspiel/flixbus-gewinnspiel-vip-fussballtickets-inklusive-anreise-gewinnen/"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": null,
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Gemeinsam mit der UEFA verlost das Reiseunternehmen attraktive Erlebnispakete rund um ausgewählte Begegnungen der Europa League und Conference League. » Hier kostenfrei teilnehmen.",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Hinweise zu den Teilnahmebedingungen: Die Teilnahme am Gewinnspiel ist kostenlos und steht unter anderem Personen mit Wohnsitz in Deutschland offen.",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-04-30",
+"deadline_satz": "Dezember 2026 | von: Gewinnspielwelt-Team | läuft bis 30.04.2027 | verfügbar.",
+"org_name": null,
+"imprint": false,
+"privacy": false,
+"https": false,
+"form": false,
+"phone_field": false,
+"title_org": null,
+"formular": null,
+"bf": 7
 }
 }

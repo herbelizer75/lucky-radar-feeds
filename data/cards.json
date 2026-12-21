@@ -1,13 +1,408 @@
 {
 "schema": 1,
-"updated": "2026-12-21T15:13:03Z",
-"count": 2542,
+"updated": "2026-12-21T22:38:26Z",
+"count": 2548,
 "urteile": {
-"unklar": 585,
-"ok": 1274,
+"unklar": 590,
+"ok": 1275,
 "raus": 683
 },
 "cards": [
+{
+"link": "https://www.gewinnspielwelt.de/gewinnspiel/sonnenklar-tv-adventsgewinnspiel-16-taegige-indien-rundreise-fuer-2-personen-gewinnen/",
+"source": "gewinnspielwelt.de",
+"first_seen": "2026-12-21T22:38:26Z",
+"title": "sonnenklar.TV Adventsgewinnspiel – 16-tägige Indien-Rundreise für 2 Personen gewinnen",
+"summary": "Entdecke faszinierende Kulturen, beeindruckende Bauwerke und die farbenfrohe Vielfalt Indiens. Beim großen Adventsgewinnspiel von sonnenklar.TV wartet zum Abschluss eine 16-tägige Indien-Rundreise für zwei Personen auf…",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Veranstalterseite nicht gelesen",
+"Teilnahme aus Deutschland nicht belegt",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": null,
+"terms_url": null,
+"domain": null,
+"page_title": null,
+"prize": "sonnenklar.TV Adventsgewinnspiel – 16-tägige Indien-Rundreise für 2 Personen",
+"cat": "Reisen, Urlaub & Hotel",
+"value": null,
+"count": null,
+"about": "Entdecke faszinierende Kulturen, beeindruckende Bauwerke und die farbenfrohe Vielfalt Indiens. Beim großen Adventsgewinnspiel von sonnenklar.TV wartet zum Abschluss eine 16-tägige Indien-Rundreise für zwei Personen auf…",
+"ort": null,
+"deadline": "2026-12-24",
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": false,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Dezember 2026 | von: Gewinnspielwelt-Team | läuft bis 24.12.2026 | verfügbar."
+],
+"read": [
+"https://www.gewinnspielwelt.de/gewinnspiel/sonnenklar-tv-adventsgewinnspiel-16-taegige-indien-rundreise-fuer-2-personen-gewinnen/"
+],
+"errors": [],
+"checked": "2026-12-21T22:39Z",
+"org_memory": null
+},
+{
+"link": "https://www.gewinnspielwelt.de/gewinnspiel/rewe-duracell-gewinnspiel-50-fussballtrikots-von-real-madrid-und-fc-barcelona-gewinnen/",
+"source": "gewinnspielwelt.de",
+"first_seen": "2026-12-21T22:38:26Z",
+"title": "REWE & Duracell Gewinnspiel – 50 Fußballtrikots von Real Madrid und FC Barcelona gewinnen",
+"summary": "Aufgepasst, Fußballfans! Beim aktuellen REWE Duracell Gewinnspiel hast du die Chance auf eines von 50 offiziellen Fußballtrikots der spanischen Spitzenvereine Real Madrid und FC Barcelona. Insgesamt warten Preise im Wer…",
+"also": [],
+"flags": [
+"thema_konflikt"
+],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Veranstalterseite nicht gelesen",
+"Teilnahme aus Deutschland nicht belegt",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": null,
+"terms_url": null,
+"domain": null,
+"page_title": null,
+"prize": "REWE & Duracell Gewinnspiel – 50 Fußballtrikots von Real Madrid und FC Barcelona",
+"cat": "Reisen, Urlaub & Hotel",
+"value": null,
+"count": null,
+"about": "Aufgepasst, Fußballfans! Beim aktuellen REWE Duracell Gewinnspiel hast du die Chance auf eines von 50 offiziellen Fußballtrikots der spanischen Spitzenvereine Real Madrid und FC Barcelona. Insgesamt warten Preise im Wer…",
+"ort": null,
+"deadline": "2026-12-31",
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": false,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Dezember 2026 | von: Gewinnspielwelt-Team | läuft bis 31.12.2026 | verfügbar."
+],
+"read": [
+"https://www.gewinnspielwelt.de/gewinnspiel/rewe-duracell-gewinnspiel-50-fussballtrikots-von-real-madrid-und-fc-barcelona-gewinnen/"
+],
+"errors": [],
+"checked": "2026-12-21T22:39Z",
+"org_memory": null
+},
+{
+"link": "https://www.gewinnspielwelt.de/gewinnspiel/flixbus-gewinnspiel-vip-fussballtickets-inklusive-anreise-gewinnen/",
+"source": "gewinnspielwelt.de",
+"first_seen": "2026-12-21T22:38:26Z",
+"title": "FlixBus Gewinnspiel – VIP-Fußballtickets inklusive Anreise gewinnen",
+"summary": "Erlebe internationalen Spitzenfußball hautnah und sichere dir die Chance auf ein außergewöhnliches Stadionerlebnis. Beim aktuellen FlixBus Gewinnspiel kannst du exklusive Hospitality-Tickets für zwei Personen für ausgew…",
+"also": [],
+"flags": [],
+"topic_drop": "Fußball, Eishockey & andere Fan-Artikel",
+"verdict": "unklar",
+"why": [
+"Veranstalterseite nicht gelesen"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": null,
+"terms_url": null,
+"domain": null,
+"page_title": null,
+"prize": "FlixBus Gewinnspiel – VIP-Fußballtickets inklusive Anreise",
+"cat": "Reisen, Urlaub & Hotel",
+"value": null,
+"count": null,
+"about": "Erlebe internationalen Spitzenfußball hautnah und sichere dir die Chance auf ein außergewöhnliches Stadionerlebnis. Beim aktuellen FlixBus Gewinnspiel kannst du exklusive Hospitality-Tickets für zwei Personen für ausgew…",
+"ort": null,
+"deadline": "2027-04-30",
+"method": null,
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": false,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Dezember 2026 | von: Gewinnspielwelt-Team | läuft bis 30.04.2027 | verfügbar."
+],
+"read": [
+"https://www.gewinnspielwelt.de/gewinnspiel/flixbus-gewinnspiel-vip-fussballtickets-inklusive-anreise-gewinnen/"
+],
+"errors": [],
+"checked": "2026-12-21T22:39Z",
+"org_memory": null
+},
+{
+"link": "https://www.4kleeblatt.de/marie-claire-gewinnspiel-naturkosmetik-box-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-21T22:38:26Z",
+"title": "Marie Claire Gewinnspiel: Tautropfen-Pflegebox mit Körper- und Gesichtsöl gewinnen",
+"summary": "Teilnahmeschluss 06.01.2027 · 1 × Tautropfen Vitality-Boost-Box.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://marieclaire.de/beauty/hautpflege/tautropfen-vitality-boost-gewinnen/",
+"terms_url": null,
+"domain": "marieclaire.de",
+"page_title": "Tautropfen Vitality Boost: Pflegebox gewinnen",
+"prize": "Tautropfen-Pflegebox mit Körper- und Gesichtsöl – 1 × Tautropfen Vitality-Boost-Box",
+"cat": "Familienerlebnisse",
+"value": null,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-01-06",
+"method": "webformular",
+"minAge": 18,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"text",
+"vorname",
+"nachname",
+"email"
+],
+"pflicht": 5,
+"checkboxen": [
+{
+"text": "Ich habe die Allgemeinen Bedingungen und AGB gelesen und stimme zu.",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "Am Gewinnspiel dürfen nur volljährige Nutzerinnen mit Postadresse in D/AT/CH teilnehmen. Eine Barauszahlung ist nicht möglich. Die Gewinner ",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://marieclaire.de/wp-json/mc/v1/gewinnspiel",
+"aufwand": "mittel"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss 06.01.2027 · 1 × Tautropfen Vitality-Boost-Box."
+],
+"read": [
+"https://www.4kleeblatt.de/marie-claire-gewinnspiel-naturkosmetik-box-gewinnen/",
+"https://marieclaire.de/beauty/hautpflege/tautropfen-vitality-boost-gewinnen/"
+],
+"errors": [],
+"checked": "2026-12-21T22:39Z",
+"org_memory": {
+"gesehen": 22,
+"ok": 2,
+"raus": 0
+}
+},
+{
+"link": "https://www.4kleeblatt.de/in-muenchen-gewinnspiel-wellnesstag-fuer-zwei-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-21T22:38:26Z",
+"title": "IN München Gewinnspiel: Premium-Wellnesstag für zwei im neuen vabali spa München gewinnen",
+"summary": "Teilnahmeschluss 22.12.2026 · 1 × Wellnesstag Premium für 2 (299 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Veranstalterseite nicht gelesen",
+"Teilnahme aus Deutschland nicht belegt",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": null,
+"terms_url": null,
+"domain": null,
+"page_title": null,
+"prize": "Premium-Wellnesstag für zwei im neuen vabali spa München – 1 × Wellnesstag Premium für 2 (299 €)",
+"cat": "Reisen, Urlaub & Hotel",
+"value": 299,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2026-12-22",
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": false,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss 22.12.2026 · 1 × Wellnesstag Premium für 2 (299 €)."
+],
+"read": [
+"https://www.4kleeblatt.de/in-muenchen-gewinnspiel-wellnesstag-fuer-zwei-gewinnen/"
+],
+"errors": [
+"Aktion: HTTP 403"
+],
+"checked": "2026-12-21T22:39Z",
+"org_memory": null
+},
+{
+"link": "https://www.4kleeblatt.de/in-muenchen-gewinnspiel-variete-abend-mit-menue-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-21T22:38:26Z",
+"title": "IN München Gewinnspiel: Showabend im GOP Varieté mit Drei-Gänge-Menü für zwei gewinnen",
+"summary": "Teilnahmeschluss 23.12.2026 · 1 × 2 Tickets GOP Varieté inkl. Menü.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Veranstalterseite nicht gelesen",
+"Teilnahme aus Deutschland nicht belegt",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": null,
+"terms_url": null,
+"domain": null,
+"page_title": null,
+"prize": "Showabend im GOP Varieté mit Drei-Gänge-Menü für zwei – 1 × 2 Tickets GOP Varieté inkl. Menü",
+"cat": "Kultur & Events",
+"value": null,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2026-12-23",
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": false,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss 23.12.2026 · 1 × 2 Tickets GOP Varieté inkl."
+],
+"read": [
+"https://www.4kleeblatt.de/in-muenchen-gewinnspiel-variete-abend-mit-menue-gewinnen/"
+],
+"errors": [
+"Aktion: HTTP 403"
+],
+"checked": "2026-12-21T22:39Z",
+"org_memory": null
+},
 {
 "link": "https://www.kostenlos.de/haribo-aldi-reisen-gewinnspiel",
 "source": "kostenlos.de",
@@ -10333,7 +10728,7 @@
 "errors": [],
 "checked": "2026-12-20T21:35Z",
 "org_memory": {
-"gesehen": 21,
+"gesehen": 22,
 "ok": 2,
 "raus": 0
 }
@@ -18370,7 +18765,7 @@
 "errors": [],
 "checked": "2026-12-19T15:01Z",
 "org_memory": {
-"gesehen": 21,
+"gesehen": 22,
 "ok": 2,
 "raus": 0
 }
@@ -26839,7 +27234,7 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 21,
+"gesehen": 22,
 "ok": 2,
 "raus": 0
 }
@@ -26930,7 +27325,7 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 21,
+"gesehen": 22,
 "ok": 2,
 "raus": 0
 }
@@ -27021,7 +27416,7 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 21,
+"gesehen": 22,
 "ok": 2,
 "raus": 0
 }
@@ -27112,7 +27507,7 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 21,
+"gesehen": 22,
 "ok": 2,
 "raus": 0
 }
@@ -27207,7 +27602,7 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 21,
+"gesehen": 22,
 "ok": 2,
 "raus": 0
 }
@@ -27302,7 +27697,7 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 21,
+"gesehen": 22,
 "ok": 2,
 "raus": 0
 }
@@ -35656,7 +36051,9 @@
 "first_seen": "2026-12-18T19:45:05Z",
 "title": "Reiseplaza: KitchenAid Artisan",
 "summary": "",
-"also": [],
+"also": [
+"https://www.4kleeblatt.de/reiseplaza-gewinnspiel-kitchenaid-artisan-gewinnen/"
+],
 "flags": [],
 "topic_drop": null,
 "verdict": "ok",
@@ -40369,7 +40766,7 @@
 "errors": [],
 "checked": "2026-12-18T12:43Z",
 "org_memory": {
-"gesehen": 21,
+"gesehen": 22,
 "ok": 2,
 "raus": 0
 }
@@ -52330,7 +52727,7 @@
 "errors": [],
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
-"gesehen": 21,
+"gesehen": 22,
 "ok": 2,
 "raus": 0
 }
@@ -72816,7 +73213,7 @@
 "errors": [],
 "checked": "2026-12-17T22:12Z",
 "org_memory": {
-"gesehen": 21,
+"gesehen": 22,
 "ok": 2,
 "raus": 0
 }
@@ -172624,7 +173021,7 @@
 "errors": [],
 "checked": "2026-12-13T11:00Z",
 "org_memory": {
-"gesehen": 21,
+"gesehen": 22,
 "ok": 2,
 "raus": 0
 }
@@ -174182,7 +174579,7 @@
 "errors": [],
 "checked": "2026-12-13T11:00Z",
 "org_memory": {
-"gesehen": 21,
+"gesehen": 22,
 "ok": 2,
 "raus": 0
 }
@@ -174273,7 +174670,7 @@
 "errors": [],
 "checked": "2026-12-13T11:00Z",
 "org_memory": {
-"gesehen": 21,
+"gesehen": 22,
 "ok": 2,
 "raus": 0
 }
@@ -174364,7 +174761,7 @@
 "errors": [],
 "checked": "2026-12-13T11:00Z",
 "org_memory": {
-"gesehen": 21,
+"gesehen": 22,
 "ok": 2,
 "raus": 0
 }
@@ -174455,7 +174852,7 @@
 "errors": [],
 "checked": "2026-12-13T11:00Z",
 "org_memory": {
-"gesehen": 21,
+"gesehen": 22,
 "ok": 2,
 "raus": 0
 }
@@ -174546,7 +174943,7 @@
 "errors": [],
 "checked": "2026-12-13T11:01Z",
 "org_memory": {
-"gesehen": 21,
+"gesehen": 22,
 "ok": 2,
 "raus": 0
 }
@@ -174637,7 +175034,7 @@
 "errors": [],
 "checked": "2026-12-13T11:01Z",
 "org_memory": {
-"gesehen": 21,
+"gesehen": 22,
 "ok": 2,
 "raus": 0
 }
@@ -174728,7 +175125,7 @@
 "errors": [],
 "checked": "2026-12-13T11:01Z",
 "org_memory": {
-"gesehen": 21,
+"gesehen": 22,
 "ok": 2,
 "raus": 0
 }
@@ -177872,7 +178269,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 21,
+"gesehen": 22,
 "ok": 2,
 "raus": 0
 }
@@ -186927,7 +187324,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 21,
+"gesehen": 22,
 "ok": 2,
 "raus": 0
 }
