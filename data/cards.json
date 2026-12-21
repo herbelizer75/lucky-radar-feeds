@@ -1,13 +1,158 @@
 {
 "schema": 1,
-"updated": "2026-12-21T13:26:50Z",
-"count": 2540,
+"updated": "2026-12-21T15:13:03Z",
+"count": 2542,
 "urteile": {
-"unklar": 583,
+"unklar": 585,
 "ok": 1274,
 "raus": 683
 },
 "cards": [
+{
+"link": "https://www.kostenlos.de/haribo-aldi-reisen-gewinnspiel",
+"source": "kostenlos.de",
+"first_seen": "2026-12-21T15:13:03Z",
+"title": "Haribo & Aldi-Reisen: Rundreise oder 500€ ALDI-Reisen-Gutschein gewinnen",
+"summary": "HARIBO verlost zusammen mit ALDI Reisen drei Rundreisen und 30 Reisegutscheine im Wert von je 500€ . Ihr füllt online ein Formular aus, bestätigt eure … weiterlesen>> Der Beitrag Haribo & Aldi-Reisen: Rundreise oder 500…",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Veranstalterseite nicht gelesen",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": null,
+"terms_url": null,
+"domain": null,
+"page_title": null,
+"prize": "Haribo & Aldi-Reisen: Rundreise oder 500€ ALDI-Reisen-Gutschein",
+"cat": "Reisen, Urlaub & Hotel",
+"value": 500,
+"count": null,
+"about": "HARIBO verlost zusammen mit ALDI Reisen drei Rundreisen und 30 Reisegutscheine im Wert von je 500€ . Ihr füllt online ein Formular aus, bestätigt eure",
+"ort": null,
+"deadline": "2026-12-31",
+"method": null,
+"minAge": 18,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": false,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "einmalig",
+"freq_satz": "Pro E-Mail-Adresse könnt ihr nur einmal mitmachen.",
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmezeitraum: bis 31.12.2026, 23:59 Uhr."
+],
+"read": [
+"https://www.kostenlos.de/haribo-aldi-reisen-gewinnspiel"
+],
+"errors": [],
+"checked": "2026-12-21T15:14Z",
+"org_memory": null
+},
+{
+"link": "https://www.4kleeblatt.de/funke-gewinnspiel-50-dm-gutschein-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-21T15:13:03Z",
+"title": "FUNKE Gewinnspiel: dm-Gutscheine über 50 Euro mit PERLWEISS-Paket gewinnen",
+"summary": "Teilnahmeschluss 05.02.2027 · 5 × dm-Gutschein (je 50 €) mit PERLWEISS-Paket.",
+"also": [],
+"flags": [
+"thema_konflikt"
+],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Teilnahme aus Deutschland nicht belegt",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://www.funke.fun/gewinnspiele/4p/detail-16",
+"terms_url": null,
+"domain": "funke.fun",
+"page_title": "Gewinnspiel: Deine Chance auf strahlend weiße Zähne – dein Leben lang! | 4P",
+"prize": "dm-Gutscheine über 50 Euro mit PERLWEISS-Paket – 5 × dm-Gutschein (je 50 €) mit PERLWEISS-Paket",
+"cat": "Einkaufsgutscheine",
+"value": 50,
+"count": 5,
+"about": null,
+"ort": null,
+"deadline": "2027-02-05",
+"method": "webformular",
+"minAge": 18,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 05.02.2027, 23:59 Uhr ."
+],
+"read": [
+"https://www.4kleeblatt.de/funke-gewinnspiel-50-dm-gutschein-gewinnen/",
+"https://www.funke.fun/gewinnspiele/4p/detail-16"
+],
+"errors": [],
+"checked": "2026-12-21T15:14Z",
+"org_memory": {
+"gesehen": 86,
+"ok": 49,
+"raus": 4
+}
+},
 {
 "link": "https://www.4kleeblatt.de/knax-gewinnspiel-playmobil-hi-set-gewinnen/",
 "source": "4kleeblatt.de",
@@ -1959,7 +2104,7 @@
 "errors": [],
 "checked": "2026-12-21T05:38Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -2041,7 +2186,7 @@
 "errors": [],
 "checked": "2026-12-21T05:38Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -2248,7 +2393,7 @@
 "errors": [],
 "checked": "2026-12-21T05:38Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -3028,7 +3173,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -3431,7 +3576,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -3513,7 +3658,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -3595,7 +3740,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -3677,7 +3822,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -3759,7 +3904,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -3841,7 +3986,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -3923,7 +4068,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -4005,7 +4150,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -4087,7 +4232,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -4169,7 +4314,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -4251,7 +4396,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -4333,7 +4478,7 @@
 "errors": [],
 "checked": "2026-12-21T05:40Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -4415,7 +4560,7 @@
 "errors": [],
 "checked": "2026-12-21T05:40Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -4497,7 +4642,7 @@
 "errors": [],
 "checked": "2026-12-21T05:40Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -8276,7 +8421,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -8360,7 +8505,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -8444,7 +8589,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -8528,7 +8673,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -8612,7 +8757,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -8696,7 +8841,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -8780,7 +8925,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -8864,7 +9009,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -8948,7 +9093,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -9032,7 +9177,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -9116,7 +9261,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -9200,7 +9345,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -9284,7 +9429,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -9368,7 +9513,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -10483,7 +10628,7 @@
 "errors": [],
 "checked": "2026-12-20T21:35Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -10973,7 +11118,7 @@
 "errors": [],
 "checked": "2026-12-20T17:21Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -17312,7 +17457,7 @@
 "errors": [],
 "checked": "2026-12-19T19:07Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -18638,7 +18783,7 @@
 "errors": [],
 "checked": "2026-12-19T09:13Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -35147,7 +35292,7 @@
 "errors": [],
 "checked": "2026-12-18T19:52Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -35230,7 +35375,7 @@
 "errors": [],
 "checked": "2026-12-18T19:52Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -41805,7 +41950,7 @@
 "errors": [],
 "checked": "2026-12-18T12:43Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -42221,7 +42366,7 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -43540,7 +43685,7 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -52033,7 +52178,7 @@
 "errors": [],
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -61646,7 +61791,7 @@
 "errors": [],
 "checked": "2026-12-18T05:25Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -63082,7 +63227,7 @@
 "errors": [],
 "checked": "2026-12-18T05:26Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -63678,7 +63823,7 @@
 "errors": [],
 "checked": "2026-12-18T05:26Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -64380,7 +64525,7 @@
 "errors": [],
 "checked": "2026-12-18T05:26Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -64462,7 +64607,7 @@
 "errors": [],
 "checked": "2026-12-18T05:26Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -65108,7 +65253,7 @@
 "errors": [],
 "checked": "2026-12-18T05:27Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -65790,7 +65935,7 @@
 "errors": [],
 "checked": "2026-12-17T22:06Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -68180,7 +68325,7 @@
 "errors": [],
 "checked": "2026-12-17T22:07Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -78837,7 +78982,7 @@
 "errors": [],
 "checked": "2026-12-17T17:57Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -89859,7 +90004,7 @@
 "errors": [],
 "checked": "2026-12-18T05:27Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -96860,7 +97005,7 @@
 "page_title": "Jetzt mitmachen und Portable SSD T7 Shield & microSD P9 Express gewinnen! | Playboy",
 "prize": "Samsung SSD T7 Shield + microSD (Playboy)",
 "cat": "Technik & Elektronik",
-"value": null,
+"value": 40000,
 "count": null,
 "about": null,
 "ort": null,
@@ -97078,7 +97223,9 @@
 "Konto nötig",
 "Aufwand zu groß"
 ],
-"warn": [],
+"warn": [
+"Link führt nur zu den Teilnahmebedingungen"
+],
 "schwach": false,
 "org": "Raiffeisenbank Landshuter Land",
 "org_url": "https://www.rb-lala.de/service/rechtliche-hinweise/gewinnspiel.html",
@@ -97087,7 +97234,7 @@
 "page_title": "Adventskalender Gewinnspiel - Raiffeisenbank Landshuter Land eG",
 "prize": "Insta-Adventskalender Raiba Landshut",
 "cat": "Sonstiges",
-"value": null,
+"value": 100,
 "count": null,
 "about": null,
 "ort": null,
@@ -97112,7 +97259,7 @@
 "formular": null,
 "form_read": true,
 "lokal": false,
-"link_hinweis": null,
+"link_hinweis": "nur_bedingungen",
 "belege": [
 "email (Bedingungen): Diese Teilnahmebedingungen und die gesamte Rechtsbeziehung zwischen dem*der Teilnehmer*in und der Raiffeisenbank Landshuter Land eG unterliegen ausschließlich deutschem Recht. c) Bei Rückfragen sind wir per E-Mail an in…",
 "Frist: Veranstalter und Geltungsbereich . a) Die Raiffeisenbank Landshuter Land eG führt im Zeitraum vom 01.12.2026 09.00 Uhr bis zum 25.12.2026 08.59 Uhr ein Adventskalender Gewinnspiel auf Instagram durch."
@@ -97174,8 +97321,7 @@
 "formular": {
 "felder": [
 "email",
-"text",
-"vorname"
+"text"
 ],
 "pflicht": 3,
 "checkboxen": [
@@ -97261,7 +97407,7 @@
 "freq_satz": "Adventskalender-Gewinnspiel 2026 – 25 Türchen, täglich gewinnen Newsletter .",
 "formular": {
 "felder": [
-"text",
+"name",
 "email",
 "antwort"
 ],
@@ -97397,7 +97543,7 @@
 "page_title": "Calumet-Gewinnspiel | Calumet Photo Video",
 "prize": "Calumet Weihnachtsgewinnspiel (Kameras)",
 "cat": "Technik & Elektronik",
-"value": null,
+"value": 2745,
 "count": null,
 "about": null,
 "ort": null,
@@ -97606,8 +97752,8 @@
 },
 "ampel": "Offen",
 "mehrfach": null,
-"freq": "einmalig",
-"freq_satz": "Bitte beachte: Pro E‑Mail‑Adresse ist nur eine Teilnahme möglich.",
+"freq": "wöchentlich",
+"freq_satz": "Wenn alle in Deutschland einmal in der Woche eine einzige Fleisch-Mahlzeit mit einer pflanzlichen ersetzen würden, könnten ca.",
 "formular": {
 "felder": [],
 "pflicht": 0,
@@ -98182,7 +98328,7 @@
 "page_title": "Adventskalender 2026: Gewinne im Wert von über 3.000 € - TestingBuddies",
 "prize": "31 Gaming-Preise bei TestingBuddies",
 "cat": "Reisen, Urlaub & Hotel",
-"value": null,
+"value": 3000,
 "count": null,
 "about": null,
 "ort": null,
@@ -98428,7 +98574,7 @@
 "page_title": "Komm in die ERGO Fast Lane!",
 "prize": "20× iPhone 18 Pro Max",
 "cat": "Technik & Elektronik",
-"value": null,
+"value": 1800,
 "count": 20,
 "about": null,
 "ort": null,
@@ -98511,7 +98657,7 @@
 "page_title": "BEAT Adventskalender 2026",
 "prize": "Beat Adventskalender 2026",
 "cat": "Sonstiges",
-"value": null,
+"value": 7000,
 "count": null,
 "about": null,
 "ort": null,
@@ -98871,7 +99017,7 @@
 "page_title": "Dein inside digital Adventskalender – das tägliche Gewinnspiel",
 "prize": "inside digital Adventsdorf 2026",
 "cat": "Sonstiges",
-"value": null,
+"value": 400,
 "count": null,
 "about": null,
 "ort": null,
@@ -115547,7 +115693,7 @@
 "errors": [],
 "checked": "2026-12-16T19:30Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -117305,7 +117451,7 @@
 "errors": [],
 "checked": "2026-12-16T19:31Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -135758,7 +135904,7 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -136320,7 +136466,7 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -138034,7 +138180,7 @@
 "errors": [],
 "checked": "2026-12-16T10:41Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -160219,7 +160365,7 @@
 "errors": [],
 "checked": "2026-12-16T08:32Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -160303,7 +160449,7 @@
 "errors": [],
 "checked": "2026-12-16T08:32Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -160389,7 +160535,7 @@
 "errors": [],
 "checked": "2026-12-16T08:32Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -164586,7 +164732,7 @@
 "errors": [],
 "checked": "2026-12-15T15:26Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -166756,7 +166902,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -166840,7 +166986,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -166924,7 +167070,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -167008,7 +167154,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -167092,7 +167238,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -167176,7 +167322,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -167885,7 +168031,7 @@
 "errors": [],
 "checked": "2026-12-14T19:09Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -168891,7 +169037,7 @@
 "errors": [],
 "checked": "2026-12-14T00:53Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -170742,7 +170888,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -170826,7 +170972,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -170910,7 +171056,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -170994,7 +171140,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -173456,7 +173602,7 @@
 "errors": [],
 "checked": "2026-12-13T11:00Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -177893,7 +178039,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -177976,7 +178122,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -178059,7 +178205,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -178142,7 +178288,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -179160,7 +179306,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -184972,7 +185118,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -185055,7 +185201,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -185138,7 +185284,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -185221,7 +185367,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -185304,7 +185450,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }
@@ -185387,7 +185533,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 85,
+"gesehen": 86,
 "ok": 49,
 "raus": 4
 }

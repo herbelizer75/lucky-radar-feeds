@@ -86026,7 +86026,8 @@
 "phone_field": false,
 "title_org": "Faultierland – Technikfaultier",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/newgadgets-adventsverlosung-2026-6473/": {
 "checked": "2026-12-17T09:52Z",
@@ -86072,7 +86073,8 @@
 "phone_field": false,
 "title_org": "Adventsverlosung 2026",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/nerdicreviews-gaming-adventskalender-2026-6479/": {
 "checked": "2026-12-17T09:52Z",
@@ -86119,7 +86121,8 @@
 "phone_field": false,
 "title_org": "Adventskalender Gewinnspiel – NerdicReviews – Games Testberichte",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/hardware-inside-advent-pc-hardware-6518/": {
 "checked": "2026-12-17T09:52Z",
@@ -86184,7 +86187,8 @@
 "mailto": null,
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/samsung-ssd-t7-shield-microsd-playboy-6564/": {
 "checked": "2026-12-17T09:52Z",
@@ -86272,7 +86276,8 @@
 "form_id": "webform-submission-2612-weihnachten-samsung-paragraph-1308818-add-form",
 "aufwand": "hoch"
 },
-"bf": 3
+"bf": 7,
+"value_page": 40000
 },
 "https://gewinnspielchecker.de/gewinnspiel/tolino-vision-color-mit-stylus-6605/": {
 "checked": "2026-12-17T09:52Z",
@@ -86325,7 +86330,8 @@
 "phone_field": false,
 "title_org": "Einen tolino vision color eReader plus stylus Eingabestift im Wert von von ca. 320 € zu gewinnen - SCHÖNER WOHNEN",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/iphone-17-resq-repair-6711/": {
 "checked": "2026-12-17T09:52Z",
@@ -86375,7 +86381,8 @@
 "phone_field": false,
 "title_org": "Weihnachts-Gewinnspiel iPhone 17: Teilnahmebedingungen | RESQ Repair",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/insta-adventskalender-raiba-landshut-5486/": {
 "checked": "2026-12-17T09:52Z",
@@ -86430,7 +86437,9 @@
 "phone_field": false,
 "title_org": "Adventskalender Gewinnspiel - Raiffeisenbank Landshuter Land eG",
 "formular": null,
-"bf": 3
+"bf": 7,
+"link_hinweis": "nur_bedingungen",
+"value_page": 100
 },
 "https://gewinnspielchecker.de/gewinnspiel/software-lizenzen-fuer-backup-pro-28-4922/": {
 "checked": "2026-12-17T09:53Z",
@@ -86471,8 +86480,7 @@
 "formular": {
 "felder": [
 "email",
-"text",
-"vorname"
+"text"
 ],
 "pflicht": 3,
 "checkboxen": [
@@ -86491,7 +86499,8 @@
 "form_id": "cf13",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/handyhase-adventskalender-2026-25-tuerchen-5124/": {
 "checked": "2026-12-17T09:53Z",
@@ -86555,7 +86564,7 @@
 "title_org": "Adventskalender-Gewinnspiel 2026 – 25 Türchen, täglich gewinnen",
 "formular": {
 "felder": [
-"text",
+"name",
 "email",
 "antwort"
 ],
@@ -86587,7 +86596,8 @@
 "form_id": "gform_60",
 "aufwand": "mittel"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/daily-media-adventskalender-5400/": {
 "checked": "2026-12-17T09:53Z",
@@ -86638,7 +86648,8 @@
 "phone_field": false,
 "title_org": "Daily-Media.net – News, Reviews & Highlights",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/calumet-weihnachtsgewinnspiel-kameras-6096/": {
 "checked": "2026-12-17T09:53Z",
@@ -86685,7 +86696,8 @@
 "phone_field": false,
 "title_org": "Calumet-Gewinnspiel | Calumet Photo Video",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": 2745
 },
 "https://gewinnspielchecker.de/gewinnspiel/volksbank-emmerich-kopfhoerer-u-a-6316/": {
 "checked": "2026-12-17T09:53Z",
@@ -86733,7 +86745,8 @@
 "phone_field": false,
 "title_org": "Weihnachts-Gewinnspiel 2026 - Volksbank Emmerich-Rees eG",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/one-de-woechentliche-adventpreise-5443/": {
 "checked": "2026-12-17T09:53Z",
@@ -86820,7 +86833,11 @@
 },
 "freq_once": {
 "satz": "Bitte beachte: Pro E‑Mail‑Adresse ist nur eine Teilnahme möglich.",
-"aus": "Aktionsseite"
+"aus": "Bedingungen"
+},
+"freq_weekly": {
+"satz": "Wenn alle in Deutschland einmal in der Woche eine einzige Fleisch-Mahlzeit mit einer pflanzlichen ersetzen würden, könnten ca.",
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-29",
@@ -86844,7 +86861,8 @@
 "mailto": "picco-kundenberatung@diakonia.de",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/lvm-season-pass-2026-gewinnspiel-season-08-2169/": {
 "checked": "2026-12-17T09:53Z",
@@ -86882,7 +86900,8 @@
 "phone_field": false,
 "title_org": "LVM Gaming",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/e-scooter-epowerfun-epf-skate-2150/": {
 "checked": "2026-12-17T09:53Z",
@@ -86920,7 +86939,8 @@
 "phone_field": false,
 "title_org": null,
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/newsletter-gewinnspiel-ipad-pro-2538/": {
 "checked": "2026-12-17T09:53Z",
@@ -86958,7 +86978,8 @@
 "phone_field": false,
 "title_org": "Newsletter",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/tesa-130-jahre-jubilaeumsgewinnspiel-2747/": {
 "checked": "2026-12-17T09:53Z",
@@ -86999,7 +87020,8 @@
 "phone_field": false,
 "title_org": "Entdecken Sie 130 Jahre Innovationsgeschichte - tesa",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/rabe-socke-fanpaket-2828/": {
 "checked": "2026-12-17T09:53Z",
@@ -87125,7 +87147,8 @@
 "form_id": "form-2915",
 "aufwand": "mittel"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/recruiting-now-iphone-18-pro-3276/": {
 "checked": "2026-12-17T09:53Z",
@@ -87176,7 +87199,8 @@
 "phone_field": false,
 "title_org": "Bewerberpool – Lass dich finden und gewinne ein iPhone 18 Pro · Recruiting NOW",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/120-heimkino-preise-im-bluray-disc-de-kalender-3864/": {
 "checked": "2026-12-17T09:53Z",
@@ -87246,7 +87270,8 @@
 "action": "https://bluray-disc.de/weihnachtskalender-2026#reminder",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/31-gaming-preise-bei-testingbuddies-4201/": {
 "checked": "2026-12-17T09:53Z",
@@ -87288,7 +87313,8 @@
 "phone_field": false,
 "title_org": "Adventskalender 2026: Gewinne im Wert von über 3.000 € - TestingBuddies",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": 3000
 },
 "https://gewinnspielchecker.de/gewinnspiel/6-runden-100x-duffle-bag-100x-wuerfelspiel-100x-4300/": {
 "checked": "2026-12-17T09:53Z",
@@ -87335,7 +87361,8 @@
 "phone_field": false,
 "title_org": "m.i.r. media - Participation app",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/preise-beim-duracell-scan-win-4793/": {
 "checked": "2026-12-17T09:53Z",
@@ -87383,7 +87410,8 @@
 "phone_field": false,
 "title_org": "Home | Duracell Scan & Win",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/iphone-17-pro-bei-der-teefee-aktion-4876/": {
 "checked": "2026-12-17T09:54Z",
@@ -87429,7 +87457,8 @@
 "phone_field": false,
 "title_org": "TeeFee Müller Roadshow: Termine zum Probieren",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/20-iphone-18-pro-max-4960/": {
 "checked": "2026-12-17T09:54Z",
@@ -87488,7 +87517,8 @@
 "mailto": null,
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": 1800
 },
 "https://gewinnspielchecker.de/gewinnspiel/beat-adventskalender-2026-5250/": {
 "checked": "2026-12-17T09:54Z",
@@ -87576,7 +87606,8 @@
 "form_id": "webform-client-form-77465",
 "aufwand": "mittel"
 },
-"bf": 3
+"bf": 7,
+"value_page": 7000
 },
 "https://gewinnspielchecker.de/gewinnspiel/etl-instagram-adventskalender-5746/": {
 "checked": "2026-12-17T09:54Z",
@@ -87644,7 +87675,8 @@
 "mailto": "etl-berlin@etl.de",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/32-technikgewinne-bei-basic-tutorials-5002/": {
 "checked": "2026-12-17T09:54Z",
@@ -87694,7 +87726,8 @@
 "phone_field": false,
 "title_org": "Adventskalender 2026: Täglich Technik gewinnen – vom 1. Dezember bis 1. Januar - Basic Tutorials",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/gq-adventskalender-5703/": {
 "checked": "2026-12-17T09:54Z",
@@ -87741,7 +87774,8 @@
 "phone_field": false,
 "title_org": "Der GQ Adventskalender: Jeden Tag wertvolle Preise abstauben | GQ Germany",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/iphone-18-pro-max-3531/": {
 "checked": "2026-12-17T09:54Z",
@@ -87794,7 +87828,8 @@
 "phone_field": false,
 "title_org": "Gewinnen Sie ein iPhone 18 Pro Max - AUTO BILD CLUB",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/inside-digital-adventsdorf-2026-3826/": {
 "checked": "2026-12-17T09:54Z",
@@ -87850,7 +87885,8 @@
 "phone_field": false,
 "title_org": "Dein inside digital Adventskalender – das tägliche Gewinnspiel",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": 400
 },
 "https://gewinnspielchecker.de/gewinnspiel/memory-pc-gaming-gear-und-gaming-pc-5423/": {
 "checked": "2026-12-17T09:54Z",
@@ -87920,7 +87956,8 @@
 "action": "https://www.memorypc.de/form/newsletter",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/hardwareluxx-xxl-adventskalender-2026-5252/": {
 "checked": "2026-12-17T09:54Z",
@@ -87985,7 +88022,8 @@
 "form_id": "geek-search-form-110",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/fensterputzroboter-bei-gardenplaza-1988/": {
 "checked": "2026-12-17T09:54Z",
@@ -88016,7 +88054,7 @@
 },
 "freq_daily": {
 "satz": "Zur Erhöhung Ihrer Gewinnchancen können Sie täglich erneut mitspielen .",
-"aus": "Aktionsseite"
+"aus": "Bedingungen"
 }
 },
 "deadline": "2027-01-06",
@@ -88055,7 +88093,8 @@
 "form_id": "form-cc57a78684db03d76ec4c82300cc7593",
 "aufwand": "gering"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/game2gether-adventskalender-2026-5182/": {
 "checked": "2026-12-17T09:54Z",
@@ -88098,7 +88137,8 @@
 "phone_field": false,
 "title_org": "Adventskalender 2026 - game2gether",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://www.t-online.de/spiele/online-adventskalender/": {
 "checked": "2026-12-17T09:54Z",
@@ -88120,7 +88160,8 @@
 "phone_field": false,
 "title_org": "News & E-Mail bei t-online.de | Politik, Sport, Unterhaltung & Ratgeber",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://www.mucke-und-mehr.de/story/hama-qi2-powerbank-gewinnspiel-2026/": {
 "checked": "2026-12-17T09:54Z",
@@ -88177,7 +88218,8 @@
 "action": "https://www.mucke-und-mehr.de/story/hama-qi2-powerbank-gewinnspiel-2026/#wpcf7-f8939-p46408-o1",
 "aufwand": "hoch"
 },
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://www.blick.de/gewinnspiele/gewinne-eine-minnie-mouse-von-disney-darlings-artikel14510976": {
 "checked": "2026-12-17T09:54Z",
@@ -88209,7 +88251,8 @@
 "phone_field": false,
 "title_org": "Gewinne eine Minnie Mouse von Disney Darlings",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://www.blick.de/gewinnspiele/gewinne-eine-dvd-von-bookish-staffel-2-ein-mord-spricht-baende-artikel14499407": {
 "checked": "2026-12-17T09:54Z",
@@ -88241,7 +88284,8 @@
 "phone_field": false,
 "title_org": "Gewinne eine DVD von \"Bookish Staffel 2 - Ein Mord spricht Bände\"",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://www.blick.de/gewinnspiele/paare/-spiel13047": {
 "checked": "2026-12-17T09:54Z",
@@ -88273,7 +88317,8 @@
 "phone_field": false,
 "title_org": "Gewinnspiel Schwarzenberger Glühweintasse Paare-Gewinnspiel",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://www.blick.de/gewinnspiele/paare/-spiel13042": {
 "checked": "2026-12-17T09:54Z",
@@ -88305,7 +88350,8 @@
 "phone_field": false,
 "title_org": "Gewinnspiel Freiberger Dippl Paare-Gewinnspiel",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://game7days.de/2026/12/01/adventskalender-2026-tuerchen-01/": {
 "checked": "2026-12-17T09:54Z",
@@ -88336,7 +88382,8 @@
 "phone_field": false,
 "title_org": "Adventskalender 2026 – Türchen 01: Switch-Gewinnspiel",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://game7days.de/2026/12/08/adventskalender-2026-tuerchen-08-smarte-tuerschloesser-von-yale/": {
 "checked": "2026-12-17T09:54Z",
@@ -88367,7 +88414,8 @@
 "phone_field": false,
 "title_org": "Adventskalender 2026 Tag 8 – Smarte Türschlösser von Yale gewinnen",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://game7days.de/2026/12/07/adventskalender-2026-tuerchen-07-medieval-dynasty-inklusive-dlcs/": {
 "checked": "2026-12-17T09:54Z",
@@ -88398,7 +88446,8 @@
 "phone_field": false,
 "title_org": "Adventskalender 2026 Tag 7 – Medieval Dynasty mit DLCs gewinnen",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://game7days.de/2026/12/06/adventskalender-2026-tuerchen-06-audio-technica-ath-m20xbt/": {
 "checked": "2026-12-17T09:54Z",
@@ -88429,7 +88478,8 @@
 "phone_field": false,
 "title_org": "Adventskalender 2026 Tag 6 – Audio-Technica ATH-M20xBT gewinnen",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://www.hallo-muenchen.de/gewinnspiele/gewinnspiel-40-fingers-live-2027-94598466.html": {
 "checked": "2026-12-17T09:54Z",
@@ -88451,7 +88501,8 @@
 "phone_field": false,
 "title_org": "Gewinnspiel: 40 Fingers - Live 2027",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://www.hallo-muenchen.de/gewinnspiele/spitzen-heimspiel-des-ehc-red-bull-muenchen-wir-verlosen-tickets-gegen-die-eisbaeren-berlin-94614354.html": {
 "checked": "2026-12-17T09:54Z",
@@ -88473,7 +88524,8 @@
 "phone_field": false,
 "title_org": "Spitzen-Heimspiel des EHC Red Bull München: Wir verlosen Tickets gegen die Eisbären Berlin",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://www.hallo-muenchen.de/gewinnspiele/grosses-vip-weihnachts-gewinnspiel-wir-verlosen-vip-tickets-fuer-den-ehc-red-bull-muenchen-gegen-die-schwenninger-wild-wings-94611006.html": {
 "checked": "2026-12-17T09:54Z",
@@ -88495,7 +88547,8 @@
 "phone_field": false,
 "title_org": "Großes VIP-Weihnachts-Gewinnspiel: Wir verlosen VIP-Tickets für den EHC Red Bull München gegen die Schwenninger Wild Win",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://www.hallo-muenchen.de/gewinnspiele/gewinnspiel-italo-pop-revue-azzurro-94598420.html": {
 "checked": "2026-12-17T09:54Z",
@@ -88517,7 +88570,8 @@
 "phone_field": false,
 "title_org": "Gewinnspiel: Italo-Pop-Revue „Azzurro“",
 "formular": null,
-"bf": 3
+"bf": 7,
+"value_page": null
 },
 "https://www.globus.de/kundenprogramme/mein-globus/adventskalender.php": {
 "checked": "2026-12-17T17:56Z",
@@ -160431,6 +160485,93 @@
 "mailto": null,
 "aufwand": "gering"
 },
+"bf": 7
+},
+"https://www.4kleeblatt.de/funke-gewinnspiel-50-dm-gutschein-gewinnen/": {
+"checked": "2026-12-21T15:14Z",
+"read": [
+"https://www.4kleeblatt.de/funke-gewinnspiel-50-dm-gutschein-gewinnen/",
+"https://www.funke.fun/gewinnspiele/4p/detail-16"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.funke.fun/gewinnspiele/4p/detail-16",
+"terms_url": null,
+"ev": {
+"age": {
+"satz": "Die Teilnahme ist nur aus Deutschland und für Teilnehmer ab 18 Jahren möglich.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-02-05",
+"deadline_satz": "Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 05.02.2027, 23:59 Uhr .",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Gewinnspiel: Deine Chance auf strahlend weiße Zähne – dein Leben lang! | 4P",
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"bf": 7
+},
+"https://www.kostenlos.de/haribo-aldi-reisen-gewinnspiel": {
+"checked": "2026-12-21T15:14Z",
+"read": [
+"https://www.kostenlos.de/haribo-aldi-reisen-gewinnspiel"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": null,
+"terms_url": null,
+"ev": {
+"de": {
+"satz": "Teilnehmen dürfen laut Teilnahmebedingungen nur Personen ab 18 Jahren mit Wohnsitz in Deutschland .",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Teilnehmen dürfen laut Teilnahmebedingungen nur Personen ab 18 Jahren mit Wohnsitz in Deutschland .",
+"aus": "Fundstelle"
+},
+"freq_once": {
+"satz": "Pro E-Mail-Adresse könnt ihr nur einmal mitmachen.",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2026-12-31",
+"deadline_satz": "Teilnahmezeitraum: bis 31.12.2026, 23:59 Uhr.",
+"org_name": null,
+"imprint": false,
+"privacy": false,
+"https": false,
+"form": false,
+"phone_field": false,
+"title_org": null,
+"formular": null,
 "bf": 7
 }
 }

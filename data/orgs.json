@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-21T13:26:50Z",
+ "updated": "2026-12-21T15:13:03Z",
  "orgs": {
+  "funke.fun": {
+   "name": "Bild der Frau",
+   "seen": 86,
+   "ok": 49,
+   "raus": 4,
+   "gruende": {
+    "abgelaufen": 3,
+    "beendet": 1,
+    "Konto nötig": 1
+   },
+   "terms": 0,
+   "imprint": 86
+  },
   "wochenblatt-reporter.de": {
    "name": "Wochenblatt Reporter",
    "seen": 4,
@@ -159,19 +172,6 @@
    "gruende": {},
    "terms": 0,
    "imprint": 3
-  },
-  "funke.fun": {
-   "name": "Bild der Frau",
-   "seen": 85,
-   "ok": 49,
-   "raus": 4,
-   "gruende": {
-    "abgelaufen": 3,
-    "beendet": 1,
-    "Konto nötig": 1
-   },
-   "terms": 0,
-   "imprint": 85
   },
   "bild.de": {
    "name": "BILD",
