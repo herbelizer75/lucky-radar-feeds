@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-21T05:36:23Z",
+ "updated": "2026-12-21T13:26:50Z",
  "orgs": {
+  "wochenblatt-reporter.de": {
+   "name": "Wochenblatt Reporter",
+   "seen": 4,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 4
+  },
+  "game7days.de": {
+   "name": null,
+   "seen": 26,
+   "ok": 22,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
+   "terms": 26,
+   "imprint": 26
+  },
+  "mibaby.de": {
+   "name": "miBaby",
+   "seen": 10,
+   "ok": 4,
+   "raus": 6,
+   "gruende": {
+    "Aufwand zu groß": 6,
+    "abgelaufen": 1,
+    "Social Media": 1,
+    "Konto nötig": 1
+   },
+   "terms": 6,
+   "imprint": 4
+  },
+  "ahoi-leipzig.de": {
+   "name": "Ahoi Leipzig",
+   "seen": 7,
+   "ok": 3,
+   "raus": 4,
+   "gruende": {
+    "beendet": 4
+   },
+   "terms": 4,
+   "imprint": 7
+  },
+  "rewe-reisen.de": {
+   "name": "REWE",
+   "seen": 4,
+   "ok": 3,
+   "raus": 0,
+   "gruende": {},
+   "terms": 2,
+   "imprint": 4
+  },
   "deutschetanzkompanie.de": {
    "name": "Deutsche Tanzkompanie",
    "seen": 1,
@@ -201,15 +255,6 @@
    "terms": 1,
    "imprint": 2
   },
-  "ahoi-leipzig.de": {
-   "name": "Ahoi Leipzig",
-   "seen": 3,
-   "ok": 3,
-   "raus": 0,
-   "gruende": {},
-   "terms": 3,
-   "imprint": 3
-  },
   "sonntagsblatt.de": {
    "name": "Sonntagsblatt",
    "seen": 1,
@@ -363,15 +408,6 @@
    "raus": 0,
    "gruende": {},
    "terms": 1,
-   "imprint": 3
-  },
-  "rewe-reisen.de": {
-   "name": "REWE",
-   "seen": 3,
-   "ok": 3,
-   "raus": 0,
-   "gruende": {},
-   "terms": 2,
    "imprint": 3
   },
   "ostsee-sh.de": {
@@ -533,17 +569,6 @@
    "gruende": {},
    "terms": 1,
    "imprint": 5
-  },
-  "game7days.de": {
-   "name": null,
-   "seen": 21,
-   "ok": 17,
-   "raus": 1,
-   "gruende": {
-    "abgelaufen": 1
-   },
-   "terms": 21,
-   "imprint": 21
   },
   "einfach-sparsam.de": {
    "name": null,
@@ -2564,19 +2589,6 @@
    "gruende": {},
    "terms": 0,
    "imprint": 1
-  },
-  "mibaby.de": {
-   "name": "miBaby",
-   "seen": 9,
-   "ok": 4,
-   "raus": 5,
-   "gruende": {
-    "Aufwand zu groß": 5,
-    "Social Media": 1,
-    "Konto nötig": 1
-   },
-   "terms": 5,
-   "imprint": 4
   },
   "alternate.de": {
    "name": "ALTERNATE GmbH",
@@ -4893,15 +4905,6 @@
    "terms": 0,
    "imprint": 1
   },
-  "wochenblatt-reporter.de": {
-   "name": "Wochenblatt Reporter",
-   "seen": 3,
-   "ok": 0,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 3
-  },
   "mediamarkt.de": {
    "name": "MediaMarkt",
    "seen": 3,
@@ -6198,6 +6201,7 @@
    "raus": 1,
    "gruende": {
     "Konto nötig": 1,
+    "Nur in der App": 1,
     "abgelaufen": 1
    },
    "terms": 1,

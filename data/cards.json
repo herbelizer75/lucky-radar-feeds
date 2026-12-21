@@ -1,13 +1,919 @@
 {
 "schema": 1,
-"updated": "2026-12-21T05:36:23Z",
-"count": 2526,
+"updated": "2026-12-21T13:26:50Z",
+"count": 2540,
 "urteile": {
-"unklar": 581,
-"ok": 1267,
-"raus": 678
+"unklar": 583,
+"ok": 1274,
+"raus": 683
 },
 "cards": [
+{
+"link": "https://www.4kleeblatt.de/knax-gewinnspiel-playmobil-hi-set-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-21T13:26:50Z",
+"title": "KNAX Gewinnspiel: Playmobil-hi!-Zoo-Sets und weitere Kinderpreise gewinnen",
+"summary": "Teilnahmeschluss 31.12.2026 · 3 × Playmobil hi! Zoo + 15 weitere Preise.",
+"also": [],
+"flags": [],
+"topic_drop": "Zoo & Tiererlebnis",
+"verdict": "unklar",
+"why": [
+"Veranstalterseite nicht gelesen",
+"Teilnahme aus Deutschland nicht belegt",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [
+"Fundstelle nennt evtl. Kauf"
+],
+"schwach": false,
+"org": null,
+"org_url": null,
+"terms_url": null,
+"domain": null,
+"page_title": null,
+"prize": "Playmobil-hi!-Zoo-Sets und weitere Kinderpreise – 3 × Playmobil hi! Zoo + 15 weitere Preise",
+"cat": "Reisen, Urlaub & Hotel",
+"value": null,
+"count": 3,
+"about": null,
+"ort": null,
+"deadline": "2026-12-31",
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": false,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"purchase (Fundstelle): Teilnahme bis 31.12.2026 mit Kaufbeleg. © Screenshot: alternate.de .",
+"Frist: Teilnahmeschluss 31.12.2026 · 3 × Playmobil hi!"
+],
+"read": [
+"https://www.4kleeblatt.de/knax-gewinnspiel-playmobil-hi-set-gewinnen/"
+],
+"errors": [
+"Aktion: URLError"
+],
+"checked": "2026-12-21T13:28Z",
+"org_memory": null
+},
+{
+"link": "https://www.4kleeblatt.de/wochenblatt-gewinnspiel-tischkalender-2027-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-21T13:26:50Z",
+"title": "Wochenblatt Gewinnspiel: Einen von 30 Tischkalendern für 2027 gewinnen",
+"summary": "Teilnahmeschluss 31.12.2026 · 30 × Tischkalender 2027.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.wochenblatt-reporter.de/c-lokales/wochenblatt-adventskalender-tuerchen-21-30-gewinne-fuer-das-neue-jahr_a950087",
+"terms_url": null,
+"domain": "wochenblatt-reporter.de",
+"page_title": "Wochenblatt Adventskalender Türchen 21: 30 Gewinne für das neue Jahr",
+"prize": "Einen von 30 Tischkalendern für 2027 – 30 × Tischkalender 2027",
+"cat": "Familienerlebnisse",
+"value": null,
+"count": 30,
+"about": null,
+"ort": null,
+"deadline": "2026-12-31",
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss 31.12.2026 · 30 × Tischkalender 2027."
+],
+"read": [
+"https://www.4kleeblatt.de/wochenblatt-gewinnspiel-tischkalender-2027-gewinnen/",
+"https://www.wochenblatt-reporter.de/c-lokales/wochenblatt-adventskalender-tuerchen-21-30-gewinne-fuer-das-neue-jahr_a950087"
+],
+"errors": [],
+"checked": "2026-12-21T13:28Z",
+"org_memory": {
+"gesehen": 4,
+"ok": 0,
+"raus": 0
+}
+},
+{
+"link": "https://www.4kleeblatt.de/game7days-gewinnspiel-profuse-premium-code-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-21T13:26:50Z",
+"title": "GAME7DAYS Gewinnspiel: Drei Codes für ProFuse Premium gewinnen",
+"summary": "Teilnahmeschluss 03.01.2027 · 3 × ProFuse-Premium-Code.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://game7days.de/2026/12/21/adventskalender-2026-tuerchen-21-profuse-premium/",
+"terms_url": "https://game7days.de/2026/12/21/adventskalender-2026-tuerchen-21-profuse-premium/",
+"domain": "game7days.de",
+"page_title": "Adventskalender 2026 Tag 21 – ProFuse Premium gewinnen",
+"prize": "Drei Codes für ProFuse Premium – 3 × ProFuse-Premium-Code",
+"cat": "Familienerlebnisse",
+"value": null,
+"count": 3,
+"about": null,
+"ort": null,
+"deadline": "2027-01-03",
+"method": null,
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"ended (Bedingungen): Weitere Artikel Skyforge- und Armored Warfare Pakete – Gewinnspiel [beendet] .",
+"Frist: Teilnahmeschluss 03.01.2027 · 3 × ProFuse-Premium-Code."
+],
+"read": [
+"https://www.4kleeblatt.de/game7days-gewinnspiel-profuse-premium-code-gewinnen/",
+"https://game7days.de/2026/12/21/adventskalender-2026-tuerchen-21-profuse-premium/"
+],
+"errors": [],
+"checked": "2026-12-21T13:28Z",
+"org_memory": {
+"gesehen": 26,
+"ok": 22,
+"raus": 1
+}
+},
+{
+"link": "https://www.4kleeblatt.de/game7days-gewinnspiel-star-trek-spiel-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-21T13:26:50Z",
+"title": "GAME7DAYS Gewinnspiel: Star Trek: Voyager – Across the Unknown oder Woodo gewinnen",
+"summary": "Teilnahmeschluss 03.01.2027 · 4 × digitales Spiel.",
+"also": [],
+"flags": [],
+"topic_drop": "Anime, Manga, Pokémon & Fandom-Nische",
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://game7days.de/2026/12/15/adventskalender-2026-tuerchen-15-star-trek-voyager-und-woodo/",
+"terms_url": "https://game7days.de/2026/12/15/adventskalender-2026-tuerchen-15-star-trek-voyager-und-woodo/",
+"domain": "game7days.de",
+"page_title": "Adventskalender 2026 Tag 15 – Star Trek Voyager und Woodo gewinnen",
+"prize": "Star Trek: Voyager – Across the Unknown oder Woodo – 4 × digitales Spiel",
+"cat": "Familienerlebnisse",
+"value": null,
+"count": 4,
+"about": null,
+"ort": null,
+"deadline": "2027-01-03",
+"method": null,
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"ended (Bedingungen): Weitere Artikel SKYFORGE – Distant Frequencies – Gewinnspiel / Giveaway [beendet] .",
+"Frist: Teilnahmeschluss 03.01.2027 · 4 × digitales Spiel."
+],
+"read": [
+"https://www.4kleeblatt.de/game7days-gewinnspiel-star-trek-spiel-gewinnen/",
+"https://game7days.de/2026/12/15/adventskalender-2026-tuerchen-15-star-trek-voyager-und-woodo/"
+],
+"errors": [],
+"checked": "2026-12-21T13:28Z",
+"org_memory": {
+"gesehen": 26,
+"ok": 22,
+"raus": 1
+}
+},
+{
+"link": "https://www.4kleeblatt.de/game7days-gewinnspiel-jbl-gaming-headset-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-21T13:26:50Z",
+"title": "GAME7DAYS Gewinnspiel: JBL Quantum 250 oder Twelve South AirFly Pro gewinnen",
+"summary": "Teilnahmeschluss 03.01.2027 · 1 × JBL Quantum 250, 1 × AirFly Pro.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://game7days.de/2026/12/13/adventskalender-2026-tuerchen-13-twelve-south-airfly-pro-jbl-quantum-250/",
+"terms_url": "https://game7days.de/2026/12/13/adventskalender-2026-tuerchen-13-twelve-south-airfly-pro-jbl-quantum-250/",
+"domain": "game7days.de",
+"page_title": "Adventskalender 2026 Tag 13 – Twelve South AirFly Pro und JBL Quantum 250 gewinnen",
+"prize": "JBL Quantum 250 oder Twelve South AirFly Pro – 1 × JBL Quantum 250, 1 × AirFly Pro",
+"cat": "Familienerlebnisse",
+"value": null,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-01-03",
+"method": null,
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss 03.01.2027 · 1 × JBL Quantum 250, 1 × AirFly Pro."
+],
+"read": [
+"https://www.4kleeblatt.de/game7days-gewinnspiel-jbl-gaming-headset-gewinnen/",
+"https://game7days.de/2026/12/13/adventskalender-2026-tuerchen-13-twelve-south-airfly-pro-jbl-quantum-250/"
+],
+"errors": [],
+"checked": "2026-12-21T13:28Z",
+"org_memory": {
+"gesehen": 26,
+"ok": 22,
+"raus": 1
+}
+},
+{
+"link": "https://www.4kleeblatt.de/game7days-gewinnspiel-simulator-spiele-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-21T13:26:50Z",
+"title": "GAME7DAYS Gewinnspiel: Bus Simulator 27 und weitere Simulationen gewinnen",
+"summary": "Teilnahmeschluss 03.01.2027 · 6 × digitaler Spielecode.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://game7days.de/2026/12/12/adventskalender-2026-tuerchen-12-astragon-simulatoren/",
+"terms_url": "https://game7days.de/2026/12/12/adventskalender-2026-tuerchen-12-astragon-simulatoren/",
+"domain": "game7days.de",
+"page_title": "Adventskalender 2026 Tag 12 – Drei Simulatoren von Astragon gewinnen",
+"prize": "Bus Simulator 27 und weitere Simulationen – 6 × digitaler Spielecode",
+"cat": "Familienerlebnisse",
+"value": null,
+"count": 6,
+"about": null,
+"ort": null,
+"deadline": "2027-01-03",
+"method": null,
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss 03.01.2027 · 6 × digitaler Spielecode."
+],
+"read": [
+"https://www.4kleeblatt.de/game7days-gewinnspiel-simulator-spiele-gewinnen/",
+"https://game7days.de/2026/12/12/adventskalender-2026-tuerchen-12-astragon-simulatoren/"
+],
+"errors": [],
+"checked": "2026-12-21T13:28Z",
+"org_memory": {
+"gesehen": 26,
+"ok": 22,
+"raus": 1
+}
+},
+{
+"link": "https://www.4kleeblatt.de/game7days-gewinnspiel-panini-comic-bundle-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-21T13:26:50Z",
+"title": "GAME7DAYS Gewinnspiel: Comic-Bundle von Panini mit fünf Titeln gewinnen",
+"summary": "Teilnahmeschluss 03.01.2027 · 1 × Panini-Bundle mit 5 Comics.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://game7days.de/2026/12/11/adventskalender-2026-tuerchen-11-panini-comic-bundle/",
+"terms_url": "https://game7days.de/2026/12/11/adventskalender-2026-tuerchen-11-panini-comic-bundle/",
+"domain": "game7days.de",
+"page_title": "Adventskalender 2026 Tag 11 – Panini Comic-Bundle gewinnen",
+"prize": "Comic-Bundle von Panini mit fünf Titeln – 1 × Panini-Bundle mit 5 Comics",
+"cat": "Familienerlebnisse",
+"value": null,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-01-03",
+"method": null,
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss 03.01.2027 · 1 × Panini-Bundle mit 5 Comics."
+],
+"read": [
+"https://www.4kleeblatt.de/game7days-gewinnspiel-panini-comic-bundle-gewinnen/",
+"https://game7days.de/2026/12/11/adventskalender-2026-tuerchen-11-panini-comic-bundle/"
+],
+"errors": [],
+"checked": "2026-12-21T13:28Z",
+"org_memory": {
+"gesehen": 26,
+"ok": 22,
+"raus": 1
+}
+},
+{
+"link": "https://www.kostenlos.de/alternate-gewinnspiel",
+"source": "kostenlos.de",
+"first_seen": "2026-12-21T13:26:50Z",
+"title": "ALTERNATE Gewinnspiel: Wacom MovinkPad 11 gewinnen",
+"summary": "Der Elektronikhändler ALTERNATE verlost unter seinen Newsletter-Abonnenten ein Wacom MovinkPad 11 Grafiktablett , das laut Preisvergleich aktuell rund 420€ kostet. Ihr müsst dafür nichts kaufen: … weiterlesen>> Der Beit…",
+"also": [],
+"flags": [
+"newsletter"
+],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Veranstalterseite nicht gelesen"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": null,
+"terms_url": null,
+"domain": null,
+"page_title": null,
+"prize": "Wacom MovinkPad 11",
+"cat": "Technik & Elektronik",
+"value": 420,
+"count": null,
+"about": "Der Elektronikhändler ALTERNATE verlost unter seinen Newsletter-Abonnenten ein Wacom MovinkPad 11 Grafiktablett , das laut Preisvergleich aktuell rund 420€ kostet. Ihr müsst dafür nichts kaufen:",
+"ort": null,
+"deadline": "2026-12-31",
+"method": null,
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": false,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmezeitraum: Newsletter-Anmeldung bis 31.12.2026."
+],
+"read": [
+"https://www.kostenlos.de/alternate-gewinnspiel"
+],
+"errors": [],
+"checked": "2026-12-21T13:28Z",
+"org_memory": null
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/einen-6-monatsvorrat-feuchttuecher-2350/",
+"source": "gewinnspielchecker.de Listen",
+"first_seen": "2026-12-21T13:26:50Z",
+"title": "Einen 6-Monatsvorrat Feuchttücher",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "raus",
+"why": [
+"Aufwand zu groß",
+"abgelaufen"
+],
+"warn": [],
+"schwach": false,
+"org": "miBaby",
+"org_url": "https://www.mibaby.de/gewinnspiel-baby/feuchttuecher-gewinnspiel-universell",
+"terms_url": "https://www.mibaby.de/teilnahmebedingungen-feuchttuecher",
+"domain": "mibaby.de",
+"page_title": "Gewinne einen 6 Monatsvorrat Feuchttücher",
+"prize": "Einen 6-Monatsvorrat Feuchttücher",
+"cat": "Sonstiges",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2023-01-31",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": true,
+"terms": true
+},
+"ampel": "Grün",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Verzeichnis: Ihre Daten werden grundsätzlich nicht an Dritte weitergegeben, es sei denn, die Weitergabe ist für die Durchführung des Gewinnspiels oder die Versendung des Gewinns erforderlich und es liegt eine datenschutzrechtliche Ü…",
+"email (Bedingungen): Die Teilnahme kann jeder Zeit per Brief oder Email an info@mibaby.de widerrufen werden. ﻿.",
+"Frist: Teilnahmeschluss ist der 31.01.2023 23:59h."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/einen-6-monatsvorrat-feuchttuecher-2350/",
+"https://www.mibaby.de/gewinnspiel-baby/feuchttuecher-gewinnspiel-universell",
+"https://www.mibaby.de/teilnahmebedingungen-feuchttuecher"
+],
+"errors": [],
+"checked": "2026-12-21T13:28Z",
+"org_memory": {
+"gesehen": 10,
+"ok": 4,
+"raus": 6
+}
+},
+{
+"link": "https://ahoi-leipzig.de/artikel/elif-in-leipzig-tickets-gewinnen-6694/",
+"source": "Veranstalter-Beobachtung",
+"first_seen": "2026-12-21T13:26:50Z",
+"title": "ELIF in Leipzig: Tickets gewinnen",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "raus",
+"why": [
+"beendet"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://ahoi-leipzig.de/artikel/elif-in-leipzig-tickets-gewinnen-6694/",
+"terms_url": null,
+"domain": "ahoi-leipzig.de",
+"page_title": "ELIF in Leipzig: Tickets gewinnen | Ahoi Leipzig",
+"prize": "ELIF in Leipzig: Tickets",
+"cat": "Kultur & Events",
+"value": null,
+"count": null,
+"about": null,
+"ort": "Leipzig",
+"deadline": null,
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"ended (Aktionsseite): ELIF in Leipzig: Tickets gewinnen . © Bastian Bochinski Das Gewinnspiel ist beendet! ."
+],
+"read": [
+"https://ahoi-leipzig.de/artikel/elif-in-leipzig-tickets-gewinnen-6694/"
+],
+"errors": [],
+"checked": "2026-12-21T13:28Z",
+"org_memory": {
+"gesehen": 7,
+"ok": 3,
+"raus": 4
+}
+},
+{
+"link": "https://ahoi-leipzig.de/artikel/afrob-ferris-mc-tickets-gewinnen-6693/",
+"source": "Veranstalter-Beobachtung",
+"first_seen": "2026-12-21T13:26:50Z",
+"title": "Afrob & Ferris MC: Tickets gewinnen",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "raus",
+"why": [
+"beendet"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://ahoi-leipzig.de/artikel/afrob-ferris-mc-tickets-gewinnen-6693/",
+"terms_url": null,
+"domain": "ahoi-leipzig.de",
+"page_title": "Afrob & Ferris MC: Tickets gewinnen | Ahoi Leipzig",
+"prize": "Afrob & Ferris MC: Tickets",
+"cat": "Kultur & Events",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": null,
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"ended (Aktionsseite): Afrob & Ferris MC: Tickets gewinnen . © Sebastian Madej Das Gewinnspiel ist beendet! ."
+],
+"read": [
+"https://ahoi-leipzig.de/artikel/afrob-ferris-mc-tickets-gewinnen-6693/"
+],
+"errors": [],
+"checked": "2026-12-21T13:28Z",
+"org_memory": {
+"gesehen": 7,
+"ok": 3,
+"raus": 4
+}
+},
+{
+"link": "https://ahoi-leipzig.de/artikel/max-prosa-in-halle-tickets-gewinnen-6692/",
+"source": "Veranstalter-Beobachtung",
+"first_seen": "2026-12-21T13:26:50Z",
+"title": "Max Prosa in Halle: Tickets gewinnen",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "raus",
+"why": [
+"beendet"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://ahoi-leipzig.de/artikel/max-prosa-in-halle-tickets-gewinnen-6692/",
+"terms_url": null,
+"domain": "ahoi-leipzig.de",
+"page_title": "Max Prosa in Halle: Tickets gewinnen | Ahoi Leipzig",
+"prize": "Max Prosa in Halle: Tickets",
+"cat": "Kultur & Events",
+"value": null,
+"count": null,
+"about": null,
+"ort": "Halle",
+"deadline": null,
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"ended (Aktionsseite): Max Prosa in Halle: Tickets gewinnen . © Sandra Ludewig Das Gewinnspiel ist beendet! ."
+],
+"read": [
+"https://ahoi-leipzig.de/artikel/max-prosa-in-halle-tickets-gewinnen-6692/"
+],
+"errors": [],
+"checked": "2026-12-21T13:28Z",
+"org_memory": {
+"gesehen": 7,
+"ok": 3,
+"raus": 4
+}
+},
+{
+"link": "https://ahoi-leipzig.de/artikel/enter-shikari-2-x-2-tickets-gewinnen-6646/",
+"source": "Veranstalter-Beobachtung",
+"first_seen": "2026-12-21T13:26:50Z",
+"title": "Enter Shikari: 2 × 2 Tickets gewinnen",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "raus",
+"why": [
+"beendet"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://ahoi-leipzig.de/artikel/enter-shikari-2-x-2-tickets-gewinnen-6646/",
+"terms_url": "https://ahoi-leipzig.de/teilnahmebedingungen/",
+"domain": "ahoi-leipzig.de",
+"page_title": "Enter Shikari: 2 × 2 Tickets gewinnen | Ahoi Leipzig",
+"prize": "Enter Shikari: 2 × 2 Tickets",
+"cat": "Kultur & Events",
+"value": null,
+"count": 2,
+"about": null,
+"ort": null,
+"deadline": null,
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email",
+"nachricht",
+"antwort"
+],
+"pflicht": 5,
+"checkboxen": [],
+"upload": false,
+"frage": "Welche Antwort ist richtig?*",
+"optionen": [
+"Wann spielt Enter Shikari in Leipzig?",
+"a) 8. November",
+"b) 5. November"
+],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://ahoi-leipzig.de/artikel/enter-shikari-2-x-2-tickets-gewinnen-6646/?tx_powermail_pi1%5Baction%5D=confirmation&tx_powermail_pi1%5Bcontroller%5D=Form&cHash=a758ff2364fbde4210ec387247c7dcbc#c14933",
+"aufwand": "mittel"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"ended (Aktionsseite): Enter Shikari: 2 × 2 Tickets gewinnen . © Kate Hook Das Gewinnspiel ist beendet! ."
+],
+"read": [
+"https://ahoi-leipzig.de/artikel/enter-shikari-2-x-2-tickets-gewinnen-6646/",
+"https://ahoi-leipzig.de/teilnahmebedingungen/"
+],
+"errors": [],
+"checked": "2026-12-21T13:29Z",
+"org_memory": {
+"gesehen": 7,
+"ok": 3,
+"raus": 4
+}
+},
+{
+"link": "https://www.rewe-reisen.de/adventskalender.html",
+"source": "Veranstalter-Beobachtung",
+"first_seen": "2026-12-21T13:26:50Z",
+"title": "Adventskalender ✨",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.rewe-reisen.de/adventskalender.html",
+"terms_url": null,
+"domain": "rewe-reisen.de",
+"page_title": "Adventskalender Exklusive Reisedeals | REWE Reisen",
+"prize": "Adventskalender ✨",
+"cat": "Sonstiges",
+"value": 1000,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2026-12-28",
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Achtung Schnäppchenfüchse: Alle Türchen offen bis zum 28.12.2026!."
+],
+"read": [
+"https://www.rewe-reisen.de/adventskalender.html"
+],
+"errors": [],
+"checked": "2026-12-21T13:29Z",
+"org_memory": {
+"gesehen": 4,
+"ok": 3,
+"raus": 0
+}
+},
 {
 "link": "https://www.kostenlos.de/adventskalender-tuerchen-21",
 "source": "kostenlos.de",
@@ -1964,9 +2870,9 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 3,
+"gesehen": 7,
 "ok": 3,
-"raus": 0
+"raus": 4
 }
 },
 {
@@ -6978,7 +7884,7 @@
 "errors": [],
 "checked": "2026-12-21T05:42Z",
 "org_memory": {
-"gesehen": 3,
+"gesehen": 4,
 "ok": 3,
 "raus": 0
 }
@@ -7112,7 +8018,9 @@
 "first_seen": "2026-12-21T05:36:23Z",
 "title": "TV Movie: Nintendo Switch 2 + Zelda",
 "summary": "",
-"also": [],
+"also": [
+"https://www.4kleeblatt.de/tv-digital-gewinnspiel-nintendo-switch-2-mit-zelda-gewinnen/"
+],
 "flags": [],
 "topic_drop": null,
 "verdict": "ok",
@@ -10637,8 +11545,8 @@
 "errors": [],
 "checked": "2026-12-20T12:12Z",
 "org_memory": {
-"gesehen": 21,
-"ok": 17,
+"gesehen": 26,
+"ok": 22,
 "raus": 1
 }
 },
@@ -15830,8 +16738,8 @@
 "errors": [],
 "checked": "2026-12-19T23:53Z",
 "org_memory": {
-"gesehen": 21,
-"ok": 17,
+"gesehen": 26,
+"ok": 22,
 "raus": 1
 }
 },
@@ -15894,8 +16802,8 @@
 "errors": [],
 "checked": "2026-12-19T23:53Z",
 "org_memory": {
-"gesehen": 21,
-"ok": 17,
+"gesehen": 26,
+"ok": 22,
 "raus": 1
 }
 },
@@ -15955,8 +16863,8 @@
 "errors": [],
 "checked": "2026-12-19T23:53Z",
 "org_memory": {
-"gesehen": 21,
-"ok": 17,
+"gesehen": 26,
+"ok": 22,
 "raus": 1
 }
 },
@@ -47864,9 +48772,9 @@
 "errors": [],
 "checked": "2026-12-18T12:48Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 10,
 "ok": 4,
-"raus": 5
+"raus": 6
 }
 },
 {
@@ -48019,9 +48927,9 @@
 "errors": [],
 "checked": "2026-12-18T12:48Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 10,
 "ok": 4,
-"raus": 5
+"raus": 6
 }
 },
 {
@@ -48085,9 +48993,9 @@
 "errors": [],
 "checked": "2026-12-18T12:49Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 10,
 "ok": 4,
-"raus": 5
+"raus": 6
 }
 },
 {
@@ -48144,9 +49052,9 @@
 "errors": [],
 "checked": "2026-12-18T12:49Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 10,
 "ok": 4,
-"raus": 5
+"raus": 6
 }
 },
 {
@@ -48210,9 +49118,9 @@
 "errors": [],
 "checked": "2026-12-18T12:49Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 10,
 "ok": 4,
-"raus": 5
+"raus": 6
 }
 },
 {
@@ -48272,9 +49180,9 @@
 "errors": [],
 "checked": "2026-12-18T12:49Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 10,
 "ok": 4,
-"raus": 5
+"raus": 6
 }
 },
 {
@@ -64505,8 +65413,8 @@
 "errors": [],
 "checked": "2026-12-17T22:06Z",
 "org_memory": {
-"gesehen": 21,
-"ok": 17,
+"gesehen": 26,
+"ok": 22,
 "raus": 1
 }
 },
@@ -76082,7 +76990,7 @@
 "errors": [],
 "checked": "2026-12-17T17:56Z",
 "org_memory": {
-"gesehen": 3,
+"gesehen": 4,
 "ok": 0,
 "raus": 0
 }
@@ -79393,9 +80301,9 @@
 "errors": [],
 "checked": "2026-12-17T17:58Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 10,
 "ok": 4,
-"raus": 5
+"raus": 6
 }
 },
 {
@@ -79523,9 +80431,9 @@
 "errors": [],
 "checked": "2026-12-17T17:58Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 10,
 "ok": 4,
-"raus": 5
+"raus": 6
 }
 },
 {
@@ -80604,9 +81512,9 @@
 "errors": [],
 "checked": "2026-12-17T17:59Z",
 "org_memory": {
-"gesehen": 3,
+"gesehen": 7,
 "ok": 3,
-"raus": 0
+"raus": 4
 }
 },
 {
@@ -86845,8 +87753,8 @@
 "errors": [],
 "checked": "2026-12-17T18:05Z",
 "org_memory": {
-"gesehen": 21,
-"ok": 17,
+"gesehen": 26,
+"ok": 22,
 "raus": 1
 }
 },
@@ -90588,7 +91496,7 @@
 "page_title": "Seeleiten Gewinnspiel",
 "prize": "Südtirol-Urlaub",
 "cat": "Reisen, Urlaub & Hotel",
-"value": null,
+"value": 350,
 "count": null,
 "about": null,
 "ort": null,
@@ -90837,7 +91745,7 @@
 "link_hinweis": null,
 "belege": [
 "news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
-"email (Aktionsseite): Meine Einwilligung kann ich jederzeit u.a. per E-Mail an newsletter-service@europapark.de (für den Europa-Park) und an verkauf.hotel@europapark.de (für die Europa-Park-Hotels) widerrufen.",
+"email (Bedingungen): Meine Einwilligung kann ich jederzeit u.a. per E-Mail an newsletter-service@europapark.de (für den Europa-Park) und an verkauf.hotel@europapark.de (für die Europa-Park-Hotels) widerrufen.",
 "Frist: Der Teilnahmezeitraum ist vom 27.11.2026 bis 28.02.2027 um 23:59 Uhr."
 ],
 "read": [
@@ -90874,7 +91782,7 @@
 "page_title": "Philips Ambilight TV kaufen & gewinnen! | MediaMarkt",
 "prize": "Barcelona-Reise beim Philips-TV-Kauf",
 "cat": "Reisen, Urlaub & Hotel",
-"value": null,
+"value": 500,
 "count": null,
 "about": null,
 "ort": null,
@@ -90941,7 +91849,7 @@
 "page_title": "Gewinnspiel - Mistral Jagdreisen",
 "prize": "Jagdreise nach Irland für 2",
 "cat": "Reisen, Urlaub & Hotel",
-"value": null,
+"value": 4100,
 "count": null,
 "about": null,
 "ort": null,
@@ -91418,40 +92326,7 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": {
-"felder": [
-"anrede",
-"vorname",
-"nachname",
-"strasse",
-"plz",
-"ort",
-"email",
-"telefon",
-"geburtsdatum"
-],
-"pflicht": 12,
-"checkboxen": [
-{
-"text": "Ich willige in die Nutzung meiner Daten gemäß der Datenschutzerklärung des Schiffsreisen & mehr ein.",
-"pflicht": true,
-"werbung": false
-},
-{
-"text": "Absenden",
-"pflicht": false,
-"werbung": false
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"form_id": "contact-form",
-"aufwand": "hoch"
-},
+"formular": null,
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -91933,7 +92808,7 @@
 "page_title": "Teilnahmebedingungen & Datenschutzhinweise Puzzle-Spiel bei MediaMarkt",
 "prize": "MediaMarkt App-Puzzle: Switch / Coupons",
 "cat": "Sonstiges",
-"value": null,
+"value": 2026,
 "count": null,
 "about": null,
 "ort": null,
@@ -92040,26 +92915,14 @@
 "email"
 ],
 "pflicht": 0,
-"checkboxen": [
-{
-"text": "Ja, informieren Sie mich bitte regelmäßig über neue Gewinnspiele. Den Newsletter kann ich jederzeit wieder abbestellen.",
-"pflicht": false,
-"werbung": true
-},
-{
-"text": "Ich habe die Datenschutzerklärung gelesen und akzeptiert.",
-"pflicht": false,
-"werbung": false
-}
-],
+"checkboxen": [],
 "upload": false,
 "frage": null,
 "optionen": [],
 "embed": null,
 "embed_url": null,
 "mailto": null,
-"action": "https://www.homeplaza.de/gewinnspiele/samsung-neoqled-qn70h4k-65zoll-tv/mn_48891",
-"form_id": "form-691f9504d4a9182669bee021baccff4b",
+"action": "https://www.homeplaza.de/artikeldetail/aktivboxen-fuer-musikfans-und-filmliebhaber",
 "aufwand": "gering"
 },
 "form_read": true,
@@ -92094,6 +92957,7 @@
 "verdict": "raus",
 "why": [
 "Konto nötig",
+"Nur in der App",
 "abgelaufen"
 ],
 "warn": [],
@@ -92105,7 +92969,7 @@
 "page_title": "NKD Wochen-Gewinnspiel",
 "prize": "NKD: wöchentlich iPhone 17",
 "cat": "Technik & Elektronik",
-"value": null,
+"value": 1099,
 "count": null,
 "about": null,
 "ort": null,
@@ -92134,6 +92998,7 @@
 "belege": [
 "login (Aktionsseite): Teilnahme nur in der NKD-App.",
 "news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"app_only (Aktionsseite): Teilnahme nur in der NKD-App.",
 "Frist: Jeder Teilnehmer kann vom 26.10.2026, 00:00 Uhr bis 20.12.2026, 23:59 Uhr einmal pro Woche am Gewinnspiel teilnehmen."
 ],
 "read": [
@@ -92470,7 +93335,7 @@
 "page_title": "Adventskalender 2026: Preise im Gesamtwert von 10.000 Euro zu gewinnen | NETZWELT",
 "prize": "Technikpreise im netzwelt Adventskalender",
 "cat": "Reisen, Urlaub & Hotel",
-"value": null,
+"value": 10000,
 "count": null,
 "about": null,
 "ort": null,
@@ -92715,7 +93580,7 @@
 "page_title": "HiFi-Journal Adventskalender 2026 - 10.000 EUR Gewinnspiel!",
 "prize": "Technikpreise beim HiFi-Journal",
 "cat": "Reisen, Urlaub & Hotel",
-"value": null,
+"value": 2000,
 "count": null,
 "about": null,
 "ort": null,
@@ -92835,7 +93700,7 @@
 "page_title": "Adventskalender 2026 @ Hardware-Journal.de - Gewinnspiel",
 "prize": "Technikpreise beim Hardware-Journal",
 "cat": "Reisen, Urlaub & Hotel",
-"value": null,
+"value": 300,
 "count": null,
 "about": null,
 "ort": null,
@@ -92896,7 +93761,7 @@
 "page_title": "Adventskalender - XboxDynasty",
 "prize": "Gaming-Preise bei XboxDynasty",
 "cat": "Reisen, Urlaub & Hotel",
-"value": null,
+"value": 199,
 "count": null,
 "about": null,
 "ort": null,
@@ -93207,7 +94072,7 @@
 "page_title": "Teufel Adventskalender 2026",
 "prize": "Tagesgewinne im Teufel Adventskalender",
 "cat": "Sonstiges",
-"value": null,
+"value": 899,
 "count": null,
 "about": null,
 "ort": null,
@@ -93373,7 +94238,7 @@
 "page_title": "Der HomeKits-Adventskalender 2026 – HomeKits.de",
 "prize": "Preise im HomeKits-Adventskalender",
 "cat": "Reisen, Urlaub & Hotel",
-"value": null,
+"value": 7000,
 "count": null,
 "about": null,
 "ort": null,
@@ -94208,32 +95073,7 @@
 "mehrfach": null,
 "freq": "täglich",
 "freq_satz": "Seagate FireCuda 1 TB Teilnahme aus Deutschland ja · Österreich ja · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig nein Mehrfach teilnehmen ja, einmal pro Tag .",
-"formular": {
-"felder": [
-"email"
-],
-"pflicht": 2,
-"checkboxen": [
-{
-"text": "Ich bin mindestens 18 Jahre alt, wohne in Deutschland oder Österreich und akzeptiere die Teilnahmebedingungen. *",
-"pflicht": true,
-"werbung": false
-},
-{
-"text": "Jetzt teilnehmen",
-"pflicht": false,
-"werbung": false
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://mailings.ecom-trading.de/fl/d2703ba5-a472-492b-9f21-05cac0c5cd87/confirm",
-"aufwand": "gering"
-},
+"formular": null,
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -94321,7 +95161,7 @@
 "link_hinweis": null,
 "belege": [
 "phone_call (Aktionsseite): Anrufen: 06151 3842 6 .",
-"email (Aktionsseite): E-Mail an beratung@sgd.de ."
+"email (Bedingungen): E-Mail an beratung@sgd.de ."
 ],
 "read": [
 "https://gewinnspielchecker.de/gewinnspiel/tablet-und-gutscheine-im-sgd-kalender-5505/",
@@ -94744,7 +95584,7 @@
 "page_title": "Adventskalender 2026 · Engelmann Software",
 "prize": "Engelmann Adventskalender",
 "cat": "Sonstiges",
-"value": null,
+"value": 44900,
 "count": null,
 "about": null,
 "ort": null,
@@ -95207,7 +96047,9 @@
 "Konto nötig",
 "Social Media"
 ],
-"warn": [],
+"warn": [
+"Link führt nur zu den Teilnahmebedingungen"
+],
 "schwach": false,
 "org": "LG Electronics",
 "org_url": "https://www.lg.com/de/teilnahmebedingungen/lg-adventskalender-2026/",
@@ -95216,7 +96058,7 @@
 "page_title": "LG adventskalender 2026",
 "prize": "LG Instagram-Adventskalender",
 "cat": "Sonstiges",
-"value": null,
+"value": 22000,
 "count": null,
 "about": null,
 "ort": null,
@@ -95241,7 +96083,7 @@
 "formular": null,
 "form_read": true,
 "lokal": false,
-"link_hinweis": null,
+"link_hinweis": "nur_bedingungen",
 "belege": [
 "Verzeichnis: gegebenenfalls an dritte Dienstleister weitergegeben, die uns hierbei unterstützen.",
 "news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
@@ -95306,35 +96148,7 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": {
-"felder": [
-"anrede",
-"vorname",
-"nachname",
-"strasse",
-"plz",
-"ort",
-"land",
-"email"
-],
-"pflicht": 9,
-"checkboxen": [
-{
-"text": "Ihre Einwilligung ist jederzeit mit Wirkung für die Zukunft widerruflich per E-Mail an",
-"pflicht": true,
-"werbung": true
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://www.playboy.de/antibot",
-"form_id": "webform-submission-2612-weihnachten-steinel-paragraph-1308810-add-form",
-"aufwand": "hoch"
-},
+"formular": null,
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -95381,7 +96195,7 @@
 "page_title": "1x 2 digitale Bilderrahmen von Aura im Wert von 318 € zu gewinnen - SCHÖNER WOHNEN",
 "prize": "2 digitale Aura-Bilderrahmen",
 "cat": "Sonstiges",
-"value": null,
+"value": 318,
 "count": null,
 "about": null,
 "ort": null,
@@ -95448,7 +96262,7 @@
 "page_title": "Einen Denon Home 600 im Wert von 699 € zu gewinnen - SCHÖNER WOHNEN",
 "prize": "Denon Home 600 Lautsprecher",
 "cat": "Technik & Elektronik",
-"value": null,
+"value": 699,
 "count": null,
 "about": null,
 "ort": null,
@@ -95515,7 +96329,7 @@
 "page_title": "Ein Pure Classic Active im Wert von 300 Euro zu gewinnen - SCHÖNER WOHNEN",
 "prize": "Pure Classic Active",
 "cat": "Sonstiges",
-"value": null,
+"value": 300,
 "count": null,
 "about": null,
 "ort": null,
@@ -95669,33 +96483,7 @@
 "mehrfach": null,
 "freq": "einmalig",
 "freq_satz": "Preis In-Ear-Sportkopfhörer Teufel AIRY SPORTS TWS 2 (Sports Illustrated) Teilnahme aus Deutschland ja · Österreich ja · Schweiz ja So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig ja Konto nötig nein…",
-"formular": {
-"felder": [
-"anrede",
-"vorname",
-"nachname",
-"ort",
-"land",
-"email"
-],
-"pflicht": 6,
-"checkboxen": [
-{
-"text": "Ihre Einwilligung ist jederzeit mit Wirkung für die Zukunft widerruflich per E-Mail an",
-"pflicht": true,
-"werbung": true
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://www.sportsillustrated.de/antibot",
-"form_id": "webform-submission-2612-weihnachten-gewinnspiel-teu-node-38310-add-form",
-"aufwand": "mittel"
-},
+"formular": null,
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -95763,35 +96551,7 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": {
-"felder": [
-"anrede",
-"vorname",
-"nachname",
-"strasse",
-"plz",
-"ort",
-"land",
-"email"
-],
-"pflicht": 9,
-"checkboxen": [
-{
-"text": "Ihre Einwilligung ist jederzeit mit Wirkung für die Zukunft widerruflich per E-Mail an",
-"pflicht": true,
-"werbung": true
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://www.playboy.de/antibot",
-"form_id": "webform-submission-2612-weihnachten-teufel-paragraph-18979-add-form",
-"aufwand": "hoch"
-},
+"formular": null,
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -98914,8 +99674,8 @@
 "errors": [],
 "checked": "2026-12-17T09:54Z",
 "org_memory": {
-"gesehen": 21,
-"ok": 17,
+"gesehen": 26,
+"ok": 22,
 "raus": 1
 }
 },
@@ -98972,8 +99732,8 @@
 "errors": [],
 "checked": "2026-12-17T09:54Z",
 "org_memory": {
-"gesehen": 21,
-"ok": 17,
+"gesehen": 26,
+"ok": 22,
 "raus": 1
 }
 },
@@ -99030,8 +99790,8 @@
 "errors": [],
 "checked": "2026-12-17T09:54Z",
 "org_memory": {
-"gesehen": 21,
-"ok": 17,
+"gesehen": 26,
+"ok": 22,
 "raus": 1
 }
 },
@@ -99088,8 +99848,8 @@
 "errors": [],
 "checked": "2026-12-17T09:54Z",
 "org_memory": {
-"gesehen": 21,
-"ok": 17,
+"gesehen": 26,
+"ok": 22,
 "raus": 1
 }
 },
@@ -103585,7 +104345,7 @@
 "errors": [],
 "checked": "2026-12-17T01:51Z",
 "org_memory": {
-"gesehen": 3,
+"gesehen": 4,
 "ok": 3,
 "raus": 0
 }
@@ -106120,7 +106880,7 @@
 "errors": [],
 "checked": "2026-12-17T01:53Z",
 "org_memory": {
-"gesehen": 3,
+"gesehen": 4,
 "ok": 0,
 "raus": 0
 }
@@ -109909,7 +110669,7 @@
 "errors": [],
 "checked": "2026-12-17T01:56Z",
 "org_memory": {
-"gesehen": 3,
+"gesehen": 4,
 "ok": 3,
 "raus": 0
 }
@@ -110683,8 +111443,8 @@
 "errors": [],
 "checked": "2026-12-17T01:57Z",
 "org_memory": {
-"gesehen": 21,
-"ok": 17,
+"gesehen": 26,
+"ok": 22,
 "raus": 1
 }
 },
@@ -110747,8 +111507,8 @@
 "errors": [],
 "checked": "2026-12-17T01:57Z",
 "org_memory": {
-"gesehen": 21,
-"ok": 17,
+"gesehen": 26,
+"ok": 22,
 "raus": 1
 }
 },
@@ -110805,8 +111565,8 @@
 "errors": [],
 "checked": "2026-12-17T01:57Z",
 "org_memory": {
-"gesehen": 21,
-"ok": 17,
+"gesehen": 26,
+"ok": 22,
 "raus": 1
 }
 },
@@ -110863,8 +111623,8 @@
 "errors": [],
 "checked": "2026-12-17T01:57Z",
 "org_memory": {
-"gesehen": 21,
-"ok": 17,
+"gesehen": 26,
+"ok": 22,
 "raus": 1
 }
 },
@@ -118494,9 +119254,9 @@
 "errors": [],
 "checked": "2026-12-16T19:32Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 10,
 "ok": 4,
-"raus": 5
+"raus": 6
 }
 },
 {
@@ -130310,9 +131070,9 @@
 "errors": [],
 "checked": "2026-12-16T11:07Z",
 "org_memory": {
-"gesehen": 3,
+"gesehen": 7,
 "ok": 3,
-"raus": 0
+"raus": 4
 }
 },
 {
@@ -135981,8 +136741,8 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 21,
-"ok": 17,
+"gesehen": 26,
+"ok": 22,
 "raus": 1
 }
 },
@@ -136039,8 +136799,8 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 21,
-"ok": 17,
+"gesehen": 26,
+"ok": 22,
 "raus": 1
 }
 },
@@ -136097,8 +136857,8 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 21,
-"ok": 17,
+"gesehen": 26,
+"ok": 22,
 "raus": 1
 }
 },
@@ -173888,7 +174648,7 @@
 "errors": [],
 "checked": "2026-12-13T11:01Z",
 "org_memory": {
-"gesehen": 3,
+"gesehen": 4,
 "ok": 0,
 "raus": 0
 }
@@ -183800,7 +184560,9 @@
 "first_seen": "2026-12-08T22:00:25Z",
 "title": "REWE Reisen Adventskalender 2026 – 1.000 € Reisegutschein gewinnen",
 "summary": "Entdecke beim REWE Reisen Adventskalender 2026 insgesamt 24 Türchen mit attraktiven Reiseangeboten und spannenden Gewinnspielen. Außerdem hast du die Chance auf einen Reisegutschein im Wert von 1.000 Euro. Besonders pra…",
-"also": [],
+"also": [
+"https://www.4kleeblatt.de/rewe-reisen-gewinnspiel-1-000-euro-reisegutschein-gewinnen-2/"
+],
 "flags": [],
 "topic_drop": null,
 "verdict": "unklar",
@@ -185608,8 +186370,8 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 21,
-"ok": 17,
+"gesehen": 26,
+"ok": 22,
 "raus": 1
 }
 },
@@ -185674,8 +186436,8 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 21,
-"ok": 17,
+"gesehen": 26,
+"ok": 22,
 "raus": 1
 }
 },
@@ -185737,8 +186499,8 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 21,
-"ok": 17,
+"gesehen": 26,
+"ok": 22,
 "raus": 1
 }
 },
@@ -185799,8 +186561,8 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 21,
-"ok": 17,
+"gesehen": 26,
+"ok": 22,
 "raus": 1
 }
 },
