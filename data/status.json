@@ -4,7 +4,7 @@
    "url": "https://gewinnspielchecker.de/feed.xml",
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-22T16:43:43Z",
+   "last_ok": "2026-12-22T23:03:23Z",
    "in_feed": 50,
    "new_last_run": 0,
    "fails": 0,
@@ -19,13 +19,13 @@
    "url": "https://www.4kleeblatt.de/feed/",
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-22T16:43:43Z",
+   "last_ok": "2026-12-22T23:03:23Z",
    "in_feed": 30,
-   "new_last_run": 1,
+   "new_last_run": 2,
    "fails": 0,
    "urteile": {
+    "unklar": 105,
     "ok": 100,
-    "unklar": 103,
     "raus": 10
    },
    "ok_anteil": 0.47
@@ -34,13 +34,13 @@
    "url": "https://www.gewinnspielwelt.de/feed/",
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-22T16:43:43Z",
+   "last_ok": "2026-12-22T23:03:23Z",
    "in_feed": 20,
-   "new_last_run": 0,
+   "new_last_run": 2,
    "fails": 0,
    "urteile": {
-    "unklar": 40,
-    "raus": 5,
+    "unklar": 41,
+    "raus": 6,
     "ok": 8
    },
    "ok_anteil": 0.15
@@ -49,7 +49,7 @@
    "url": "https://gewinnspiellotse.de/feed/",
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-22T16:43:43Z",
+   "last_ok": "2026-12-22T23:03:23Z",
    "in_feed": 10,
    "new_last_run": 0,
    "fails": 0,
@@ -64,7 +64,7 @@
    "url": "https://gewinnguide.de/gewinnspielkategorie/adventskalender/feed/",
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-22T16:43:43Z",
+   "last_ok": "2026-12-22T23:03:23Z",
    "in_feed": 10,
    "new_last_run": 0,
    "fails": 0,
@@ -79,7 +79,7 @@
    "url": "https://www.mydealz.de/rss/gruppe/gewinnspiele",
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-22T16:43:43Z",
+   "last_ok": "2026-12-22T23:03:23Z",
    "in_feed": 30,
    "new_last_run": 0,
    "fails": 0,
@@ -92,12 +92,12 @@
    "url": "https://www.kostenlos.de/feed",
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-22T16:43:43Z",
+   "last_ok": "2026-12-22T23:03:23Z",
    "in_feed": 9,
-   "new_last_run": 1,
+   "new_last_run": 2,
    "fails": 0,
    "urteile": {
-    "unklar": 32,
+    "unklar": 33,
     "raus": 12,
     "ok": 4
    },
@@ -107,7 +107,7 @@
    "url": "https://frizzgehtaus.de/verlosung/index.rss",
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-22T16:43:43Z",
+   "last_ok": "2026-12-22T23:03:23Z",
    "in_feed": 0,
    "new_last_run": 0,
    "fails": 0,
@@ -120,7 +120,7 @@
    "url": "https://sensor-magazin.de/feed/",
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-22T16:43:43Z",
+   "last_ok": "2026-12-22T23:03:23Z",
    "in_feed": 10,
    "new_last_run": 0,
    "fails": 0,
@@ -131,7 +131,7 @@
    "url": "https://gewinnspielchecker.de/neueste-gewinnspiele/",
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-22T16:43:43Z",
+   "last_ok": "2026-12-22T23:03:23Z",
    "in_feed": 1869,
    "new_last_run": 0,
    "fails": 0,
@@ -146,7 +146,7 @@
    "url": "https://www.kostenlos.de/gewinnspiele/page/{n}",
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-22T16:43:43Z",
+   "last_ok": "2026-12-22T23:03:23Z",
    "in_feed": 44,
    "new_last_run": 0,
    "fails": 0,
@@ -160,12 +160,12 @@
    "url": "Übersichtsseiten bewährter Veranstalter",
    "ok": true,
    "error": null,
-   "last_ok": "2026-12-22T16:43:43Z",
-   "in_feed": 37,
-   "new_last_run": 0,
+   "last_ok": "2026-12-22T23:03:23Z",
+   "in_feed": 33,
+   "new_last_run": 1,
    "fails": 0,
    "besucht": 18,
-   "ohne_antwort": 2,
+   "ohne_antwort": 3,
    "urteile": {
     "raus": 39,
     "ok": 70,
@@ -174,16 +174,16 @@
    "ok_anteil": 0.56
   }
  },
- "updated": "2026-12-22T16:43:43Z",
+ "updated": "2026-12-22T23:03:23Z",
  "prefilter": {
-  "kept": 2548,
+  "kept": 2553,
   "duplicates": 136,
   "excluded": {
    "abgelaufen": 260,
    "Social-Media-Teilnahme": 6,
    "nur Kunden/Mitglieder": 11,
    "Konto/Registrierung nötig": 20,
-   "kein Gewinnspiel": 116,
+   "kein Gewinnspiel": 118,
    "Diskussionsbeitrag": 5,
    "Kauf/Kassenbon nötig": 9
   },
@@ -231,17 +231,17 @@
     "Baby & Kleinkind": 5,
     "Uhren & Schmuck": 2
    },
-   "konflikt": 172,
+   "konflikt": 173,
    "kalender": 112
   }
  },
  "enrich": {
-  "neu_geprueft": 1,
-  "geplant": 1,
+  "neu_geprueft": 5,
+  "geplant": 5,
   "urteile": {
-   "ok": 1258,
-   "unklar": 596,
-   "raus": 694
+   "unklar": 600,
+   "raus": 695,
+   "ok": 1258
   },
   "nachgetragen": 0,
   "nachzutragen": 0

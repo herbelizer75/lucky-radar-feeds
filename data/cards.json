@@ -1,13 +1,420 @@
 {
 "schema": 1,
-"updated": "2026-12-22T16:43:43Z",
-"count": 2548,
+"updated": "2026-12-22T23:03:23Z",
+"count": 2553,
 "urteile": {
-"ok": 1258,
-"unklar": 596,
-"raus": 694
+"unklar": 600,
+"raus": 695,
+"ok": 1258
 },
 "cards": [
+{
+"link": "https://www.kostenlos.de/adventskalender-tuerchen-23",
+"source": "kostenlos.de",
+"first_seen": "2026-12-22T23:03:23Z",
+"title": "Samsung Galaxy S26 beim Kostenlos.de-Adventskalender gewinnen",
+"summary": "Nur noch ein Tag bis Heiligabend , morgen ist es also schon so weit. Wer noch ein besonderes Geschenk sucht oder sich selbst zum Fest … weiterlesen>> Der Beitrag Samsung Galaxy S26 beim Kostenlos.de-Adventskalender gewi…",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Veranstalterseite nicht gelesen",
+"Teilnahme aus Deutschland nicht belegt",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": null,
+"terms_url": null,
+"domain": null,
+"page_title": null,
+"prize": "Samsung Galaxy S26 beim Kostenlos.de-Adventskalender",
+"cat": "Technik & Elektronik",
+"value": null,
+"count": null,
+"about": "Nur noch ein Tag bis Heiligabend , morgen ist es also schon so weit. Wer noch ein besonderes Geschenk sucht oder sich selbst zum Fest",
+"ort": null,
+"deadline": null,
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": false,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [],
+"read": [
+"https://www.kostenlos.de/adventskalender-tuerchen-23"
+],
+"errors": [],
+"checked": "2026-12-22T23:04Z",
+"org_memory": null
+},
+{
+"link": "https://www.gewinnspielwelt.de/gewinnspiel/nescafe-adventskalender-2026-38-tolle-kaffeepreise-gewinnen/",
+"source": "gewinnspielwelt.de",
+"first_seen": "2026-12-22T23:03:23Z",
+"title": "NESCAFÉ Adventskalender 2026 – 38 tolle Kaffeepreise gewinnen",
+"summary": "NESCAFÉ versüßt dir die Weihnachtszeit mit einem abwechslungsreichen Adventskalender 2026. Hinter den 24 Türchen verstecken sich unter anderem Kaffeemaschinen, Kaffee-Jahresvorräte und leckere Probierpakete. Außerdem er…",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Kostenfreiheit nicht belegt"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://nestlgermany.qualifioapp.com/20/0B3BE26D-CB80-48FB-9729-042A36523F32/_uvpec1/v1.cfm?fbappiframe=false&cfid=e130929a-1020-4045-9d33-d5c4bf6d321c&noback=false&uk=Q9Z3HTFEEDP&page=1&cftoken=0",
+"terms_url": "https://nestlgermany.qualifioapp.com/20/ws/screens/?idProduction=0B3BE26D-CB80-48FB-9729-042A36523F32&screen=rules",
+"domain": "qualifioapp.com",
+"page_title": "[DE]1489_Nescafé - NESCAFÉ Adventskalender - Instant win",
+"prize": "NESCAFÉ Adventskalender 2026 – 38 tolle Kaffeepreise",
+"cat": "Reisen, Urlaub & Hotel",
+"value": null,
+"count": null,
+"about": "NESCAFÉ versüßt dir die Weihnachtszeit mit einem abwechslungsreichen Adventskalender 2026. Hinter den 24 Türchen verstecken sich unter anderem Kaffeemaschinen, Kaffee-Jahresvorräte und leckere Probierpakete. Außerdem er…",
+"ort": null,
+"deadline": "2026-12-24",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "ja",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "täglich",
+"freq_satz": "Zudem kannst du täglich erneut teilnehmen und dadurch weitere Gewinnchancen nutzen.",
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"email",
+"nachricht"
+],
+"pflicht": 4,
+"checkboxen": [
+{
+"text": "Bitte verwendet meine Daten für dieses Gewinnspiel und für den NESCAFÉ® Newsletter. Ich bin damit einverstanden, dass über deren Laufzeit hi",
+"pflicht": true,
+"werbung": true
+},
+{
+"text": "Bitte verwendet meine Daten darüber hinaus für Informationen über weitere Produkte, Dienstleistungen oder Neuigkeiten der Nestlé Unternehmen",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ich bin zusätzlich damit einverstanden, dass meine Daten inkl. meiner verschlüsselten E-Mail-Adresse unabhängig von der Newsletter-Registrie",
+"pflicht": false,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://nestlgermany.qualifioapp.com/20/0B3BE26D-CB80-48FB-9729-042A36523F32/_uvpec1/v1.cfm?cfid=e130929a-1020-4045-9d33-d5c4bf6d321c&uk=Q9Z3HTFEEDP&page=1&cftoken=0",
+"form_id": "question",
+"aufwand": "mittel"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"news_req (Fundstelle): Allerdings ist eine Anmeldung zum NESCAFÉ Newsletter erforderlich.",
+"email (Bedingungen): Es genügt eine E-Mail an kontakt@nescafe.de .",
+"Frist: Das Gewinnspiel wird vom 01.12.2026 bis einschließlich 24.12.2026 durchgeführt."
+],
+"read": [
+"https://www.gewinnspielwelt.de/gewinnspiel/nescafe-adventskalender-2026-38-tolle-kaffeepreise-gewinnen/",
+"https://nestlgermany.qualifioapp.com/20/0B3BE26D-CB80-48FB-9729-042A36523F32/_uvpec1/v1.cfm?fbappiframe=false&cfid=e130929a-1020-4045-9d33-d5c4bf6d321c&noback=false&uk=Q9Z3HTFEEDP&page=1&cftoken=0",
+"https://nestlgermany.qualifioapp.com/20/ws/screens/?idProduction=0B3BE26D-CB80-48FB-9729-042A36523F32&screen=rules"
+],
+"errors": [],
+"checked": "2026-12-22T23:04Z",
+"org_memory": {
+"gesehen": 1,
+"ok": 0,
+"raus": 0
+}
+},
+{
+"link": "https://www.gewinnspielwelt.de/gewinnspiel/hankook-adventskalender-2026-24-attraktive-tagespreise-gewinnen/",
+"source": "gewinnspielwelt.de",
+"first_seen": "2026-12-22T23:03:23Z",
+"title": "Hankook Adventskalender 2026 – 24 attraktive Tagespreise gewinnen",
+"summary": "Beim Hankook Adventskalender 2026 erwarten dich täglich neue Gewinnmöglichkeiten. Insgesamt verlost der Reifenhersteller 24 attraktive Tagespreise aus unterschiedlichen Bereichen. Beantworte einfach die jeweilige Quizfr…",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "raus",
+"why": [
+"Konto nötig"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://www.hankook-promotion.de/advent2026.htm",
+"terms_url": "https://www.hankook-promotion.de/schutzplus/teilnahmebedingungen.htm",
+"domain": "hankook-promotion.de",
+"page_title": "Hankook Promotion Adventskalender",
+"prize": "Hankook Adventskalender 2026 – 24 attraktive Tagespreise",
+"cat": "Reisen, Urlaub & Hotel",
+"value": null,
+"count": 24,
+"about": "Beim Hankook Adventskalender 2026 erwarten dich täglich neue Gewinnmöglichkeiten. Insgesamt verlost der Reifenhersteller 24 attraktive Tagespreise aus unterschiedlichen Bereichen. Beantworte einfach die jeweilige Quizfr…",
+"ort": null,
+"deadline": "2027-06-30",
+"method": null,
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "ja",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"login (Bedingungen): Im Zuge der Registrierung sind folgende Angaben erforderlich:.",
+"purchase (Bedingungen): Lesbarer Upload des Original-Kaufbelegs (Rechnung mit ausgewiesener Reifenspezifikation, Kaufdatum und Händleranschrift;",
+"Frist: Der Kauf der Aktionsreifen muss im Zeitraum vom 01.10.2026 bis zum 30.06.2027 bei einem teilnehmenden Händler in Deutschland erfolgen. § 2 Registrierung & Freischaltung."
+],
+"read": [
+"https://www.gewinnspielwelt.de/gewinnspiel/hankook-adventskalender-2026-24-attraktive-tagespreise-gewinnen/",
+"https://www.hankook-promotion.de/advent2026.htm",
+"https://www.hankook-promotion.de/schutzplus/teilnahmebedingungen.htm"
+],
+"errors": [],
+"checked": "2026-12-22T23:04Z",
+"org_memory": {
+"gesehen": 2,
+"ok": 0,
+"raus": 2
+}
+},
+{
+"link": "https://www.4kleeblatt.de/bild-der-frau-gewinnspiel-dm-gutschein-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-22T23:03:23Z",
+"title": "BILD der FRAU Gewinnspiel: dm-Gutscheine über 50 Euro mit Zahnpflegepaket gewinnen",
+"summary": "Teilnahmeschluss 05.02.2027 · 5 × dm-Gutschein (50 €) mit PERLWEISS-Paket.",
+"also": [],
+"flags": [
+"thema_konflikt"
+],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Teilnahme aus Deutschland nicht belegt",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [
+"Fundstelle nennt evtl. Kauf"
+],
+"schwach": false,
+"org": null,
+"org_url": "https://www.funke.fun/gewinnspiele/bildderfrau/detail-14",
+"terms_url": null,
+"domain": "funke.fun",
+"page_title": "Gewinnspiel: Deine Chance auf strahlend weiße Zähne – dein Leben lang! | Bild der Frau",
+"prize": "dm-Gutscheine über 50 Euro mit Zahnpflegepaket – 5 × dm-Gutschein (50 €) mit PERLWEISS-Paket",
+"cat": "Einkaufsgutscheine",
+"value": 50,
+"count": 5,
+"about": null,
+"ort": null,
+"deadline": "2027-02-05",
+"method": "webformular",
+"minAge": 18,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"purchase (Fundstelle): Teilnahme bis 31.12.2026 mit Kaufbeleg. © Screenshot: dm.de bis 27.06. dm Gewinnspiele dm glückskind Gewinnspiel: HiPP-Pakete und Stokke-Nomi-Set gewinnen .",
+"Frist: Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 05.02.2027, 23:59 Uhr ."
+],
+"read": [
+"https://www.4kleeblatt.de/bild-der-frau-gewinnspiel-dm-gutschein-gewinnen/",
+"https://www.funke.fun/gewinnspiele/bildderfrau/detail-14"
+],
+"errors": [],
+"checked": "2026-12-22T23:04Z",
+"org_memory": {
+"gesehen": 90,
+"ok": 50,
+"raus": 4
+}
+},
+{
+"link": "https://www.4kleeblatt.de/nordseekrimiwelt-gewinnspiel-kurzurlaub-in-emden-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-22T23:03:23Z",
+"title": "Nordseekrimiwelt Gewinnspiel: Kurzurlaub in Emden für zwei gewinnen",
+"summary": "Teilnahmeschluss 26.12.2026 · 1 × 2 Nächte in Emden für 2 (250 €) + weitere Preise.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Teilnahme aus Deutschland nicht belegt"
+],
+"warn": [
+"Newsletter/Werbeeinwilligung evtl. Pflicht"
+],
+"schwach": false,
+"org": null,
+"org_url": "https://nordseekrimiwelt.de/adventskalender/gewinnspiel/",
+"terms_url": "https://nordseekrimiwelt.de/adventskalender/teilnahmebedingungen/",
+"domain": "nordseekrimiwelt.de",
+"page_title": "Adventskalender-Gewinnspiel: täglich mitmachen und gewinnen",
+"prize": "Kurzurlaub in Emden für zwei – 1 × 2 Nächte in Emden für 2 (250 €) + weitere Preise",
+"cat": "Reisen, Urlaub & Hotel",
+"value": 250,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2026-12-26",
+"method": "webformular",
+"minAge": 18,
+"de": "unbekannt",
+"kauf": "nein",
+"news": "ja",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "täglich",
+"freq_satz": "Adventskalender-Gewinnspiel: täglich mitmachen und gewinnen Zum Inhalt springen Nordseekrimiwelt.",
+"formular": {
+"felder": [
+"text",
+"vorname",
+"email"
+],
+"pflicht": 3,
+"checkboxen": [
+{
+"text": "Ich habe die Teilnahmebedingungen gelesen und bin mindestens 18 Jahre alt.",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ich bekomme den Newsletter schon oder melde mich gleich unten an. Damit bin ich bei der Sonderverlosung des signierten Buchpakets dabei.",
+"pflicht": false,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://nordseekrimiwelt.de/adventskalender/gewinnspiel/#wpcf7-f4323-p4325-o1",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"news_req (Bedingungen): Die Anmeldung zum Newsletter ist freiwillig und keine Voraussetzung für die Teilnahme an der Hauptverlosung.",
+"Frist: Teilnahmeschluss 26.12.2026 · 1 × 2 Nächte in Emden für 2 (250 €) + weitere Preise."
+],
+"read": [
+"https://www.4kleeblatt.de/nordseekrimiwelt-gewinnspiel-kurzurlaub-in-emden-gewinnen/",
+"https://nordseekrimiwelt.de/adventskalender/gewinnspiel/",
+"https://nordseekrimiwelt.de/adventskalender/teilnahmebedingungen/"
+],
+"errors": [],
+"checked": "2026-12-22T23:04Z",
+"org_memory": {
+"gesehen": 2,
+"ok": 0,
+"raus": 0
+}
+},
 {
 "link": "https://www.4kleeblatt.de/bergzeit-gewinnspiel-arc-teryx-jacke-gewinnen/",
 "source": "4kleeblatt.de",
@@ -424,7 +831,7 @@
 "errors": [],
 "checked": "2026-12-22T12:56Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -809,7 +1216,7 @@
 "errors": [],
 "checked": "2026-12-22T12:56Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -1928,7 +2335,7 @@
 "errors": [],
 "checked": "2026-12-21T15:14Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -3884,7 +4291,7 @@
 "errors": [],
 "checked": "2026-12-21T05:38Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -3966,7 +4373,7 @@
 "errors": [],
 "checked": "2026-12-21T05:38Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -4173,7 +4580,7 @@
 "errors": [],
 "checked": "2026-12-21T05:38Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -4953,7 +5360,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -5356,7 +5763,7 @@
 "errors": [],
 "checked": "2026-12-22T06:43Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -5438,7 +5845,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -5520,7 +5927,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -5602,7 +6009,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -5684,7 +6091,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -5766,7 +6173,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -5848,7 +6255,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -5930,7 +6337,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -6012,7 +6419,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -6094,7 +6501,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -6176,7 +6583,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -6258,7 +6665,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -6340,7 +6747,7 @@
 "errors": [],
 "checked": "2026-12-21T05:40Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -6422,7 +6829,7 @@
 "errors": [],
 "checked": "2026-12-21T05:40Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -6504,7 +6911,7 @@
 "errors": [],
 "checked": "2026-12-21T05:40Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -10283,7 +10690,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -10367,7 +10774,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -10451,7 +10858,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -10535,7 +10942,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -10619,7 +11026,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -10703,7 +11110,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -10787,7 +11194,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -10871,7 +11278,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -10955,7 +11362,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -11039,7 +11446,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -11123,7 +11530,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -11207,7 +11614,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -11291,7 +11698,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -11375,7 +11782,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -12492,7 +12899,7 @@
 "errors": [],
 "checked": "2026-12-20T21:35Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -12983,7 +13390,7 @@
 "errors": [],
 "checked": "2026-12-20T17:21Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -18985,7 +19392,7 @@
 "errors": [],
 "checked": "2026-12-19T19:07Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -20182,7 +20589,7 @@
 "errors": [],
 "checked": "2026-12-19T09:13Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -36383,7 +36790,7 @@
 "errors": [],
 "checked": "2026-12-18T19:52Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -36466,7 +36873,7 @@
 "errors": [],
 "checked": "2026-12-18T19:52Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -42830,7 +43237,7 @@
 "errors": [],
 "checked": "2026-12-18T12:43Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -43246,7 +43653,7 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -44565,7 +44972,7 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -53059,7 +53466,7 @@
 "errors": [],
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -62676,7 +63083,7 @@
 "errors": [],
 "checked": "2026-12-18T05:25Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -64112,7 +64519,7 @@
 "errors": [],
 "checked": "2026-12-18T05:26Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -64708,7 +65115,7 @@
 "errors": [],
 "checked": "2026-12-18T05:26Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -65410,7 +65817,7 @@
 "errors": [],
 "checked": "2026-12-18T05:26Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -65492,7 +65899,7 @@
 "errors": [],
 "checked": "2026-12-18T05:26Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -66138,7 +66545,7 @@
 "errors": [],
 "checked": "2026-12-18T05:27Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -66820,7 +67227,7 @@
 "errors": [],
 "checked": "2026-12-17T22:06Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -69210,7 +69617,7 @@
 "errors": [],
 "checked": "2026-12-17T22:07Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -70549,9 +70956,9 @@
 "errors": [],
 "checked": "2026-12-17T22:09Z",
 "org_memory": {
-"gesehen": 1,
+"gesehen": 2,
 "ok": 0,
-"raus": 1
+"raus": 2
 }
 },
 {
@@ -79869,7 +80276,7 @@
 "errors": [],
 "checked": "2026-12-17T17:57Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -90891,7 +91298,7 @@
 "errors": [],
 "checked": "2026-12-18T05:27Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -116580,7 +116987,7 @@
 "errors": [],
 "checked": "2026-12-16T19:30Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -118338,7 +118745,7 @@
 "errors": [],
 "checked": "2026-12-16T19:31Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -136795,7 +137202,7 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -137358,7 +137765,7 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -139069,7 +139476,7 @@
 "errors": [],
 "checked": "2026-12-16T10:41Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -142943,7 +143350,7 @@
 "errors": [],
 "checked": "2026-12-16T10:44Z",
 "org_memory": {
-"gesehen": 1,
+"gesehen": 2,
 "ok": 0,
 "raus": 0
 }
@@ -161206,7 +161613,7 @@
 "errors": [],
 "checked": "2026-12-16T08:32Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -161290,7 +161697,7 @@
 "errors": [],
 "checked": "2026-12-16T08:32Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -161376,7 +161783,7 @@
 "errors": [],
 "checked": "2026-12-16T08:32Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -165380,7 +165787,7 @@
 "errors": [],
 "checked": "2026-12-15T15:26Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -167550,7 +167957,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -167634,7 +168041,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -167718,7 +168125,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -167802,7 +168209,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -167886,7 +168293,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -167970,7 +168377,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -168679,7 +169086,7 @@
 "errors": [],
 "checked": "2026-12-14T19:09Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -169685,7 +170092,7 @@
 "errors": [],
 "checked": "2026-12-14T00:53Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -171362,7 +171769,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -171446,7 +171853,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -171530,7 +171937,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -171614,7 +172021,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -174076,7 +174483,7 @@
 "errors": [],
 "checked": "2026-12-13T11:00Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -178513,7 +178920,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -178596,7 +179003,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -178679,7 +179086,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -178762,7 +179169,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -179780,7 +180187,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -185517,7 +185924,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -185600,7 +186007,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -185683,7 +186090,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -185766,7 +186173,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -185849,7 +186256,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
@@ -185932,7 +186339,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 89,
+"gesehen": 90,
 "ok": 50,
 "raus": 4
 }
