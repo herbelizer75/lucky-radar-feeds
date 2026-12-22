@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-22T06:42:05Z",
+ "updated": "2026-12-22T12:55:14Z",
  "orgs": {
+  "game7days.de": {
+   "name": null,
+   "seen": 27,
+   "ok": 23,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
+   "terms": 27,
+   "imprint": 27
+  },
+  "reiseplaza.de": {
+   "name": "Reiseplaza",
+   "seen": 9,
+   "ok": 6,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 9
+  },
+  "funke.fun": {
+   "name": "Bild der Frau",
+   "seen": 89,
+   "ok": 50,
+   "raus": 4,
+   "gruende": {
+    "abgelaufen": 4,
+    "beendet": 1,
+    "Konto nötig": 1
+   },
+   "terms": 0,
+   "imprint": 89
+  },
+  "leben-und-erziehen.de": {
+   "name": "Leben & erziehen",
+   "seen": 3,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 0
+  },
+  "beyondpixels.de": {
+   "name": null,
+   "seen": 5,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 5
+  },
+  "wochenblatt-reporter.de": {
+   "name": "Wochenblatt Reporter",
+   "seen": 7,
+   "ok": 0,
+   "raus": 2,
+   "gruende": {
+    "Kauf nötig": 1,
+    "Social Media": 1
+   },
+   "terms": 0,
+   "imprint": 7
+  },
+  "fellbacher-weine.de": {
+   "name": "Fellbacher Weingärtner eG",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
   "deichstube.de": {
    "name": "DeichStube",
    "seen": 3,
@@ -40,39 +112,6 @@
    "gruende": {},
    "terms": 0,
    "imprint": 22
-  },
-  "funke.fun": {
-   "name": "Bild der Frau",
-   "seen": 87,
-   "ok": 50,
-   "raus": 4,
-   "gruende": {
-    "abgelaufen": 4,
-    "beendet": 1,
-    "Konto nötig": 1
-   },
-   "terms": 0,
-   "imprint": 87
-  },
-  "wochenblatt-reporter.de": {
-   "name": "Wochenblatt Reporter",
-   "seen": 4,
-   "ok": 0,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 4
-  },
-  "game7days.de": {
-   "name": null,
-   "seen": 26,
-   "ok": 22,
-   "raus": 1,
-   "gruende": {
-    "abgelaufen": 1
-   },
-   "terms": 26,
-   "imprint": 26
   },
   "mibaby.de": {
    "name": "miBaby",
@@ -544,15 +583,6 @@
    "terms": 1,
    "imprint": 4
   },
-  "leben-und-erziehen.de": {
-   "name": "Leben & erziehen",
-   "seen": 2,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 0
-  },
   "foodandtravelgermany.de": {
    "name": null,
    "seen": 1,
@@ -898,15 +928,6 @@
    "raus": 0,
    "gruende": {},
    "terms": 3,
-   "imprint": 3
-  },
-  "beyondpixels.de": {
-   "name": null,
-   "seen": 3,
-   "ok": 0,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
    "imprint": 3
   },
   "kosmos.de": {
@@ -1814,15 +1835,6 @@
    "gruende": {},
    "terms": 0,
    "imprint": 2
-  },
-  "reiseplaza.de": {
-   "name": "Reiseplaza",
-   "seen": 7,
-   "ok": 6,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 7
   },
   "homeplaza.de": {
    "name": "homeplaza",
