@@ -161578,5 +161578,87 @@
 "title_org": "VfB Gewinnspiel | Fellbacher Weingärtner eG",
 "formular": null,
 "bf": 7
+},
+"https://www.4kleeblatt.de/bergzeit-gewinnspiel-arc-teryx-jacke-gewinnen/": {
+"checked": "2026-12-22T16:45Z",
+"read": [
+"https://www.4kleeblatt.de/bergzeit-gewinnspiel-arc-teryx-jacke-gewinnen/",
+"https://www.bergzeit.de/magazin/arcteryx-jacke-freeride-bergzeit-glueckspilz/"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": 750,
+"org_url": "https://www.bergzeit.de/magazin/arcteryx-jacke-freeride-bergzeit-glueckspilz/",
+"terms_url": "https://www.bergzeit.de/magazin/arcteryx-jacke-freeride-bergzeit-glueckspilz/",
+"ev": {
+"social": {
+"satz": "Die Teilnahme erfolgt über Instagram oder das Gewinnspiel-Formular im Bergzeit Magazin.",
+"aus": "Bedingungen"
+},
+"social_alt": {
+"satz": "Die Teilnahme erfolgt über Instagram oder das Gewinnspiel-Formular im Bergzeit Magazin.",
+"aus": "Bedingungen"
+},
+"free": {
+"satz": "Die Teilnahme ist nicht auf den Kundenkreis des Veranstalters beschränkt und nicht vom Erwerb einer Ware oder Dienstleistung abhängig.",
+"aus": "Bedingungen"
+},
+"de": {
+"satz": "Teilnahmeberechtigt sind natürliche Personen, die ihren Wohnsitz in Deutschland, Österreich oder der Schweiz haben und das 18.",
+"aus": "Bedingungen"
+},
+"age": {
+"satz": "Wer darf mitmachen ab 18 Jahren, Wohnsitz in Deutschland, Österreich oder der Schweiz .",
+"aus": "Fundstelle"
+},
+"freq_once": {
+"satz": "Es ist nur eine Teilnahme pro Person möglich, und diese wird durch die Überprüfung des Instagram-Profils sichergestellt.",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2027-01-14",
+"deadline_satz": "Das Gewinnspiel erstreckt sich vom 15.12.2026, 00:00 Uhr bis zum 14.01.2027, 23:59 Uhr.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Gewinne eine Arc'teryx Freeride-Jacke im Wert von rund 750 Euro bei Bergzeit",
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"email"
+],
+"pflicht": 6,
+"checkboxen": [
+{
+"text": "*",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "*",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "Abschicken",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "form_glueckspilz-12-2026",
+"aufwand": "mittel"
+},
+"bf": 7
 }
 }

@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-22T12:55:14Z",
+ "updated": "2026-12-22T16:43:43Z",
  "orgs": {
+  "bergzeit.de": {
+   "name": "Bergzeit & CMP",
+   "seen": 5,
+   "ok": 2,
+   "raus": 2,
+   "gruende": {
+    "Konto nötig": 2
+   },
+   "terms": 1,
+   "imprint": 5
+  },
   "game7days.de": {
    "name": null,
    "seen": 27,
@@ -2014,17 +2025,6 @@
    },
    "terms": 0,
    "imprint": 2
-  },
-  "bergzeit.de": {
-   "name": "Bergzeit & CMP",
-   "seen": 4,
-   "ok": 1,
-   "raus": 2,
-   "gruende": {
-    "Konto nötig": 2
-   },
-   "terms": 0,
-   "imprint": 4
   },
   "sallos.de": {
    "name": "SALLOS",

@@ -1,13 +1,108 @@
 {
 "schema": 1,
-"updated": "2026-12-22T12:55:14Z",
-"count": 2547,
+"updated": "2026-12-22T16:43:43Z",
+"count": 2548,
 "urteile": {
-"ok": 1257,
+"ok": 1258,
 "unklar": 596,
 "raus": 694
 },
 "cards": [
+{
+"link": "https://www.4kleeblatt.de/bergzeit-gewinnspiel-arc-teryx-jacke-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-22T16:43:43Z",
+"title": "Bergzeit Gewinnspiel: Arc'teryx-Freeride-Jacke im Wert von rund 750 Euro gewinnen",
+"summary": "Teilnahmeschluss 14.01.2027 · 1 × Arc'teryx-Jacke (ca. 750 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://www.bergzeit.de/magazin/arcteryx-jacke-freeride-bergzeit-glueckspilz/",
+"terms_url": "https://www.bergzeit.de/magazin/arcteryx-jacke-freeride-bergzeit-glueckspilz/",
+"domain": "bergzeit.de",
+"page_title": "Gewinne eine Arc'teryx Freeride-Jacke im Wert von rund 750 Euro bei Bergzeit",
+"prize": "Arc'teryx-Freeride-Jacke im Wert von rund 750 Euro – 1 × Arc'teryx-Jacke (ca. 750 €)",
+"cat": "Familienerlebnisse",
+"value": 750,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-01-14",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "einmalig",
+"freq_satz": "Es ist nur eine Teilnahme pro Person möglich, und diese wird durch die Überprüfung des Instagram-Profils sichergestellt.",
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"email"
+],
+"pflicht": 6,
+"checkboxen": [
+{
+"text": "*",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "*",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "Abschicken",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "form_glueckspilz-12-2026",
+"aufwand": "mittel"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"social (Bedingungen): Die Teilnahme erfolgt über Instagram oder das Gewinnspiel-Formular im Bergzeit Magazin.",
+"social_alt (Bedingungen): Die Teilnahme erfolgt über Instagram oder das Gewinnspiel-Formular im Bergzeit Magazin.",
+"Frist: Das Gewinnspiel erstreckt sich vom 15.12.2026, 00:00 Uhr bis zum 14.01.2027, 23:59 Uhr."
+],
+"read": [
+"https://www.4kleeblatt.de/bergzeit-gewinnspiel-arc-teryx-jacke-gewinnen/",
+"https://www.bergzeit.de/magazin/arcteryx-jacke-freeride-bergzeit-glueckspilz/"
+],
+"errors": [],
+"checked": "2026-12-22T16:45Z",
+"org_memory": {
+"gesehen": 5,
+"ok": 2,
+"raus": 2
+}
+},
 {
 "link": "https://www.4kleeblatt.de/game7days-gewinnspiel-ready-or-not-fanpaket-gewinnen/",
 "source": "4kleeblatt.de",
@@ -37956,8 +38051,8 @@
 "errors": [],
 "checked": "2026-12-18T19:53Z",
 "org_memory": {
-"gesehen": 4,
-"ok": 1,
+"gesehen": 5,
+"ok": 2,
 "raus": 2
 }
 },
@@ -77760,8 +77855,8 @@
 "errors": [],
 "checked": "2026-12-17T17:56Z",
 "org_memory": {
-"gesehen": 4,
-"ok": 1,
+"gesehen": 5,
+"ok": 2,
 "raus": 2
 }
 },
@@ -77864,8 +77959,8 @@
 "errors": [],
 "checked": "2026-12-17T17:56Z",
 "org_memory": {
-"gesehen": 4,
-"ok": 1,
+"gesehen": 5,
+"ok": 2,
 "raus": 2
 }
 },
@@ -109049,8 +109144,8 @@
 "errors": [],
 "checked": "2026-12-17T01:54Z",
 "org_memory": {
-"gesehen": 4,
-"ok": 1,
+"gesehen": 5,
+"ok": 2,
 "raus": 2
 }
 },
