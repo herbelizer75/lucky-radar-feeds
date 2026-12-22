@@ -1,6 +1,37 @@
 {
- "updated": "2026-12-21T22:38:26Z",
+ "updated": "2026-12-22T06:42:05Z",
  "orgs": {
+  "deichstube.de": {
+   "name": "DeichStube",
+   "seen": 3,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 3
+  },
+  "computerbild.de": {
+   "name": "COMPUTER BILD",
+   "seen": 10,
+   "ok": 4,
+   "raus": 5,
+   "gruende": {
+    "Konto nötig": 5
+   },
+   "terms": 1,
+   "imprint": 3
+  },
+  "ahoi-leipzig.de": {
+   "name": "Ahoi Leipzig",
+   "seen": 8,
+   "ok": 4,
+   "raus": 4,
+   "gruende": {
+    "beendet": 4
+   },
+   "terms": 5,
+   "imprint": 8
+  },
   "marieclaire.de": {
    "name": "Marie Claire Deutschland",
    "seen": 22,
@@ -12,16 +43,16 @@
   },
   "funke.fun": {
    "name": "Bild der Frau",
-   "seen": 86,
-   "ok": 49,
+   "seen": 87,
+   "ok": 50,
    "raus": 4,
    "gruende": {
-    "abgelaufen": 3,
+    "abgelaufen": 4,
     "beendet": 1,
     "Konto nötig": 1
    },
    "terms": 0,
-   "imprint": 86
+   "imprint": 87
   },
   "wochenblatt-reporter.de": {
    "name": "Wochenblatt Reporter",
@@ -56,17 +87,6 @@
    },
    "terms": 6,
    "imprint": 4
-  },
-  "ahoi-leipzig.de": {
-   "name": "Ahoi Leipzig",
-   "seen": 7,
-   "ok": 3,
-   "raus": 4,
-   "gruende": {
-    "beendet": 4
-   },
-   "terms": 4,
-   "imprint": 7
   },
   "rewe-reisen.de": {
    "name": "REWE",
@@ -296,12 +316,12 @@
   },
   "ksta.de": {
    "name": "Kölner Stadt-Anzeiger",
-   "seen": 11,
-   "ok": 4,
+   "seen": 10,
+   "ok": 3,
    "raus": 0,
    "gruende": {},
-   "terms": 11,
-   "imprint": 11
+   "terms": 10,
+   "imprint": 10
   },
   "hamburg-magazin.de": {
    "name": "hamburg-magazin.de",
@@ -325,8 +345,8 @@
   },
   "astrowoche.de": {
    "name": "Astrowoche",
-   "seen": 23,
-   "ok": 23,
+   "seen": 22,
+   "ok": 22,
    "raus": 0,
    "gruende": {},
    "terms": 0,
@@ -334,8 +354,8 @@
   },
   "tvmovie.de": {
    "name": "TV Movie",
-   "seen": 18,
-   "ok": 17,
+   "seen": 16,
+   "ok": 16,
    "raus": 0,
    "gruende": {},
    "terms": 0,
@@ -374,8 +394,8 @@
   },
   "autozeitung.de": {
    "name": "AUTO ZEITUNG",
-   "seen": 21,
-   "ok": 21,
+   "seen": 20,
+   "ok": 20,
    "raus": 0,
    "gruende": {},
    "terms": 1,
@@ -393,17 +413,17 @@
   "hitchecker.de": {
    "name": "hitchecker",
    "seen": 80,
-   "ok": 60,
-   "raus": 20,
+   "ok": 57,
+   "raus": 23,
    "gruende": {
-    "abgelaufen": 20
+    "abgelaufen": 23
    },
    "terms": 0,
    "imprint": 80
   },
   "lecker.de": {
    "name": "LECKER",
-   "seen": 29,
+   "seen": 28,
    "ok": 15,
    "raus": 0,
    "gruende": {},
@@ -480,17 +500,6 @@
    "terms": 1,
    "imprint": 1
   },
-  "computerbild.de": {
-   "name": "COMPUTER BILD",
-   "seen": 9,
-   "ok": 3,
-   "raus": 5,
-   "gruende": {
-    "Konto nötig": 5
-   },
-   "terms": 1,
-   "imprint": 2
-  },
   "moebel-martin.de": {
    "name": "Möbel Martin",
    "seen": 4,
@@ -518,6 +527,7 @@
    "raus": 2,
    "gruende": {
     "Konto nötig": 2,
+    "abgelaufen": 1,
     "Aufwand zu groß": 1
    },
    "terms": 2,
@@ -536,7 +546,7 @@
   },
   "leben-und-erziehen.de": {
    "name": "Leben & erziehen",
-   "seen": 3,
+   "seen": 2,
    "ok": 1,
    "raus": 0,
    "gruende": {},
@@ -587,24 +597,6 @@
    "gruende": {},
    "terms": 0,
    "imprint": 3
-  },
-  "nordische-esskultur.de": {
-   "name": "Nordische Esskultur",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 1
-  },
-  "instyle.de": {
-   "name": "InStyle",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 1
   },
   "rtl.de": {
    "name": "RTL News",
@@ -878,13 +870,13 @@
   },
   "gipfelfieber.com": {
    "name": "Gipfelfieber",
-   "seen": 11,
-   "ok": 5,
+   "seen": 10,
+   "ok": 4,
    "raus": 6,
    "gruende": {
     "abgelaufen": 6
    },
-   "terms": 11,
+   "terms": 10,
    "imprint": 6
   },
   "o2online.de": {
@@ -910,12 +902,12 @@
   },
   "beyondpixels.de": {
    "name": null,
-   "seen": 4,
+   "seen": 3,
    "ok": 0,
    "raus": 0,
    "gruende": {},
    "terms": 0,
-   "imprint": 4
+   "imprint": 3
   },
   "kosmos.de": {
    "name": "KOSMOS",
@@ -944,9 +936,9 @@
    "name": "green Lifestyle (mit Plant-for-the-Planet)",
    "seen": 13,
    "ok": 3,
-   "raus": 3,
+   "raus": 4,
    "gruende": {
-    "abgelaufen": 3
+    "abgelaufen": 4
    },
    "terms": 0,
    "imprint": 13
@@ -972,37 +964,6 @@
    },
    "terms": 6,
    "imprint": 6
-  },
-  "hallo-muenchen.de": {
-   "name": "Hallo München",
-   "seen": 17,
-   "ok": 3,
-   "raus": 3,
-   "gruende": {
-    "abgelaufen": 3
-   },
-   "terms": 0,
-   "imprint": 17
-  },
-  "ostseewelle.de": {
-   "name": "Ostseewelle HIT-RADIO Mecklenburg-Vorpommern",
-   "seen": 1,
-   "ok": 0,
-   "raus": 1,
-   "gruende": {
-    "Aufwand zu groß": 1
-   },
-   "terms": 1,
-   "imprint": 0
-  },
-  "ullstein.de": {
-   "name": "Ullstein Buchverlage",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 1,
-   "imprint": 1
   },
   "ligasano.de": {
    "name": "Ligamed",
@@ -2141,18 +2102,6 @@
    "terms": 0,
    "imprint": 38
   },
-  "allround-pc.com": {
-   "name": "Allround-PC",
-   "seen": 2,
-   "ok": 1,
-   "raus": 1,
-   "gruende": {
-    "Social Media": 1,
-    "Kauf nötig": 1
-   },
-   "terms": 1,
-   "imprint": 2
-  },
   "cannazen.de": {
    "name": "CannaZen",
    "seen": 1,
@@ -2463,12 +2412,12 @@
   "amigo-spiele.de": {
    "name": "AMIGO Spiel + Freizeit",
    "seen": 3,
-   "ok": 1,
-   "raus": 2,
+   "ok": 0,
+   "raus": 3,
    "gruende": {
     "Konto nötig": 1,
     "Aufwand zu groß": 2,
-    "abgelaufen": 1
+    "abgelaufen": 3
    },
    "terms": 3,
    "imprint": 3
@@ -2717,7 +2666,8 @@
    "raus": 1,
    "gruende": {
     "Konto nötig": 1,
-    "Social Media": 1
+    "Social Media": 1,
+    "abgelaufen": 1
    },
    "terms": 1,
    "imprint": 1
@@ -6256,6 +6206,15 @@
    "terms": 0,
    "imprint": 2
   },
+  "allround-pc.com": {
+   "name": "Allround-PC",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
   "elevator.de": {
    "name": "Elevator",
    "seen": 1,
@@ -6847,6 +6806,17 @@
    "gruende": {},
    "terms": 0,
    "imprint": 1
+  },
+  "hallo-muenchen.de": {
+   "name": "Hallo München",
+   "seen": 16,
+   "ok": 2,
+   "raus": 4,
+   "gruende": {
+    "abgelaufen": 4
+   },
+   "terms": 0,
+   "imprint": 16
   },
   "nicko-cruises.de": {
    "name": "nicko cruises",
@@ -8263,14 +8233,14 @@
   },
   "prinz.de": {
    "name": "PRINZ",
-   "seen": 4,
+   "seen": 2,
    "ok": 0,
-   "raus": 4,
+   "raus": 2,
    "gruende": {
-    "Konto nötig": 4
+    "Konto nötig": 2
    },
    "terms": 0,
-   "imprint": 4
+   "imprint": 2
   },
   "bing.com": {
    "name": "Microsoft Rewards",
@@ -8424,9 +8394,11 @@
   "biomaris.com": {
    "name": "BIOMARIS GmbH",
    "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 0,
    "imprint": 1
   },
@@ -8532,9 +8504,11 @@
   "idingshof-hotel-bramsche.de": {
    "name": "Idingshof Hotel & Restaurant Bramsche",
    "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 0,
    "imprint": 1
   },
@@ -9945,9 +9919,11 @@
   "in-muenchen.de": {
    "name": "IN München",
    "seen": 17,
-   "ok": 13,
-   "raus": 0,
-   "gruende": {},
+   "ok": 12,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 15,
    "imprint": 17
   },
@@ -10045,15 +10021,6 @@
    "gruende": {},
    "terms": 0,
    "imprint": 1
-  },
-  "deichstube.de": {
-   "name": "DeichStube",
-   "seen": 2,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 2
   },
   "fm-live.de": {
    "name": "FM-live.de",
@@ -11087,15 +11054,15 @@
   },
   "antennesachsen.de": {
    "name": "Antenne Sachsen",
-   "seen": 3,
-   "ok": 2,
+   "seen": 2,
+   "ok": 1,
    "raus": 1,
    "gruende": {
     "beendet": 1,
     "abgelaufen": 1
    },
-   "terms": 3,
-   "imprint": 3
+   "terms": 2,
+   "imprint": 2
   },
   "rundreisen.de": {
    "name": "Rundreisen.de",
@@ -11407,9 +11374,11 @@
   "zukunftsforum-edelmetalle.de": {
    "name": "Fragold Connect",
    "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 0,
    "imprint": 1
   },
@@ -11419,7 +11388,8 @@
    "ok": 0,
    "raus": 1,
    "gruende": {
-    "Kauf nötig": 1
+    "Kauf nötig": 1,
+    "abgelaufen": 1
    },
    "terms": 1,
    "imprint": 1
@@ -11427,18 +11397,22 @@
   "milram.de": {
    "name": "Milram",
    "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 1,
    "imprint": 1
   },
   "oldtimer-markt.de": {
    "name": "OLDTIMER TRAKTOR",
    "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 0,
    "imprint": 1
   },
@@ -11448,7 +11422,8 @@
    "ok": 0,
    "raus": 1,
    "gruende": {
-    "Aufwand zu groß": 1
+    "Aufwand zu groß": 1,
+    "abgelaufen": 1
    },
    "terms": 0,
    "imprint": 0
@@ -11581,15 +11556,6 @@
     "abgelaufen": 1
    },
    "terms": 1,
-   "imprint": 1
-  },
-  "mein-mmo.de": {
-   "name": "MeinMMO",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
    "imprint": 1
   },
   "kreuzfahrttester.com": {
