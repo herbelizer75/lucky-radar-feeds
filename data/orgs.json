@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-23T12:36:23Z",
+ "updated": "2026-12-23T13:44:50Z",
  "orgs": {
+  "lecker.de": {
+   "name": "LECKER",
+   "seen": 31,
+   "ok": 16,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 0
+  },
   "tvmovie.de": {
    "name": "TV Movie",
    "seen": 19,
@@ -40,15 +49,6 @@
    },
    "terms": 12,
    "imprint": 12
-  },
-  "lecker.de": {
-   "name": "LECKER",
-   "seen": 30,
-   "ok": 16,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 0
   },
   "kaufda.de": {
    "name": "kaufDA",

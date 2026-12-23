@@ -1,13 +1,77 @@
 {
 "schema": 1,
-"updated": "2026-12-23T12:36:23Z",
-"count": 2583,
+"updated": "2026-12-23T13:44:50Z",
+"count": 2584,
 "urteile": {
-"ok": 1277,
+"ok": 1278,
 "unklar": 596,
 "raus": 710
 },
 "cards": [
+{
+"link": "https://www.4kleeblatt.de/lecker-gewinnspiel-panini-fussballkarten-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-23T13:44:50Z",
+"title": "LECKER Gewinnspiel: Panini-Pakete Adrenalyn XL FIFA 365 2027 gewinnen",
+"summary": "Teilnahmeschluss 02.02.2027 · 5 × Panini-Produktpaket (je 58,80 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Veranstalter bewährt (16 von 31 Aktionen unauffällig)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.lecker.de/gewinnspiele/gewinne-die-neue-panini-fifa-365-axl-kollektion",
+"terms_url": null,
+"domain": "lecker.de",
+"page_title": null,
+"prize": "Panini-Pakete Adrenalyn XL FIFA 365 2027 – 5 × Panini-Produktpaket (je 58,80 €)",
+"cat": "Familienerlebnisse",
+"value": 58,
+"count": 5,
+"about": null,
+"ort": null,
+"deadline": "2027-02-02",
+"method": null,
+"minAge": null,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss 02.02.2027 · 5 × Panini-Produktpaket (je 58,80 €)."
+],
+"read": [
+"https://www.4kleeblatt.de/lecker-gewinnspiel-panini-fussballkarten-gewinnen/",
+"https://www.lecker.de/gewinnspiele/gewinne-die-neue-panini-fifa-365-axl-kollektion"
+],
+"errors": [],
+"checked": "2026-12-23T13:46Z",
+"org_memory": {
+"gesehen": 31,
+"ok": 16,
+"raus": 0
+},
+"aus_gedaechtnis": true
+},
 {
 "link": "https://www.4kleeblatt.de/tv-movie-gewinnspiel-disney-spielzeugpaket-gewinnen/",
 "source": "4kleeblatt.de",
@@ -344,7 +408,7 @@
 "topic_drop": null,
 "verdict": "ok",
 "why": [
-"Veranstalter bewährt (16 von 30 Aktionen unauffällig)"
+"Veranstalter bewährt (16 von 31 Aktionen unauffällig)"
 ],
 "warn": [],
 "schwach": true,
@@ -391,7 +455,7 @@
 "errors": [],
 "checked": "2026-12-23T12:37Z",
 "org_memory": {
-"gesehen": 30,
+"gesehen": 31,
 "ok": 16,
 "raus": 0
 },
@@ -3838,7 +3902,7 @@
 "errors": [],
 "checked": "2026-12-23T06:01Z",
 "org_memory": {
-"gesehen": 30,
+"gesehen": 31,
 "ok": 16,
 "raus": 0
 }
@@ -14468,7 +14532,7 @@
 "errors": [],
 "checked": "2026-12-21T05:42Z",
 "org_memory": {
-"gesehen": 30,
+"gesehen": 31,
 "ok": 16,
 "raus": 0
 }
@@ -14776,7 +14840,7 @@
 "errors": [],
 "checked": "2026-12-21T05:42Z",
 "org_memory": {
-"gesehen": 30,
+"gesehen": 31,
 "ok": 16,
 "raus": 0
 }
@@ -15261,7 +15325,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 30,
+"gesehen": 31,
 "ok": 16,
 "raus": 0
 }
@@ -18063,7 +18127,7 @@
 "topic_drop": null,
 "verdict": "ok",
 "why": [
-"Veranstalter bewährt (16 von 30 Aktionen unauffällig)"
+"Veranstalter bewährt (16 von 31 Aktionen unauffällig)"
 ],
 "warn": [],
 "schwach": true,
@@ -18110,7 +18174,7 @@
 "errors": [],
 "checked": "2026-12-20T17:21Z",
 "org_memory": {
-"gesehen": 30,
+"gesehen": 31,
 "ok": 16,
 "raus": 0
 },
@@ -40036,7 +40100,7 @@
 "errors": [],
 "checked": "2026-12-18T19:52Z",
 "org_memory": {
-"gesehen": 30,
+"gesehen": 31,
 "ok": 16,
 "raus": 0
 }
@@ -40097,7 +40161,7 @@
 "errors": [],
 "checked": "2026-12-18T19:52Z",
 "org_memory": {
-"gesehen": 30,
+"gesehen": 31,
 "ok": 16,
 "raus": 0
 }
@@ -44788,7 +44852,7 @@
 "topic_drop": null,
 "verdict": "ok",
 "why": [
-"Veranstalter bewährt (16 von 30 Aktionen unauffällig)"
+"Veranstalter bewährt (16 von 31 Aktionen unauffällig)"
 ],
 "warn": [],
 "schwach": true,
@@ -44833,7 +44897,7 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 30,
+"gesehen": 31,
 "ok": 16,
 "raus": 0
 },
@@ -45302,7 +45366,7 @@
 "topic_drop": "Smartwatch & Wearables",
 "verdict": "ok",
 "why": [
-"Veranstalter bewährt (16 von 30 Aktionen unauffällig)"
+"Veranstalter bewährt (16 von 31 Aktionen unauffällig)"
 ],
 "warn": [],
 "schwach": true,
@@ -45349,7 +45413,7 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 30,
+"gesehen": 31,
 "ok": 16,
 "raus": 0
 },
@@ -47774,7 +47838,7 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 30,
+"gesehen": 31,
 "ok": 16,
 "raus": 0
 }
@@ -48101,7 +48165,7 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 30,
+"gesehen": 31,
 "ok": 16,
 "raus": 0
 }
@@ -48370,7 +48434,7 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 30,
+"gesehen": 31,
 "ok": 16,
 "raus": 0
 }
@@ -66544,7 +66608,7 @@
 "errors": [],
 "checked": "2026-12-18T05:24Z",
 "org_memory": {
-"gesehen": 30,
+"gesehen": 31,
 "ok": 16,
 "raus": 0
 }
@@ -69834,7 +69898,7 @@
 "errors": [],
 "checked": "2026-12-18T05:27Z",
 "org_memory": {
-"gesehen": 30,
+"gesehen": 31,
 "ok": 16,
 "raus": 0
 }
@@ -69958,7 +70022,7 @@
 "errors": [],
 "checked": "2026-12-18T05:27Z",
 "org_memory": {
-"gesehen": 30,
+"gesehen": 31,
 "ok": 16,
 "raus": 0
 }
@@ -70129,7 +70193,7 @@
 "errors": [],
 "checked": "2026-12-18T05:27Z",
 "org_memory": {
-"gesehen": 30,
+"gesehen": 31,
 "ok": 16,
 "raus": 0
 }
@@ -77037,7 +77101,7 @@
 "errors": [],
 "checked": "2026-12-17T22:12Z",
 "org_memory": {
-"gesehen": 30,
+"gesehen": 31,
 "ok": 16,
 "raus": 0
 }
@@ -147709,7 +147773,7 @@
 "errors": [],
 "checked": "2026-12-16T10:44Z",
 "org_memory": {
-"gesehen": 30,
+"gesehen": 31,
 "ok": 16,
 "raus": 0
 }
@@ -156435,7 +156499,7 @@
 "errors": [],
 "checked": "2026-12-16T10:05Z",
 "org_memory": {
-"gesehen": 30,
+"gesehen": 31,
 "ok": 16,
 "raus": 0
 }
@@ -165333,7 +165397,7 @@
 "topic_drop": null,
 "verdict": "ok",
 "why": [
-"Veranstalter bewährt (16 von 30 Aktionen unauffällig)"
+"Veranstalter bewährt (16 von 31 Aktionen unauffällig)"
 ],
 "warn": [],
 "schwach": true,
@@ -165380,7 +165444,7 @@
 "errors": [],
 "checked": "2026-12-16T08:32Z",
 "org_memory": {
-"gesehen": 30,
+"gesehen": 31,
 "ok": 16,
 "raus": 0
 },
@@ -173376,7 +173440,7 @@
 "errors": [],
 "checked": "2026-12-14T00:53Z",
 "org_memory": {
-"gesehen": 30,
+"gesehen": 31,
 "ok": 16,
 "raus": 0
 }
@@ -175249,7 +175313,7 @@
 "topic_drop": null,
 "verdict": "ok",
 "why": [
-"Veranstalter bewährt (16 von 30 Aktionen unauffällig)"
+"Veranstalter bewährt (16 von 31 Aktionen unauffällig)"
 ],
 "warn": [],
 "schwach": true,
@@ -175296,7 +175360,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 30,
+"gesehen": 31,
 "ok": 16,
 "raus": 0
 },
@@ -175363,7 +175427,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 30,
+"gesehen": 31,
 "ok": 16,
 "raus": 0
 }
@@ -175429,7 +175493,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 30,
+"gesehen": 31,
 "ok": 16,
 "raus": 0
 }
@@ -175445,7 +175509,7 @@
 "topic_drop": null,
 "verdict": "ok",
 "why": [
-"Veranstalter bewährt (16 von 30 Aktionen unauffällig)"
+"Veranstalter bewährt (16 von 31 Aktionen unauffällig)"
 ],
 "warn": [],
 "schwach": true,
@@ -175492,7 +175556,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 30,
+"gesehen": 31,
 "ok": 16,
 "raus": 0
 },
@@ -175509,7 +175573,7 @@
 "topic_drop": null,
 "verdict": "ok",
 "why": [
-"Veranstalter bewährt (16 von 30 Aktionen unauffällig)"
+"Veranstalter bewährt (16 von 31 Aktionen unauffällig)"
 ],
 "warn": [],
 "schwach": true,
@@ -175556,7 +175620,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 30,
+"gesehen": 31,
 "ok": 16,
 "raus": 0
 },
@@ -181768,7 +181832,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 30,
+"gesehen": 31,
 "ok": 16,
 "raus": 0
 }
@@ -189764,7 +189828,7 @@
 "topic_drop": null,
 "verdict": "ok",
 "why": [
-"Veranstalter bewährt (16 von 30 Aktionen unauffällig)"
+"Veranstalter bewährt (16 von 31 Aktionen unauffällig)"
 ],
 "warn": [],
 "schwach": true,
@@ -189811,7 +189875,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 30,
+"gesehen": 31,
 "ok": 16,
 "raus": 0
 },
@@ -191205,7 +191269,7 @@
 "topic_drop": null,
 "verdict": "ok",
 "why": [
-"Veranstalter bewährt (16 von 30 Aktionen unauffällig)"
+"Veranstalter bewährt (16 von 31 Aktionen unauffällig)"
 ],
 "warn": [],
 "schwach": true,
@@ -191250,7 +191314,7 @@
 "errors": [],
 "checked": "2026-12-14T00:57Z",
 "org_memory": {
-"gesehen": 30,
+"gesehen": 31,
 "ok": 16,
 "raus": 0
 },
