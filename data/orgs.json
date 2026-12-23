@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-23T13:44:50Z",
+ "updated": "2026-12-23T20:39:55Z",
  "orgs": {
+  "funke.fun": {
+   "name": "9monate",
+   "seen": 104,
+   "ok": 57,
+   "raus": 4,
+   "gruende": {
+    "abgelaufen": 4,
+    "beendet": 1,
+    "Konto nötig": 1
+   },
+   "terms": 0,
+   "imprint": 104
+  },
+  "wochenblatt-reporter.de": {
+   "name": "Wochenblatt Reporter",
+   "seen": 11,
+   "ok": 1,
+   "raus": 3,
+   "gruende": {
+    "Social Media": 2,
+    "Kauf nötig": 1
+   },
+   "terms": 0,
+   "imprint": 11
+  },
+  "game7days.de": {
+   "name": null,
+   "seen": 28,
+   "ok": 24,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
+   "terms": 28,
+   "imprint": 28
+  },
+  "test.de": {
+   "name": "Stiftung Warentest",
+   "seen": 4,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 4,
+   "imprint": 4
+  },
   "lecker.de": {
    "name": "LECKER",
    "seen": 31,
@@ -100,18 +145,6 @@
    "terms": 0,
    "imprint": 1
   },
-  "wochenblatt-reporter.de": {
-   "name": "Wochenblatt Reporter",
-   "seen": 8,
-   "ok": 1,
-   "raus": 2,
-   "gruende": {
-    "Kauf nötig": 1,
-    "Social Media": 1
-   },
-   "terms": 0,
-   "imprint": 8
-  },
   "hardwareinside.de": {
    "name": "Hardware-Inside",
    "seen": 2,
@@ -120,19 +153,6 @@
    "gruende": {},
    "terms": 0,
    "imprint": 2
-  },
-  "funke.fun": {
-   "name": "9monate",
-   "seen": 97,
-   "ok": 57,
-   "raus": 4,
-   "gruende": {
-    "abgelaufen": 4,
-    "beendet": 1,
-    "Konto nötig": 1
-   },
-   "terms": 0,
-   "imprint": 97
   },
   "oui.com": {
    "name": "Oui",
@@ -418,17 +438,6 @@
    },
    "terms": 1,
    "imprint": 5
-  },
-  "game7days.de": {
-   "name": null,
-   "seen": 27,
-   "ok": 23,
-   "raus": 1,
-   "gruende": {
-    "abgelaufen": 1
-   },
-   "terms": 27,
-   "imprint": 27
   },
   "reiseplaza.de": {
    "name": "Reiseplaza",
@@ -3146,15 +3155,6 @@
    "gruende": {},
    "terms": 0,
    "imprint": 1
-  },
-  "test.de": {
-   "name": "Stiftung Warentest",
-   "seen": 3,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 3,
-   "imprint": 3
   },
   "styleupyourlife.at": {
    "name": "StyleUpYourLife",
