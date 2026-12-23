@@ -1,13 +1,623 @@
 {
 "schema": 1,
-"updated": "2026-12-23T05:58:11Z",
-"count": 2575,
+"updated": "2026-12-23T12:36:23Z",
+"count": 2583,
 "urteile": {
-"raus": 709,
-"ok": 1273,
-"unklar": 593
+"ok": 1277,
+"unklar": 596,
+"raus": 710
 },
 "cards": [
+{
+"link": "https://www.4kleeblatt.de/tv-movie-gewinnspiel-disney-spielzeugpaket-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-23T12:36:23Z",
+"title": "TV Movie Gewinnspiel: Disney-Weihnachtspaket mit LEGO-Set bei TV Movie gewinnen",
+"summary": "Teilnahmeschluss 16.01.2027 · 1 × Disney-Weihnachtspaket (354 €).",
+"also": [],
+"flags": [
+"thema_konflikt"
+],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Veranstalter bewährt (17 von 19 Aktionen unauffällig)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.tvmovie.de/gewinnspiele/freude-schenken-die-bleibt",
+"terms_url": null,
+"domain": "tvmovie.de",
+"page_title": null,
+"prize": "Disney-Weihnachtspaket mit LEGO-Set bei TV Movie – 1 × Disney-Weihnachtspaket (354 €)",
+"cat": "Technik & Elektronik",
+"value": 354,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-01-16",
+"method": null,
+"minAge": null,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss 16.01.2027 · 1 × Disney-Weihnachtspaket (354 €)."
+],
+"read": [
+"https://www.4kleeblatt.de/tv-movie-gewinnspiel-disney-spielzeugpaket-gewinnen/",
+"https://www.tvmovie.de/gewinnspiele/freude-schenken-die-bleibt"
+],
+"errors": [],
+"checked": "2026-12-23T12:37Z",
+"org_memory": {
+"gesehen": 19,
+"ok": 17,
+"raus": 0
+},
+"aus_gedaechtnis": true
+},
+{
+"link": "https://www.gewinnspielwelt.de/gewinnspiel/teekanne-adventskalender-2026-genusspakete-und-sachpreise-gewinnen/",
+"source": "gewinnspielwelt.de",
+"first_seen": "2026-12-23T12:36:23Z",
+"title": "TEEKANNE Adventskalender 2026 – Genusspakete und Sachpreise gewinnen",
+"summary": "Beim TEEKANNE Adventskalender 2026 erwarten dich täglich genussvolle Überraschungen und attraktive Sachpreise. Hinter den 24 Türchen verstecken sich unter anderem abwechslungsreiche Tee-Pakete, Accessoires und leckere S…",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.teekanne.de/de-de/adventskalender/",
+"terms_url": "https://www.teekanne.de/de-de/adventskalender-tnbs/",
+"domain": "teekanne.de",
+"page_title": "Online-Adventskalender-Gewinnspiel I TEEKANNE",
+"prize": "TEEKANNE Adventskalender 2026 – Genusspakete und Sachpreise",
+"cat": "Reisen, Urlaub & Hotel",
+"value": null,
+"count": null,
+"about": "Beim TEEKANNE Adventskalender 2026 erwarten dich täglich genussvolle Überraschungen und attraktive Sachpreise. Hinter den 24 Türchen verstecken sich unter anderem abwechslungsreiche Tee-Pakete, Accessoires und leckere S…",
+"ort": null,
+"deadline": "2026-12-24",
+"method": null,
+"minAge": 18,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "online@teekanne.de",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Alle Personen, die im Zeitraum vom 01.12.2026 bis einschließlich 24.12.2026 ihre vollständigen, personenbezogenen Daten (vollständiger Name, Adresse und E-Mail-Adresse) angeben, den Teilnahmebedingungen zustimmen und di…"
+],
+"read": [
+"https://www.gewinnspielwelt.de/gewinnspiel/teekanne-adventskalender-2026-genusspakete-und-sachpreise-gewinnen/",
+"https://www.teekanne.de/de-de/adventskalender/",
+"https://www.teekanne.de/de-de/adventskalender-tnbs/"
+],
+"errors": [],
+"checked": "2026-12-23T12:37Z",
+"org_memory": {
+"gesehen": 2,
+"ok": 1,
+"raus": 0
+}
+},
+{
+"link": "https://www.4kleeblatt.de/kaufland-gewinnspiel-200-euro-geschenkkarte-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-23T12:36:23Z",
+"title": "Kaufland Gewinnspiel: Eine von 100 Kaufland-Geschenkkarten zu je 200 Euro gewinnen",
+"summary": "Teilnahmeschluss 10.01.2027 · 100 × Kaufland-Geschenkkarte (je 200 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Hinweise prüfen"
+],
+"warn": [
+"Fundstelle nennt evtl. Kauf",
+"Telefonnummer evtl. Pflicht"
+],
+"schwach": false,
+"org": null,
+"org_url": "https://filiale.kaufland.de/highlights/gewinnspiele/silvester.html",
+"terms_url": "https://filiale.kaufland.de/highlights/gewinnspiele/silvester.html",
+"domain": "kaufland.de",
+"page_title": "Gewinne 1 von 100 Geschenkkarten im Wert von je 200 Euro | Kaufland",
+"prize": "Eine von 100 Kaufland-Geschenkkarten zu je 200 Euro – 100 × Kaufland-Geschenkkarte (je 200 €)",
+"cat": "Einkaufsgutscheine",
+"value": 200,
+"count": 100,
+"about": null,
+"ort": null,
+"deadline": "2027-01-10",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"strasse",
+"plz",
+"ort",
+"land",
+"email",
+"telefon",
+"text"
+],
+"pflicht": 10,
+"checkboxen": [
+{
+"text": "Ich akzeptiere die Teilnahmebedingungen und bestätige, die Datenschutzgrundsätze zur Kenntnis genommen zu haben.",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "Ich willige ein, dass die Kaufland Dienstleistung GmbH & Co. KG mich über Aktionen (Angebote, Gewinnspiele, Umfragen und Events etc.) sowie ",
+"pflicht": false,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://filiale.kaufland.de/highlights/gewinnspiele/silvester.lottery.json",
+"aufwand": "hoch"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"social_alt (Bedingungen): Wenden Sie sich bitte in den vorgenannten Fällen, bei offenen Fragen oder im Falle von Beschwerden schriftlich oder per E-Mail an den Datenschutzbeauftragten.",
+"purchase (Fundstelle): Teilnahme bis 31.12.2026 mit Kaufbeleg.",
+"email (Bedingungen): Diese Einwilligung kann jederzeit am Ende jeden Newsletters über „Abmelden“, per Mail an kundenmanagement@kaufland.de oder telefonisch über unseren Kundenservice mit Wirkung für die Zukunft widerrufen werden.",
+"Frist: Teilnahmeschluss 10.01.2027 · 100 × Kaufland-Geschenkkarte (je 200 €)."
+],
+"read": [
+"https://www.4kleeblatt.de/kaufland-gewinnspiel-200-euro-geschenkkarte-gewinnen/",
+"https://filiale.kaufland.de/highlights/gewinnspiele/silvester.html"
+],
+"errors": [],
+"checked": "2026-12-23T12:37Z",
+"org_memory": {
+"gesehen": 7,
+"ok": 0,
+"raus": 1
+}
+},
+{
+"link": "https://www.4kleeblatt.de/hamburg-magazin-gewinnspiel-partypaket-mit-gutschein-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-23T12:36:23Z",
+"title": "HAMBURG MAGAZIN Gewinnspiel: Hui-Buh-Partypaket mit 100-Euro-Tortengutschein gewinnen",
+"summary": "Teilnahmeschluss 11.01.2027 · 1 × Partypaket mit CD, Partyset (75 €) und Tortengutschein (100 €).",
+"also": [],
+"flags": [
+"thema_konflikt"
+],
+"topic_drop": null,
+"verdict": "raus",
+"why": [
+"Aufwand zu groß"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://www.hamburg-magazin.de/artikel/hui-buh-das-schlossgespenst-jubilaeumsfolge",
+"terms_url": "https://www.hamburg-magazin.de/gewinnspielbedingungen",
+"domain": "hamburg-magazin.de",
+"page_title": "Hui Buh das Schlossgespenst Jubiläumsfolge - hamburg-magazin.de",
+"prize": "Hui-Buh-Partypaket mit 100-Euro-Tortengutschein – 1 × Partypaket mit CD, Partyset (75 €) und Tortengutschein (100 €)",
+"cat": "Einkaufsgutscheine",
+"value": 100,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-01-11",
+"method": "email",
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.hamburg-magazin.de/suche",
+"form_id": "searchForm",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"email (Aktionsseite): Januar 2027, um 23:00 Uhr , eine E-Mail mit dem Betreff \"Hui Buh\" an: gewinnspiel@hamburg-magazin.de .",
+"Frist: Teilnahmeschluss 11.01.2027 · 1 × Partypaket mit CD, Partyset (75 €) und Tortengutschein (100 €)."
+],
+"read": [
+"https://www.4kleeblatt.de/hamburg-magazin-gewinnspiel-partypaket-mit-gutschein-gewinnen/",
+"https://www.hamburg-magazin.de/artikel/hui-buh-das-schlossgespenst-jubilaeumsfolge",
+"https://www.hamburg-magazin.de/gewinnspielbedingungen"
+],
+"errors": [],
+"checked": "2026-12-23T12:37Z",
+"org_memory": {
+"gesehen": 12,
+"ok": 0,
+"raus": 12
+}
+},
+{
+"link": "https://www.4kleeblatt.de/lecker-gewinnspiel-tchibo-gutschein-gewinnen-6/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-23T12:36:23Z",
+"title": "LECKER Gewinnspiel: Tchibo-Gutschein über 100 Euro gewinnen",
+"summary": "Teilnahmeschluss 04.01.2027 · 1 × Tchibo-Gutschein (100 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Veranstalter bewährt (16 von 30 Aktionen unauffällig)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.lecker.de/gewinnspiele/stay-cosy-stay-happy-mit-tchibo",
+"terms_url": null,
+"domain": "lecker.de",
+"page_title": null,
+"prize": "Tchibo-Gutschein über 100 Euro – 1 × Tchibo-Gutschein (100 €)",
+"cat": "Einkaufsgutscheine",
+"value": 100,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-01-04",
+"method": null,
+"minAge": null,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss 04.01.2027 · 1 × Tchibo-Gutschein (100 €)."
+],
+"read": [
+"https://www.4kleeblatt.de/lecker-gewinnspiel-tchibo-gutschein-gewinnen-6/",
+"https://www.lecker.de/gewinnspiele/stay-cosy-stay-happy-mit-tchibo"
+],
+"errors": [],
+"checked": "2026-12-23T12:37Z",
+"org_memory": {
+"gesehen": 30,
+"ok": 16,
+"raus": 0
+},
+"aus_gedaechtnis": true
+},
+{
+"link": "https://www.4kleeblatt.de/tv-movie-gewinnspiel-medisana-waermepaket-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-23T12:36:23Z",
+"title": "TV Movie Gewinnspiel: Wärmepaket mit Fußwärmer und Heizkissen gewinnen",
+"summary": "Teilnahmeschluss 14.01.2027 · 4 × medisana Wärmepaket (je 64,90 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Veranstalter bewährt (17 von 19 Aktionen unauffällig)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.tvmovie.de/gewinnspiele/4x-medisana-warme-wohlfuhlpaket-gewinnen",
+"terms_url": null,
+"domain": "tvmovie.de",
+"page_title": null,
+"prize": "Wärmepaket mit Fußwärmer und Heizkissen – 4 × medisana Wärmepaket (je 64,90 €)",
+"cat": "Technik & Elektronik",
+"value": 64,
+"count": 4,
+"about": null,
+"ort": null,
+"deadline": "2027-01-14",
+"method": null,
+"minAge": null,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss 14.01.2027 · 4 × medisana Wärmepaket (je 64,90 €)."
+],
+"read": [
+"https://www.4kleeblatt.de/tv-movie-gewinnspiel-medisana-waermepaket-gewinnen/",
+"https://www.tvmovie.de/gewinnspiele/4x-medisana-warme-wohlfuhlpaket-gewinnen"
+],
+"errors": [],
+"checked": "2026-12-23T12:37Z",
+"org_memory": {
+"gesehen": 19,
+"ok": 17,
+"raus": 0
+},
+"aus_gedaechtnis": true
+},
+{
+"link": "https://www.kostenlos.de/congstar-gewinnspiel",
+"source": "kostenlos.de",
+"first_seen": "2026-12-23T12:36:23Z",
+"title": "congstar Wintergewinnspiel: Google Pixel 11 Pro, Galaxy Watch9 & mehr gewinnen",
+"summary": "Beim Wintergewinnspiel von congstar liegt richtig schöne Technik im Lostopf. Insgesamt werden neun Preise verlost, darunter gleich dreimal das Google Pixel 11 Pro . Für … weiterlesen>> Der Beitrag congstar Wintergewinns…",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Veranstalterseite nicht gelesen",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": null,
+"terms_url": null,
+"domain": null,
+"page_title": null,
+"prize": "congstar Wintergewinnspiel: Google Pixel 11 Pro, Galaxy Watch9 & mehr",
+"cat": "Reisen, Urlaub & Hotel",
+"value": null,
+"count": null,
+"about": "Beim Wintergewinnspiel von congstar liegt richtig schöne Technik im Lostopf. Insgesamt werden neun Preise verlost, darunter gleich dreimal das Google Pixel 11 Pro . Für",
+"ort": null,
+"deadline": "2027-01-26",
+"method": null,
+"minAge": 18,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": false,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "wöchentlich",
+"freq_satz": "So werde ich mindestens einmal pro Woche gefragt: \"Claudi, wo gibt's das kostenlos?!\".",
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmezeitraum: bis 26.01.2027, 23:59 Uhr."
+],
+"read": [
+"https://www.kostenlos.de/congstar-gewinnspiel"
+],
+"errors": [],
+"checked": "2026-12-23T12:37Z",
+"org_memory": null
+},
+{
+"link": "https://filiale.kaufland.de/highlights/gewinnspiele/silvester.html",
+"source": "Veranstalter-Beobachtung",
+"first_seen": "2026-12-23T12:36:23Z",
+"title": "1 von 100 Geschenkkarten gewinnen Jetzt mitmachen",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Hinweise prüfen"
+],
+"warn": [
+"Telefonnummer evtl. Pflicht"
+],
+"schwach": false,
+"org": null,
+"org_url": "https://filiale.kaufland.de/highlights/gewinnspiele/silvester.html",
+"terms_url": "https://filiale.kaufland.de/highlights/gewinnspiele/silvester.html",
+"domain": "kaufland.de",
+"page_title": "Gewinne 1 von 100 Geschenkkarten im Wert von je 200 Euro | Kaufland",
+"prize": "1 von 100 Geschenkkarten gewinnen Jetzt mitmachen",
+"cat": "Einkaufsgutscheine",
+"value": 200,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": null,
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"strasse",
+"plz",
+"ort",
+"land",
+"email",
+"telefon",
+"text"
+],
+"pflicht": 10,
+"checkboxen": [
+{
+"text": "Ich akzeptiere die Teilnahmebedingungen und bestätige, die Datenschutzgrundsätze zur Kenntnis genommen zu haben.",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "Ich willige ein, dass die Kaufland Dienstleistung GmbH & Co. KG mich über Aktionen (Angebote, Gewinnspiele, Umfragen und Events etc.) sowie ",
+"pflicht": false,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://filiale.kaufland.de/highlights/gewinnspiele/silvester.lottery.json",
+"aufwand": "hoch"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"social_alt (Bedingungen): Wenden Sie sich bitte in den vorgenannten Fällen, bei offenen Fragen oder im Falle von Beschwerden schriftlich oder per E-Mail an den Datenschutzbeauftragten.",
+"email (Bedingungen): Diese Einwilligung kann jederzeit am Ende jeden Newsletters über „Abmelden“, per Mail an kundenmanagement@kaufland.de oder telefonisch über unseren Kundenservice mit Wirkung für die Zukunft widerrufen werden."
+],
+"read": [
+"https://filiale.kaufland.de/highlights/gewinnspiele/silvester.html"
+],
+"errors": [],
+"checked": "2026-12-23T12:37Z",
+"org_memory": {
+"gesehen": 7,
+"ok": 0,
+"raus": 1
+}
+},
 {
 "link": "https://gewinnspielchecker.de/gewinnspiel/dm-rossmann-mediamarkt-gutscheine-kaufda-7477/",
 "source": "gewinnspielchecker.de",
@@ -3228,7 +3838,7 @@
 "errors": [],
 "checked": "2026-12-23T06:01Z",
 "org_memory": {
-"gesehen": 29,
+"gesehen": 30,
 "ok": 16,
 "raus": 0
 }
@@ -3289,7 +3899,7 @@
 "errors": [],
 "checked": "2026-12-23T06:01Z",
 "org_memory": {
-"gesehen": 17,
+"gesehen": 19,
 "ok": 17,
 "raus": 0
 }
@@ -11033,9 +11643,9 @@
 "errors": [],
 "checked": "2026-12-21T05:40Z",
 "org_memory": {
-"gesehen": 11,
+"gesehen": 12,
 "ok": 0,
-"raus": 11
+"raus": 12
 }
 },
 {
@@ -11277,7 +11887,7 @@
 "errors": [],
 "checked": "2026-12-21T05:40Z",
 "org_memory": {
-"gesehen": 17,
+"gesehen": 19,
 "ok": 17,
 "raus": 0
 }
@@ -11706,7 +12316,7 @@
 "errors": [],
 "checked": "2026-12-21T05:40Z",
 "org_memory": {
-"gesehen": 17,
+"gesehen": 19,
 "ok": 17,
 "raus": 0
 }
@@ -12686,7 +13296,7 @@
 "errors": [],
 "checked": "2026-12-21T05:41Z",
 "org_memory": {
-"gesehen": 17,
+"gesehen": 19,
 "ok": 17,
 "raus": 0
 }
@@ -13407,7 +14017,7 @@
 "errors": [],
 "checked": "2026-12-21T05:42Z",
 "org_memory": {
-"gesehen": 17,
+"gesehen": 19,
 "ok": 17,
 "raus": 0
 }
@@ -13858,7 +14468,7 @@
 "errors": [],
 "checked": "2026-12-21T05:42Z",
 "org_memory": {
-"gesehen": 29,
+"gesehen": 30,
 "ok": 16,
 "raus": 0
 }
@@ -14042,7 +14652,7 @@
 "errors": [],
 "checked": "2026-12-21T05:42Z",
 "org_memory": {
-"gesehen": 17,
+"gesehen": 19,
 "ok": 17,
 "raus": 0
 }
@@ -14166,7 +14776,7 @@
 "errors": [],
 "checked": "2026-12-21T05:42Z",
 "org_memory": {
-"gesehen": 29,
+"gesehen": 30,
 "ok": 16,
 "raus": 0
 }
@@ -14527,7 +15137,7 @@
 "errors": [],
 "checked": "2026-12-21T05:42Z",
 "org_memory": {
-"gesehen": 17,
+"gesehen": 19,
 "ok": 17,
 "raus": 0
 }
@@ -14599,7 +15209,9 @@
 "first_seen": "2026-12-21T05:36:23Z",
 "title": "Lecker: Nintendo Switch 2 + Zelda",
 "summary": "",
-"also": [],
+"also": [
+"https://www.4kleeblatt.de/lecker-gewinnspiel-switch-2-mit-zelda-gewinnen/"
+],
 "flags": [],
 "topic_drop": null,
 "verdict": "ok",
@@ -14649,7 +15261,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 29,
+"gesehen": 30,
 "ok": 16,
 "raus": 0
 }
@@ -15584,7 +16196,9 @@
 "first_seen": "2026-12-21T05:36:23Z",
 "title": "LandIDEE: dm-Gutscheine + PERLWEISS",
 "summary": "",
-"also": [],
+"also": [
+"https://www.4kleeblatt.de/landidee-gewinnspiel-dm-gutscheine-gewinnen/"
+],
 "flags": [
 "thema_konflikt"
 ],
@@ -17449,7 +18063,7 @@
 "topic_drop": null,
 "verdict": "ok",
 "why": [
-"Veranstalter bewährt (16 von 29 Aktionen unauffällig)"
+"Veranstalter bewährt (16 von 30 Aktionen unauffällig)"
 ],
 "warn": [],
 "schwach": true,
@@ -17496,7 +18110,7 @@
 "errors": [],
 "checked": "2026-12-20T17:21Z",
 "org_memory": {
-"gesehen": 29,
+"gesehen": 30,
 "ok": 16,
 "raus": 0
 },
@@ -28372,9 +28986,9 @@
 "errors": [],
 "checked": "2026-12-19T09:16Z",
 "org_memory": {
-"gesehen": 11,
+"gesehen": 12,
 "ok": 0,
-"raus": 11
+"raus": 12
 }
 },
 {
@@ -28682,9 +29296,9 @@
 "errors": [],
 "checked": "2026-12-19T09:16Z",
 "org_memory": {
-"gesehen": 11,
+"gesehen": 12,
 "ok": 0,
-"raus": 11
+"raus": 12
 }
 },
 {
@@ -28761,9 +29375,9 @@
 "errors": [],
 "checked": "2026-12-19T09:16Z",
 "org_memory": {
-"gesehen": 11,
+"gesehen": 12,
 "ok": 0,
-"raus": 11
+"raus": 12
 }
 },
 {
@@ -28822,7 +29436,7 @@
 "errors": [],
 "checked": "2026-12-19T09:16Z",
 "org_memory": {
-"gesehen": 17,
+"gesehen": 19,
 "ok": 17,
 "raus": 0
 }
@@ -28883,7 +29497,7 @@
 "errors": [],
 "checked": "2026-12-19T09:16Z",
 "org_memory": {
-"gesehen": 17,
+"gesehen": 19,
 "ok": 17,
 "raus": 0
 }
@@ -39422,7 +40036,7 @@
 "errors": [],
 "checked": "2026-12-18T19:52Z",
 "org_memory": {
-"gesehen": 29,
+"gesehen": 30,
 "ok": 16,
 "raus": 0
 }
@@ -39483,7 +40097,7 @@
 "errors": [],
 "checked": "2026-12-18T19:52Z",
 "org_memory": {
-"gesehen": 29,
+"gesehen": 30,
 "ok": 16,
 "raus": 0
 }
@@ -44174,7 +44788,7 @@
 "topic_drop": null,
 "verdict": "ok",
 "why": [
-"Veranstalter bewährt (16 von 29 Aktionen unauffällig)"
+"Veranstalter bewährt (16 von 30 Aktionen unauffällig)"
 ],
 "warn": [],
 "schwach": true,
@@ -44219,7 +44833,7 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 29,
+"gesehen": 30,
 "ok": 16,
 "raus": 0
 },
@@ -44688,7 +45302,7 @@
 "topic_drop": "Smartwatch & Wearables",
 "verdict": "ok",
 "why": [
-"Veranstalter bewährt (16 von 29 Aktionen unauffällig)"
+"Veranstalter bewährt (16 von 30 Aktionen unauffällig)"
 ],
 "warn": [],
 "schwach": true,
@@ -44735,7 +45349,7 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 29,
+"gesehen": 30,
 "ok": 16,
 "raus": 0
 },
@@ -46762,7 +47376,7 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 17,
+"gesehen": 19,
 "ok": 17,
 "raus": 0
 }
@@ -46886,7 +47500,7 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 17,
+"gesehen": 19,
 "ok": 17,
 "raus": 0
 }
@@ -47098,7 +47712,7 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 17,
+"gesehen": 19,
 "ok": 17,
 "raus": 0
 }
@@ -47160,7 +47774,7 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 29,
+"gesehen": 30,
 "ok": 16,
 "raus": 0
 }
@@ -47301,7 +47915,7 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 17,
+"gesehen": 19,
 "ok": 17,
 "raus": 0
 }
@@ -47363,7 +47977,7 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 17,
+"gesehen": 19,
 "ok": 17,
 "raus": 0
 }
@@ -47425,7 +48039,7 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 17,
+"gesehen": 19,
 "ok": 17,
 "raus": 0
 }
@@ -47487,7 +48101,7 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 29,
+"gesehen": 30,
 "ok": 16,
 "raus": 0
 }
@@ -47756,7 +48370,7 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 29,
+"gesehen": 30,
 "ok": 16,
 "raus": 0
 }
@@ -51907,9 +52521,9 @@
 "errors": [],
 "checked": "2026-12-18T12:47Z",
 "org_memory": {
-"gesehen": 11,
+"gesehen": 12,
 "ok": 0,
-"raus": 11
+"raus": 12
 }
 },
 {
@@ -61651,7 +62265,7 @@
 "errors": [],
 "checked": "2026-12-18T05:21Z",
 "org_memory": {
-"gesehen": 1,
+"gesehen": 2,
 "ok": 1,
 "raus": 0
 }
@@ -65930,7 +66544,7 @@
 "errors": [],
 "checked": "2026-12-18T05:24Z",
 "org_memory": {
-"gesehen": 29,
+"gesehen": 30,
 "ok": 16,
 "raus": 0
 }
@@ -69220,7 +69834,7 @@
 "errors": [],
 "checked": "2026-12-18T05:27Z",
 "org_memory": {
-"gesehen": 29,
+"gesehen": 30,
 "ok": 16,
 "raus": 0
 }
@@ -69344,7 +69958,7 @@
 "errors": [],
 "checked": "2026-12-18T05:27Z",
 "org_memory": {
-"gesehen": 29,
+"gesehen": 30,
 "ok": 16,
 "raus": 0
 }
@@ -69515,7 +70129,7 @@
 "errors": [],
 "checked": "2026-12-18T05:27Z",
 "org_memory": {
-"gesehen": 29,
+"gesehen": 30,
 "ok": 16,
 "raus": 0
 }
@@ -76423,7 +77037,7 @@
 "errors": [],
 "checked": "2026-12-17T22:12Z",
 "org_memory": {
-"gesehen": 29,
+"gesehen": 30,
 "ok": 16,
 "raus": 0
 }
@@ -92575,7 +93189,7 @@
 "errors": [],
 "checked": "2026-12-17T18:05Z",
 "org_memory": {
-"gesehen": 5,
+"gesehen": 7,
 "ok": 0,
 "raus": 1
 }
@@ -92682,7 +93296,7 @@
 "errors": [],
 "checked": "2026-12-17T18:05Z",
 "org_memory": {
-"gesehen": 5,
+"gesehen": 7,
 "ok": 0,
 "raus": 1
 }
@@ -92756,7 +93370,7 @@
 "errors": [],
 "checked": "2026-12-17T18:05Z",
 "org_memory": {
-"gesehen": 5,
+"gesehen": 7,
 "ok": 0,
 "raus": 1
 }
@@ -120291,7 +120905,7 @@
 "errors": [],
 "checked": "2026-12-16T19:30Z",
 "org_memory": {
-"gesehen": 5,
+"gesehen": 7,
 "ok": 0,
 "raus": 1
 }
@@ -147095,7 +147709,7 @@
 "errors": [],
 "checked": "2026-12-16T10:44Z",
 "org_memory": {
-"gesehen": 29,
+"gesehen": 30,
 "ok": 16,
 "raus": 0
 }
@@ -155821,7 +156435,7 @@
 "errors": [],
 "checked": "2026-12-16T10:05Z",
 "org_memory": {
-"gesehen": 29,
+"gesehen": 30,
 "ok": 16,
 "raus": 0
 }
@@ -164719,7 +165333,7 @@
 "topic_drop": null,
 "verdict": "ok",
 "why": [
-"Veranstalter bewährt (16 von 29 Aktionen unauffällig)"
+"Veranstalter bewährt (16 von 30 Aktionen unauffällig)"
 ],
 "warn": [],
 "schwach": true,
@@ -164766,7 +165380,7 @@
 "errors": [],
 "checked": "2026-12-16T08:32Z",
 "org_memory": {
-"gesehen": 29,
+"gesehen": 30,
 "ok": 16,
 "raus": 0
 },
@@ -167902,9 +168516,9 @@
 "errors": [],
 "checked": "2026-12-15T15:26Z",
 "org_memory": {
-"gesehen": 11,
+"gesehen": 12,
 "ok": 0,
-"raus": 11
+"raus": 12
 }
 },
 {
@@ -168081,9 +168695,9 @@
 "errors": [],
 "checked": "2026-12-15T15:26Z",
 "org_memory": {
-"gesehen": 11,
+"gesehen": 12,
 "ok": 0,
-"raus": 11
+"raus": 12
 }
 },
 {
@@ -168506,9 +169120,9 @@
 "errors": [],
 "checked": "2026-12-15T15:26Z",
 "org_memory": {
-"gesehen": 11,
+"gesehen": 12,
 "ok": 0,
-"raus": 11
+"raus": 12
 }
 },
 {
@@ -168586,9 +169200,9 @@
 "errors": [],
 "checked": "2026-12-15T15:26Z",
 "org_memory": {
-"gesehen": 11,
+"gesehen": 12,
 "ok": 0,
-"raus": 11
+"raus": 12
 }
 },
 {
@@ -169185,9 +169799,9 @@
 "errors": [],
 "checked": "2026-12-15T15:27Z",
 "org_memory": {
-"gesehen": 11,
+"gesehen": 12,
 "ok": 0,
-"raus": 11
+"raus": 12
 }
 },
 {
@@ -169502,7 +170116,7 @@
 "errors": [],
 "checked": "2026-12-15T15:27Z",
 "org_memory": {
-"gesehen": 17,
+"gesehen": 19,
 "ok": 17,
 "raus": 0
 }
@@ -169627,7 +170241,7 @@
 "errors": [],
 "checked": "2026-12-15T15:27Z",
 "org_memory": {
-"gesehen": 17,
+"gesehen": 19,
 "ok": 17,
 "raus": 0
 }
@@ -169938,9 +170552,9 @@
 "errors": [],
 "checked": "2026-12-15T15:27Z",
 "org_memory": {
-"gesehen": 11,
+"gesehen": 12,
 "ok": 0,
-"raus": 11
+"raus": 12
 }
 },
 {
@@ -172762,7 +173376,7 @@
 "errors": [],
 "checked": "2026-12-14T00:53Z",
 "org_memory": {
-"gesehen": 29,
+"gesehen": 30,
 "ok": 16,
 "raus": 0
 }
@@ -174635,7 +175249,7 @@
 "topic_drop": null,
 "verdict": "ok",
 "why": [
-"Veranstalter bewährt (16 von 29 Aktionen unauffällig)"
+"Veranstalter bewährt (16 von 30 Aktionen unauffällig)"
 ],
 "warn": [],
 "schwach": true,
@@ -174682,7 +175296,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 29,
+"gesehen": 30,
 "ok": 16,
 "raus": 0
 },
@@ -174749,7 +175363,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 29,
+"gesehen": 30,
 "ok": 16,
 "raus": 0
 }
@@ -174815,7 +175429,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 29,
+"gesehen": 30,
 "ok": 16,
 "raus": 0
 }
@@ -174831,7 +175445,7 @@
 "topic_drop": null,
 "verdict": "ok",
 "why": [
-"Veranstalter bewährt (16 von 29 Aktionen unauffällig)"
+"Veranstalter bewährt (16 von 30 Aktionen unauffällig)"
 ],
 "warn": [],
 "schwach": true,
@@ -174878,7 +175492,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 29,
+"gesehen": 30,
 "ok": 16,
 "raus": 0
 },
@@ -174895,7 +175509,7 @@
 "topic_drop": null,
 "verdict": "ok",
 "why": [
-"Veranstalter bewährt (16 von 29 Aktionen unauffällig)"
+"Veranstalter bewährt (16 von 30 Aktionen unauffällig)"
 ],
 "warn": [],
 "schwach": true,
@@ -174942,7 +175556,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 29,
+"gesehen": 30,
 "ok": 16,
 "raus": 0
 },
@@ -176517,7 +177131,7 @@
 "errors": [],
 "checked": "2026-12-13T11:00Z",
 "org_memory": {
-"gesehen": 5,
+"gesehen": 7,
 "ok": 0,
 "raus": 1
 }
@@ -181154,7 +181768,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 29,
+"gesehen": 30,
 "ok": 16,
 "raus": 0
 }
@@ -189150,7 +189764,7 @@
 "topic_drop": null,
 "verdict": "ok",
 "why": [
-"Veranstalter bewährt (16 von 29 Aktionen unauffällig)"
+"Veranstalter bewährt (16 von 30 Aktionen unauffällig)"
 ],
 "warn": [],
 "schwach": true,
@@ -189197,7 +189811,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 29,
+"gesehen": 30,
 "ok": 16,
 "raus": 0
 },
@@ -190591,7 +191205,7 @@
 "topic_drop": null,
 "verdict": "ok",
 "why": [
-"Veranstalter bewährt (16 von 29 Aktionen unauffällig)"
+"Veranstalter bewährt (16 von 30 Aktionen unauffällig)"
 ],
 "warn": [],
 "schwach": true,
@@ -190636,7 +191250,7 @@
 "errors": [],
 "checked": "2026-12-14T00:57Z",
 "org_memory": {
-"gesehen": 29,
+"gesehen": 30,
 "ok": 16,
 "raus": 0
 },

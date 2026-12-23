@@ -165475,5 +165475,397 @@
 "title_org": null,
 "formular": null,
 "bf": 7
+},
+"https://www.4kleeblatt.de/lecker-gewinnspiel-tchibo-gutschein-gewinnen-6/": {
+"checked": "2026-12-23T12:37Z",
+"read": [
+"https://www.4kleeblatt.de/lecker-gewinnspiel-tchibo-gutschein-gewinnen-6/",
+"https://www.lecker.de/gewinnspiele/stay-cosy-stay-happy-mit-tchibo"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.lecker.de/gewinnspiele/stay-cosy-stay-happy-mit-tchibo",
+"terms_url": null,
+"ev": {
+"de": {
+"satz": "Wer darf mitmachen über 18 Jahre, Wohnsitz in Deutschland .",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-01-04",
+"deadline_satz": "Teilnahmeschluss 04.01.2027 · 1 × Tchibo-Gutschein (100 €).",
+"org_name": null,
+"imprint": false,
+"privacy": false,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": null,
+"formular": null,
+"bf": 7
+},
+"https://www.4kleeblatt.de/kaufland-gewinnspiel-200-euro-geschenkkarte-gewinnen/": {
+"checked": "2026-12-23T12:37Z",
+"read": [
+"https://www.4kleeblatt.de/kaufland-gewinnspiel-200-euro-geschenkkarte-gewinnen/",
+"https://filiale.kaufland.de/highlights/gewinnspiele/silvester.html"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": 200,
+"org_url": "https://filiale.kaufland.de/highlights/gewinnspiele/silvester.html",
+"terms_url": "https://filiale.kaufland.de/highlights/gewinnspiele/silvester.html",
+"ev": {
+"social_alt": {
+"satz": "Wenden Sie sich bitte in den vorgenannten Fällen, bei offenen Fragen oder im Falle von Beschwerden schriftlich oder per E-Mail an den Datenschutzbeauftragten.",
+"aus": "Bedingungen"
+},
+"purchase": {
+"satz": "Teilnahme bis 31.12.2026 mit Kaufbeleg.",
+"aus": "Fundstelle"
+},
+"free": {
+"satz": "Du bist noch kein Kaufland Card XTRA Mitglied?",
+"aus": "Bedingungen"
+},
+"de": {
+"satz": "Die Person muss zudem mindestens 18 Jahre alt sein und ihren ständigen Wohnsitz in Deutschland oder in Luxemburg, Frankreich, Belgien, Niederlande, Dänemark, Polen, Tschechien, Österreich oder der Schweiz haben.",
+"aus": "Bedingungen"
+},
+"email": {
+"satz": "Diese Einwilligung kann jederzeit am Ende jeden Newsletters über „Abmelden“, per Mail an kundenmanagement@kaufland.de oder telefonisch über unseren Kundenservice mit Wirkung für die Zukunft widerrufen werden.",
+"aus": "Bedingungen"
+},
+"age": {
+"satz": "Die Person muss zudem mindestens 18 Jahre alt sein und ihren ständigen Wohnsitz in Deutschland oder in Luxemburg, Frankreich, Belgien, Niederlande, Dänemark, Polen, Tschechien, Österreich oder der Schweiz haben.",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2027-01-10",
+"deadline_satz": "Teilnahmeschluss 10.01.2027 · 100 × Kaufland-Geschenkkarte (je 200 €).",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": true,
+"title_org": "Gewinne 1 von 100 Geschenkkarten im Wert von je 200 Euro | Kaufland",
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"strasse",
+"plz",
+"ort",
+"land",
+"email",
+"telefon",
+"text"
+],
+"pflicht": 10,
+"checkboxen": [
+{
+"text": "Ich akzeptiere die Teilnahmebedingungen und bestätige, die Datenschutzgrundsätze zur Kenntnis genommen zu haben.",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "Ich willige ein, dass die Kaufland Dienstleistung GmbH & Co. KG mich über Aktionen (Angebote, Gewinnspiele, Umfragen und Events etc.) sowie ",
+"pflicht": false,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://filiale.kaufland.de/highlights/gewinnspiele/silvester.lottery.json",
+"aufwand": "hoch"
+},
+"bf": 7
+},
+"https://www.4kleeblatt.de/hamburg-magazin-gewinnspiel-partypaket-mit-gutschein-gewinnen/": {
+"checked": "2026-12-23T12:37Z",
+"read": [
+"https://www.4kleeblatt.de/hamburg-magazin-gewinnspiel-partypaket-mit-gutschein-gewinnen/",
+"https://www.hamburg-magazin.de/artikel/hui-buh-das-schlossgespenst-jubilaeumsfolge",
+"https://www.hamburg-magazin.de/gewinnspielbedingungen"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.hamburg-magazin.de/artikel/hui-buh-das-schlossgespenst-jubilaeumsfolge",
+"terms_url": "https://www.hamburg-magazin.de/gewinnspielbedingungen",
+"ev": {
+"free": {
+"satz": "Die Teilnahme ist kostenlos und nicht vom Kauf einer Ware oder Inanspruchnahme einer Dienstleistung abhängig.",
+"aus": "Bedingungen"
+},
+"de": {
+"satz": "Teilnahmeberechtigt sind natürliche Personen mit Wohnsitz in Deutschland, Österreich oder der Schweiz, die das 18.",
+"aus": "Bedingungen"
+},
+"email": {
+"satz": "Januar 2027, um 23:00 Uhr , eine E-Mail mit dem Betreff \"Hui Buh\" an: gewinnspiel@hamburg-magazin.de .",
+"aus": "Aktionsseite"
+},
+"age": {
+"satz": "Teilnahme ab 18 Jahren.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-01-11",
+"deadline_satz": "Teilnahmeschluss 11.01.2027 · 1 × Partypaket mit CD, Partyset (75 €) und Tortengutschein (100 €).",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Hui Buh das Schlossgespenst Jubiläumsfolge - hamburg-magazin.de",
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.hamburg-magazin.de/suche",
+"form_id": "searchForm",
+"aufwand": "gering"
+},
+"bf": 7
+},
+"https://www.4kleeblatt.de/tv-movie-gewinnspiel-medisana-waermepaket-gewinnen/": {
+"checked": "2026-12-23T12:37Z",
+"read": [
+"https://www.4kleeblatt.de/tv-movie-gewinnspiel-medisana-waermepaket-gewinnen/",
+"https://www.tvmovie.de/gewinnspiele/4x-medisana-warme-wohlfuhlpaket-gewinnen"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.tvmovie.de/gewinnspiele/4x-medisana-warme-wohlfuhlpaket-gewinnen",
+"terms_url": null,
+"ev": {
+"de": {
+"satz": "Wer darf mitmachen über 18 Jahre, Wohnsitz in Deutschland .",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-01-14",
+"deadline_satz": "Teilnahmeschluss 14.01.2027 · 4 × medisana Wärmepaket (je 64,90 €).",
+"org_name": null,
+"imprint": false,
+"privacy": false,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": null,
+"formular": null,
+"bf": 7
+},
+"https://www.4kleeblatt.de/tv-movie-gewinnspiel-disney-spielzeugpaket-gewinnen/": {
+"checked": "2026-12-23T12:37Z",
+"read": [
+"https://www.4kleeblatt.de/tv-movie-gewinnspiel-disney-spielzeugpaket-gewinnen/",
+"https://www.tvmovie.de/gewinnspiele/freude-schenken-die-bleibt"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.tvmovie.de/gewinnspiele/freude-schenken-die-bleibt",
+"terms_url": null,
+"ev": {
+"de": {
+"satz": "Wer darf mitmachen über 18 Jahre, Wohnsitz in Deutschland .",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-01-16",
+"deadline_satz": "Teilnahmeschluss 16.01.2027 · 1 × Disney-Weihnachtspaket (354 €).",
+"org_name": null,
+"imprint": false,
+"privacy": false,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": null,
+"formular": null,
+"bf": 7
+},
+"https://www.gewinnspielwelt.de/gewinnspiel/teekanne-adventskalender-2026-genusspakete-und-sachpreise-gewinnen/": {
+"checked": "2026-12-23T12:37Z",
+"read": [
+"https://www.gewinnspielwelt.de/gewinnspiel/teekanne-adventskalender-2026-genusspakete-und-sachpreise-gewinnen/",
+"https://www.teekanne.de/de-de/adventskalender/",
+"https://www.teekanne.de/de-de/adventskalender-tnbs/"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.teekanne.de/de-de/adventskalender/",
+"terms_url": "https://www.teekanne.de/de-de/adventskalender-tnbs/",
+"ev": {
+"de": {
+"satz": "Teilnahme berechtigt ist jede Person, die mindestens 18 Jahre alt ist und ihren festen Wohnsitz in der Bundesrepublik Deutschland hat.",
+"aus": "Bedingungen"
+},
+"age": {
+"satz": "Teilnahme berechtigt ist jede Person, die mindestens 18 Jahre alt ist und ihren festen Wohnsitz in der Bundesrepublik Deutschland hat.",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2026-12-24",
+"deadline_satz": "Alle Personen, die im Zeitraum vom 01.12.2026 bis einschließlich 24.12.2026 ihre vollständigen, personenbezogenen Daten (vollständiger Name, Adresse und E-Mail-Adresse) angeben, den Teilnahmebedingungen zustimmen und di…",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Online-Adventskalender-Gewinnspiel I TEEKANNE",
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "online@teekanne.de",
+"aufwand": "gering"
+},
+"bf": 7
+},
+"https://www.kostenlos.de/congstar-gewinnspiel": {
+"checked": "2026-12-23T12:37Z",
+"read": [
+"https://www.kostenlos.de/congstar-gewinnspiel"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": null,
+"terms_url": null,
+"ev": {
+"de": {
+"satz": "Mitmachen dürft ihr ab 18 Jahren und mit Wohnsitz in Deutschland.",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Mitmachen dürft ihr ab 18 Jahren und mit Wohnsitz in Deutschland.",
+"aus": "Fundstelle"
+},
+"freq_weekly": {
+"satz": "So werde ich mindestens einmal pro Woche gefragt: \"Claudi, wo gibt's das kostenlos?!\".",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-01-26",
+"deadline_satz": "Teilnahmezeitraum: bis 26.01.2027, 23:59 Uhr.",
+"org_name": null,
+"imprint": false,
+"privacy": false,
+"https": false,
+"form": false,
+"phone_field": false,
+"title_org": null,
+"formular": null,
+"bf": 7
+},
+"https://filiale.kaufland.de/highlights/gewinnspiele/silvester.html": {
+"checked": "2026-12-23T12:37Z",
+"read": [
+"https://filiale.kaufland.de/highlights/gewinnspiele/silvester.html"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": 200,
+"org_url": "https://filiale.kaufland.de/highlights/gewinnspiele/silvester.html",
+"terms_url": "https://filiale.kaufland.de/highlights/gewinnspiele/silvester.html",
+"ev": {
+"social_alt": {
+"satz": "Wenden Sie sich bitte in den vorgenannten Fällen, bei offenen Fragen oder im Falle von Beschwerden schriftlich oder per E-Mail an den Datenschutzbeauftragten.",
+"aus": "Bedingungen"
+},
+"free": {
+"satz": "Du bist noch kein Kaufland Card XTRA Mitglied?",
+"aus": "Bedingungen"
+},
+"de": {
+"satz": "Die Person muss zudem mindestens 18 Jahre alt sein und ihren ständigen Wohnsitz in Deutschland oder in Luxemburg, Frankreich, Belgien, Niederlande, Dänemark, Polen, Tschechien, Österreich oder der Schweiz haben.",
+"aus": "Bedingungen"
+},
+"email": {
+"satz": "Diese Einwilligung kann jederzeit am Ende jeden Newsletters über „Abmelden“, per Mail an kundenmanagement@kaufland.de oder telefonisch über unseren Kundenservice mit Wirkung für die Zukunft widerrufen werden.",
+"aus": "Bedingungen"
+},
+"age": {
+"satz": "Die Person muss zudem mindestens 18 Jahre alt sein und ihren ständigen Wohnsitz in Deutschland oder in Luxemburg, Frankreich, Belgien, Niederlande, Dänemark, Polen, Tschechien, Österreich oder der Schweiz haben.",
+"aus": "Bedingungen"
+}
+},
+"deadline": null,
+"deadline_satz": null,
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": true,
+"title_org": "Gewinne 1 von 100 Geschenkkarten im Wert von je 200 Euro | Kaufland",
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"strasse",
+"plz",
+"ort",
+"land",
+"email",
+"telefon",
+"text"
+],
+"pflicht": 10,
+"checkboxen": [
+{
+"text": "Ich akzeptiere die Teilnahmebedingungen und bestätige, die Datenschutzgrundsätze zur Kenntnis genommen zu haben.",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "Ich willige ein, dass die Kaufland Dienstleistung GmbH & Co. KG mich über Aktionen (Angebote, Gewinnspiele, Umfragen und Events etc.) sowie ",
+"pflicht": false,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://filiale.kaufland.de/highlights/gewinnspiele/silvester.lottery.json",
+"aufwand": "hoch"
+},
+"bf": 7
 }
 }

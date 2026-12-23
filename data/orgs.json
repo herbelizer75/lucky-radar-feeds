@@ -1,6 +1,55 @@
 {
- "updated": "2026-12-23T05:58:11Z",
+ "updated": "2026-12-23T12:36:23Z",
  "orgs": {
+  "tvmovie.de": {
+   "name": "TV Movie",
+   "seen": 19,
+   "ok": 17,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 0
+  },
+  "teekanne.de": {
+   "name": "TEEKANNE",
+   "seen": 2,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 2,
+   "imprint": 2
+  },
+  "kaufland.de": {
+   "name": "Kaufland",
+   "seen": 7,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Aufwand zu groß": 1
+   },
+   "terms": 5,
+   "imprint": 7
+  },
+  "hamburg-magazin.de": {
+   "name": "hamburg-magazin.de",
+   "seen": 12,
+   "ok": 0,
+   "raus": 12,
+   "gruende": {
+    "Aufwand zu groß": 12
+   },
+   "terms": 12,
+   "imprint": 12
+  },
+  "lecker.de": {
+   "name": "LECKER",
+   "seen": 30,
+   "ok": 16,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 0
+  },
   "kaufda.de": {
    "name": "kaufDA",
    "seen": 1,
@@ -245,24 +294,6 @@
    "gruende": {},
    "terms": 1,
    "imprint": 1
-  },
-  "lecker.de": {
-   "name": "LECKER",
-   "seen": 29,
-   "ok": 16,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 0
-  },
-  "tvmovie.de": {
-   "name": "TV Movie",
-   "seen": 17,
-   "ok": 17,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 0
   },
   "philips.de": {
    "name": "Philips",
@@ -692,17 +723,6 @@
    "gruende": {},
    "terms": 10,
    "imprint": 10
-  },
-  "hamburg-magazin.de": {
-   "name": "hamburg-magazin.de",
-   "seen": 11,
-   "ok": 0,
-   "raus": 11,
-   "gruende": {
-    "Aufwand zu groß": 11
-   },
-   "terms": 11,
-   "imprint": 11
   },
   "cosmopolitan.de": {
    "name": "COSMOPOLITAN",
@@ -3216,15 +3236,6 @@
   },
   "tauchen.de": {
    "name": "TAUCHEN",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 1,
-   "imprint": 1
-  },
-  "teekanne.de": {
-   "name": "TEEKANNE",
    "seen": 1,
    "ok": 1,
    "raus": 0,
@@ -6075,17 +6086,6 @@
    },
    "terms": 1,
    "imprint": 0
-  },
-  "kaufland.de": {
-   "name": "Kaufland",
-   "seen": 5,
-   "ok": 0,
-   "raus": 1,
-   "gruende": {
-    "Aufwand zu groß": 1
-   },
-   "terms": 3,
-   "imprint": 5
   },
   "glamour.de": {
    "name": "GLAMOUR (Condé Nast)",
