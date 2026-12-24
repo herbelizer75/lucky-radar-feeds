@@ -65,6 +65,19 @@ Bei einem falschen Urteil: Satz mit `python rules_check.py add REGEL nomatch "Sa
 Läuft in der täglichen Cloud-Recherche: `prepare` wandelt neue Steckbriefe in Dashboard-Einträge um (ohne Netz, ohne
 Profil), `finish` arbeitet die Ortsprüfung des Hilfsagenten ein und erzeugt die Schreibaufträge (je 50 Dokumente).
 
+Jede `writes_N.json` enthält die Aufträge zweimal: `writes` (ArtifactData batch) und `files` (`db_write_files`, Pfad
+`comps/<id>`, absoluter `file_path` unter `--out`). Mit `finish --versions versions.json` (`{"<id>": <version>}`) entstehen
+zusätzlich `pflege_N.json` mit `ops` für `db_write`, die abgelaufene Einträge auf `active: "nein"` setzen. In der
+Cloud-Session muss `--out` unter `/home/user` liegen, sonst lehnt `db_write_files` die Dateien ab.
+
+`summary.json` → `seen` ist die fertige Liste für `config/feedstate.seen`: je Link ein 12-stelliges Kürzel (SHA-1),
+bereinigt um Links, die der Sammler nicht mehr liefert, höchstens `SEEN_LIMIT` Einträge. Alte Listen mit ganzen
+Adressen werden beim ersten Lauf umgestellt.
+
+Wertgrenze: Der Hilfsagent der Ortsprüfung schätzt je Aktion `wert` (größter Einzelpreis in Euro, sonst `null`).
+`finish` verwirft Aktionen, deren höchster bekannter Wert unter `minValue` (Einstellung, Standard 100 €, 0 = aus) liegt.
+Ohne Wert bleibt die Aktion erhalten.
+
 
 ## Marken-Beobachtung und Gewinnwert
 

@@ -3,22 +3,28 @@
 Schritt 1 (vorbereiten):
   python to_comps.py prepare --cards cards.json --settings settings.json --known known.json --seen seen.json \
                              --today YYYY-MM-DD --out OUT
-    settings.json  Daten von config/settings (categories, regions, excludedOrgs, skipTopics; das Profil wird nicht gelesen)
+    settings.json  Daten von config/settings (categories, regions, excludedOrgs, skipTopics, minValue; das Profil wird nicht gelesen)
     known.json     Liste bekannter comps: [{"id","url","dir","domain","title"}]
-    seen.json      Liste bereits bewerteter Links (config/feedstate.seen)
+    seen.json      Liste bereits bewerteter Links (config/feedstate.seen): Kürzel (siehe kurz) oder, alt, ganze Adressen
     states.json    optional: [{"id","obs"}] – Vermerke des Nutzers je Eintrag (Konto/Social/Kassenbon), gelten für den Veranstalter
   schreibt OUT/docs/<id>.json, OUT/classify.txt (eine Zeile je Eintrag für die Orts-/Kategorie-Prüfung),
   OUT/state.json (Zwischenstand)
 
 Schritt 2 (Ortsprüfung einarbeiten, Schreibaufträge bauen):
-  python to_comps.py finish --out OUT [--classified classified.json] [--url ARTEFAKT-URL]
-    classified.json  {"<n>": {"ort": "Hamburg"|null, "ortsgebunden": true|false, "cat": "<Kategorie>"}}
-  schreibt OUT/writes_1.json … (je höchstens 50 Dokumente, Format für ArtifactData batch),
-  OUT/summary.json (Zahlen fürs Protokoll, neue seen-Links)
+  python to_comps.py finish --out OUT [--classified classified.json] [--url ARTEFAKT-URL] [--versions versions.json]
+    classified.json  {"<n>": {"ort": "Hamburg"|null, "ortsgebunden": true|false, "cat": "<Kategorie>", "wert": 250|null}}
+                     wert = geschätzter Wert des größten Einzelpreises in Euro; unter minValue (Standard 100, 0 = aus) raus
+    versions.json    optional: {"<id>": <Dokumentversion>} der comps; damit entstehen die Pflege-Aufträge
+  schreibt OUT/writes_1.json … (je höchstens 50 Dokumente):
+    "writes"  Format für ArtifactData batch
+    "files"   dasselbe im Format für db_write_files: [{"op", "path": "comps/<id>", "file_path": <absolut, unter OUT>}]
+  OUT/pflege_1.json … (nur mit --versions; je höchstens 50): "ops" für db_write, setzt abgelaufene Einträge auf active "nein",
+  OUT/summary.json (Zahlen fürs Protokoll; "seen" = die fertige neue Liste für config/feedstate, "new_seen" = nur die neuen Links)
 
 Nur Python-Standardbibliothek. Keine Netzabrufe, keine personenbezogenen Daten.
 """
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -45,6 +51,27 @@ def clean_url(url):
     from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
     p = urlparse(url)
     return urlunparse(p._replace(query=urlencode([(k, v) for k, v in parse_qsl(p.query, keep_blank_values=True) if not TRACKING.match(k)])))
+
+
+MIN_VALUE = 100  # Euro; Einstellung minValue überschreibt, 0 = keine Wertgrenze
+
+
+def euro(x):
+    """Schätzwert des Hilfsagenten: nur eine positive Zahl zählt, alles andere heißt unbekannt."""
+    return round(x) if isinstance(x, (int, float)) and not isinstance(x, bool) and x > 0 else None
+
+
+SEEN_LIMIT = 10000  # Notbremse: 10.000 Kürzel sind rund 150 KB, ein Datenbank-Dokument darf 256 KB groß sein
+
+
+def kurz(link):
+    """12-stelliges Kürzel einer Adresse; ein schon gekürzter Eintrag bleibt, wie er ist."""
+    return link if re.fullmatch(r"[0-9a-f]{12}", link) else hashlib.sha1(link.encode("utf-8")).hexdigest()[:12]
+
+
+def merge_seen(kept, new, limit=SEEN_LIMIT):
+    """Bisherige + neue Kürzel ohne Doppelte, die ältesten fallen bei Überlänge weg."""
+    return list(dict.fromkeys([*kept, *new]))[-limit:]
 
 
 def form_summary(card):
@@ -228,12 +255,17 @@ def prepare(a):
     st = json.loads(Path(a.settings).read_text(encoding="utf-8"))
     st = st.get("data", st)
     known = json.loads(Path(a.known).read_text(encoding="utf-8")) if a.known else []
-    seen = set(json.loads(Path(a.seen).read_text(encoding="utf-8"))) if a.seen else set()
+    old_seen = [kurz(x) for x in json.loads(Path(a.seen).read_text(encoding="utf-8"))] if a.seen else []
+    seen = set(old_seen)
+    # Nur merken, was der Sammler noch liefert. Liefert er gar nichts, bleibt alles erhalten.
+    alive = {kurz(x) for c in cards for x in (c["link"], *c.get("also", []))}
+    kept = [x for x in old_seen if x in alive or not cards]
     cats = {c["name"]: c for c in st.get("categories", [])}
     regions = st.get("regions", [])
     excl = set(st.get("excludedOrgs", []))
     topics = [x for x in st.get("skipTopics", []) if isinstance(x, str)]
     worth = int(st.get("accountWorth", 1000) or 0)
+    min_value = int(st.get("minValue", MIN_VALUE) or 0)
     states = json.loads(Path(a.states).read_text(encoding="utf-8")) if a.states else []
     observed = observed_blocks(known, states)
     pre_of = {k.get("id"): k.get("pre") for k in known}
@@ -242,6 +274,7 @@ def prepare(a):
     k_urls = {u for k in known for u in (k.get("url"), k.get("dir")) if u}
     k_titles = {norm(k.get("title"))[:40] for k in known if k.get("title")}
     orgs = {}
+    expired = [k["id"] for k in known if k.get("id") and k.get("deadline") and k["deadline"] < a.today and k.get("active") != "nein"]
     out = Path(a.out)
     (out / "docs").mkdir(parents=True, exist_ok=True)
     count = {"schema": schema, "karten": len(cards), "offen": 0, "schon_bekannt": 0, "raus": {}, "eingetragen_ok": 0, "eingetragen_selbst_pruefen": 0,
@@ -255,7 +288,7 @@ def prepare(a):
         new_seen.extend(card.get("also", []))
 
     for c in cards:
-        if c["link"] in seen:
+        if kurz(c["link"]) in seen:
             continue
         if c["verdict"] == "offen":
             count["offen"] += 1
@@ -295,11 +328,12 @@ def prepare(a):
         (out / "docs" / f"{i}.json").write_text(json.dumps(doc, ensure_ascii=False), encoding="utf-8")
         n = len(rows) + 1
         rows.append({"n": n, "id": i, "link": c["link"], "also": c.get("also", []), "pre": c["verdict"]})
-        hint = " ".join(x for x in [(c.get("about") or "")[:90], f"[Ort: {c['ort']}]" if c.get("ort") else ""] if x)
+        hint = " ".join(x for x in [(c.get("about") or "")[:90], f"[Ort: {c['ort']}]" if c.get("ort") else "",
+                                 f"[Gewinn: {doc['prize'][:90]}]" if doc["prize"] != c["title"][:200] else ""] if x)
         orgs[n] = f"{n} | {c['title'][:110]}{(' – ' + hint) if hint else ''} | {(c.get('org') or c.get('domain') or '-')[:40]} | {doc['cat']}"
     (out / "classify.txt").write_text("\n".join(orgs.values()) + "\n", encoding="utf-8")
     (out / "state.json").write_text(json.dumps({"rows": rows, "count": count, "new_seen": new_seen, "regions": regions,
-                                                "cats": list(cats)}, ensure_ascii=False), encoding="utf-8")
+                                                "cats": list(cats), "expired": expired, "kept": kept, "min_value": min_value}, ensure_ascii=False), encoding="utf-8")
     print(json.dumps({"zu_klaeren": len(rows), **count}, ensure_ascii=False))
 
 
@@ -321,6 +355,16 @@ def finish(a):
             new_seen.append(r["link"])
             new_seen.extend(r["also"])
             continue
+        est, min_value = euro(k.get("wert")), state.get("min_value", MIN_VALUE)
+        top = max((x for x in (doc.get("value"), est) if x), default=None)  # im Zweifel zählt der höhere Wert
+        if min_value and top is not None and top < min_value:
+            why = f"Wert unter {min_value} €"
+            count["raus"][why] = count["raus"].get(why, 0) + 1
+            new_seen.append(r["link"])
+            new_seen.extend(r["also"])
+            continue
+        if est and not doc.get("value"):
+            doc["value"], doc["valueBasis"], doc["facts"]["value"] = est, "geschätzt", "geschätzt"
         if local and not doc.get("regional"):
             doc["regional"] = next(rg for rg in regions if rg.split(" ")[0].lower() in ort.lower())
         if k.get("cat") in cats:
@@ -333,14 +377,34 @@ def finish(a):
     files = []
     for i in range(0, len(writes), 50):
         f = out / f"writes_{i // 50 + 1}.json"
-        body = {"action": "batch", "writes": writes[i:i + 50]}
+        chunk = writes[i:i + 50]
+        body = {"action": "batch", "writes": chunk,
+                "files": [{"op": w["op"], "path": f"{w['collection']}/{w['doc_id']}", "file_path": w["file_path"]} for w in chunk]}
         if a.url:
             body["url"] = a.url
         f.write_text(json.dumps(body, ensure_ascii=False), encoding="utf-8")
         files.append(os.path.abspath(f))
-    summary = {"count": count, "write_files": files, "ids": [w["doc_id"] for w in writes], "new_seen": list(dict.fromkeys(new_seen))}
+    summary = {"count": count, "write_files": files, "ids": [w["doc_id"] for w in writes], "new_seen": list(dict.fromkeys(new_seen)),
+               "seen": merge_seen(state.get("kept", []), [kurz(x) for x in new_seen])}
+    report = {"count": count, "write_files": files}
+    if a.versions:
+        summary["pflege_files"] = report["pflege_files"] = maintenance(out, state.get("expired", []), a.versions, count)
     (out / "summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(json.dumps({"count": count, "write_files": files}, ensure_ascii=False))
+    print(json.dumps(report, ensure_ascii=False))
+
+
+def maintenance(out, expired, versions_path, count):
+    """Abgelaufene Einträge auf active "nein" setzen (Format db_write). Ohne bekannte Version wird nichts geschrieben,
+    weil db_write für vorhandene Dokumente ifVersion verlangt."""
+    versions = json.loads(Path(versions_path).read_text(encoding="utf-8"))
+    ops = [{"op": "merge", "path": f"comps/{i}", "data": {"active": "nein"}, "ifVersion": versions[i]} for i in expired if versions.get(i)]
+    count["pflege"] = {"inaktiv": len(ops), "ohne_version": len(expired) - len(ops)}
+    files = []
+    for n in range(0, len(ops), 50):
+        f = out / f"pflege_{n // 50 + 1}.json"
+        f.write_text(json.dumps({"ops": ops[n:n + 50]}, ensure_ascii=False), encoding="utf-8")
+        files.append(os.path.abspath(f))
+    return files
 
 
 if __name__ == "__main__":
@@ -357,5 +421,6 @@ if __name__ == "__main__":
     p2.add_argument("--out", required=True)
     p2.add_argument("--classified")
     p2.add_argument("--url")
+    p2.add_argument("--versions")
     a = ap.parse_args()
     prepare(a) if a.cmd == "prepare" else finish(a)
