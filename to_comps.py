@@ -5,7 +5,7 @@ Schritt 1 (vorbereiten):
                              --today YYYY-MM-DD --out OUT
     settings.json  Daten von config/settings (categories, regions, excludedOrgs, skipTopics; das Profil wird nicht gelesen)
     known.json     Liste bekannter comps: [{"id","url","dir","domain","title"}]
-    seen.json      Liste bereits bewerteter Links (config/feedstate.seen)
+    seen.json      Liste bereits bewerteter Links (config/feedstate.seen): Kürzel (siehe kurz) oder, alt, ganze Adressen
     states.json    optional: [{"id","obs"}] – Vermerke des Nutzers je Eintrag (Konto/Social/Kassenbon), gelten für den Veranstalter
   schreibt OUT/docs/<id>.json, OUT/classify.txt (eine Zeile je Eintrag für die Orts-/Kategorie-Prüfung),
   OUT/state.json (Zwischenstand)
@@ -18,11 +18,12 @@ Schritt 2 (Ortsprüfung einarbeiten, Schreibaufträge bauen):
     "writes"  Format für ArtifactData batch
     "files"   dasselbe im Format für db_write_files: [{"op", "path": "comps/<id>", "file_path": <absolut, unter OUT>}]
   OUT/pflege_1.json … (nur mit --versions; je höchstens 50): "ops" für db_write, setzt abgelaufene Einträge auf active "nein",
-  OUT/summary.json (Zahlen fürs Protokoll, neue seen-Links)
+  OUT/summary.json (Zahlen fürs Protokoll; "seen" = die fertige neue Liste für config/feedstate, "new_seen" = nur die neuen Links)
 
 Nur Python-Standardbibliothek. Keine Netzabrufe, keine personenbezogenen Daten.
 """
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -49,6 +50,19 @@ def clean_url(url):
     from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
     p = urlparse(url)
     return urlunparse(p._replace(query=urlencode([(k, v) for k, v in parse_qsl(p.query, keep_blank_values=True) if not TRACKING.match(k)])))
+
+
+SEEN_LIMIT = 10000  # Notbremse: 10.000 Kürzel sind rund 150 KB, ein Datenbank-Dokument darf 256 KB groß sein
+
+
+def kurz(link):
+    """12-stelliges Kürzel einer Adresse; ein schon gekürzter Eintrag bleibt, wie er ist."""
+    return link if re.fullmatch(r"[0-9a-f]{12}", link) else hashlib.sha1(link.encode("utf-8")).hexdigest()[:12]
+
+
+def merge_seen(kept, new, limit=SEEN_LIMIT):
+    """Bisherige + neue Kürzel ohne Doppelte, die ältesten fallen bei Überlänge weg."""
+    return list(dict.fromkeys([*kept, *new]))[-limit:]
 
 
 def form_summary(card):
@@ -232,7 +246,11 @@ def prepare(a):
     st = json.loads(Path(a.settings).read_text(encoding="utf-8"))
     st = st.get("data", st)
     known = json.loads(Path(a.known).read_text(encoding="utf-8")) if a.known else []
-    seen = set(json.loads(Path(a.seen).read_text(encoding="utf-8"))) if a.seen else set()
+    old_seen = [kurz(x) for x in json.loads(Path(a.seen).read_text(encoding="utf-8"))] if a.seen else []
+    seen = set(old_seen)
+    # Nur merken, was der Sammler noch liefert. Liefert er gar nichts, bleibt alles erhalten.
+    alive = {kurz(x) for c in cards for x in (c["link"], *c.get("also", []))}
+    kept = [x for x in old_seen if x in alive or not cards]
     cats = {c["name"]: c for c in st.get("categories", [])}
     regions = st.get("regions", [])
     excl = set(st.get("excludedOrgs", []))
@@ -260,7 +278,7 @@ def prepare(a):
         new_seen.extend(card.get("also", []))
 
     for c in cards:
-        if c["link"] in seen:
+        if kurz(c["link"]) in seen:
             continue
         if c["verdict"] == "offen":
             count["offen"] += 1
@@ -304,7 +322,7 @@ def prepare(a):
         orgs[n] = f"{n} | {c['title'][:110]}{(' – ' + hint) if hint else ''} | {(c.get('org') or c.get('domain') or '-')[:40]} | {doc['cat']}"
     (out / "classify.txt").write_text("\n".join(orgs.values()) + "\n", encoding="utf-8")
     (out / "state.json").write_text(json.dumps({"rows": rows, "count": count, "new_seen": new_seen, "regions": regions,
-                                                "cats": list(cats), "expired": expired}, ensure_ascii=False), encoding="utf-8")
+                                                "cats": list(cats), "expired": expired, "kept": kept}, ensure_ascii=False), encoding="utf-8")
     print(json.dumps({"zu_klaeren": len(rows), **count}, ensure_ascii=False))
 
 
@@ -345,7 +363,8 @@ def finish(a):
             body["url"] = a.url
         f.write_text(json.dumps(body, ensure_ascii=False), encoding="utf-8")
         files.append(os.path.abspath(f))
-    summary = {"count": count, "write_files": files, "ids": [w["doc_id"] for w in writes], "new_seen": list(dict.fromkeys(new_seen))}
+    summary = {"count": count, "write_files": files, "ids": [w["doc_id"] for w in writes], "new_seen": list(dict.fromkeys(new_seen)),
+               "seen": merge_seen(state.get("kept", []), [kurz(x) for x in new_seen])}
     report = {"count": count, "write_files": files}
     if a.versions:
         summary["pflege_files"] = report["pflege_files"] = maintenance(out, state.get("expired", []), a.versions, count)

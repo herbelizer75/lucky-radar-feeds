@@ -207,3 +207,53 @@ class CloudAusgabe(unittest.TestCase):
             d, read = self.lauf(tmp, known=self.KNOWN)
             self.assertFalse((d / "out" / "pflege_1.json").exists())
             self.assertNotIn("pflege_files", read("summary.json"))
+
+
+class GeseheneLinks(unittest.TestCase):
+    """feedstate.seen: Kürzel statt Adressen, verschwundene Links fallen raus, das Skript führt die Liste selbst."""
+
+    def lauf(self, d, seen, cards):
+        import json
+        import subprocess
+        import sys
+        from pathlib import Path
+        d = Path(d)
+        for name, data in (("cards.json", {"schema": 1, "cards": cards}), ("settings.json", {"categories": [], "regions": []}), ("seen.json", seen)):
+            (d / name).write_text(json.dumps(data), encoding="utf-8")
+        skript = str(Path(to_comps.__file__).resolve())
+        for args in (["prepare", "--cards", "cards.json", "--settings", "settings.json", "--seen", "seen.json", "--today", "2026-12-24", "--out", "out"],
+                     ["finish", "--out", "out"]):
+            r = subprocess.run([sys.executable, "-I", skript, *args], cwd=d, capture_output=True, encoding="utf-8")
+            self.assertEqual(r.returncode, 0, r.stderr)
+        return json.loads((d / "out" / "summary.json").read_text(encoding="utf-8"))
+
+    def card(self, n, **extra):
+        return {"link": f"https://v.de/{n}", "verdict": "ok", "title": f"Gewinn {n}", "domain": "marke.de", "org_url": f"https://marke.de/{n}", **extra}
+
+    def test_alte_adressen_werden_kuerzel_tote_fallen_raus(self):
+        import tempfile
+        k = to_comps.kurz
+        cards = [self.card("a"), self.card("b", also=["https://v.de/b2"]), self.card("c"), self.card("neu")]
+        with tempfile.TemporaryDirectory() as d:
+            s = self.lauf(d, ["https://v.de/a", "https://v.de/weg", "https://v.de/b2", k("https://v.de/c")], cards)
+        self.assertEqual(s["count"]["eingetragen_ok"], 2)  # b (nur Zweitlink gesehen) und neu; a und c sind bekannt
+        self.assertEqual(s["seen"], [k(x) for x in ("https://v.de/a", "https://v.de/b2", "https://v.de/c", "https://v.de/b", "https://v.de/neu")])
+        self.assertEqual(len(k("https://v.de/a")), 12)
+
+    def test_zweiter_lauf_findet_nichts_neues(self):
+        import tempfile
+        cards = [self.card("a"), self.card("r", verdict="raus", why=["Kauf nötig"])]
+        with tempfile.TemporaryDirectory() as d:
+            erst = self.lauf(d, [], cards)
+            zweit = self.lauf(d, erst["seen"], cards)
+        self.assertEqual((zweit["count"]["eingetragen_ok"], zweit["count"]["raus"], zweit["new_seen"]), (0, {}, []))
+        self.assertEqual(zweit["seen"], erst["seen"])
+
+    def test_leere_sammlerdaten_loeschen_nichts(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            s = self.lauf(d, ["https://v.de/a"], [])
+        self.assertEqual(s["seen"], [to_comps.kurz("https://v.de/a")])
+
+    def test_obergrenze_behaelt_die_neuesten(self):
+        self.assertEqual(to_comps.merge_seen(["a", "b"], ["c"], limit=2), ["b", "c"])

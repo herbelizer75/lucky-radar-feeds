@@ -70,6 +70,10 @@ Jede `writes_N.json` enthält die Aufträge zweimal: `writes` (ArtifactData batc
 zusätzlich `pflege_N.json` mit `ops` für `db_write`, die abgelaufene Einträge auf `active: "nein"` setzen. In der
 Cloud-Session muss `--out` unter `/home/user` liegen, sonst lehnt `db_write_files` die Dateien ab.
 
+`summary.json` → `seen` ist die fertige Liste für `config/feedstate.seen`: je Link ein 12-stelliges Kürzel (SHA-1),
+bereinigt um Links, die der Sammler nicht mehr liefert, höchstens `SEEN_LIMIT` Einträge. Alte Listen mit ganzen
+Adressen werden beim ersten Lauf umgestellt.
+
 
 ## Marken-Beobachtung und Gewinnwert
 
