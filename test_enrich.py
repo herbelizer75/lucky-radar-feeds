@@ -144,8 +144,6 @@ class Parsing(unittest.TestCase):
         self.assertIsNone(enrich.place_of("Tickets im Wert von 100 € aus der Region"))
 
 
-if __name__ == "__main__":
-    unittest.main()
 
 
 class OrderTodoTest(unittest.TestCase):
@@ -293,3 +291,48 @@ class CustomerOnly(unittest.TestCase):
     def test_customers_and_non_customers_ok(self):
         v, why, _w = enrich.verdict(ITEM, details(terms="Die Teilnahme ist kostenlos und steht Kunden und Nichtkunden offen. Wohnsitz in Deutschland."), TODAY)
         self.assertNotIn("Nur für Kunden", why)
+
+
+class CompressedPagesTest(unittest.TestCase):
+    """Manche Verlage liefern gzip, obwohl niemand darum gebeten hat (autozeitung, cosmopolitan …)."""
+    def test_gzip_and_plain_bodies_are_readable(self):
+        import gzip, zlib
+        text = "<p>Teilnahmeberechtigt: Wohnsitz in Deutschland.</p>".encode()
+        for body in (gzip.compress(text), text):
+            self.assertEqual(enrich.unpack(body, ""), text)
+        self.assertEqual(enrich.unpack(zlib.compress(text), "deflate"), text)
+
+    def test_output_is_capped(self):
+        import gzip
+        self.assertEqual(len(enrich.unpack(gzip.compress(b"a" * (enrich.MAX_BYTES + 10)), "gzip")), enrich.MAX_BYTES)
+
+
+class RereadGarbledTest(unittest.TestCase):
+    def test_entry_with_unreadable_organizer_page_is_checked_again_once(self):
+        garbled = {"org_url": "https://x.de/a", "title_org": None, "imprint": False, "privacy": False, "read": ["https://x.de/a"], "errors": []}
+        fine = dict(garbled, title_org="Gewinnspiel", imprint=True)
+        cands = [{"link": k, "first_seen": "2026-12-20T00:00:00Z"} for k in ("garbled", "fine", "done")]
+        cache = {"garbled": garbled, "fine": fine, "done": dict(garbled, gz=1)}
+        self.assertEqual([c["link"] for c in enrich.order_todo(cands, cache)], ["garbled"])
+
+
+class NewsletterDoesNotBlockTest(unittest.TestCase):
+    BASE = "Wohnsitz in Deutschland. Die Teilnahme ist kostenlos und unabhängig von einem Kauf."
+
+    def test_organizer_newsletter_alone_stays_ok_and_keeps_the_hint(self):
+        v, why, warn = enrich.verdict(ITEM, details(terms=self.BASE, struct={"news": "ja"}), TODAY)
+        self.assertEqual(v, "ok", why)
+        self.assertIn("Newsletter/Werbeeinwilligung evtl. Pflicht", warn)
+
+    def test_third_party_advertising_still_needs_a_look(self):
+        v, _why, warn = enrich.verdict(ITEM, details(terms=self.BASE + " Die Weitergabe Ihrer Daten an Dritte zu Werbezwecken gehört zur Teilnahme.", struct={"news": "ja"}), TODAY)
+        self.assertIn("Datenweitergabe an Dritte zu Werbezwecken", warn)
+        self.assertEqual(v, "unklar")
+
+    def test_newsletter_of_partners_still_needs_a_look(self):
+        v, _why, _warn = enrich.verdict(ITEM, details(terms=self.BASE + " Voraussetzung ist die Anmeldung zum Newsletter unserer Partner.", struct={}), TODAY)
+        self.assertEqual(v, "unklar")
+
+
+if __name__ == "__main__":
+    unittest.main()
