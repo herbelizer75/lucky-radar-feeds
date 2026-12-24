@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-24T12:44:03Z",
+ "updated": "2026-12-24T18:43:28Z",
  "orgs": {
+  "u2tour.de": {
+   "name": null,
+   "seen": 2,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 2,
+   "imprint": 2
+  },
+  "tvmovie.de": {
+   "name": "TV Movie",
+   "seen": 21,
+   "ok": 18,
+   "raus": 0,
+   "gruende": {},
+   "terms": 21,
+   "imprint": 21
+  },
+  "lecker.de": {
+   "name": "LECKER",
+   "seen": 33,
+   "ok": 16,
+   "raus": 0,
+   "gruende": {},
+   "terms": 33,
+   "imprint": 33
+  },
+  "wir-leben-outdoor.de": {
+   "name": "MSV Medien (Bike&Travel) × BZEN",
+   "seen": 10,
+   "ok": 5,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 10
+  },
+  "game7days.de": {
+   "name": null,
+   "seen": 30,
+   "ok": 26,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
+   "terms": 30,
+   "imprint": 30
+  },
+  "einfach-sparsam.de": {
+   "name": null,
+   "seen": 19,
+   "ok": 11,
+   "raus": 0,
+   "gruende": {},
+   "terms": 14,
+   "imprint": 19
+  },
   "marieclaire.de": {
    "name": "Marie Claire Deutschland",
    "seen": 25,
@@ -74,24 +130,6 @@
    "terms": 0,
    "imprint": 6
   },
-  "lecker.de": {
-   "name": "LECKER",
-   "seen": 32,
-   "ok": 16,
-   "raus": 0,
-   "gruende": {},
-   "terms": 32,
-   "imprint": 32
-  },
-  "einfach-sparsam.de": {
-   "name": null,
-   "seen": 16,
-   "ok": 11,
-   "raus": 0,
-   "gruende": {},
-   "terms": 14,
-   "imprint": 16
-  },
   "playboy.de": {
    "name": "PLAYBOY",
    "seen": 13,
@@ -102,15 +140,6 @@
    },
    "terms": 10,
    "imprint": 13
-  },
-  "wir-leben-outdoor.de": {
-   "name": "MSV Medien (Bike&Travel) × BZEN",
-   "seen": 9,
-   "ok": 5,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 9
   },
   "astrowoche.de": {
    "name": "Astrowoche",
@@ -274,15 +303,6 @@
    "terms": 0,
    "imprint": 90
   },
-  "tvmovie.de": {
-   "name": "TV Movie",
-   "seen": 20,
-   "ok": 18,
-   "raus": 0,
-   "gruende": {},
-   "terms": 20,
-   "imprint": 20
-  },
   "6000gradsolar.de": {
    "name": "6000 Grad Solar",
    "seen": 1,
@@ -379,17 +399,6 @@
    "gruende": {},
    "terms": 4,
    "imprint": 5
-  },
-  "game7days.de": {
-   "name": null,
-   "seen": 28,
-   "ok": 24,
-   "raus": 1,
-   "gruende": {
-    "abgelaufen": 1
-   },
-   "terms": 28,
-   "imprint": 28
   },
   "test.de": {
    "name": "Stiftung Warentest",
@@ -11945,15 +11954,6 @@
    "raus": 0,
    "gruende": {},
    "terms": 0,
-   "imprint": 1
-  },
-  "u2tour.de": {
-   "name": null,
-   "seen": 1,
-   "ok": 0,
-   "raus": 0,
-   "gruende": {},
-   "terms": 1,
    "imprint": 1
   },
   "focus.de": {
