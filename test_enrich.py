@@ -382,5 +382,40 @@ class BackfillDeadlineTest(unittest.TestCase):
         self.assertEqual((e["value_page"], e["deadline"]), (500, "2027-02-01"))
 
 
+class TotalIsNotASinglePrizeTest(unittest.TestCase):
+    """Die Summe aller Preise ist nicht der Wert eines Gewinns."""
+    def test_totals_are_ignored(self):
+        for text in ("Attraktive Gewinne im Gesamtwert von über 200.000 Euro warten auf Sie.",
+                     "Mit Preisen im Wert von 40.000 € sowie einer VIP-Einladung.",
+                     "Es winkt eine Gewinnsumme von 5.000 €.",
+                     "Diese Förderung sind insgesamt 1.800 € Eigenbeitrag."):
+            self.assertIsNone(enrich.money_page(text), text)
+            self.assertIsNone(enrich.money(text), text)
+
+    def test_single_prize_beside_a_total_counts(self):
+        text = "Preise im Gesamtwert von 9.000 €. Hauptgewinn ist eine Reise im Wert von 2.500 €."
+        self.assertEqual(enrich.money_page(text), 2500)
+        self.assertEqual(enrich.money(text), 2500)
+
+    def test_value_each_counts_even_after_insgesamt(self):
+        text = "Insgesamt gibt es zehn Gutscheine im Wert von je 150 €."
+        self.assertEqual(enrich.money_page(text), 150)
+        self.assertEqual(enrich.money(text), 150)
+
+    def test_total_of_a_single_prize_is_its_value(self):
+        text = "Wir verlosen eine Nintendo Switch 2 + The Legend of Zelda. Gesamtwert: 559,98 €"
+        self.assertEqual(enrich.money_page(text), 559)
+        self.assertEqual(enrich.money(text), 559)
+
+    def test_total_of_several_prizes_stays_ignored(self):
+        for text in ("Wir verlosen fünf Wohlfühl-Sets. Gesamtwert: 299,70 €",
+                     "Wir verlosen einen von 70 Gutscheinen. Gesamtwert: 15.000 €"):
+            self.assertIsNone(enrich.money_page(text), text)
+
+    def test_small_total_still_shows_a_small_prize(self):
+        # Ist schon die Summe klein, ist es jeder einzelne Gewinn auch (100-€-Grenze).
+        self.assertEqual(enrich.money("Buchpakete im Gesamtwert von 80 €."), 80)
+
+
 if __name__ == "__main__":
     unittest.main()

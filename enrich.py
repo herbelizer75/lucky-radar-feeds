@@ -208,13 +208,38 @@ def category(text):
     return "Sonstiges"
 
 
+# Summe aller Preise („Gesamtwert“, „Preise im Wert von …“) ist nicht der Wert eines einzelnen Gewinns.
+TOTAL = re.compile(r"gesamt|insgesamt|gewinnsumme|preispool|\b(?:preisen?|gewinne|sachpreisen?)\s+im wert von", re.I)
+EACH = re.compile(r"\bje\b|jeweils|\bà\b", re.I)
+
+
+# „Wir verlosen eine Switch … Gesamtwert: 559 €“: Bei genau einem Gewinn ist die Summe sein Wert.
+ONE_PRIZE = re.compile(r"\bverlos\w+\s+(?:wir\s+)?(?:ein|eine|einen|1)\s+(?!von\b|der\b)", re.I)
+
+
+def is_total(text, start):
+    """Steht vor dem Betrag (im selben Satz), dass es eine Summe ist?"""
+    before = re.split(r"[.!?]\s", text[max(0, start - 60):start])[-1]
+    if not TOTAL.search(before) or EACH.search(before):
+        return False
+    return not ("gesamtwert" in before.lower() and ONE_PRIZE.search(text[max(0, start - 250):start]))
+
+
+def best_value(singles, totals):
+    """Höchster Einzelwert; eine Summe zählt nur, wenn sie selbst klein ist – dann ist es jeder Gewinn auch."""
+    if singles:
+        return max(singles)
+    return max((t for t in totals if t < 100), default=None)
+
+
 def money(text):
-    best = None
-    for m in VALUE.finditer(text or ""):
+    text = text or ""
+    singles, totals = [], []
+    for m in VALUE.finditer(text):
         v = int(re.sub(r"[.\s]", "", m.group(1)))
         if 5 <= v <= 500000 and not (1990 <= v <= 2035 and not re.search(r"€|euro", m.group(0), re.I)):
-            best = max(best or 0, v)
-    return best
+            (totals if is_total(text, m.start(1)) else singles).append(v)
+    return best_value(singles, totals)
 
 
 VALUE_CTX = re.compile(r"(?:gesamtwert|im wert von|wert von|hauptgewinn|preise? (?:im|mit einem) |gewinne? (?:im|mit einem) |gewinnsumme|preispool|insgesamt|gewinnen sie|gewinne? ?:)[^.]{0,60}?(\d{1,3}(?:[.\s]\d{3})+|\d{3,6})(?:,\d{2})?\s?(?:€|euro\b|eur\b)", re.I)
@@ -227,13 +252,15 @@ AMOUNT = re.compile(r"(\d{1,3}(?:\.\d{3})+|\d{2,6})(?:,\d{2})?\s?(?:€|euro\b|e
 
 def money_page(text):
     """Gewinnwert aus Aktions-/Bedingungstext, nur wenn die Zahl im Zusammenhang mit Gewinn/Wert steht (größte Zahl)."""
-    best = None
-    listed = [m for part in VALUE_LIST.findall(text or "") for m in AMOUNT.finditer(part)]
-    for m in [*VALUE_CTX.finditer(text or ""), *listed]:
+    text = text or ""
+    found = [(text, m) for m in VALUE_CTX.finditer(text)]
+    found += [(part, m) for part in VALUE_LIST.findall(text) for m in AMOUNT.finditer(part)]
+    singles, totals = [], []
+    for source, m in found:
         v = int(re.sub(r"[.\s]", "", m.group(1)))
         if 50 <= v <= 500000:
-            best = max(best or 0, v)
-    return best
+            (totals if is_total(source, m.start(1)) else singles).append(v)
+    return best_value(singles, totals)
 
 
 COUNT2 = re.compile(r"\b(\d{1,4})\s+(?:[\w-]+\s)?(?:gewinne|tagespreise|preise|reisegewinne|traumreisen|reisen|gewinnchancen|gutscheine|sachpreise)\b", re.I)
@@ -695,7 +722,7 @@ def order_todo(cands, cache):
     return fresh + retry
 
 
-BF_VERSION = 8  # 2: Formular, Rhythmus, „Nur für Kunden“ aus Aktionsseite und Bedingungen; 8: Wert(e)/Frist der Verlagsseiten
+BF_VERSION = 9  # 2: Formular, Rhythmus, „Nur für Kunden“ aus Aktionsseite und Bedingungen; 8: Wert(e)/Frist der Verlagsseiten; 9: Gesamtwert zählt nicht als Einzelgewinn
 
 
 def backfill(cache, budget, deadline_ts):
