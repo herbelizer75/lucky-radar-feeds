@@ -1,13 +1,714 @@
 {
 "schema": 1,
-"updated": "2026-12-24T10:34:34Z",
-"count": 2626,
+"updated": "2026-12-24T10:53:48Z",
+"count": 2637,
 "urteile": {
-"ok": 1451,
-"raus": 740,
+"ok": 1460,
+"raus": 742,
 "unklar": 435
 },
 "cards": [
+{
+"link": "https://braut.de/weihnachtsgewinnspiel-gewinne-eines-von-drei-paar-tickets-fuer-die-hochzeitstage-messen/",
+"source": "Veranstalter-Beobachtung",
+"first_seen": "2026-12-24T10:53:48Z",
+"title": "Weihnachtsgewinnspiel: Gewinne eines von drei Paar-Tickets für die HOCHZEITSTAGE Messen!",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://braut.de/weihnachtsgewinnspiel-gewinne-eines-von-drei-paar-tickets-fuer-die-hochzeitstage-messen/",
+"terms_url": null,
+"domain": "braut.de",
+"page_title": "Weihnachtsgewinnspiel: Gewinne eines von drei Paar-Tickets für die HOCHZEITSTAGE Messen! - Heiraten mit braut.de",
+"prize": "Weihnachtsgewinnspiel: Gewinne eines von drei Paar-Tickets für die HOCHZEITSTAGE Messen!",
+"cat": "Kultur & Events",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": null,
+"method": "webformular",
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [],
+"read": [
+"https://braut.de/weihnachtsgewinnspiel-gewinne-eines-von-drei-paar-tickets-fuer-die-hochzeitstage-messen/"
+],
+"errors": [],
+"checked": "2026-12-24T10:55Z",
+"org_memory": {
+"gesehen": 9,
+"ok": 3,
+"raus": 0
+}
+},
+{
+"link": "https://braut.de/ostergewinnspiel-2026-traumtage-auf-ruegen-gewinne-einen-exklusiven-aufenthalt-fuer-zwei-im-cliff-hotel-ruegen/",
+"source": "Veranstalter-Beobachtung",
+"first_seen": "2026-12-24T10:53:48Z",
+"title": "Ostergewinnspiel 2026: Traumtage auf Rügen – Gewinne einen exklusiven Aufenthalt für zwei im Cliff Hotel Rügen!",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://braut.de/ostergewinnspiel-2026-traumtage-auf-ruegen-gewinne-einen-exklusiven-aufenthalt-fuer-zwei-im-cliff-hotel-ruegen/",
+"terms_url": null,
+"domain": "braut.de",
+"page_title": "Ostergewinnspiel 2026: Traumtage auf Rügen – … | braut.de",
+"prize": "Ostergewinnspiel 2026: Traumtage auf Rügen – Gewinne einen exklusiven Aufenthalt für zwei im Cliff Hotel Rügen!",
+"cat": "Reisen, Urlaub & Hotel",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": null,
+"method": "webformular",
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [],
+"read": [
+"https://braut.de/ostergewinnspiel-2026-traumtage-auf-ruegen-gewinne-einen-exklusiven-aufenthalt-fuer-zwei-im-cliff-hotel-ruegen/"
+],
+"errors": [],
+"checked": "2026-12-24T10:55Z",
+"org_memory": {
+"gesehen": 9,
+"ok": 3,
+"raus": 0
+}
+},
+{
+"link": "https://braut.de/ostergewinnspiel-2026-gewinne-einen-gutschein-fuer-eure-hochzeitspapeterie-von-wunderkarten/",
+"source": "Veranstalter-Beobachtung",
+"first_seen": "2026-12-24T10:53:48Z",
+"title": "Ostergewinnspiel 2026: Gewinne einen Gutschein für eure Hochzeitspapeterie von wunderkarten!",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://braut.de/ostergewinnspiel-2026-gewinne-einen-gutschein-fuer-eure-hochzeitspapeterie-von-wunderkarten/",
+"terms_url": null,
+"domain": "braut.de",
+"page_title": "Ostergewinnspiel 2026: Gewinne einen … | braut.de",
+"prize": "Ostergewinnspiel 2026: Gewinne einen Gutschein für eure Hochzeitspapeterie von wunderkarten!",
+"cat": "Einkaufsgutscheine",
+"value": 150,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": null,
+"method": "webformular",
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [],
+"read": [
+"https://braut.de/ostergewinnspiel-2026-gewinne-einen-gutschein-fuer-eure-hochzeitspapeterie-von-wunderkarten/"
+],
+"errors": [],
+"checked": "2026-12-24T10:55Z",
+"org_memory": {
+"gesehen": 9,
+"ok": 3,
+"raus": 0
+}
+},
+{
+"link": "https://braut.de/ostergewinnspiel-2026-liebe-geht-durch-den-magen-gewinne-mediterranen-hochzeitsgenuss-fuer-zwei/",
+"source": "Veranstalter-Beobachtung",
+"first_seen": "2026-12-24T10:53:48Z",
+"title": "Ostergewinnspiel 2026: Liebe geht durch den Magen: Gewinne mediterranen Hochzeitsgenuss für zwei!",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://braut.de/ostergewinnspiel-2026-liebe-geht-durch-den-magen-gewinne-mediterranen-hochzeitsgenuss-fuer-zwei/",
+"terms_url": null,
+"domain": "braut.de",
+"page_title": "Ostergewinnspiel 2026: Liebe geht durch den … | braut.de",
+"prize": "Ostergewinnspiel 2026: Liebe geht durch den Magen: Gewinne mediterranen Hochzeitsgenuss für zwei!",
+"cat": "Kulinarik & Restaurants",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": null,
+"method": "webformular",
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [],
+"read": [
+"https://braut.de/ostergewinnspiel-2026-liebe-geht-durch-den-magen-gewinne-mediterranen-hochzeitsgenuss-fuer-zwei/"
+],
+"errors": [],
+"checked": "2026-12-24T10:55Z",
+"org_memory": {
+"gesehen": 9,
+"ok": 3,
+"raus": 0
+}
+},
+{
+"link": "https://www.einfach-sparsam.de/gewinnspiele/adventskalender-gewinnspiele",
+"source": "Veranstalter-Beobachtung",
+"first_seen": "2026-12-24T10:53:48Z",
+"title": "Adventskalender 2026 Adventskalender-Gewinnspiele 2026",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.einfach-sparsam.de/gewinnspiele/adventskalender-gewinnspiele",
+"terms_url": null,
+"domain": "einfach-sparsam.de",
+"page_title": "Adventskalender Gewinnspiele 2026 - aktuell & mit Lösungen",
+"prize": "Adventskalender 2026 Adventskalender-Gewinnspiele 2026",
+"cat": "Sonstiges",
+"value": 180000,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2026-12-26",
+"method": "post",
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "täglich",
+"freq_satz": "Alle Gewinnspiele . 🎄 Adventskalender 2026 Tägliche Teilnahme Wöchentliche Teilnahme Monatliche Teilnahme 🐷 Einfach-Sparsam Gewinnspiele 💰 Bezahlte Umfragen Anleitung zum Prämienshop 🛒 Produktkauf-Gewinnspiele.",
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"post (Aktionsseite): Postkarten / Zeitschriften / Telefon Gewinnspiel .",
+"Frist: Zaphira Games: Zaphira Games verlost 5.000 € Cash und Preise im Wert von 21.000 € . endet am 26.12."
+],
+"read": [
+"https://www.einfach-sparsam.de/gewinnspiele/adventskalender-gewinnspiele"
+],
+"errors": [],
+"checked": "2026-12-24T10:55Z",
+"org_memory": {
+"gesehen": 16,
+"ok": 11,
+"raus": 0
+}
+},
+{
+"link": "https://www.playboy.de/gewinnspiele/jetzt-mitmachen-und-die-neue-ultima-25-aktiv-2-von-teufel-gewinnen",
+"source": "Veranstalter-Beobachtung",
+"first_seen": "2026-12-24T10:53:48Z",
+"title": "Jetzt mitmachen und die neue ULTIMA 25 AKTIV 2 von Teufel gewinnen!",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.playboy.de/gewinnspiele/jetzt-mitmachen-und-die-neue-ultima-25-aktiv-2-von-teufel-gewinnen",
+"terms_url": "https://www.playboy.de/gewinnspiele/jetzt-mitmachen-und-die-neue-ultima-25-aktiv-2-von-teufel-gewinnen",
+"domain": "playboy.de",
+"page_title": "Weihnachts-Special: Jetzt mitmachen und die neue ULTIMA 25 AKTIV 2 von Teufel gewinnen! | Playboy",
+"prize": "Jetzt mitmachen und die neue ULTIMA 25 AKTIV 2 von Teufel",
+"cat": "Sonstiges",
+"value": 40000,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2026-12-24",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"anrede",
+"vorname",
+"nachname",
+"strasse",
+"plz",
+"ort",
+"land",
+"email"
+],
+"pflicht": 9,
+"checkboxen": [
+{
+"text": "Ihre Einwilligung ist jederzeit mit Wirkung für die Zukunft widerruflich per E-Mail an",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.playboy.de/antibot",
+"form_id": "webform-submission-2612-weihnachten-teufel-paragraph-18979-add-form",
+"aufwand": "hoch"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"post (Bedingungen): Alternativ können Sie mit gleichen Gewinnchancen schriftlich ohne die Erteilung von Einwilligungen oder der Newsletter-Bestellung an dem Gewinnspiel teilnehmen, indem Sie eine Postkarte mit dem Stichwort „Weihnachten-Te…",
+"email (Bedingungen): Ihre Einwilligung ist jederzeit mit Wirkung für die Zukunft widerruflich per E-Mail an datenschutz@kouneli-media.de , an die in unserem Impressum angegebenen Kontaktdaten oder über den Abmeldelink in der E-Mail.",
+"Frist: Teilnahmeschluss ist der 24.12.2026."
+],
+"read": [
+"https://www.playboy.de/gewinnspiele/jetzt-mitmachen-und-die-neue-ultima-25-aktiv-2-von-teufel-gewinnen"
+],
+"errors": [],
+"checked": "2026-12-24T10:55Z",
+"org_memory": {
+"gesehen": 13,
+"ok": 8,
+"raus": 2
+}
+},
+{
+"link": "https://www.playboy.de/stories/gewinnspiel-20-jahre-traumatica",
+"source": "Veranstalter-Beobachtung",
+"first_seen": "2026-12-24T10:53:48Z",
+"title": "Nichts für schwache Nerven: Wir verlosen 2 x 2 Tickets für TRAUMATICA 2026",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "raus",
+"why": [
+"abgelaufen"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://www.playboy.de/stories/gewinnspiel-20-jahre-traumatica",
+"terms_url": null,
+"domain": "playboy.de",
+"page_title": "TRAUMATICA 2026: Tickets mit Anreise und Hotel gewinnen | Playboy",
+"prize": "Nichts für schwache Nerven: Wir verlosen 2 x 2 Tickets für TRAUMATICA 2026",
+"cat": "Kultur & Events",
+"value": 40000,
+"count": 2,
+"about": null,
+"ort": null,
+"deadline": "2026-09-21",
+"method": null,
+"minAge": 18,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Leider ist das Gewinnspiel bereits seit dem 21.09.2026 beendet."
+],
+"read": [
+"https://www.playboy.de/stories/gewinnspiel-20-jahre-traumatica"
+],
+"errors": [],
+"checked": "2026-12-24T10:55Z",
+"org_memory": {
+"gesehen": 13,
+"ok": 8,
+"raus": 2
+}
+},
+{
+"link": "https://www.playboy.de/wiesn2026-gewinnspiel",
+"source": "Veranstalter-Beobachtung",
+"first_seen": "2026-12-24T10:53:48Z",
+"title": "Oktoberfest-Gewinnspiel: Mitmachen und Wiesn-Tisch ergattern!",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.playboy.de/wiesn2026-gewinnspiel",
+"terms_url": null,
+"domain": "playboy.de",
+"page_title": "Oktoberfest-Gewinnspiel: Jetzt Wiesn-Tisch im Hofbräu-Festzelt ergattern! | Playboy",
+"prize": "Mitmachen und Wiesn-Tisch ergattern!",
+"cat": "Familienerlebnisse",
+"value": 40000,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": null,
+"method": "webformular",
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"email (Aktionsseite): Die Anmeldung können Sie jederzeit widerrufen per E-Mail an datenschutz@kouneli.de , über den Abmeldelink in der E-Mail oder die in unserem Impressum angegebenen Kontaktdaten."
+],
+"read": [
+"https://www.playboy.de/wiesn2026-gewinnspiel"
+],
+"errors": [],
+"checked": "2026-12-24T10:55Z",
+"org_memory": {
+"gesehen": 13,
+"ok": 8,
+"raus": 2
+}
+},
+{
+"link": "https://www.playboy.de/EMS-gewinnspiel",
+"source": "Veranstalter-Beobachtung",
+"first_seen": "2026-12-24T10:53:48Z",
+"title": "Sport unter Strom: Gewinnen Sie einen EMS-Anzug!",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "raus",
+"why": [
+"abgelaufen"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://www.playboy.de/EMS-gewinnspiel",
+"terms_url": null,
+"domain": "playboy.de",
+"page_title": "EMS-Anzug gewinnen: hier teilnehmen! | Playboy",
+"prize": "Sport unter Strom: Gewinnen Sie einen EMS-Anzug!",
+"cat": "Sonstiges",
+"value": 40000,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2026-05-06",
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Leider ist das Gewinnspiel bereits seit dem 06.05.2026 beendet."
+],
+"read": [
+"https://www.playboy.de/EMS-gewinnspiel"
+],
+"errors": [],
+"checked": "2026-12-24T10:55Z",
+"org_memory": {
+"gesehen": 13,
+"ok": 8,
+"raus": 2
+}
+},
+{
+"link": "https://www.wir-leben-outdoor.de/adventskalender/",
+"source": "Veranstalter-Beobachtung",
+"first_seen": "2026-12-24T10:53:48Z",
+"title": "Zu den Türchen!",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.wir-leben-outdoor.de/adventskalender/",
+"terms_url": null,
+"domain": "wir-leben-outdoor.de",
+"page_title": "MSV Medien Online-Adventskalender",
+"prize": "Zu den Türchen!",
+"cat": "Sonstiges",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": null,
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [],
+"read": [
+"https://www.wir-leben-outdoor.de/adventskalender/"
+],
+"errors": [],
+"checked": "2026-12-24T10:55Z",
+"org_memory": {
+"gesehen": 9,
+"ok": 5,
+"raus": 0
+}
+},
+{
+"link": "https://www.wir-leben-outdoor.de/adventskalender-reisen/",
+"source": "Veranstalter-Beobachtung",
+"first_seen": "2026-12-24T10:53:48Z",
+"title": "Zu den Türchen!",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.wir-leben-outdoor.de/adventskalender/",
+"terms_url": null,
+"domain": "wir-leben-outdoor.de",
+"page_title": "MSV Medien Online-Adventskalender",
+"prize": "Zu den Türchen!",
+"cat": "Sonstiges",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": null,
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [],
+"read": [
+"https://www.wir-leben-outdoor.de/adventskalender/"
+],
+"errors": [],
+"checked": "2026-12-24T10:55Z",
+"org_memory": {
+"gesehen": 9,
+"ok": 5,
+"raus": 0
+}
+},
 {
 "link": "https://www.astrowoche.de/gewinnspiele/gewinne-aufenthalt-im-europa-park-erlebnis-resort",
 "source": "Veranstalter-Beobachtung",
@@ -15,7 +716,8 @@
 "title": "Gewinne Aufenthalt im Europa-Park Erlebnis-Resort",
 "summary": "",
 "also": [
-"https://www.cosmopolitan.de/gewinnspiele/gewinne-aufenthalt-im-europa-park-erlebnis-resort"
+"https://www.cosmopolitan.de/gewinnspiele/gewinne-aufenthalt-im-europa-park-erlebnis-resort",
+"https://www.autozeitung.de/gewinnspiele/gewinne-aufenthalt-im-europa-park-erlebnis-resort"
 ],
 "flags": [],
 "topic_drop": null,
@@ -8699,7 +9401,8 @@
 "summary": "",
 "also": [
 "https://www.astrowoche.de/gewinnspiele/gewinne-die-neue-panini-fifa-365-axl-kollektion",
-"https://www.cosmopolitan.de/gewinnspiele/gewinne-die-neue-panini-fifa-365-axl-kollektion"
+"https://www.cosmopolitan.de/gewinnspiele/gewinne-die-neue-panini-fifa-365-axl-kollektion",
+"https://www.autozeitung.de/gewinnspiele/gewinne-die-neue-panini-fifa-365-axl-kollektion"
 ],
 "flags": [],
 "topic_drop": null,
@@ -23305,7 +24008,7 @@
 ],
 "checked": "2026-12-20T17:21Z",
 "org_memory": {
-"gesehen": 5,
+"gesehen": 9,
 "ok": 3,
 "raus": 0
 }
@@ -23370,7 +24073,7 @@
 ],
 "checked": "2026-12-20T17:21Z",
 "org_memory": {
-"gesehen": 5,
+"gesehen": 9,
 "ok": 3,
 "raus": 0
 }
@@ -23517,7 +24220,7 @@
 "errors": [],
 "checked": "2026-12-20T12:12Z",
 "org_memory": {
-"gesehen": 15,
+"gesehen": 16,
 "ok": 11,
 "raus": 0
 }
@@ -45864,9 +46567,9 @@
 "errors": [],
 "checked": "2026-12-18T19:53Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 13,
 "ok": 8,
-"raus": 0
+"raus": 2
 }
 },
 {
@@ -60244,7 +60947,7 @@
 "errors": [],
 "checked": "2026-12-18T12:50Z",
 "org_memory": {
-"gesehen": 7,
+"gesehen": 9,
 "ok": 5,
 "raus": 0
 }
@@ -60734,9 +61437,9 @@
 "errors": [],
 "checked": "2026-12-18T12:50Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 13,
 "ok": 8,
-"raus": 0
+"raus": 2
 }
 },
 {
@@ -60828,9 +61531,9 @@
 "errors": [],
 "checked": "2026-12-18T12:50Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 13,
 "ok": 8,
-"raus": 0
+"raus": 2
 }
 },
 {
@@ -72463,9 +73166,9 @@
 "errors": [],
 "checked": "2026-12-18T05:26Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 13,
 "ok": 8,
-"raus": 0
+"raus": 2
 }
 },
 {
@@ -100908,7 +101611,7 @@
 ],
 "checked": "2026-12-17T09:48Z",
 "org_memory": {
-"gesehen": 5,
+"gesehen": 9,
 "ok": 3,
 "raus": 0
 }
@@ -101785,7 +102488,7 @@
 ],
 "checked": "2026-12-17T09:48Z",
 "org_memory": {
-"gesehen": 5,
+"gesehen": 9,
 "ok": 3,
 "raus": 0
 }
@@ -105730,9 +106433,9 @@
 "errors": [],
 "checked": "2026-12-17T09:52Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 13,
 "ok": 8,
-"raus": 0
+"raus": 2
 }
 },
 {
@@ -106130,9 +106833,9 @@
 "errors": [],
 "checked": "2026-12-17T09:52Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 13,
 "ok": 8,
-"raus": 0
+"raus": 2
 }
 },
 {
@@ -106485,9 +107188,9 @@
 "errors": [],
 "checked": "2026-12-17T09:52Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 13,
 "ok": 8,
-"raus": 0
+"raus": 2
 }
 },
 {
@@ -124214,9 +124917,9 @@
 "errors": [],
 "checked": "2026-12-16T19:29Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 13,
 "ok": 8,
-"raus": 0
+"raus": 2
 }
 },
 {
@@ -142536,7 +143239,7 @@
 "errors": [],
 "checked": "2026-12-16T11:08Z",
 "org_memory": {
-"gesehen": 7,
+"gesehen": 9,
 "ok": 5,
 "raus": 0
 }
@@ -143285,7 +143988,7 @@
 "errors": [],
 "checked": "2026-12-16T11:09Z",
 "org_memory": {
-"gesehen": 7,
+"gesehen": 9,
 "ok": 5,
 "raus": 0
 }
@@ -143465,7 +144168,7 @@
 "errors": [],
 "checked": "2026-12-16T11:09Z",
 "org_memory": {
-"gesehen": 7,
+"gesehen": 9,
 "ok": 5,
 "raus": 0
 }
@@ -143854,7 +144557,7 @@
 "errors": [],
 "checked": "2026-12-16T11:09Z",
 "org_memory": {
-"gesehen": 7,
+"gesehen": 9,
 "ok": 5,
 "raus": 0
 }
@@ -144199,7 +144902,7 @@
 "errors": [],
 "checked": "2026-12-16T11:09Z",
 "org_memory": {
-"gesehen": 7,
+"gesehen": 9,
 "ok": 5,
 "raus": 0
 }
@@ -152760,7 +153463,7 @@
 "errors": [],
 "checked": "2026-12-16T10:45Z",
 "org_memory": {
-"gesehen": 5,
+"gesehen": 9,
 "ok": 3,
 "raus": 0
 }
@@ -172324,9 +173027,9 @@
 "errors": [],
 "checked": "2026-12-15T15:25Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 13,
 "ok": 8,
-"raus": 0
+"raus": 2
 }
 },
 {
@@ -176216,7 +176919,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 15,
+"gesehen": 16,
 "ok": 11,
 "raus": 0
 }
@@ -176308,7 +177011,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 15,
+"gesehen": 16,
 "ok": 11,
 "raus": 0
 }
@@ -176400,7 +177103,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 15,
+"gesehen": 16,
 "ok": 11,
 "raus": 0
 }
@@ -176492,7 +177195,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 15,
+"gesehen": 16,
 "ok": 11,
 "raus": 0
 }
@@ -176584,7 +177287,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 15,
+"gesehen": 16,
 "ok": 11,
 "raus": 0
 }
@@ -176676,7 +177379,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 15,
+"gesehen": 16,
 "ok": 11,
 "raus": 0
 }
@@ -179130,8 +179833,8 @@
 "ort",
 "land",
 "email",
-"text",
-"telefon"
+"telefon",
+"text"
 ],
 "pflicht": 9,
 "checkboxen": [
@@ -180992,7 +181695,7 @@
 "errors": [],
 "checked": "2026-12-13T11:00Z",
 "org_memory": {
-"gesehen": 7,
+"gesehen": 9,
 "ok": 5,
 "raus": 0
 }
@@ -193212,7 +193915,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 15,
+"gesehen": 16,
 "ok": 11,
 "raus": 0
 }
@@ -193304,7 +194007,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 15,
+"gesehen": 16,
 "ok": 11,
 "raus": 0
 }
@@ -193396,7 +194099,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 15,
+"gesehen": 16,
 "ok": 11,
 "raus": 0
 }
@@ -193488,7 +194191,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 15,
+"gesehen": 16,
 "ok": 11,
 "raus": 0
 }
@@ -193580,7 +194283,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 15,
+"gesehen": 16,
 "ok": 11,
 "raus": 0
 }
@@ -193672,7 +194375,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 15,
+"gesehen": 16,
 "ok": 11,
 "raus": 0
 }
@@ -194839,7 +195542,7 @@
 "errors": [],
 "checked": "2026-12-14T00:57Z",
 "org_memory": {
-"gesehen": 15,
+"gesehen": 16,
 "ok": 11,
 "raus": 0
 }
@@ -194935,7 +195638,7 @@
 "errors": [],
 "checked": "2026-12-14T00:57Z",
 "org_memory": {
-"gesehen": 15,
+"gesehen": 16,
 "ok": 11,
 "raus": 0
 }

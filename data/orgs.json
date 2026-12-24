@@ -1,6 +1,44 @@
 {
- "updated": "2026-12-24T10:34:34Z",
+ "updated": "2026-12-24T10:53:48Z",
  "orgs": {
+  "braut.de": {
+   "name": "braut.de",
+   "seen": 9,
+   "ok": 3,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 9
+  },
+  "einfach-sparsam.de": {
+   "name": null,
+   "seen": 16,
+   "ok": 11,
+   "raus": 0,
+   "gruende": {},
+   "terms": 14,
+   "imprint": 16
+  },
+  "playboy.de": {
+   "name": "PLAYBOY",
+   "seen": 13,
+   "ok": 8,
+   "raus": 2,
+   "gruende": {
+    "abgelaufen": 2
+   },
+   "terms": 10,
+   "imprint": 13
+  },
+  "wir-leben-outdoor.de": {
+   "name": "MSV Medien (Bike&Travel) × BZEN",
+   "seen": 9,
+   "ok": 5,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 9
+  },
   "astrowoche.de": {
    "name": "Astrowoche",
    "seen": 23,
@@ -1099,24 +1137,6 @@
    "gruende": {},
    "terms": 0,
    "imprint": 2
-  },
-  "braut.de": {
-   "name": "braut.de",
-   "seen": 5,
-   "ok": 3,
-   "raus": 0,
-   "gruende": {},
-   "terms": 1,
-   "imprint": 5
-  },
-  "einfach-sparsam.de": {
-   "name": null,
-   "seen": 15,
-   "ok": 11,
-   "raus": 0,
-   "gruende": {},
-   "terms": 14,
-   "imprint": 15
   },
   "motorradonline.de": {
    "name": "Motor Presse Stuttgart (MOTORRAD Online)",
@@ -2264,15 +2284,6 @@
    "terms": 0,
    "imprint": 1
   },
-  "playboy.de": {
-   "name": "PLAYBOY",
-   "seen": 9,
-   "ok": 8,
-   "raus": 0,
-   "gruende": {},
-   "terms": 9,
-   "imprint": 9
-  },
   "sportbild.de": {
    "name": "SPORT BILD",
    "seen": 5,
@@ -2918,15 +2929,6 @@
    "gruende": {},
    "terms": 0,
    "imprint": 1
-  },
-  "wir-leben-outdoor.de": {
-   "name": "MSV Medien (Bike&Travel) × BZEN",
-   "seen": 7,
-   "ok": 5,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 7
   },
   "seinerzeit-berlin.com": {
    "name": "SEINERZEIT (Juwelier Seinerzeit)",
