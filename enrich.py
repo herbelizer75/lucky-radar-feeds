@@ -20,6 +20,7 @@ import re
 import sys
 import threading
 import time
+import zlib
 import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -70,6 +71,18 @@ def is_aggregator(url):
     return any(h == a or h.endswith("." + a) for a in AGGREGATORS)
 
 
+def unpack(raw, encoding):
+    """Komprimierte Antworten auspacken – manche Verlage liefern gzip, obwohl niemand darum gebeten hat."""
+    if raw[:2] == b"\x1f\x8b":
+        return zlib.decompressobj(31).decompress(raw, MAX_BYTES)
+    if encoding.strip().lower() == "deflate":
+        try:
+            return zlib.decompressobj().decompress(raw, MAX_BYTES)
+        except zlib.error:
+            return raw
+    return raw
+
+
 def get(url):
     """GET mit Höflichkeitsabstand je Host. Rückgabe (endgültige URL, HTML) oder (None, Fehlertext)."""
     h = host(url)
@@ -85,7 +98,7 @@ def get(url):
                 ctype = r.headers.get("Content-Type", "")
                 if "html" not in ctype and "text" not in ctype:
                     return None, f"kein HTML ({ctype[:40]})"
-                raw = r.read(MAX_BYTES)
+                raw = unpack(r.read(MAX_BYTES), r.headers.get("Content-Encoding", ""))
                 cs = r.headers.get_content_charset() or "utf-8"
                 return r.geturl(), raw.decode(cs, "replace")
         except urllib.error.HTTPError as e:
@@ -407,7 +420,7 @@ def has_link(page, rx):
 # ---------- Prüfung eines Eintrags ----------
 def check(item, today):
     seen_day = datetime.fromisoformat(item["first_seen"].replace("Z", "+00:00")).date()
-    res = {"checked": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "read": [], "errors": []}
+    res = {"checked": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "read": [], "errors": [], "gz": 1}
     agg_url, agg_page = get(item["link"])
     if not agg_url:
         res["errors"].append(f"Fundstelle: {agg_page}")
@@ -498,6 +511,9 @@ def check(item, today):
 WEAK_NOTE = "Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
 
 
+NEWS_NOTE = "Newsletter/Werbeeinwilligung evtl. Pflicht"
+
+
 def weak_ok(d, ev, st, warn, de_ok, free_ok):
     """„ok (schwach)“: Veranstalterseite gelesen, https, Impressum, Teilnahme aus Deutschland belegt oder .de-Domain,
     kein Warnsignal und nirgends ein Hinweis auf Kauf, Konto, Social Media oder Telefon. Nur die ausdrückliche
@@ -546,7 +562,7 @@ def verdict(item, d, today):
     if "phone_req" in ev or d.get("phone_field"):
         warn.append("Telefonnummer evtl. Pflicht")
     if strong("news_req") or st.get("news") == "ja":
-        warn.append("Newsletter/Werbeeinwilligung evtl. Pflicht")
+        warn.append(NEWS_NOTE)
     if "third" in ev:
         warn.append("Datenweitergabe an Dritte zu Werbezwecken")
     if st.get("weg") == "Kommentar":
@@ -555,9 +571,12 @@ def verdict(item, d, today):
         return "raus", hard, warn
     de_ok = st.get("de") == "ja" or "de" in ev
     free_ok = kauf.startswith("ohne") or "free" in ev or st.get("free")
-    if d.get("org_url") and de_ok and free_ok and not warn and st.get("konto") != "unklar":
+    # Der Newsletter des Veranstalters allein ist nur ein Hinweis (2026-12-24); mit Partnern/Sponsoren bleibt er ein Prüfgrund.
+    partner_news = bool(re.search(r"(?i)partner|sponsor|dritt", ev.get("news_req", {}).get("satz", "")))
+    blocking = [w for w in warn if w != NEWS_NOTE or partner_news]
+    if d.get("org_url") and de_ok and free_ok and not blocking and st.get("konto") != "unklar":
         return "ok", [], warn
-    if weak_ok(d, ev, st, warn, de_ok, free_ok):
+    if weak_ok(d, ev, st, blocking, de_ok, free_ok):
         return "ok", [WEAK_NOTE], warn
     why = []
     if not d.get("org_url"):
@@ -651,6 +670,9 @@ def order_todo(cands, cache):
     fresh = [c for c in cands if c["link"] not in cache]
     retry = [c for c in cands if c["link"] in cache and cache[c["link"]].get("errors") and not cache[c["link"]].get("read")
              and cache[c["link"]].get("tries", 1) < 3]
+    # Einmalig neu lesen: Vor dem Auspacken (gz) kamen komprimierte Seiten als Zeichensalat an.
+    retry += [c for c in cands if (d := cache.get(c["link"])) and not d.get("gz") and d.get("org_url")
+              and not (d.get("title_org") or d.get("imprint") or d.get("privacy")) and c not in retry]
     # stabil sortieren: erst nach Aktualität (neueste zuerst), dann nach Frist (früheste zuerst, ohne Frist ans Ende)
     fresh.sort(key=lambda c: c["first_seen"], reverse=True)
     fresh.sort(key=lambda c: c.get("deadline") or "9999-12-31")
