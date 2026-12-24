@@ -1,6 +1,247 @@
 {
- "updated": "2026-12-24T01:26:58Z",
+ "updated": "2026-12-24T09:57:02Z",
  "orgs": {
+  "abendzeitung-muenchen.de": {
+   "name": "Abendzeitung München",
+   "seen": 15,
+   "ok": 12,
+   "raus": 2,
+   "gruende": {
+    "abgelaufen": 1,
+    "Konto nötig": 1
+   },
+   "terms": 1,
+   "imprint": 15
+  },
+  "moviebreak.de": {
+   "name": "Moviebreak",
+   "seen": 27,
+   "ok": 1,
+   "raus": 26,
+   "gruende": {
+    "Konto nötig": 20,
+    "abgelaufen": 7
+   },
+   "terms": 0,
+   "imprint": 27
+  },
+  "hallo-muenchen.de": {
+   "name": "Hallo München",
+   "seen": 16,
+   "ok": 2,
+   "raus": 4,
+   "gruende": {
+    "abgelaufen": 4
+   },
+   "terms": 0,
+   "imprint": 16
+  },
+  "carsformovies.de": {
+   "name": "CarsForMovies",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Konto nötig": 1,
+    "Aufwand zu groß": 1,
+    "Social Media": 1
+   },
+   "terms": 1,
+   "imprint": 1
+  },
+  "vattenfall.de": {
+   "name": "Vattenfall",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Nur für Kunden": 1
+   },
+   "terms": 0,
+   "imprint": 1
+  },
+  "easydealz.de": {
+   "name": "EasyDealz",
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "film-rezensionen.de": {
+   "name": "film-rezensionen.de",
+   "seen": 4,
+   "ok": 2,
+   "raus": 2,
+   "gruende": {
+    "abgelaufen": 2
+   },
+   "terms": 0,
+   "imprint": 4
+  },
+  "berchtesgadener-anzeiger.de": {
+   "name": "Berchtesgadener Anzeiger",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Aufwand zu groß": 1
+   },
+   "terms": 0,
+   "imprint": 1
+  },
+  "derhund.de": {
+   "name": "DER HUND",
+   "seen": 6,
+   "ok": 2,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 6
+  },
+  "wochenblatt-reporter.de": {
+   "name": "OIE",
+   "seen": 12,
+   "ok": 2,
+   "raus": 3,
+   "gruende": {
+    "Social Media": 2,
+    "Kauf nötig": 1
+   },
+   "terms": 0,
+   "imprint": 12
+  },
+  "kaufland.de": {
+   "name": "Kaufland",
+   "seen": 8,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Aufwand zu groß": 1
+   },
+   "terms": 6,
+   "imprint": 8
+  },
+  "familyflair.de": {
+   "name": "familyflair",
+   "seen": 4,
+   "ok": 2,
+   "raus": 1,
+   "gruende": {
+    "beendet": 1
+   },
+   "terms": 4,
+   "imprint": 4
+  },
+  "schwaebisch-hall.de": {
+   "name": "Wohnglück",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "hitchecker.de": {
+   "name": "hitchecker",
+   "seen": 90,
+   "ok": 62,
+   "raus": 28,
+   "gruende": {
+    "abgelaufen": 28
+   },
+   "terms": 0,
+   "imprint": 90
+  },
+  "tvmovie.de": {
+   "name": "TV Movie",
+   "seen": 20,
+   "ok": 18,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 0
+  },
+  "6000gradsolar.de": {
+   "name": "6000 Grad Solar",
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "telegram.me": {
+   "name": "Mein-Deal.com",
+   "seen": 2,
+   "ok": 0,
+   "raus": 2,
+   "gruende": {
+    "Konto nötig": 2
+   },
+   "terms": 0,
+   "imprint": 0
+  },
+  "heidelberg24.de": {
+   "name": "Absolut Fussball",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "cityguide-rhein-neckar.de": {
+   "name": "CityGuide Rhein-Neckar",
+   "seen": 16,
+   "ok": 9,
+   "raus": 7,
+   "gruende": {
+    "abgelaufen": 7
+   },
+   "terms": 0,
+   "imprint": 16
+  },
+  "sinalco-advent.de": {
+   "name": "Deutsche Sinalco GmbH Markengetränke & Co. KG",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "drk-jena.de": {
+   "name": "DRK Jena",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Konto nötig": 1,
+    "Social Media": 1
+   },
+   "terms": 1,
+   "imprint": 1
+  },
+  "gewinnspiel-lv.de": {
+   "name": "Landwirtschaftsverlag GmbH (top agrar)",
+   "seen": 2,
+   "ok": 2,
+   "raus": 0,
+   "gruende": {},
+   "terms": 2,
+   "imprint": 2
+  },
+  "cerealkillerz.org": {
+   "name": "Cerealkillerz",
+   "seen": 4,
+   "ok": 4,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 4
+  },
   "outdoor-magazin.com": {
    "name": null,
    "seen": 39,
@@ -32,18 +273,6 @@
    "terms": 0,
    "imprint": 104
   },
-  "wochenblatt-reporter.de": {
-   "name": "Wochenblatt Reporter",
-   "seen": 11,
-   "ok": 1,
-   "raus": 3,
-   "gruende": {
-    "Social Media": 2,
-    "Kauf nötig": 1
-   },
-   "terms": 0,
-   "imprint": 11
-  },
   "game7days.de": {
    "name": null,
    "seen": 28,
@@ -73,15 +302,6 @@
    "terms": 0,
    "imprint": 0
   },
-  "tvmovie.de": {
-   "name": "TV Movie",
-   "seen": 19,
-   "ok": 17,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 0
-  },
   "teekanne.de": {
    "name": "TEEKANNE",
    "seen": 2,
@@ -90,17 +310,6 @@
    "gruende": {},
    "terms": 2,
    "imprint": 2
-  },
-  "kaufland.de": {
-   "name": "Kaufland",
-   "seen": 7,
-   "ok": 0,
-   "raus": 1,
-   "gruende": {
-    "Aufwand zu groß": 1
-   },
-   "terms": 5,
-   "imprint": 7
   },
   "hamburg-magazin.de": {
    "name": "hamburg-magazin.de",
@@ -202,27 +411,6 @@
    "terms": 1,
    "imprint": 2
   },
-  "moviebreak.de": {
-   "name": "Moviebreak",
-   "seen": 15,
-   "ok": 1,
-   "raus": 14,
-   "gruende": {
-    "Konto nötig": 8,
-    "abgelaufen": 7
-   },
-   "terms": 0,
-   "imprint": 15
-  },
-  "derhund.de": {
-   "name": "DER HUND",
-   "seen": 5,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 5
-  },
   "sauerlandpark.de": {
    "name": "Sauerlandpark Hemer",
    "seen": 1,
@@ -294,17 +482,6 @@
    },
    "terms": 1,
    "imprint": 3
-  },
-  "hitchecker.de": {
-   "name": "hitchecker",
-   "seen": 87,
-   "ok": 59,
-   "raus": 28,
-   "gruende": {
-    "abgelaufen": 28
-   },
-   "terms": 0,
-   "imprint": 87
   },
   "alltours.de": {
    "name": "alltours",
@@ -753,17 +930,6 @@
    "terms": 0,
    "imprint": 0
   },
-  "familyflair.de": {
-   "name": "familyflair",
-   "seen": 3,
-   "ok": 1,
-   "raus": 1,
-   "gruende": {
-    "beendet": 1
-   },
-   "terms": 3,
-   "imprint": 3
-  },
   "chipstore.de": {
    "name": "CHIP Store",
    "seen": 1,
@@ -960,17 +1126,6 @@
    "gruende": {},
    "terms": 0,
    "imprint": 3
-  },
-  "cityguide-rhein-neckar.de": {
-   "name": "CityGuide Rhein-Neckar",
-   "seen": 15,
-   "ok": 8,
-   "raus": 7,
-   "gruende": {
-    "abgelaufen": 7
-   },
-   "terms": 0,
-   "imprint": 15
   },
   "menshealth.de": {
    "name": "Men's Health",
@@ -1612,15 +1767,6 @@
    },
    "terms": 1,
    "imprint": 1
-  },
-  "cerealkillerz.org": {
-   "name": "Cerealkillerz",
-   "seen": 3,
-   "ok": 3,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 3
   },
   "freundin.de": {
    "name": "freundin",
@@ -2336,17 +2482,6 @@
    },
    "terms": 0,
    "imprint": 2
-  },
-  "film-rezensionen.de": {
-   "name": "film-rezensionen.de",
-   "seen": 3,
-   "ok": 1,
-   "raus": 2,
-   "gruende": {
-    "abgelaufen": 2
-   },
-   "terms": 0,
-   "imprint": 3
   },
   "rundschau-online.de": {
    "name": "Kölnische Rundschau",
@@ -4446,15 +4581,6 @@
    "raus": 0,
    "gruende": {},
    "terms": 0,
-   "imprint": 1
-  },
-  "gewinnspiel-lv.de": {
-   "name": "Landwirtschaftsverlag GmbH (top agrar)",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 1,
    "imprint": 1
   },
   "laufmamalauf.de": {
@@ -6891,17 +7017,6 @@
    "terms": 0,
    "imprint": 1
   },
-  "hallo-muenchen.de": {
-   "name": "Hallo München",
-   "seen": 15,
-   "ok": 1,
-   "raus": 4,
-   "gruende": {
-    "abgelaufen": 4
-   },
-   "terms": 0,
-   "imprint": 15
-  },
   "nicko-cruises.de": {
    "name": "nicko cruises",
    "seen": 1,
@@ -6946,18 +7061,6 @@
    "gruende": {},
    "terms": 0,
    "imprint": 0
-  },
-  "abendzeitung-muenchen.de": {
-   "name": "Abendzeitung München",
-   "seen": 14,
-   "ok": 11,
-   "raus": 2,
-   "gruende": {
-    "abgelaufen": 1,
-    "Konto nötig": 1
-   },
-   "terms": 1,
-   "imprint": 14
   },
   "caracalla.de": {
    "name": "Caracalla Therme (CARASANA)",
@@ -9496,17 +9599,6 @@
    "gruende": {},
    "terms": 1,
    "imprint": 1
-  },
-  "telegram.me": {
-   "name": "Mein-Deal.com",
-   "seen": 1,
-   "ok": 0,
-   "raus": 1,
-   "gruende": {
-    "Konto nötig": 1
-   },
-   "terms": 0,
-   "imprint": 0
   },
   "silvlife.de": {
    "name": "silvlife / trendtours",
