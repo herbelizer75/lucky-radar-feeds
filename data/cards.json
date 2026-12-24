@@ -1,13 +1,404 @@
 {
 "schema": 1,
-"updated": "2026-12-23T20:39:55Z",
-"count": 2597,
+"updated": "2026-12-24T01:26:58Z",
+"count": 2581,
 "urteile": {
-"ok": 1287,
-"raus": 711,
-"unklar": 599
+"unklar": 590,
+"ok": 1270,
+"raus": 721
 },
 "cards": [
+{
+"link": "https://www.gewinnspielwelt.de/gewinnspiel/porsche-cayenne-im-wert-von-200-000-e-und-traumreisen-gewinnen/",
+"source": "gewinnspielwelt.de",
+"first_seen": "2026-12-24T01:26:58Z",
+"title": "Porsche Cayenne im Wert von 200.000 € und Traumreisen gewinnen",
+"summary": "Beim großen Gewinnspiel „ab! ins Glück“ von ab in den Urlaub erwarten dich sensationelle Preise im Gesamtwert von 500.000 €. Als Hauptgewinn lockt ein Porsche Cayenne S E-Hybrid Black Edition im Wert von rund 200.000 €.…",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Veranstalterseite nicht gelesen",
+"Teilnahme aus Deutschland nicht belegt",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [
+"Fundstelle nennt evtl. Konto"
+],
+"schwach": false,
+"org": null,
+"org_url": null,
+"terms_url": null,
+"domain": null,
+"page_title": null,
+"prize": "Porsche Cayenne im Wert von 200.000 € und Traumreisen",
+"cat": "Reisen, Urlaub & Hotel",
+"value": 500000,
+"count": null,
+"about": "Beim großen Gewinnspiel „ab! ins Glück“ von ab in den Urlaub erwarten dich sensationelle Preise im Gesamtwert von 500.000 €. Als Hauptgewinn lockt ein Porsche Cayenne S E-Hybrid Black Edition im Wert von rund 200.000 €.…",
+"ort": null,
+"deadline": "2027-06-30",
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "ja",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": false,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"login (Fundstelle): Eine zusätzliche Registrierung oder die Eingabe eines Gewinnspielcodes ist nicht notwendig.",
+"Frist: Dezember 2026 | von: Gewinnspielwelt-Team | läuft bis 30.06.2027 | verfügbar ."
+],
+"read": [
+"https://www.gewinnspielwelt.de/gewinnspiel/porsche-cayenne-im-wert-von-200-000-e-und-traumreisen-gewinnen/"
+],
+"errors": [],
+"checked": "2026-12-24T01:28Z",
+"org_memory": null
+},
+{
+"link": "https://www.kostenlos.de/adventskalender-tuerchen-24",
+"source": "kostenlos.de",
+"first_seen": "2026-12-24T01:26:58Z",
+"title": "PS5 Slim mit GTA6 im Wert von rund 850€ an Heiligabend gewinnen",
+"summary": "Heute ist Heiligabend , und hinter Türchen Nummer 24 wartet ein Gewinn, der perfekt unter den Weihnachtsbaum passt: Nur heute verlosen wir eine PlayStation 5 … weiterlesen>> Der Beitrag PS5 Slim mit GTA6 im Wert von run…",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Veranstalterseite nicht gelesen",
+"Teilnahme aus Deutschland nicht belegt",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": null,
+"terms_url": null,
+"domain": null,
+"page_title": null,
+"prize": "PS5 Slim mit GTA6 im Wert von rund 850€ an Heiligabend",
+"cat": "Technik & Elektronik",
+"value": 850,
+"count": null,
+"about": "Heute ist Heiligabend , und hinter Türchen Nummer 24 wartet ein Gewinn, der perfekt unter den Weihnachtsbaum passt: Nur heute verlosen wir eine PlayStation 5",
+"ort": null,
+"deadline": null,
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": false,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"social_alt (Fundstelle): Der Versand des Newsletters ist jederzeit widerruflich (Abmeldung über den Abmelden-Link am Ende jedes Newsletters oder per E-Mail an [email protected] ) und erfolgt entsprechend unserer Datenschutzerklärung ."
+],
+"read": [
+"https://www.kostenlos.de/adventskalender-tuerchen-24"
+],
+"errors": [],
+"checked": "2026-12-24T01:28Z",
+"org_memory": null
+},
+{
+"link": "https://www.gewinnspielwelt.de/gewinnspiel/google-pixel-11-pro-samsung-galaxy-watch9-und-weitere-technikpreise-gewinnen/",
+"source": "gewinnspielwelt.de",
+"first_seen": "2026-12-24T01:26:58Z",
+"title": "Google Pixel 11 Pro, Samsung Galaxy Watch9 und weitere Technikpreise gewinnen",
+"summary": "Beim aktuellen congstar Wintergewinnspiel warten neun attraktive Technikpreise auf dich. Mit etwas Glück gewinnst du ein Google Pixel 11 Pro, eine Samsung Galaxy Watch9 oder hochwertige Produkte von Motorola. Die Teilna…",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Veranstalterseite nicht gelesen",
+"Teilnahme aus Deutschland nicht belegt",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": null,
+"terms_url": null,
+"domain": null,
+"page_title": null,
+"prize": "Google Pixel 11 Pro, Samsung Galaxy Watch9 und weitere Technikpreise",
+"cat": "Reisen, Urlaub & Hotel",
+"value": null,
+"count": null,
+"about": "Beim aktuellen congstar Wintergewinnspiel warten neun attraktive Technikpreise auf dich. Mit etwas Glück gewinnst du ein Google Pixel 11 Pro, eine Samsung Galaxy Watch9 oder hochwertige Produkte von Motorola. Die Teilna…",
+"ort": null,
+"deadline": "2027-01-26",
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": false,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Dezember 2026 | von: Gewinnspielwelt-Team | läuft bis 26.01.2027 | verfügbar."
+],
+"read": [
+"https://www.gewinnspielwelt.de/gewinnspiel/google-pixel-11-pro-samsung-galaxy-watch9-und-weitere-technikpreise-gewinnen/"
+],
+"errors": [],
+"checked": "2026-12-24T01:28Z",
+"org_memory": null
+},
+{
+"link": "https://www.4kleeblatt.de/klettern-gewinnspiel-mountain-equipment-jacke-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-24T01:26:58Z",
+"title": "KLETTERN Gewinnspiel: Mountain-Equipment-Jacke im Wert von 150 Euro gewinnen",
+"summary": "Teilnahmeschluss 24.12.2026 · 1 × Mountain Equipment Aerotherm Hooded Jacket (150 €).",
+"also": [],
+"flags": [],
+"topic_drop": "Klettern & Bergsport",
+"verdict": "unklar",
+"why": [
+"Teilnahme aus Deutschland nicht belegt",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://www.outdoor-magazin.com/klettern/klettern-adventskalender-2026-tag-1/",
+"terms_url": null,
+"domain": "outdoor-magazin.com",
+"page_title": "Klettern Adventskalender 2026 - Tag 1",
+"prize": "Mountain-Equipment-Jacke im Wert von 150 Euro – 1 × Mountain Equipment Aerotherm Hooded Jacket (150 €)",
+"cat": "Familienerlebnisse",
+"value": 150,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2026-12-24",
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss ist der 24.12.2026 um 23.59 Uhr."
+],
+"read": [
+"https://www.4kleeblatt.de/klettern-gewinnspiel-mountain-equipment-jacke-gewinnen/",
+"https://www.outdoor-magazin.com/klettern/klettern-adventskalender-2026-tag-1/"
+],
+"errors": [],
+"checked": "2026-12-24T01:28Z",
+"org_memory": {
+"gesehen": 39,
+"ok": 0,
+"raus": 0
+}
+},
+{
+"link": "https://buchszene.de/adventskalender/",
+"source": "Veranstalter-Beobachtung",
+"first_seen": "2026-12-24T01:26:58Z",
+"title": "Hier geht’s zum Adventskalender",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Veranstalter bewährt (5 von 7 Aktionen unauffällig)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://buchszene.de/adventskalender/",
+"terms_url": null,
+"domain": "buchszene.de",
+"page_title": "» Adventskalender",
+"prize": "Hier geht’s zum Adventskalender",
+"cat": "Sonstiges",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": null,
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [],
+"read": [
+"https://buchszene.de/adventskalender/"
+],
+"errors": [],
+"checked": "2026-12-24T01:28Z",
+"org_memory": {
+"gesehen": 7,
+"ok": 5,
+"raus": 0
+},
+"aus_gedaechtnis": true
+},
+{
+"link": "https://buchszene.de/ostern-osterkalender-ostergewinnspiel/",
+"source": "Veranstalter-Beobachtung",
+"first_seen": "2026-12-24T01:26:58Z",
+"title": "Die BUCHSZENE.DE-Osteraktion – Tägliche Oster-Gewinnspiele 02. März 2026",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://buchszene.de/ostern-osterkalender-ostergewinnspiel/",
+"terms_url": null,
+"domain": "buchszene.de",
+"page_title": "Die BUCHSZENE.DE-Osteraktion – Tägliche Oster-Gewinnspiele | BUCHSZENE.DE",
+"prize": "Die BUCHSZENE.DE-Osteraktion – Tägliche Oster-Gewinnspiele 02. März 2026",
+"cat": "Bücher & Medien",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": null,
+"method": "webformular",
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"text",
+"vorname",
+"nachname",
+"email"
+],
+"pflicht": 3,
+"checkboxen": [
+{
+"text": "Jetzt kostenlos anmelden",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://buchszene.de/wp-admin/admin-post.php",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [],
+"read": [
+"https://buchszene.de/ostern-osterkalender-ostergewinnspiel/"
+],
+"errors": [],
+"checked": "2026-12-24T01:28Z",
+"org_memory": {
+"gesehen": 7,
+"ok": 5,
+"raus": 0
+}
+},
 {
 "link": "https://www.4kleeblatt.de/lifeline-gewinnspiel-50-dm-gutschein-gewinnen/",
 "source": "4kleeblatt.de",
@@ -3912,9 +4303,9 @@
 "errors": [],
 "checked": "2026-12-23T06:00Z",
 "org_memory": {
-"gesehen": 3,
+"gesehen": 2,
 "ok": 0,
-"raus": 3
+"raus": 2
 }
 },
 {
@@ -4238,8 +4629,8 @@
 "checked": "2026-12-23T06:01Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -4321,8 +4712,8 @@
 "checked": "2026-12-23T06:01Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -4639,8 +5030,8 @@
 "checked": "2026-12-23T06:01Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -4722,8 +5113,8 @@
 "checked": "2026-12-23T06:01Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -4805,8 +5196,8 @@
 "checked": "2026-12-23T06:01Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -5170,8 +5561,10 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "ok",
-"why": [],
+"verdict": "raus",
+"why": [
+"abgelaufen"
+],
 "warn": [],
 "schwach": false,
 "org": "Tourismusverband Filzmoos",
@@ -5218,8 +5611,8 @@
 "checked": "2026-12-23T06:01Z",
 "org_memory": {
 "gesehen": 1,
-"ok": 1,
-"raus": 0
+"ok": 0,
+"raus": 1
 }
 },
 {
@@ -5231,8 +5624,10 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "ok",
-"why": [],
+"verdict": "raus",
+"why": [
+"abgelaufen"
+],
 "warn": [],
 "schwach": false,
 "org": "hitchecker",
@@ -5302,8 +5697,8 @@
 "checked": "2026-12-23T06:01Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -5315,8 +5710,10 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "ok",
-"why": [],
+"verdict": "raus",
+"why": [
+"abgelaufen"
+],
 "warn": [],
 "schwach": false,
 "org": "hitchecker",
@@ -5385,8 +5782,8 @@
 "checked": "2026-12-23T06:01Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -5398,8 +5795,10 @@
 "also": [],
 "flags": [],
 "topic_drop": "DVD, Blu-ray & Serien",
-"verdict": "ok",
-"why": [],
+"verdict": "raus",
+"why": [
+"abgelaufen"
+],
 "warn": [],
 "schwach": false,
 "org": "hitchecker",
@@ -5468,8 +5867,8 @@
 "checked": "2026-12-23T06:01Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -6712,70 +7111,6 @@
 }
 },
 {
-"link": "https://www.4kleeblatt.de/leben-erziehen-gewinnspiel-kinder-doppeljacke-gewinnen/",
-"source": "4kleeblatt.de",
-"first_seen": "2026-12-22T12:55:14Z",
-"title": "Leben & erziehen Gewinnspiel: McKINLEY Kinder-Doppeljacke im Wert von knapp 70 Euro gewinnen",
-"summary": "Teilnahmeschluss 23.12.2026 · 1 × McKINLEY Kinder-Doppeljacke (ca. 70 €).",
-"also": [],
-"flags": [],
-"topic_drop": null,
-"verdict": "unklar",
-"why": [
-"Teilnahme aus Deutschland nicht belegt",
-"Kostenfreiheit nicht belegt"
-],
-"warn": [],
-"schwach": false,
-"org": null,
-"org_url": "https://www.leben-und-erziehen.de/gewinnspiele/23-dezember-adventskalender-tuerchen-15839.html",
-"terms_url": null,
-"domain": "leben-und-erziehen.de",
-"page_title": "23. Dezember: Gewinne eine wetterfeste 3-in-1-Kinderjacke von McKINLEY!",
-"prize": "McKINLEY Kinder-Doppeljacke im Wert von knapp 70 Euro – 1 × McKINLEY Kinder-Doppeljacke (ca. 70 €)",
-"cat": "Familienerlebnisse",
-"value": 70,
-"count": 1,
-"about": null,
-"ort": null,
-"deadline": "2026-12-23",
-"method": null,
-"minAge": null,
-"de": "unbekannt",
-"kauf": "unbekannt",
-"news": "unbekannt",
-"konto": "unbekannt",
-"captcha": "unbekannt",
-"checks": {
-"imprint": false,
-"privacy": false,
-"https": true,
-"terms": false
-},
-"ampel": null,
-"mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": null,
-"form_read": true,
-"lokal": false,
-"link_hinweis": null,
-"belege": [
-"Frist: Teilnahmeschluss 23.12.2026 · 1 × McKINLEY Kinder-Doppeljacke (ca."
-],
-"read": [
-"https://www.4kleeblatt.de/leben-erziehen-gewinnspiel-kinder-doppeljacke-gewinnen/",
-"https://www.leben-und-erziehen.de/gewinnspiele/23-dezember-adventskalender-tuerchen-15839.html"
-],
-"errors": [],
-"checked": "2026-12-22T12:56Z",
-"org_memory": {
-"gesehen": 2,
-"ok": 1,
-"raus": 0
-}
-},
-{
 "link": "https://www.gewinnspielwelt.de/gewinnspiel/notebooksbilliger-gewinnspiel/",
 "source": "gewinnspielwelt.de",
 "first_seen": "2026-12-22T12:55:14Z",
@@ -7947,68 +8282,6 @@
 }
 },
 {
-"link": "https://www.4kleeblatt.de/in-muenchen-gewinnspiel-variete-abend-mit-menue-gewinnen/",
-"source": "4kleeblatt.de",
-"first_seen": "2026-12-21T22:38:26Z",
-"title": "IN München Gewinnspiel: Showabend im GOP Varieté mit Drei-Gänge-Menü für zwei gewinnen",
-"summary": "Teilnahmeschluss 23.12.2026 · 1 × 2 Tickets GOP Varieté inkl. Menü.",
-"also": [],
-"flags": [],
-"topic_drop": null,
-"verdict": "unklar",
-"why": [
-"Veranstalterseite nicht gelesen",
-"Teilnahme aus Deutschland nicht belegt",
-"Kostenfreiheit nicht belegt"
-],
-"warn": [],
-"schwach": false,
-"org": null,
-"org_url": null,
-"terms_url": null,
-"domain": null,
-"page_title": null,
-"prize": "Showabend im GOP Varieté mit Drei-Gänge-Menü für zwei – 1 × 2 Tickets GOP Varieté inkl. Menü",
-"cat": "Kultur & Events",
-"value": null,
-"count": 1,
-"about": null,
-"ort": null,
-"deadline": "2026-12-23",
-"method": null,
-"minAge": null,
-"de": "unbekannt",
-"kauf": "unbekannt",
-"news": "unbekannt",
-"konto": "unbekannt",
-"captcha": "unbekannt",
-"checks": {
-"imprint": false,
-"privacy": false,
-"https": false,
-"terms": false
-},
-"ampel": null,
-"mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": null,
-"form_read": true,
-"lokal": false,
-"link_hinweis": null,
-"belege": [
-"Frist: Teilnahmeschluss 23.12.2026 · 1 × 2 Tickets GOP Varieté inkl."
-],
-"read": [
-"https://www.4kleeblatt.de/in-muenchen-gewinnspiel-variete-abend-mit-menue-gewinnen/"
-],
-"errors": [
-"Aktion: HTTP 403"
-],
-"checked": "2026-12-21T22:39Z",
-"org_memory": null
-},
-{
 "link": "https://www.kostenlos.de/haribo-aldi-reisen-gewinnspiel",
 "source": "kostenlos.de",
 "first_seen": "2026-12-21T15:13:03Z",
@@ -9121,133 +9394,6 @@
 "org_memory": null
 },
 {
-"link": "https://gewinnspielchecker.de/gewinnspiel/gop-variet-muenchen-1x2-tickets-mit-menue-7382/",
-"source": "gewinnspielchecker.de",
-"first_seen": "2026-12-21T05:36:23Z",
-"title": "1x2 Tickets mit 3-Gänge-Menü für eine Show im GOP Varieté-Theater München (IN München)",
-"summary": "1x2 Tickets mit 3-Gänge-Menü für eine Show im GOP Varieté-Theater München (IN München). Von IN München, Teilnahme bis 23.12.. Kein Kauf nötig.",
-"also": [],
-"flags": [
-"thema_konflikt"
-],
-"topic_drop": null,
-"verdict": "unklar",
-"why": [
-"Veranstalterseite nicht gelesen"
-],
-"warn": [],
-"schwach": false,
-"org": "IN München",
-"org_url": null,
-"terms_url": null,
-"domain": null,
-"page_title": null,
-"prize": "GOP Varieté München: 1x2 Tickets mit Menü",
-"cat": "Kultur & Events",
-"value": null,
-"count": 1,
-"about": null,
-"ort": null,
-"deadline": "2026-12-23",
-"method": "webformular",
-"minAge": null,
-"de": "ja",
-"kauf": "nein",
-"news": "nein",
-"konto": "nein",
-"captcha": "unbekannt",
-"checks": {
-"imprint": false,
-"privacy": false,
-"https": false,
-"terms": false
-},
-"ampel": "Offen",
-"mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": null,
-"form_read": true,
-"lokal": false,
-"link_hinweis": null,
-"belege": [],
-"read": [
-"https://gewinnspielchecker.de/gewinnspiel/gop-variet-muenchen-1x2-tickets-mit-menue-7382/"
-],
-"errors": [
-"Aktion: HTTP 403"
-],
-"checked": "2026-12-21T05:37Z",
-"org_memory": null
-},
-{
-"link": "https://gewinnspielchecker.de/gewinnspiel/huawei-watch-d3-und-freeclip-2-7393/",
-"source": "gewinnspielchecker.de",
-"first_seen": "2026-12-21T05:36:23Z",
-"title": "HUAWEI WATCH D3 und HUAWEI FreeClip 2 als Gutscheincodes (Notebookcheck)",
-"summary": "HUAWEI WATCH D3 und HUAWEI FreeClip 2 als Gutscheincodes (Notebookcheck). Von Notebookcheck, Teilnahme bis 23.12.. Kein Kauf nötig.",
-"also": [],
-"flags": [
-"thema_konflikt"
-],
-"topic_drop": null,
-"verdict": "unklar",
-"why": [
-"Hinweise prüfen"
-],
-"warn": [
-"Teilnahme per Kommentar"
-],
-"schwach": false,
-"org": "Notebookcheck",
-"org_url": "https://www.notebookcheck.com/HUAWEI-Weihnachtsdeals-Top-Geschenkideen-sichern-und-WATCH-D3-gewinnen.1475138.0.html",
-"terms_url": "https://www.notebookcheck.com/HUAWEI-Weihnachtsdeals-Top-Geschenkideen-sichern-und-WATCH-D3-gewinnen.1475138.0.html",
-"domain": "notebookcheck.com",
-"page_title": "HUAWEI Weihnachtsdeals: Top-Geschenkideen sichern und WATCH D3 gewinnen! - Notebookcheck",
-"prize": "HUAWEI WATCH D3 und FreeClip 2",
-"cat": "Technik & Elektronik",
-"value": null,
-"count": null,
-"about": null,
-"ort": null,
-"deadline": "2026-12-23",
-"method": "sonstiges",
-"minAge": 18,
-"de": "ja",
-"kauf": "nein",
-"news": "nein",
-"konto": "unbekannt",
-"captcha": "unbekannt",
-"checks": {
-"imprint": true,
-"privacy": true,
-"https": true,
-"terms": true
-},
-"ampel": "Offen",
-"mehrfach": null,
-"freq": "einmalig",
-"freq_satz": "Preis HUAWEI WATCH D3 und HUAWEI FreeClip 2 als Gutscheincodes (Notebookcheck) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Kommentar Kauf Ohne Kauf bestätigt Newsletter nötig nein Mehr…",
-"formular": null,
-"form_read": true,
-"lokal": false,
-"link_hinweis": null,
-"belege": [
-"Frist: Berücksichtigt werden alle Beiträge bis 23.12."
-],
-"read": [
-"https://gewinnspielchecker.de/gewinnspiel/huawei-watch-d3-und-freeclip-2-7393/",
-"https://www.notebookcheck.com/HUAWEI-Weihnachtsdeals-Top-Geschenkideen-sichern-und-WATCH-D3-gewinnen.1475138.0.html"
-],
-"errors": [],
-"checked": "2026-12-21T05:37Z",
-"org_memory": {
-"gesehen": 1,
-"ok": 0,
-"raus": 0
-}
-},
-{
 "link": "https://gewinnspielchecker.de/gewinnspiel/10-c-t-tassen-10-sonderhefte-adventsraetsel-7262/",
 "source": "gewinnspielchecker.de",
 "first_seen": "2026-12-21T05:36:23Z",
@@ -9571,9 +9717,9 @@
 "errors": [],
 "checked": "2026-12-21T05:38Z",
 "org_memory": {
-"gesehen": 3,
+"gesehen": 2,
 "ok": 1,
-"raus": 2
+"raus": 1
 }
 },
 {
@@ -15374,8 +15520,8 @@
 "checked": "2026-12-21T05:42Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -17614,8 +17760,8 @@
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -19667,178 +19813,6 @@
 "checked": "2026-12-20T11:07Z",
 "org_memory": {
 "gesehen": 3,
-"ok": 1,
-"raus": 0
-}
-},
-{
-"link": "https://gewinnspielchecker.de/gewinnspiel/mehlmaster-mehldose-7248/",
-"source": "gewinnspielchecker.de",
-"first_seen": "2026-12-20T11:03:12Z",
-"title": "1 Mehldose von MehlMaster aus „Die Millionenidee“ (BASIC thinking)",
-"summary": "1 Mehldose von MehlMaster aus „Die Millionenidee“ (BASIC thinking). Von BASIC thinking, Teilnahme bis 23.12.. Kein Kauf nötig.",
-"also": [],
-"flags": [],
-"topic_drop": null,
-"verdict": "unklar",
-"why": [
-"Hinweise prüfen"
-],
-"warn": [
-"Newsletter/Werbeeinwilligung evtl. Pflicht",
-"Teilnahme per Kommentar"
-],
-"schwach": false,
-"org": "BASIC thinking",
-"org_url": "https://www.basicthinking.de/blog/2026/12/13/mehldose-die-millionenidee-mehlmaster/",
-"terms_url": null,
-"domain": "basicthinking.de",
-"page_title": "Mehldose aus „Die Millionenidee“: 9 Fragen an MehlMaster",
-"prize": "MehlMaster Mehldose",
-"cat": "Sonstiges",
-"value": null,
-"count": null,
-"about": null,
-"ort": null,
-"deadline": "2026-12-23",
-"method": "sonstiges",
-"minAge": null,
-"de": "ja",
-"kauf": "nein",
-"news": "ja",
-"konto": "nein",
-"captcha": "unbekannt",
-"checks": {
-"imprint": true,
-"privacy": true,
-"https": true,
-"terms": false
-},
-"ampel": "Offen",
-"mehrfach": null,
-"freq": "einmalig",
-"freq_satz": "Jeder Teilnehmer kann nur einmal mitmachen.",
-"formular": {
-"felder": [
-"text"
-],
-"pflicht": 2,
-"checkboxen": [
-{
-"text": "Remember me",
-"pflicht": false,
-"werbung": false
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://www.basicthinking.de/blog/wp-login.php",
-"form_id": "popup-form",
-"aufwand": "gering"
-},
-"form_read": true,
-"lokal": false,
-"link_hinweis": null,
-"belege": [
-"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post)."
-],
-"read": [
-"https://gewinnspielchecker.de/gewinnspiel/mehlmaster-mehldose-7248/",
-"https://www.basicthinking.de/blog/2026/12/13/mehldose-die-millionenidee-mehlmaster/"
-],
-"errors": [],
-"checked": "2026-12-20T11:05Z",
-"org_memory": {
-"gesehen": 1,
-"ok": 0,
-"raus": 0
-}
-},
-{
-"link": "https://gewinnspielchecker.de/gewinnspiel/2x-amazon-echo-dot-papenmeier-7209/",
-"source": "gewinnspielchecker.de",
-"first_seen": "2026-12-20T11:03:12Z",
-"title": "2x1 Amazon Echo Dot (Papenmeier Weihnachtsgewinnspiel 2026)",
-"summary": "2x1 Amazon Echo Dot (Papenmeier Weihnachtsgewinnspiel 2026). Von Papenmeier, Teilnahme bis 23.12.. Kein Kauf nötig.",
-"also": [],
-"flags": [],
-"topic_drop": null,
-"verdict": "ok",
-"why": [],
-"warn": [],
-"schwach": false,
-"org": "Papenmeier",
-"org_url": "https://www.papenmeier.de/nikolaus-gewinnspiel/",
-"terms_url": null,
-"domain": "papenmeier.de",
-"page_title": "Nikolaus-Gewinnspiel - Papenmeier",
-"prize": "2x Amazon Echo Dot (Papenmeier)",
-"cat": "Familienerlebnisse",
-"value": null,
-"count": 2,
-"about": null,
-"ort": null,
-"deadline": "2026-12-23",
-"method": "webformular",
-"minAge": null,
-"de": "ja",
-"kauf": "nein",
-"news": "nein",
-"konto": "nein",
-"captcha": "unbekannt",
-"checks": {
-"imprint": true,
-"privacy": true,
-"https": true,
-"terms": false
-},
-"ampel": "Offen",
-"mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": {
-"felder": [
-"text",
-"name",
-"email",
-"antwort"
-],
-"pflicht": 3,
-"checkboxen": [
-{
-"text": "Contact me by fax only",
-"pflicht": false,
-"werbung": false
-}
-],
-"upload": false,
-"frage": "Welches Jubiläum feiert Papenmeier 2026? *",
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"form_id": "greyd-form-5",
-"aufwand": "mittel"
-},
-"form_read": true,
-"lokal": false,
-"link_hinweis": null,
-"belege": [
-"email (Aktionsseite): Papenmeier GmbH & Co.KG, Talweg 2, 58239 Schwerte oder via Mail an info@papenmeier.de zu richten.",
-"Frist: Teilnahmezeitraum: 04.12.2026 – 23.12.2026 (23:59 Uhr)."
-],
-"read": [
-"https://gewinnspielchecker.de/gewinnspiel/2x-amazon-echo-dot-papenmeier-7209/",
-"https://www.papenmeier.de/nikolaus-gewinnspiel/"
-],
-"errors": [],
-"checked": "2026-12-20T11:05Z",
-"org_memory": {
-"gesehen": 1,
 "ok": 1,
 "raus": 0
 }
@@ -22103,8 +22077,8 @@
 "checked": "2026-12-20T11:07Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -22273,8 +22247,8 @@
 "checked": "2026-12-20T11:07Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -22360,8 +22334,8 @@
 "checked": "2026-12-20T11:07Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -22444,8 +22418,8 @@
 "checked": "2026-12-20T11:07Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -22529,8 +22503,8 @@
 "checked": "2026-12-20T11:07Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -22616,8 +22590,8 @@
 "checked": "2026-12-20T11:07Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -22701,8 +22675,8 @@
 "checked": "2026-12-20T11:07Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -22863,8 +22837,8 @@
 "checked": "2026-12-20T11:07Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -23121,8 +23095,8 @@
 "checked": "2026-12-20T11:08Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -24355,79 +24329,6 @@
 }
 },
 {
-"link": "https://www.4kleeblatt.de/gipfelfieber-gewinnspiel-deuter-rucksack-gewinnen/",
-"source": "4kleeblatt.de",
-"first_seen": "2026-12-19T23:51:40Z",
-"title": "Gipfelfieber Gewinnspiel: Deuter-Rucksack UP Sydney gewinnen",
-"summary": "Teilnahmeschluss 23.12.2026 · 1 × Rucksack Deuter UP Sydney (22 l).",
-"also": [],
-"flags": [],
-"topic_drop": null,
-"verdict": "ok",
-"why": [],
-"warn": [],
-"schwach": false,
-"org": null,
-"org_url": "https://gipfelfieber.com/outdoor-adventskalender-2026-19/",
-"terms_url": "https://gipfelfieber.com/outdoor-adventskalender-teilnahmebedingungen/",
-"domain": "gipfelfieber.com",
-"page_title": "Outdoor Adventskalender 2026: Chiemsee-Alpenland entdecken",
-"prize": "Deuter-Rucksack UP Sydney – 1 × Rucksack Deuter UP Sydney (22 l)",
-"cat": "Familienerlebnisse",
-"value": null,
-"count": 1,
-"about": null,
-"ort": null,
-"deadline": "2026-12-23",
-"method": null,
-"minAge": null,
-"de": "ja",
-"kauf": "nein",
-"news": "unbekannt",
-"konto": "unbekannt",
-"captcha": "unbekannt",
-"checks": {
-"imprint": false,
-"privacy": true,
-"https": true,
-"terms": true
-},
-"ampel": null,
-"mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": {
-"felder": [],
-"pflicht": 0,
-"checkboxen": [],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": "andreas@gipfelfieber.com",
-"aufwand": "gering"
-},
-"form_read": true,
-"lokal": false,
-"link_hinweis": null,
-"belege": [
-"Frist: Teilnahmeschluss ist am 23.12.2026, 23:59 Uhr."
-],
-"read": [
-"https://www.4kleeblatt.de/gipfelfieber-gewinnspiel-deuter-rucksack-gewinnen/",
-"https://gipfelfieber.com/outdoor-adventskalender-2026-19/",
-"https://gipfelfieber.com/outdoor-adventskalender-teilnahmebedingungen/"
-],
-"errors": [],
-"checked": "2026-12-19T23:53Z",
-"org_memory": {
-"gesehen": 9,
-"ok": 3,
-"raus": 6
-}
-},
-{
 "link": "https://www.gewinnspielwelt.de/gewinnspiel/o2-adventskalender-2026/",
 "source": "gewinnspielwelt.de",
 "first_seen": "2026-12-19T23:51:40Z",
@@ -25284,7 +25185,7 @@
 "org_memory": {
 "gesehen": 13,
 "ok": 3,
-"raus": 5
+"raus": 6
 }
 },
 {
@@ -25348,7 +25249,7 @@
 "org_memory": {
 "gesehen": 13,
 "ok": 3,
-"raus": 5
+"raus": 6
 }
 },
 {
@@ -25412,7 +25313,7 @@
 "org_memory": {
 "gesehen": 13,
 "ok": 3,
-"raus": 5
+"raus": 6
 }
 },
 {
@@ -25476,7 +25377,7 @@
 "org_memory": {
 "gesehen": 13,
 "ok": 3,
-"raus": 5
+"raus": 6
 }
 },
 {
@@ -25852,527 +25753,6 @@
 "gesehen": 104,
 "ok": 57,
 "raus": 4
-}
-},
-{
-"link": "https://gewinnspielchecker.de/gewinnspiel/5x-disneyland-paris-reise-cinestar-avengers-7134/",
-"source": "gewinnspielchecker.de",
-"first_seen": "2026-12-19T09:10:31Z",
-"title": "5x MARVEL-Erlebnis im Disneyland Paris für je 4 Personen (2 Übernachtungen Halbpension, 3 Tage Parkeintritt) zum Kinostart Avengers: Doomsday (CineStar)",
-"summary": "5x MARVEL-Erlebnis im Disneyland Paris für je 4 Personen (2 Übernachtungen Halbpension, 3 Tage Parkeintritt) zum Kinostart Avengers: Doomsday (CineStar). Von CineStar Kinos, Teilnahme bis 23.12.. Kauf nötig.",
-"also": [],
-"flags": [
-"thema_konflikt"
-],
-"topic_drop": null,
-"verdict": "ok",
-"why": [],
-"warn": [],
-"schwach": false,
-"org": "CineStar Kinos",
-"org_url": "https://www.cinestar.de/kino-augsburg/gewinnspiele",
-"terms_url": null,
-"domain": "cinestar.de",
-"page_title": "Gewinnspiele | CineStar Augsburg - Mitmachen und Gewinnen",
-"prize": "5x Disneyland-Paris-Reise (CineStar Avengers)",
-"cat": "Reisen, Urlaub & Hotel",
-"value": null,
-"count": 5,
-"about": null,
-"ort": null,
-"deadline": "2026-12-23",
-"method": null,
-"minAge": null,
-"de": "ja",
-"kauf": "nein",
-"news": "ja",
-"konto": "unbekannt",
-"captcha": "unbekannt",
-"checks": {
-"imprint": true,
-"privacy": true,
-"https": true,
-"terms": false
-},
-"ampel": "Offen",
-"mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": null,
-"form_read": true,
-"lokal": false,
-"link_hinweis": null,
-"belege": [
-"news_req (Fundstelle): Preis 5x MARVEL-Erlebnis im Disneyland Paris für je 4 Personen (2 Übernachtungen Halbpension, 3 Tage Parkeintritt) zum Kinostart Avengers: Doomsday (CineStar) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nei…",
-"Frist: Das Gewinnspiel läuft noch bis 23.12.2026 (12 Uhr)."
-],
-"read": [
-"https://gewinnspielchecker.de/gewinnspiel/5x-disneyland-paris-reise-cinestar-avengers-7134/",
-"https://www.cinestar.de/kino-augsburg/gewinnspiele"
-],
-"errors": [],
-"checked": "2026-12-19T09:13Z",
-"org_memory": {
-"gesehen": 1,
-"ok": 1,
-"raus": 0
-}
-},
-{
-"link": "https://gewinnspielchecker.de/gewinnspiel/aufenthalt-auf-langeoog-fuer-2-insel-auszeit-7073/",
-"source": "gewinnspielchecker.de",
-"first_seen": "2026-12-19T09:10:31Z",
-"title": "2x Aufenthalt auf Langeoog für 2 Personen (4 Nächte, Hotel Bethanien oder Silt&Sand) plus 5 Goodiebags THALGO COSMETIC",
-"summary": "2x Aufenthalt auf Langeoog für 2 Personen (4 Nächte, Hotel Bethanien oder Silt&Sand) plus 5 Goodiebags THALGO COSMETIC. Von Tourismus-Service Langeoog, Teilnahme bis 23.12.. Kein Kauf nötig.",
-"also": [],
-"flags": [],
-"topic_drop": null,
-"verdict": "raus",
-"why": [
-"Aufwand zu groß"
-],
-"warn": [],
-"schwach": false,
-"org": "Tourismus-Service Langeoog",
-"org_url": "https://www.langeoog.de/gewinnspiel-insel-auszeit",
-"terms_url": "https://www.langeoog.de/teilnahmebedingungen-gewinnspiel",
-"domain": "langeoog.de",
-"page_title": "Gewinnspiel für Langeoog!",
-"prize": "Aufenthalt auf Langeoog für 2 (Insel-Auszeit)",
-"cat": "Reisen, Urlaub & Hotel",
-"value": null,
-"count": 2,
-"about": null,
-"ort": null,
-"deadline": "2026-12-23",
-"method": "webformular",
-"minAge": null,
-"de": "ja",
-"kauf": "nein",
-"news": "nein",
-"konto": "nein",
-"captcha": "unbekannt",
-"checks": {
-"imprint": true,
-"privacy": true,
-"https": true,
-"terms": true
-},
-"ampel": "Offen",
-"mehrfach": null,
-"freq": "einmalig",
-"freq_satz": "Pro Person ist nur eine Teilnahme zulässig.",
-"formular": {
-"felder": [
-"name",
-"email"
-],
-"pflicht": 3,
-"checkboxen": [
-{
-"text": "Mit Absenden des Formulars akzeptiere ich die Teilnahmebedingungen sowie die Datenschutzbestimmungen.",
-"pflicht": true,
-"werbung": false
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"form_id": "wf-form-Gewinnspiel-Formular",
-"aufwand": "gering"
-},
-"form_read": true,
-"lokal": false,
-"link_hinweis": null,
-"belege": [
-"effort (Bedingungen): Hier kannst du deine Gästebewertung abgeben.",
-"Frist: Das Gewinnspiel beginnt am 05.12.2026 12.00 Uhr und endet am 23.12.2026 um 23.59 Uhr (Teilnahmeschluss)."
-],
-"read": [
-"https://gewinnspielchecker.de/gewinnspiel/aufenthalt-auf-langeoog-fuer-2-insel-auszeit-7073/",
-"https://www.langeoog.de/gewinnspiel-insel-auszeit",
-"https://www.langeoog.de/teilnahmebedingungen-gewinnspiel"
-],
-"errors": [],
-"checked": "2026-12-19T09:13Z",
-"org_memory": {
-"gesehen": 1,
-"ok": 0,
-"raus": 1
-}
-},
-{
-"link": "https://gewinnspielchecker.de/gewinnspiel/2x-blu-ray-wasteman-daily-media-7090/",
-"source": "gewinnspielchecker.de",
-"first_seen": "2026-12-19T09:10:31Z",
-"title": "2x Blu-ray „WASTEMAN“ (Daily-Media.net)",
-"summary": "2x Blu-ray „WASTEMAN“ (Daily-Media.net). Von Daily-Media.net, Teilnahme bis 23.12.. Kein Kauf nötig.",
-"also": [],
-"flags": [],
-"topic_drop": "DVD, Blu-ray & Serien",
-"verdict": "raus",
-"why": [
-"Social Media"
-],
-"warn": [],
-"schwach": false,
-"org": "Daily-Media.net",
-"org_url": "https://www.daily-media.net/gewinnspiele/gewinnspiel-wasteman-blu-ray",
-"terms_url": null,
-"domain": "daily-media.net",
-"page_title": "Gewinnspiel: Wir verlosen 2 × „WASTEMAN“ auf Blu-ray!",
-"prize": "2x Blu-ray WASTEMAN (Daily-Media)",
-"cat": "Bücher & Medien",
-"value": null,
-"count": 2,
-"about": "2x Blu-ray „WASTEMAN“ (Daily-Media.net). Von Daily-Media.net, Teilnahme bis 23.12.. Kein Kauf nötig.",
-"ort": null,
-"deadline": "2026-12-23",
-"method": "webformular",
-"minAge": 18,
-"de": "ja",
-"kauf": "nein",
-"news": "nein",
-"konto": "unbekannt",
-"captcha": "unbekannt",
-"checks": {
-"imprint": true,
-"privacy": true,
-"https": true,
-"terms": false
-},
-"ampel": "Gelb",
-"mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": {
-"felder": [
-"vorname",
-"nachname",
-"strasse",
-"plz",
-"ort",
-"email",
-"text"
-],
-"pflicht": 11,
-"checkboxen": [
-{
-"text": "Ich folge Daily-Media auf Instagram. *",
-"pflicht": true,
-"werbung": false
-},
-{
-"text": "Ich folge Daily-Media auf Facebook. *",
-"pflicht": true,
-"werbung": false
-},
-{
-"text": "Ich habe die Teilnahmebedingungen und die Datenschutzerklärung gelesen und akzeptiere diese. *",
-"pflicht": true,
-"werbung": false
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://www.daily-media.net/gewinnspiele/gewinnspiel-wasteman-blu-ray#contest-heading",
-"aufwand": "hoch"
-},
-"form_read": true,
-"lokal": false,
-"link_hinweis": null,
-"belege": [
-"Verzeichnis: Eine Weitergabe personenbezogener Daten an Dritte erfolgt nicht, sofern dies nicht zur Abwicklung des Gewinns erforderlich ist oder eine gesetzliche Verpflichtung besteht.",
-"social (Aktionsseite): Ich folge Daily-Media auf Instagram. * Facebook-Benutzername * Daily-Media auf Facebook öffnen .",
-"Frist: Teilnahmeschluss: 23.12.2026."
-],
-"read": [
-"https://gewinnspielchecker.de/gewinnspiel/2x-blu-ray-wasteman-daily-media-7090/",
-"https://www.daily-media.net/gewinnspiele/gewinnspiel-wasteman-blu-ray"
-],
-"errors": [],
-"checked": "2026-12-19T09:13Z",
-"org_memory": {
-"gesehen": 3,
-"ok": 1,
-"raus": 2
-}
-},
-{
-"link": "https://gewinnspielchecker.de/gewinnspiel/hahnenkamm-erlebnis-kitzbuehel-hervis-7127/",
-"source": "gewinnspielchecker.de",
-"first_seen": "2026-12-19T09:10:31Z",
-"title": "Hahnenkamm Mastercard Experience für 2 Personen in Kitzbühel (2 Nächte, Super-G-Tickets, Skipass) – Hervis x Mastercard",
-"summary": "Hahnenkamm Mastercard Experience für 2 Personen in Kitzbühel (2 Nächte, Super-G-Tickets, Skipass) – Hervis x Mastercard. Von Hervis, Teilnahme bis 23.12.. Kauf nötig.",
-"also": [],
-"flags": [
-"thema_konflikt"
-],
-"topic_drop": null,
-"verdict": "raus",
-"why": [
-"Kauf nötig"
-],
-"warn": [],
-"schwach": false,
-"org": "Hervis",
-"org_url": "https://hervis.bsi.cloud/i/e/l/mastercard-gewinnspiel-2026",
-"terms_url": "https://hervis.bsi.cloud/i/e/l/mastercard-gewinnspiel-2026",
-"domain": "bsi.cloud",
-"page_title": "Mastercard Gewinnspiel – Kitzbühel ruft",
-"prize": "Hahnenkamm-Erlebnis Kitzbühel (Hervis)",
-"cat": "Kultur & Events",
-"value": null,
-"count": null,
-"about": null,
-"ort": "Kitzbühel",
-"deadline": "2026-12-23",
-"method": "webformular",
-"minAge": 18,
-"de": "ja",
-"kauf": "nein",
-"news": "nein",
-"konto": "unbekannt",
-"captcha": "unbekannt",
-"checks": {
-"imprint": true,
-"privacy": true,
-"https": true,
-"terms": true
-},
-"ampel": "Gelb",
-"mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": {
-"felder": [
-"email"
-],
-"pflicht": 2,
-"checkboxen": [
-{
-"text": "Bitte akzeptiere die Teilnahmebedingungen, um dich anzumelden.",
-"pflicht": true,
-"werbung": false
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://hervis.bsi.cloud/i/c/rQ6jgKdOQ-uTt0bQlPTSdgFUAfXzl6SrO4Yx_X7EDtLA6qHerbqtSZ6lCEqSiNwttA?formId=MASTERCARD_ANMELDUNG",
-"form_id": "MASTERCARD_ANMELDUNG",
-"aufwand": "gering"
-},
-"form_read": true,
-"lokal": false,
-"link_hinweis": null,
-"belege": [
-"Verzeichnis: Zur Abwicklung des Gewinns gibt Hervis Name und Kontaktdaten der Gewinnerin bzw. des Gewinners mit deren Zustimmung an die von Mastercard beauftragte Agentur weiter.",
-"purchase (Bedingungen): Ein Mindesteinkaufswert besteht nicht.",
-"Frist: Die Gewinnerin bzw. der Gewinner wird nach Ende des Aktionszeitraums bis 30.12.2026 unter allen gültigen Losen per Zufallsprinzip gezogen."
-],
-"read": [
-"https://gewinnspielchecker.de/gewinnspiel/hahnenkamm-erlebnis-kitzbuehel-hervis-7127/",
-"https://hervis.bsi.cloud/i/e/l/mastercard-gewinnspiel-2026"
-],
-"errors": [],
-"checked": "2026-12-19T09:13Z",
-"org_memory": {
-"gesehen": 1,
-"ok": 0,
-"raus": 1
-}
-},
-{
-"link": "https://gewinnspielchecker.de/gewinnspiel/3-naechte-cross-country-ski-holidays-hotel-7129/",
-"source": "gewinnspielchecker.de",
-"first_seen": "2026-12-19T09:10:31Z",
-"title": "Urlaubsgutschein: 3 Nächte für 2 Personen mit Halbpension in einem Cross Country Ski Holidays Hotel (Sport Conrad)",
-"summary": "Urlaubsgutschein: 3 Nächte für 2 Personen mit Halbpension in einem Cross Country Ski Holidays Hotel (Sport Conrad). Von Sport Conrad, Teilnahme bis 23.12.. Kein Kauf nötig.",
-"also": [],
-"flags": [],
-"topic_drop": null,
-"verdict": "unklar",
-"why": [
-"Veranstalterseite nicht gelesen"
-],
-"warn": [],
-"schwach": false,
-"org": "Sport Conrad",
-"org_url": null,
-"terms_url": null,
-"domain": null,
-"page_title": null,
-"prize": "3 Nächte Cross Country Ski Holidays Hotel",
-"cat": "Reisen, Urlaub & Hotel",
-"value": null,
-"count": null,
-"about": null,
-"ort": null,
-"deadline": "2026-12-23",
-"method": "webformular",
-"minAge": null,
-"de": "ja",
-"kauf": "nein",
-"news": "nein",
-"konto": "nein",
-"captcha": "unbekannt",
-"checks": {
-"imprint": false,
-"privacy": false,
-"https": false,
-"terms": false
-},
-"ampel": "Grün",
-"mehrfach": null,
-"freq": "einmalig",
-"freq_satz": "Preis Urlaubsgutschein: 3 Nächte für 2 Personen mit Halbpension in einem Cross Country Ski Holidays Hotel (Sport Conrad) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Quiz Kauf Ohne Kauf…",
-"formular": null,
-"form_read": true,
-"lokal": false,
-"link_hinweis": null,
-"belege": [
-"Verzeichnis: und weder an Dritte weitergegeben noch Werbepartnern zur Verfügung gestellt"
-],
-"read": [
-"https://gewinnspielchecker.de/gewinnspiel/3-naechte-cross-country-ski-holidays-hotel-7129/"
-],
-"errors": [
-"Aktion: HTTP 403"
-],
-"checked": "2026-12-19T09:13Z",
-"org_memory": null
-},
-{
-"link": "https://gewinnspielchecker.de/gewinnspiel/500-euro-weihnachtsgeld-ffn-weihnachtshits-7165/",
-"source": "gewinnspielchecker.de",
-"first_seen": "2026-12-19T09:10:31Z",
-"title": "Täglich 500 Euro Weihnachtsgeld beim ffn Weihnachtshit (radio ffn, Niedersachsen)",
-"summary": "Täglich 500 Euro Weihnachtsgeld beim ffn Weihnachtshit (radio ffn, Niedersachsen). Von radio ffn, Teilnahme bis 23.12.. Kein Kauf nötig.",
-"also": [],
-"flags": [],
-"topic_drop": null,
-"verdict": "ok",
-"why": [],
-"warn": [],
-"schwach": false,
-"org": "radio ffn",
-"org_url": "https://www.ffn.de/aktionen/die-ffn-weihnachtshits/",
-"terms_url": "https://www.ffn.de/aktionen/die-ffn-weihnachtshits/#c19560",
-"domain": "ffn.de",
-"page_title": "Die ffn Weihnachtshits - radio ffn",
-"prize": "500 Euro Weihnachtsgeld (ffn Weihnachtshits)",
-"cat": "Sonstiges",
-"value": 500,
-"count": null,
-"about": null,
-"ort": null,
-"deadline": "2026-12-23",
-"method": "telefon",
-"minAge": null,
-"de": "ja",
-"kauf": "nein",
-"news": "unbekannt",
-"konto": "nein",
-"captcha": "unbekannt",
-"checks": {
-"imprint": true,
-"privacy": true,
-"https": true,
-"terms": true
-},
-"ampel": "Offen",
-"mehrfach": null,
-"freq": "täglich",
-"freq_satz": "Preis Täglich 500 Euro Weihnachtsgeld beim ffn Weihnachtshit (radio ffn, Niedersachsen) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Telefon Kauf Ohne Kauf bestätigt Newsletter nötig un…",
-"formular": null,
-"form_read": true,
-"lokal": false,
-"link_hinweis": null,
-"belege": [
-"ended (Bedingungen): Liegen Gründe vor, die den Anrufer nicht zur Teilnahme berechtigen oder akzeptiert dieser die Einbeziehung der Teilnahmebedingungen nicht, versagt der betreffende Mitarbeiter dem Anrufer die Teilnahme und beendet das Ge…",
-"Frist: Der ffn Weihnachtshit vom 21.12. bis 23.12.2026:."
-],
-"read": [
-"https://gewinnspielchecker.de/gewinnspiel/500-euro-weihnachtsgeld-ffn-weihnachtshits-7165/",
-"https://www.ffn.de/aktionen/die-ffn-weihnachtshits/",
-"https://www.ffn.de/aktionen/die-ffn-weihnachtshits/#c19560"
-],
-"errors": [],
-"checked": "2026-12-19T09:13Z",
-"org_memory": {
-"gesehen": 1,
-"ok": 1,
-"raus": 0
-}
-},
-{
-"link": "https://gewinnspielchecker.de/gewinnspiel/kika-galaktobox-kuscheltier-pakete-7201/",
-"source": "gewinnspielchecker.de",
-"first_seen": "2026-12-19T09:10:31Z",
-"title": "Galaktobox mit Kikaninchen-Token und 3 Überraschungspakete mit Kikaninchen-Kuscheltier (KiKA Adventsgewinnspiel)",
-"summary": "Galaktobox mit Kikaninchen-Token und 3 Überraschungspakete mit Kikaninchen-Kuscheltier (KiKA Adventsgewinnspiel). Von KiKA, Teilnahme bis 23.12.. Kein Kauf nötig.",
-"also": [],
-"flags": [],
-"topic_drop": null,
-"verdict": "ok",
-"why": [],
-"warn": [],
-"schwach": false,
-"org": "KiKA",
-"org_url": "https://www.kika.de/kikaninchen/adventskalender/tuerchen-eins-102",
-"terms_url": null,
-"domain": "kika.de",
-"page_title": "Gewinnspiel Weihnachten Kikaninchen | 1. Türchen im KiKAninchen Adventskalender",
-"prize": "KiKA Galaktobox & Kuscheltier-Pakete",
-"cat": "Familienerlebnisse",
-"value": null,
-"count": null,
-"about": null,
-"ort": null,
-"deadline": "2026-12-23",
-"method": "webformular",
-"minAge": null,
-"de": "ja",
-"kauf": "nein",
-"news": "nein",
-"konto": "nein",
-"captcha": "unbekannt",
-"checks": {
-"imprint": true,
-"privacy": true,
-"https": true,
-"terms": false
-},
-"ampel": "Offen",
-"mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": null,
-"form_read": true,
-"lokal": false,
-"link_hinweis": null,
-"belege": [],
-"read": [
-"https://gewinnspielchecker.de/gewinnspiel/kika-galaktobox-kuscheltier-pakete-7201/",
-"https://www.kika.de/kikaninchen/adventskalender/tuerchen-eins-102"
-],
-"errors": [],
-"checked": "2026-12-19T09:13Z",
-"org_memory": {
-"gesehen": 1,
-"ok": 1,
-"raus": 0
 }
 },
 {
@@ -31932,7 +31312,7 @@
 "org_memory": {
 "gesehen": 13,
 "ok": 3,
-"raus": 5
+"raus": 6
 }
 },
 {
@@ -33717,8 +33097,8 @@
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -33801,8 +33181,8 @@
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -33885,8 +33265,8 @@
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -34308,7 +33688,7 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 5,
+"gesehen": 7,
 "ok": 5,
 "raus": 0
 }
@@ -34392,8 +33772,8 @@
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -34781,7 +34161,7 @@
 "errors": [],
 "checked": "2026-12-18T19:47Z",
 "org_memory": {
-"gesehen": 5,
+"gesehen": 7,
 "ok": 5,
 "raus": 0
 }
@@ -35181,8 +34561,8 @@
 "checked": "2026-12-18T19:47Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -35267,8 +34647,8 @@
 "checked": "2026-12-18T19:47Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -35440,8 +34820,8 @@
 "checked": "2026-12-18T19:47Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -35524,8 +34904,8 @@
 "checked": "2026-12-18T19:47Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -35608,8 +34988,8 @@
 "checked": "2026-12-18T19:47Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -35848,8 +35228,8 @@
 "checked": "2026-12-18T19:47Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -35931,8 +35311,8 @@
 "checked": "2026-12-18T19:47Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -36015,8 +35395,8 @@
 "checked": "2026-12-18T19:48Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -36158,8 +35538,8 @@
 "checked": "2026-12-18T19:48Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -36241,8 +35621,8 @@
 "checked": "2026-12-18T19:48Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -36325,8 +35705,8 @@
 "checked": "2026-12-18T19:48Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -36409,8 +35789,8 @@
 "checked": "2026-12-18T19:48Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -36493,8 +35873,8 @@
 "checked": "2026-12-18T19:48Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -36577,8 +35957,8 @@
 "checked": "2026-12-18T19:48Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -36660,8 +36040,8 @@
 "checked": "2026-12-18T19:48Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -42757,8 +42137,8 @@
 "errors": [],
 "checked": "2026-12-18T19:53Z",
 "org_memory": {
-"gesehen": 2,
-"ok": 2,
+"gesehen": 1,
+"ok": 1,
 "raus": 0
 }
 },
@@ -45196,7 +44576,7 @@
 "org_memory": {
 "gesehen": 13,
 "ok": 3,
-"raus": 5
+"raus": 6
 }
 },
 {
@@ -45208,12 +44588,12 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "ok",
+"verdict": "raus",
 "why": [
-"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+"abgelaufen"
 ],
 "warn": [],
-"schwach": true,
+"schwach": false,
 "org": null,
 "org_url": "https://green-lifestyle-magazin.de/adventskalender-2026-tuer-18/",
 "terms_url": null,
@@ -45260,7 +44640,7 @@
 "org_memory": {
 "gesehen": 13,
 "ok": 3,
-"raus": 5
+"raus": 6
 }
 },
 {
@@ -45324,7 +44704,7 @@
 "org_memory": {
 "gesehen": 13,
 "ok": 3,
-"raus": 5
+"raus": 6
 }
 },
 {
@@ -45388,7 +44768,7 @@
 "org_memory": {
 "gesehen": 13,
 "ok": 3,
-"raus": 5
+"raus": 6
 }
 },
 {
@@ -45925,7 +45305,7 @@
 "errors": [],
 "checked": "2026-12-18T12:42Z",
 "org_memory": {
-"gesehen": 38,
+"gesehen": 39,
 "ok": 0,
 "raus": 0
 }
@@ -45989,7 +45369,7 @@
 "errors": [],
 "checked": "2026-12-18T12:42Z",
 "org_memory": {
-"gesehen": 38,
+"gesehen": 39,
 "ok": 0,
 "raus": 0
 }
@@ -46053,7 +45433,7 @@
 "errors": [],
 "checked": "2026-12-18T12:42Z",
 "org_memory": {
-"gesehen": 38,
+"gesehen": 39,
 "ok": 0,
 "raus": 0
 }
@@ -46119,7 +45499,7 @@
 "errors": [],
 "checked": "2026-12-18T12:42Z",
 "org_memory": {
-"gesehen": 38,
+"gesehen": 39,
 "ok": 0,
 "raus": 0
 }
@@ -46183,7 +45563,7 @@
 "errors": [],
 "checked": "2026-12-18T12:42Z",
 "org_memory": {
-"gesehen": 38,
+"gesehen": 39,
 "ok": 0,
 "raus": 0
 }
@@ -46247,7 +45627,7 @@
 "errors": [],
 "checked": "2026-12-18T12:42Z",
 "org_memory": {
-"gesehen": 38,
+"gesehen": 39,
 "ok": 0,
 "raus": 0
 }
@@ -46311,7 +45691,7 @@
 "errors": [],
 "checked": "2026-12-18T12:43Z",
 "org_memory": {
-"gesehen": 38,
+"gesehen": 39,
 "ok": 0,
 "raus": 0
 }
@@ -46469,69 +45849,6 @@
 "checked": "2026-12-18T12:43Z",
 "org_memory": {
 "gesehen": 22,
-"ok": 2,
-"raus": 0
-}
-},
-{
-"link": "https://gewinnspielchecker.de/gewinnspiel/5x2-karten-mhp-riesen-gg-rasta-vechta-vvs-7019/",
-"source": "gewinnspielchecker.de",
-"first_seen": "2026-12-18T12:41:07Z",
-"title": "5x2 Karten für MHP RIESEN Ludwigsburg gegen RASTA Vechta am 02.01.2027",
-"summary": "5x2 Karten für MHP RIESEN Ludwigsburg gegen RASTA Vechta am 02.01.2027. Von VVS, Teilnahme bis 23.12.. Kein Kauf nötig.",
-"also": [],
-"flags": [],
-"topic_drop": null,
-"verdict": "ok",
-"why": [],
-"warn": [],
-"schwach": false,
-"org": "VVS",
-"org_url": "https://www.vvs.de/gewinnspiel-portal/detail/mhp-riesen-gegen-rasta-vechta-am-0201",
-"terms_url": "https://www.vvs.de/teilnahmebedingungen",
-"domain": "vvs.de",
-"page_title": "MHP RIESEN gegen RASTA Vechta am 02.01.: VVS",
-"prize": "5x2 Karten MHP RIESEN gg. RASTA Vechta (VVS)",
-"cat": "Kultur & Events",
-"value": null,
-"count": 5,
-"about": null,
-"ort": null,
-"deadline": "2026-12-23",
-"method": "webformular",
-"minAge": 18,
-"de": "ja",
-"kauf": "nein",
-"news": "nein",
-"konto": "nein",
-"captcha": "unbekannt",
-"checks": {
-"imprint": true,
-"privacy": true,
-"https": true,
-"terms": true
-},
-"ampel": "Gelb",
-"mehrfach": null,
-"freq": "einmalig",
-"freq_satz": "Jeder Teilnehmende darf nur einmal an dem Gewinnspiel teilnehmen.",
-"formular": null,
-"form_read": true,
-"lokal": false,
-"link_hinweis": null,
-"belege": [
-"Verzeichnis: In Ausnahmefällen werden Ihre Adressdaten zum Versand des Gewinns an den Partner weitergeleitet, der den Gewinn zur Verfügung stellt, damit dieser Partner den Gewinnversand selbst vornehmen kann.",
-"Frist: Noch bis zum 23.12.2026 teilnehmen!."
-],
-"read": [
-"https://gewinnspielchecker.de/gewinnspiel/5x2-karten-mhp-riesen-gg-rasta-vechta-vvs-7019/",
-"https://www.vvs.de/gewinnspiel-portal/detail/mhp-riesen-gegen-rasta-vechta-am-0201",
-"https://www.vvs.de/teilnahmebedingungen"
-],
-"errors": [],
-"checked": "2026-12-18T12:42Z",
-"org_memory": {
-"gesehen": 2,
 "ok": 2,
 "raus": 0
 }
@@ -49213,8 +48530,8 @@
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -49838,8 +49155,8 @@
 "checked": "2026-12-18T12:45Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -49925,8 +49242,8 @@
 "checked": "2026-12-18T12:45Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -50011,8 +49328,8 @@
 "checked": "2026-12-18T12:45Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -50096,8 +49413,8 @@
 "checked": "2026-12-18T12:45Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -51868,7 +51185,7 @@
 "org_memory": {
 "gesehen": 13,
 "ok": 3,
-"raus": 5
+"raus": 6
 }
 },
 {
@@ -52663,9 +51980,9 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "unklar",
+"verdict": "raus",
 "why": [
-"Hinweise prüfen"
+"abgelaufen"
 ],
 "warn": [
 "Newsletter/Werbeeinwilligung evtl. Pflicht"
@@ -52742,7 +52059,7 @@
 "org_memory": {
 "gesehen": 2,
 "ok": 0,
-"raus": 0
+"raus": 1
 }
 },
 {
@@ -52825,8 +52142,8 @@
 "checked": "2026-12-18T12:47Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -53826,8 +53143,8 @@
 "checked": "2026-12-18T12:48Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -58484,8 +57801,8 @@
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -58570,8 +57887,8 @@
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -58655,8 +57972,8 @@
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -58740,8 +58057,8 @@
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -58826,8 +58143,8 @@
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -59008,8 +58325,8 @@
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -59094,8 +58411,8 @@
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -59180,8 +58497,8 @@
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -59266,8 +58583,8 @@
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -59350,8 +58667,8 @@
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -59434,8 +58751,8 @@
 "checked": "2026-12-18T12:52Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -59523,8 +58840,8 @@
 "checked": "2026-12-18T12:52Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -59607,8 +58924,8 @@
 "checked": "2026-12-18T12:52Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -59690,8 +59007,8 @@
 "checked": "2026-12-18T12:52Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -59773,8 +59090,8 @@
 "checked": "2026-12-18T12:52Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -59857,8 +59174,8 @@
 "checked": "2026-12-18T12:52Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -59940,8 +59257,8 @@
 "checked": "2026-12-18T12:52Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -60024,8 +59341,8 @@
 "checked": "2026-12-18T12:52Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -60108,8 +59425,8 @@
 "checked": "2026-12-18T12:52Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -60192,8 +59509,8 @@
 "checked": "2026-12-18T12:52Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -75143,7 +74460,7 @@
 "org_memory": {
 "gesehen": 13,
 "ok": 3,
-"raus": 5
+"raus": 6
 }
 },
 {
@@ -78005,7 +77322,7 @@
 "errors": [],
 "checked": "2026-12-17T22:11Z",
 "org_memory": {
-"gesehen": 2,
+"gesehen": 1,
 "ok": 1,
 "raus": 0
 }
@@ -88582,9 +87899,9 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "unklar",
+"verdict": "raus",
 "why": [
-"Hinweise prüfen"
+"abgelaufen"
 ],
 "warn": [
 "Newsletter/Werbeeinwilligung evtl. Pflicht"
@@ -88674,7 +87991,7 @@
 "org_memory": {
 "gesehen": 1,
 "ok": 0,
-"raus": 0
+"raus": 1
 }
 },
 {
@@ -91105,7 +90422,7 @@
 "errors": [],
 "checked": "2026-12-17T18:02Z",
 "org_memory": {
-"gesehen": 5,
+"gesehen": 7,
 "ok": 5,
 "raus": 0
 }
@@ -94927,8 +94244,8 @@
 "checked": "2026-12-17T09:46Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -94992,8 +94309,8 @@
 "checked": "2026-12-17T09:46Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -95338,8 +94655,8 @@
 "checked": "2026-12-17T09:46Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -95465,8 +94782,8 @@
 "checked": "2026-12-17T09:46Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -96222,7 +95539,7 @@
 "errors": [],
 "checked": "2026-12-17T09:47Z",
 "org_memory": {
-"gesehen": 5,
+"gesehen": 7,
 "ok": 5,
 "raus": 0
 }
@@ -96615,7 +95932,7 @@
 "errors": [],
 "checked": "2026-12-17T09:47Z",
 "org_memory": {
-"gesehen": 5,
+"gesehen": 7,
 "ok": 5,
 "raus": 0
 }
@@ -99159,8 +98476,10 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "ok",
-"why": [],
+"verdict": "raus",
+"why": [
+"abgelaufen"
+],
 "warn": [],
 "schwach": false,
 "org": "Eneba",
@@ -99222,8 +98541,8 @@
 "checked": "2026-12-17T09:49Z",
 "org_memory": {
 "gesehen": 1,
-"ok": 1,
-"raus": 0
+"ok": 0,
+"raus": 1
 }
 },
 {
@@ -99235,9 +98554,9 @@
 "also": [],
 "flags": [],
 "topic_drop": "Camping, Caravan & Wohnmobil",
-"verdict": "unklar",
+"verdict": "raus",
 "why": [
-"Hinweise prüfen"
+"abgelaufen"
 ],
 "warn": [
 "Newsletter/Werbeeinwilligung evtl. Pflicht"
@@ -99303,7 +98622,7 @@
 "org_memory": {
 "gesehen": 1,
 "ok": 0,
-"raus": 0
+"raus": 1
 }
 },
 {
@@ -99317,7 +98636,8 @@
 "topic_drop": null,
 "verdict": "raus",
 "why": [
-"Konto nötig"
+"Konto nötig",
+"abgelaufen"
 ],
 "warn": [],
 "schwach": false,
@@ -103346,8 +102666,8 @@
 "checked": "2026-12-17T09:53Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -103505,9 +102825,9 @@
 "errors": [],
 "checked": "2026-12-17T09:53Z",
 "org_memory": {
-"gesehen": 3,
+"gesehen": 2,
 "ok": 1,
-"raus": 2
+"raus": 1
 }
 },
 {
@@ -106780,8 +106100,8 @@
 "checked": "2026-12-17T01:48Z",
 "org_memory": {
 "gesehen": 14,
-"ok": 12,
-"raus": 1
+"ok": 11,
+"raus": 2
 }
 },
 {
@@ -106856,8 +106176,8 @@
 "checked": "2026-12-17T01:48Z",
 "org_memory": {
 "gesehen": 14,
-"ok": 12,
-"raus": 1
+"ok": 11,
+"raus": 2
 }
 },
 {
@@ -106932,8 +106252,8 @@
 "checked": "2026-12-17T01:48Z",
 "org_memory": {
 "gesehen": 14,
-"ok": 12,
-"raus": 1
+"ok": 11,
+"raus": 2
 }
 },
 {
@@ -107008,8 +106328,8 @@
 "checked": "2026-12-17T01:48Z",
 "org_memory": {
 "gesehen": 14,
-"ok": 12,
-"raus": 1
+"ok": 11,
+"raus": 2
 }
 },
 {
@@ -107084,8 +106404,8 @@
 "checked": "2026-12-17T01:48Z",
 "org_memory": {
 "gesehen": 14,
-"ok": 12,
-"raus": 1
+"ok": 11,
+"raus": 2
 }
 },
 {
@@ -107160,8 +106480,8 @@
 "checked": "2026-12-17T01:48Z",
 "org_memory": {
 "gesehen": 14,
-"ok": 12,
-"raus": 1
+"ok": 11,
+"raus": 2
 }
 },
 {
@@ -107237,8 +106557,8 @@
 "checked": "2026-12-17T01:49Z",
 "org_memory": {
 "gesehen": 14,
-"ok": 12,
-"raus": 1
+"ok": 11,
+"raus": 2
 }
 },
 {
@@ -107313,8 +106633,8 @@
 "checked": "2026-12-17T01:49Z",
 "org_memory": {
 "gesehen": 14,
-"ok": 12,
-"raus": 1
+"ok": 11,
+"raus": 2
 }
 },
 {
@@ -107389,8 +106709,8 @@
 "checked": "2026-12-17T01:49Z",
 "org_memory": {
 "gesehen": 14,
-"ok": 12,
-"raus": 1
+"ok": 11,
+"raus": 2
 }
 },
 {
@@ -107465,8 +106785,8 @@
 "checked": "2026-12-17T01:49Z",
 "org_memory": {
 "gesehen": 14,
-"ok": 12,
-"raus": 1
+"ok": 11,
+"raus": 2
 }
 },
 {
@@ -107541,8 +106861,8 @@
 "checked": "2026-12-17T01:49Z",
 "org_memory": {
 "gesehen": 14,
-"ok": 12,
-"raus": 1
+"ok": 11,
+"raus": 2
 }
 },
 {
@@ -110854,8 +110174,8 @@
 "checked": "2026-12-17T01:52Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -111833,8 +111153,8 @@
 "checked": "2026-12-17T01:52Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -117522,7 +116842,7 @@
 "org_memory": {
 "gesehen": 13,
 "ok": 3,
-"raus": 5
+"raus": 6
 }
 },
 {
@@ -117832,8 +117152,8 @@
 "errors": [],
 "checked": "2026-12-17T01:57Z",
 "org_memory": {
-"gesehen": 9,
-"ok": 3,
+"gesehen": 8,
+"ok": 2,
 "raus": 6
 }
 },
@@ -117906,8 +117226,8 @@
 "errors": [],
 "checked": "2026-12-17T01:57Z",
 "org_memory": {
-"gesehen": 9,
-"ok": 3,
+"gesehen": 8,
+"ok": 2,
 "raus": 6
 }
 },
@@ -117980,8 +117300,8 @@
 "errors": [],
 "checked": "2026-12-17T01:57Z",
 "org_memory": {
-"gesehen": 9,
-"ok": 3,
+"gesehen": 8,
+"ok": 2,
 "raus": 6
 }
 },
@@ -118680,7 +118000,7 @@
 "errors": [],
 "checked": "2026-12-16T19:28Z",
 "org_memory": {
-"gesehen": 38,
+"gesehen": 39,
 "ok": 0,
 "raus": 0
 }
@@ -118744,7 +118064,7 @@
 "errors": [],
 "checked": "2026-12-16T19:28Z",
 "org_memory": {
-"gesehen": 38,
+"gesehen": 39,
 "ok": 0,
 "raus": 0
 }
@@ -118808,7 +118128,7 @@
 "errors": [],
 "checked": "2026-12-16T19:28Z",
 "org_memory": {
-"gesehen": 38,
+"gesehen": 39,
 "ok": 0,
 "raus": 0
 }
@@ -123946,9 +123266,9 @@
 "errors": [],
 "checked": "2026-12-16T19:31Z",
 "org_memory": {
-"gesehen": 3,
+"gesehen": 2,
 "ok": 0,
-"raus": 3
+"raus": 2
 }
 },
 {
@@ -124174,7 +123494,7 @@
 "org_memory": {
 "gesehen": 2,
 "ok": 0,
-"raus": 0
+"raus": 1
 }
 },
 {
@@ -126571,8 +125891,8 @@
 "checked": "2026-12-16T19:33Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -127055,8 +126375,10 @@
 "thema_konflikt"
 ],
 "topic_drop": null,
-"verdict": "ok",
-"why": [],
+"verdict": "raus",
+"why": [
+"abgelaufen"
+],
 "warn": [],
 "schwach": false,
 "org": "Weihenstephaner",
@@ -127134,8 +126456,8 @@
 "checked": "2026-12-16T19:34Z",
 "org_memory": {
 "gesehen": 1,
-"ok": 1,
-"raus": 0
+"ok": 0,
+"raus": 1
 }
 },
 {
@@ -127147,8 +126469,10 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "ok",
-"why": [],
+"verdict": "raus",
+"why": [
+"abgelaufen"
+],
 "warn": [],
 "schwach": false,
 "org": "RÜGENEUM",
@@ -127196,8 +126520,8 @@
 "checked": "2026-12-16T19:34Z",
 "org_memory": {
 "gesehen": 1,
-"ok": 1,
-"raus": 0
+"ok": 0,
+"raus": 1
 }
 },
 {
@@ -127209,8 +126533,10 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "ok",
-"why": [],
+"verdict": "raus",
+"why": [
+"abgelaufen"
+],
 "warn": [],
 "schwach": false,
 "org": "Abendzeitung München",
@@ -127272,8 +126598,8 @@
 "checked": "2026-12-16T19:34Z",
 "org_memory": {
 "gesehen": 14,
-"ok": 12,
-"raus": 1
+"ok": 11,
+"raus": 2
 }
 },
 {
@@ -142705,8 +142031,8 @@
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
 "gesehen": 14,
-"ok": 12,
-"raus": 1
+"ok": 11,
+"raus": 2
 }
 },
 {
@@ -143133,8 +142459,8 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 9,
-"ok": 3,
+"gesehen": 8,
+"ok": 2,
 "raus": 6
 }
 },
@@ -143207,8 +142533,8 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 9,
-"ok": 3,
+"gesehen": 8,
+"ok": 2,
 "raus": 6
 }
 },
@@ -143281,8 +142607,8 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 9,
-"ok": 3,
+"gesehen": 8,
+"ok": 2,
 "raus": 6
 }
 },
@@ -143355,8 +142681,8 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 9,
-"ok": 3,
+"gesehen": 8,
+"ok": 2,
 "raus": 6
 }
 },
@@ -153481,8 +152807,10 @@
 "thema_konflikt"
 ],
 "topic_drop": null,
-"verdict": "ok",
-"why": [],
+"verdict": "raus",
+"why": [
+"abgelaufen"
+],
 "warn": [],
 "schwach": false,
 "org": "WEISSL GmbH",
@@ -153548,8 +152876,8 @@
 "checked": "2026-12-16T10:48Z",
 "org_memory": {
 "gesehen": 1,
-"ok": 1,
-"raus": 0
+"ok": 0,
+"raus": 1
 }
 },
 {
@@ -153563,7 +152891,8 @@
 "topic_drop": null,
 "verdict": "raus",
 "why": [
-"Konto nötig"
+"Konto nötig",
+"abgelaufen"
 ],
 "warn": [],
 "schwach": false,
@@ -153626,8 +152955,10 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "ok",
-"why": [],
+"verdict": "raus",
+"why": [
+"abgelaufen"
+],
 "warn": [],
 "schwach": false,
 "org": "Bisafans",
@@ -153675,8 +153006,8 @@
 "checked": "2026-12-16T10:48Z",
 "org_memory": {
 "gesehen": 1,
-"ok": 1,
-"raus": 0
+"ok": 0,
+"raus": 1
 }
 },
 {
@@ -156042,7 +155373,7 @@
 "errors": [],
 "checked": "2026-12-16T10:04Z",
 "org_memory": {
-"gesehen": 2,
+"gesehen": 1,
 "ok": 0,
 "raus": 1
 }
@@ -157234,8 +156565,8 @@
 "checked": "2026-12-16T10:05Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -157318,8 +156649,8 @@
 "checked": "2026-12-16T10:05Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -157402,8 +156733,8 @@
 "checked": "2026-12-16T10:05Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -158684,8 +158015,8 @@
 "checked": "2026-12-16T10:06Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -158749,8 +158080,8 @@
 "checked": "2026-12-16T10:06Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -158817,8 +158148,8 @@
 "checked": "2026-12-16T10:06Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -159206,8 +158537,8 @@
 "checked": "2026-12-16T10:06Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -159270,8 +158601,8 @@
 "checked": "2026-12-16T10:06Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -164601,8 +163932,8 @@
 "errors": [],
 "checked": "2026-12-16T10:10Z",
 "org_memory": {
-"gesehen": 9,
-"ok": 3,
+"gesehen": 8,
+"ok": 2,
 "raus": 6
 }
 },
@@ -165966,10 +165297,9 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "unklar",
+"verdict": "raus",
 "why": [
-"Veranstalterseite nicht gelesen",
-"Kostenfreiheit nicht belegt"
+"abgelaufen"
 ],
 "warn": [
 "Fundstelle nennt evtl. Kauf"
@@ -166726,163 +166056,6 @@
 "org_memory": null
 },
 {
-"link": "https://gewinnspielchecker.de/gewinnspiel/ffh-weihnachtsflug-mit-lufthansa-6962/",
-"source": "gewinnspielchecker.de",
-"first_seen": "2026-12-16T08:31:55Z",
-"title": "3 Flug-Gutscheine für je 2 Lufthansa-Hin- und Rückflüge (FFH-Weihnachtsflug)",
-"summary": "3 Flug-Gutscheine für je 2 Lufthansa-Hin- und Rückflüge (FFH-Weihnachtsflug). Von HIT RADIO FFH, Teilnahme bis 23.12.. Kein Kauf nötig.",
-"also": [],
-"flags": [],
-"topic_drop": null,
-"verdict": "unklar",
-"why": [
-"Hinweise prüfen"
-],
-"warn": [
-"Telefonnummer evtl. Pflicht"
-],
-"schwach": false,
-"org": "HIT RADIO FFH",
-"org_url": "https://www.ffh.de/aktionen/ffh-aktionen/486606-der-ffh-weihnachtsflug-mit-lufthansa.html",
-"terms_url": "https://www.ffh.de/aktionen/ffh-weihnachtsflug/tnb-weihnachtsflug.html",
-"domain": "ffh.de",
-"page_title": "Der FFH-Weihnachtsflug mit Lufthansa",
-"prize": "FFH-Weihnachtsflug mit Lufthansa",
-"cat": "Reisen, Urlaub & Hotel",
-"value": null,
-"count": null,
-"about": null,
-"ort": null,
-"deadline": "2026-12-23",
-"method": "webformular",
-"minAge": 18,
-"de": "ja",
-"kauf": "nein",
-"news": "nein",
-"konto": "nein",
-"captcha": "unbekannt",
-"checks": {
-"imprint": true,
-"privacy": true,
-"https": true,
-"terms": true
-},
-"ampel": "Gelb",
-"mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": {
-"felder": [
-"email",
-"antwort"
-],
-"pflicht": 7,
-"checkboxen": [
-{
-"text": "Infos zum",
-"pflicht": true,
-"werbung": false
-}
-],
-"upload": false,
-"frage": "Wen wollt ihr unbedingt wiedersehen und wo?*",
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://www.ffh.de/aktionen/ffh-aktionen/486606-der-ffh-weihnachtsflug-mit-lufthansa.html?tx_powermail_pi1%5Baction%5D=create&tx_powermail_pi1%5Bcontroller%5D=Form&cHash=92f69fdc240f53f121699f9e891c4fbf#c397119",
-"aufwand": "hoch"
-},
-"form_read": true,
-"lokal": false,
-"link_hinweis": null,
-"belege": [
-"Verzeichnis: Die Daten der Teilnehmer werden bei Bedarf an die Zeitungsredaktionen weitergegeben.",
-"Frist: Die Aktion läuft bis zum 23.12.2026 und kann von HIT RADIO FFH jederzeit im eigenen Ermessen beendet, unterbrochen, geändert oder verlängert werden."
-],
-"read": [
-"https://gewinnspielchecker.de/gewinnspiel/ffh-weihnachtsflug-mit-lufthansa-6962/",
-"https://www.ffh.de/aktionen/ffh-aktionen/486606-der-ffh-weihnachtsflug-mit-lufthansa.html",
-"https://www.ffh.de/aktionen/ffh-weihnachtsflug/tnb-weihnachtsflug.html"
-],
-"errors": [],
-"checked": "2026-12-16T08:33Z",
-"org_memory": {
-"gesehen": 2,
-"ok": 0,
-"raus": 1
-}
-},
-{
-"link": "https://gewinnspielchecker.de/gewinnspiel/weihnachtsgewinnspiel-kreuzfahrt-gutscheine-6981/",
-"source": "gewinnspielchecker.de",
-"first_seen": "2026-12-16T08:31:55Z",
-"title": "Reisegutscheine je 500 Euro (A-ROSA, Scenic) und Fanpakete von Reedereien (Weihnachtsgewinnspiel 2026)",
-"summary": "Reisegutscheine je 500 Euro (A-ROSA, Scenic) und Fanpakete von Reedereien (Weihnachtsgewinnspiel 2026). Von Kreuzfahrttester.com, Teilnahme bis 23.12.. Kein Kauf nötig.",
-"also": [],
-"flags": [
-"thema_konflikt"
-],
-"topic_drop": null,
-"verdict": "unklar",
-"why": [
-"Hinweise prüfen"
-],
-"warn": [
-"Newsletter/Werbeeinwilligung evtl. Pflicht",
-"Teilnahme per Kommentar"
-],
-"schwach": false,
-"org": "Kreuzfahrttester.com",
-"org_url": "https://kreuzfahrttester.com/2026/12/01/kreuzfahrt-weihnachtsgewinnspiel-2026/",
-"terms_url": "https://kreuzfahrttester.com/2026/12/01/kreuzfahrt-weihnachtsgewinnspiel-2026/",
-"domain": "kreuzfahrttester.com",
-"page_title": "Kreuzfahrt Weihnachtsgewinnspiel 2026 – 1.500 € gewinnen | Der Kreuzfahrttester",
-"prize": "Weihnachtsgewinnspiel: Kreuzfahrt-Gutscheine",
-"cat": "Reisen, Urlaub & Hotel",
-"value": 500,
-"count": null,
-"about": "Reisegutscheine je 500 Euro (A-ROSA, Scenic) und Fanpakete von Reedereien (Weihnachtsgewinnspiel 2026). Von Kreuzfahrttester.com, Teilnahme bis 23.12.. Kein Kauf nötig.",
-"ort": null,
-"deadline": "2026-12-23",
-"method": "sonstiges",
-"minAge": 18,
-"de": "ja",
-"kauf": "nein",
-"news": "ja",
-"konto": "unbekannt",
-"captcha": "unbekannt",
-"checks": {
-"imprint": true,
-"privacy": true,
-"https": true,
-"terms": true
-},
-"ampel": "Gelb",
-"mehrfach": null,
-"freq": "einmalig",
-"freq_satz": "Pro Person ist nur eine Teilnahme zulässig.",
-"formular": null,
-"form_read": true,
-"lokal": false,
-"link_hinweis": null,
-"belege": [
-"Verzeichnis: Soweit dies für die Gewinnübergabe erforderlich ist, können notwendige Daten an den jeweiligen Gewinnspielpartner weitergegeben werden.",
-"news_req (Bedingungen): Das Newsletter-Abonnement ist freiwillig und keine Voraussetzung für die Teilnahme."
-],
-"read": [
-"https://gewinnspielchecker.de/gewinnspiel/weihnachtsgewinnspiel-kreuzfahrt-gutscheine-6981/",
-"https://kreuzfahrttester.com/2026/12/01/kreuzfahrt-weihnachtsgewinnspiel-2026/"
-],
-"errors": [],
-"checked": "2026-12-16T08:33Z",
-"org_memory": {
-"gesehen": 1,
-"ok": 0,
-"raus": 0
-}
-},
-{
 "link": "https://gewinnspielchecker.de/gewinnspiel/rnv-weihnachtsgewinnspiel-gutscheine-6967/",
 "source": "gewinnspielchecker.de",
 "first_seen": "2026-12-16T08:31:55Z",
@@ -166891,9 +166064,9 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "unklar",
+"verdict": "raus",
 "why": [
-"Hinweise prüfen"
+"abgelaufen"
 ],
 "warn": [
 "Link führt nur zu den Teilnahmebedingungen"
@@ -166960,7 +166133,7 @@
 "org_memory": {
 "gesehen": 1,
 "ok": 0,
-"raus": 0
+"raus": 1
 }
 },
 {
@@ -170066,8 +169239,8 @@
 "checked": "2026-12-15T15:26Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -170558,8 +169731,8 @@
 "checked": "2026-12-15T15:27Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -170642,8 +169815,8 @@
 "checked": "2026-12-15T15:27Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -170911,8 +170084,8 @@
 "checked": "2026-12-15T15:27Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -170999,8 +170172,8 @@
 "checked": "2026-12-15T15:27Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -171083,8 +170256,8 @@
 "checked": "2026-12-15T15:27Z",
 "org_memory": {
 "gesehen": 87,
-"ok": 62,
-"raus": 25
+"ok": 59,
+"raus": 28
 }
 },
 {
@@ -171817,7 +170990,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 38,
+"gesehen": 39,
 "ok": 0,
 "raus": 0
 }
@@ -171883,7 +171056,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 38,
+"gesehen": 39,
 "ok": 0,
 "raus": 0
 }
@@ -171947,7 +171120,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 38,
+"gesehen": 39,
 "ok": 0,
 "raus": 0
 }
@@ -172011,7 +171184,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 38,
+"gesehen": 39,
 "ok": 0,
 "raus": 0
 }
@@ -172075,7 +171248,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 38,
+"gesehen": 39,
 "ok": 0,
 "raus": 0
 }
@@ -172139,7 +171312,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 38,
+"gesehen": 39,
 "ok": 0,
 "raus": 0
 }
@@ -172203,7 +171376,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 38,
+"gesehen": 39,
 "ok": 0,
 "raus": 0
 }
@@ -172267,7 +171440,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 38,
+"gesehen": 39,
 "ok": 0,
 "raus": 0
 }
@@ -172331,7 +171504,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 38,
+"gesehen": 39,
 "ok": 0,
 "raus": 0
 }
@@ -172395,7 +171568,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 38,
+"gesehen": 39,
 "ok": 0,
 "raus": 0
 }
@@ -173707,69 +172880,6 @@
 }
 },
 {
-"link": "https://gewinnspielchecker.de/gewinnspiel/2-naechte-fuer-2-im-hotel-roesslhof-ramsau-6733/",
-"source": "gewinnspielchecker.de",
-"first_seen": "2026-12-14T19:08:58Z",
-"title": "2 Nächte für 2 inkl. Frühstück im 4-Sterne-Superior Hotel Rösslhof, Ramsau am Dachstein",
-"summary": "2 Nächte für 2 inkl. Frühstück im 4-Sterne-Superior Hotel Rösslhof, Ramsau am Dachstein. Von BerBerSan, Teilnahme bis 23.12.. Kein Kauf nötig.",
-"also": [],
-"flags": [],
-"topic_drop": null,
-"verdict": "raus",
-"why": [
-"Konto nötig"
-],
-"warn": [],
-"schwach": false,
-"org": "BerBerSan",
-"org_url": "https://www.facebook.com/berbersanaustria/posts/pfbid02rvArAAzZGLwCb69RC4zpjCrQrcvZ8wyz5tHfQHmdCMyuXS8sQ9iu6ZvPwaasqz8Ll",
-"terms_url": null,
-"domain": "facebook.com",
-"page_title": "BerBerSan - 🎁 4 Sterne Superior: 2 Nächte für 2 Personen...",
-"prize": "2 Nächte für 2 im Hotel Rösslhof, Ramsau",
-"cat": "Reisen, Urlaub & Hotel",
-"value": null,
-"count": null,
-"about": null,
-"ort": null,
-"deadline": "2026-12-23",
-"method": null,
-"minAge": null,
-"de": "ja",
-"kauf": "nein",
-"news": "nein",
-"konto": "ja",
-"captcha": "unbekannt",
-"checks": {
-"imprint": false,
-"privacy": false,
-"https": true,
-"terms": false
-},
-"ampel": "Gelb",
-"mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": null,
-"form_read": true,
-"lokal": false,
-"link_hinweis": null,
-"belege": [
-"Verzeichnis: Der Name der Gewinnerin bzw. des Gewinners wird an das Hotel Rösslhof weitergegeben, damit der Gutschein eingelöst werden kann."
-],
-"read": [
-"https://gewinnspielchecker.de/gewinnspiel/2-naechte-fuer-2-im-hotel-roesslhof-ramsau-6733/",
-"https://www.facebook.com/berbersanaustria/posts/pfbid02rvArAAzZGLwCb69RC4zpjCrQrcvZ8wyz5tHfQHmdCMyuXS8sQ9iu6ZvPwaasqz8Ll"
-],
-"errors": [],
-"checked": "2026-12-14T19:09Z",
-"org_memory": {
-"gesehen": 1,
-"ok": 0,
-"raus": 1
-}
-},
-{
 "link": "https://gewinnspielchecker.de/gewinnspiel/1-syrax-fitnesstracker-leek-pulse-pro-6732/",
 "source": "gewinnspielchecker.de",
 "first_seen": "2026-12-14T19:08:58Z",
@@ -174467,7 +173577,7 @@
 "errors": [],
 "checked": "2026-12-14T00:53Z",
 "org_memory": {
-"gesehen": 38,
+"gesehen": 39,
 "ok": 0,
 "raus": 0
 }
@@ -174531,7 +173641,7 @@
 "errors": [],
 "checked": "2026-12-14T00:53Z",
 "org_memory": {
-"gesehen": 38,
+"gesehen": 39,
 "ok": 0,
 "raus": 0
 }
@@ -174767,258 +173877,6 @@
 "gesehen": 4,
 "ok": 1,
 "raus": 0
-}
-},
-{
-"link": "https://gewinnspielchecker.de/gewinnspiel/sparbau-kalender-nur-mitglieder-6498/",
-"source": "gewinnspielchecker.de",
-"first_seen": "2026-12-14T00:53:15Z",
-"title": "SPARBAU-Adventskalender 2026: täglich Gewinne für Mitglieder, Wellnesswochenende",
-"summary": "SPARBAU-Adventskalender 2026: täglich Gewinne für Mitglieder, Wellnesswochenende. Von SPARBAU Dortmund, Teilnahme bis 23.12.. Kein Kauf nötig.",
-"also": [],
-"flags": [],
-"topic_drop": null,
-"verdict": "ok",
-"why": [],
-"warn": [],
-"schwach": false,
-"org": "SPARBAU Dortmund",
-"org_url": "https://www.sparbau-dortmund.de/de/genossenschaft/news/763/Adventskalender-2026.htm",
-"terms_url": null,
-"domain": "sparbau-dortmund.de",
-"page_title": "Überraschungen im Advent | SPARBAU Dortmund",
-"prize": "SPARBAU-Kalender (nur Mitglieder)",
-"cat": "Reisen, Urlaub & Hotel",
-"value": null,
-"count": null,
-"about": null,
-"ort": null,
-"deadline": "2026-12-23",
-"method": "webformular",
-"minAge": 18,
-"de": "ja",
-"kauf": "nein",
-"news": "nein",
-"konto": "unbekannt",
-"captcha": "unbekannt",
-"checks": {
-"imprint": true,
-"privacy": true,
-"https": true,
-"terms": false
-},
-"ampel": "Offen",
-"mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": {
-"felder": [
-"anrede",
-"name",
-"email",
-"telefon",
-"antwort",
-"nachricht"
-],
-"pflicht": 2,
-"checkboxen": [
-{
-"text": "Ich",
-"pflicht": false,
-"werbung": false
-}
-],
-"upload": false,
-"frage": "Wie können wir Ihnen helfen?bitte wählenIch habe eine FrageIch wünsche eine persönliche Beratung vor Ort (i. d. Kampstraße 51)Ich wünsche eine Beratung per TelefonIch wünsche eine Beratung per Video-K",
-"optionen": [
-"bitte wählen",
-"Ich habe eine Frage",
-"Ich wünsche eine persönliche Beratung vor Ort (i. d. Kampstr",
-"Ich wünsche eine Beratung per Telefon",
-"Ich wünsche eine Beratung per Video-Konferenz",
-"Sonstiges"
-],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://www.sparbau-dortmund.de/de/genossenschaft/news.htm",
-"aufwand": "mittel"
-},
-"form_read": true,
-"lokal": false,
-"link_hinweis": null,
-"belege": [
-"social_alt (Aktionsseite): Alternativ ist eine Anmeldung unter Angabe Ihrer Mitgliedsnummer auch per Post möglich: .",
-"post (Aktionsseite): Alternativ ist eine Anmeldung unter Angabe Ihrer Mitgliedsnummer auch per Post möglich: ."
-],
-"read": [
-"https://gewinnspielchecker.de/gewinnspiel/sparbau-kalender-nur-mitglieder-6498/",
-"https://www.sparbau-dortmund.de/de/genossenschaft/news/763/Adventskalender-2026.htm"
-],
-"errors": [],
-"checked": "2026-12-14T00:55Z",
-"org_memory": {
-"gesehen": 1,
-"ok": 1,
-"raus": 0
-}
-},
-{
-"link": "https://gewinnspielchecker.de/gewinnspiel/schlitten-glaeser-faesschen-krombacher-6613/",
-"source": "gewinnspielchecker.de",
-"first_seen": "2026-12-14T00:53:15Z",
-"title": "500 Gewinne beim Schlittenspiel: 5x Schlitten, 40x Weihnachtsgläser, 100x Frische-Fässchen, 155x Socken, 200x Beanies",
-"summary": "500 Gewinne beim Schlittenspiel: 5x Schlitten, 40x Weihnachtsgläser, 100x Frische-Fässchen, 155x Socken, 200x Beanies. Von Krombacher, Teilnahme bis 23.12.. Kein Kauf nötig.",
-"also": [],
-"flags": [],
-"topic_drop": null,
-"verdict": "ok",
-"why": [],
-"warn": [],
-"schwach": false,
-"org": "Krombacher",
-"org_url": "https://plus.krombacher.de/aktionen-gewinnspiele/schlittengame",
-"terms_url": null,
-"domain": "krombacher.de",
-"page_title": "Jetzt mitmachen | Krombacher+",
-"prize": "Schlitten, Gläser, Fässchen (Krombacher)",
-"cat": "Familienerlebnisse",
-"value": null,
-"count": 5,
-"about": null,
-"ort": null,
-"deadline": "2026-12-23",
-"method": null,
-"minAge": null,
-"de": "ja",
-"kauf": "nein",
-"news": "unbekannt",
-"konto": "unbekannt",
-"captcha": "unbekannt",
-"checks": {
-"imprint": true,
-"privacy": true,
-"https": true,
-"terms": false
-},
-"ampel": "Offen",
-"mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": {
-"felder": [],
-"pflicht": 0,
-"checkboxen": [],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": "service@krombacher.de",
-"aufwand": "gering"
-},
-"form_read": true,
-"lokal": false,
-"link_hinweis": null,
-"belege": [
-"purchase (Aktionsseite): Als Krombacher Freund erhältst du bei Upload eines Kassenbons für jedes gekaufte Krombacher Produkt Punkte, die du für Gratis-Prämien einlösen kannst – Von Krombacher Produkten, über Grillzubehör und Gaming ist alles da…"
-],
-"read": [
-"https://gewinnspielchecker.de/gewinnspiel/schlitten-glaeser-faesschen-krombacher-6613/",
-"https://plus.krombacher.de/aktionen-gewinnspiele/schlittengame"
-],
-"errors": [],
-"checked": "2026-12-14T00:55Z",
-"org_memory": {
-"gesehen": 2,
-"ok": 1,
-"raus": 1
-}
-},
-{
-"link": "https://gewinnspielchecker.de/gewinnspiel/chinesischer-nationalcircus-rostock-6632/",
-"source": "gewinnspielchecker.de",
-"first_seen": "2026-12-14T00:53:15Z",
-"title": "3×2 Tickets Chinesischer Nationalcircus „ZENsation“, Rostock am 28.12.2026 (PRINZ)",
-"summary": "3×2 Tickets Chinesischer Nationalcircus „ZENsation“, Rostock am 28.12.2026 (PRINZ). Von PRINZ, Teilnahme bis 23.12.. Kein Kauf nötig.",
-"also": [],
-"flags": [],
-"topic_drop": "Zirkus, Shows & Eisshows",
-"verdict": "raus",
-"why": [
-"Konto nötig"
-],
-"warn": [],
-"schwach": false,
-"org": "PRINZ",
-"org_url": "https://prinz.de/gewinnspiel/chinesischer-nationalcircus-rostock-3x2-tickets-gewinnen/",
-"terms_url": null,
-"domain": "prinz.de",
-"page_title": "3x2 Tickets für den Chinesischen Nationalcircus in Rostock gewinnen | PRINZ Magazin",
-"prize": "Chinesischer Nationalcircus Rostock",
-"cat": "Kultur & Events",
-"value": null,
-"count": 3,
-"about": null,
-"ort": null,
-"deadline": "2026-12-23",
-"method": "webformular",
-"minAge": null,
-"de": "ja",
-"kauf": "nein",
-"news": "ja",
-"konto": "ja",
-"captcha": "unbekannt",
-"checks": {
-"imprint": true,
-"privacy": true,
-"https": true,
-"terms": false
-},
-"ampel": "Gelb",
-"mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": {
-"felder": [
-"email",
-"text"
-],
-"pflicht": 2,
-"checkboxen": [
-{
-"text": "Login",
-"pflicht": false,
-"werbung": false
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://prinz.de/login/",
-"form_id": "loginForm",
-"aufwand": "gering"
-},
-"form_read": true,
-"lokal": false,
-"link_hinweis": null,
-"belege": [
-"Verzeichnis: Weiterhin können wir Ihre personenbezogenen Daten an Dritte weitergeben, wenn Aktionsteilnahmen, Gewinnspiele, Vertragsabschlüsse oder ähnliche Leistungen von uns gemeinsam mit Partnern angeboten werden.",
-"news_req (Fundstelle): Preis 3×2 Tickets Chinesischer Nationalcircus „ZENsation“, Rostock am 28.12.2026 (PRINZ) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig…"
-],
-"read": [
-"https://gewinnspielchecker.de/gewinnspiel/chinesischer-nationalcircus-rostock-6632/",
-"https://prinz.de/gewinnspiel/chinesischer-nationalcircus-rostock-3x2-tickets-gewinnen/"
-],
-"errors": [],
-"checked": "2026-12-14T00:55Z",
-"org_memory": {
-"gesehen": 3,
-"ok": 0,
-"raus": 3
 }
 },
 {
@@ -175630,7 +174488,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 38,
+"gesehen": 39,
 "ok": 0,
 "raus": 0
 }
@@ -176648,7 +175506,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 38,
+"gesehen": 39,
 "ok": 0,
 "raus": 0
 }
@@ -176712,7 +175570,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 38,
+"gesehen": 39,
 "ok": 0,
 "raus": 0
 }
@@ -176776,7 +175634,7 @@
 "errors": [],
 "checked": "2026-12-13T10:58Z",
 "org_memory": {
-"gesehen": 38,
+"gesehen": 39,
 "ok": 0,
 "raus": 0
 }
@@ -176840,7 +175698,7 @@
 "errors": [],
 "checked": "2026-12-13T10:58Z",
 "org_memory": {
-"gesehen": 38,
+"gesehen": 39,
 "ok": 0,
 "raus": 0
 }
@@ -177826,7 +176684,7 @@
 "errors": [],
 "checked": "2026-12-13T11:00Z",
 "org_memory": {
-"gesehen": 38,
+"gesehen": 39,
 "ok": 0,
 "raus": 0
 }
@@ -177890,7 +176748,7 @@
 "errors": [],
 "checked": "2026-12-13T11:00Z",
 "org_memory": {
-"gesehen": 38,
+"gesehen": 39,
 "ok": 0,
 "raus": 0
 }
@@ -178932,7 +177790,7 @@
 "org_memory": {
 "gesehen": 13,
 "ok": 3,
-"raus": 5
+"raus": 6
 }
 },
 {
@@ -179878,82 +178736,6 @@
 }
 },
 {
-"link": "https://gewinnspielchecker.de/gewinnspiel/vier-adventsfragen-regionale-preise-5994/",
-"source": "gewinnspielchecker.de",
-"first_seen": "2026-12-10T18:05:34Z",
-"title": "Raiffeisenbank im Oberland Adventsgewinnspiel 2026: Preise je Adventssonntag",
-"summary": "Raiffeisenbank im Oberland Adventsgewinnspiel 2026: Preise je Adventssonntag. Von Raiffeisenbank im Oberland, Teilnahme bis 23.12.. Kein Kauf nötig.",
-"also": [],
-"flags": [],
-"topic_drop": null,
-"verdict": "raus",
-"why": [
-"Aufwand zu groß"
-],
-"warn": [],
-"schwach": false,
-"org": "Raiffeisenbank im Oberland",
-"org_url": "https://www.oberlandbank.de/eigene-kampagnen/advent-weihnachten/adventsgewinnspiel.html",
-"terms_url": null,
-"domain": "oberlandbank.de",
-"page_title": "Adventsgewinnspiel - Raiffeisenbank im Oberland eG",
-"prize": "Vier Adventsfragen, regionale Preise",
-"cat": "Reisen, Urlaub & Hotel",
-"value": null,
-"count": null,
-"about": null,
-"ort": null,
-"deadline": "2026-12-23",
-"method": "email",
-"minAge": 16,
-"de": "ja",
-"kauf": "nein",
-"news": "nein",
-"konto": "nein",
-"captcha": "unbekannt",
-"checks": {
-"imprint": true,
-"privacy": true,
-"https": true,
-"terms": false
-},
-"ampel": "Grün",
-"mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": {
-"felder": [],
-"pflicht": 0,
-"checkboxen": [],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": "marketing@oberlandbank.de",
-"aufwand": "gering"
-},
-"form_read": true,
-"lokal": false,
-"link_hinweis": null,
-"belege": [
-"Verzeichnis: Die im Rahmen des Gewinnspiels erhobenen Daten werden ausschließlich zur Durchführung des Gewinnspiels verwendet und nicht an Dritte weitergegeben.",
-"email (Bedingungen): Die Teilnahme erfolgt durch Beantwortung der jeweils am Adventssonntag (29.11., 6., 13. und 20.12.2026) veröffentlichten Gewinnspielfrage per E-Mail an marketing@oberlandbank.de .",
-"Frist: Die Teilnahme ist jeweils bis zum darauffolgenden Mittwoch (2., 9., 16. und 23.12.2026) um 13:00 Uhr möglich."
-],
-"read": [
-"https://gewinnspielchecker.de/gewinnspiel/vier-adventsfragen-regionale-preise-5994/",
-"https://www.oberlandbank.de/eigene-kampagnen/advent-weihnachten/adventsgewinnspiel.html"
-],
-"errors": [],
-"checked": "2026-12-13T11:01Z",
-"org_memory": {
-"gesehen": 1,
-"ok": 0,
-"raus": 1
-}
-},
-{
 "link": "https://gewinnspielchecker.de/gewinnspiel/krombacher-schlittenfahrt-tagesgewinne-5927/",
 "source": "gewinnspielchecker.de",
 "first_seen": "2026-12-10T18:05:34Z",
@@ -180020,8 +178802,8 @@
 "errors": [],
 "checked": "2026-12-13T11:01Z",
 "org_memory": {
-"gesehen": 2,
-"ok": 1,
+"gesehen": 1,
+"ok": 0,
 "raus": 1
 }
 },
@@ -183724,7 +182506,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 38,
+"gesehen": 39,
 "ok": 0,
 "raus": 0
 }
@@ -183790,7 +182572,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 38,
+"gesehen": 39,
 "ok": 0,
 "raus": 0
 }
@@ -183854,7 +182636,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 38,
+"gesehen": 39,
 "ok": 0,
 "raus": 0
 }
@@ -183918,7 +182700,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 38,
+"gesehen": 39,
 "ok": 0,
 "raus": 0
 }
@@ -183982,7 +182764,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 38,
+"gesehen": 39,
 "ok": 0,
 "raus": 0
 }
@@ -184046,7 +182828,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 38,
+"gesehen": 39,
 "ok": 0,
 "raus": 0
 }
@@ -184110,7 +182892,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 38,
+"gesehen": 39,
 "ok": 0,
 "raus": 0
 }
@@ -184174,7 +182956,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 38,
+"gesehen": 39,
 "ok": 0,
 "raus": 0
 }
@@ -184238,7 +183020,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 38,
+"gesehen": 39,
 "ok": 0,
 "raus": 0
 }
@@ -191452,8 +190234,8 @@
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
 "gesehen": 14,
-"ok": 12,
-"raus": 1
+"ok": 11,
+"raus": 2
 }
 },
 {

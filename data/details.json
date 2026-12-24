@@ -166449,5 +166449,183 @@
 "title_org": null,
 "formular": null,
 "bf": 7
+},
+"https://www.4kleeblatt.de/klettern-gewinnspiel-mountain-equipment-jacke-gewinnen/": {
+"checked": "2026-12-24T01:28Z",
+"read": [
+"https://www.4kleeblatt.de/klettern-gewinnspiel-mountain-equipment-jacke-gewinnen/",
+"https://www.outdoor-magazin.com/klettern/klettern-adventskalender-2026-tag-1/"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.outdoor-magazin.com/klettern/klettern-adventskalender-2026-tag-1/",
+"terms_url": null,
+"ev": {},
+"deadline": "2026-12-24",
+"deadline_satz": "Teilnahmeschluss ist der 24.12.2026 um 23.59 Uhr.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Klettern Adventskalender 2026 - Tag 1",
+"formular": null,
+"bf": 7
+},
+"https://www.gewinnspielwelt.de/gewinnspiel/porsche-cayenne-im-wert-von-200-000-e-und-traumreisen-gewinnen/": {
+"checked": "2026-12-24T01:28Z",
+"read": [
+"https://www.gewinnspielwelt.de/gewinnspiel/porsche-cayenne-im-wert-von-200-000-e-und-traumreisen-gewinnen/"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": null,
+"terms_url": null,
+"ev": {
+"login": {
+"satz": "Eine zusätzliche Registrierung oder die Eingabe eines Gewinnspielcodes ist nicht notwendig.",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-06-30",
+"deadline_satz": "Dezember 2026 | von: Gewinnspielwelt-Team | läuft bis 30.06.2027 | verfügbar .",
+"org_name": null,
+"imprint": false,
+"privacy": false,
+"https": false,
+"form": false,
+"phone_field": false,
+"title_org": null,
+"formular": null,
+"bf": 7
+},
+"https://www.kostenlos.de/adventskalender-tuerchen-24": {
+"checked": "2026-12-24T01:28Z",
+"read": [
+"https://www.kostenlos.de/adventskalender-tuerchen-24"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": null,
+"terms_url": null,
+"ev": {
+"social_alt": {
+"satz": "Der Versand des Newsletters ist jederzeit widerruflich (Abmeldung über den Abmelden-Link am Ende jedes Newsletters oder per E-Mail an [email protected] ) und erfolgt entsprechend unserer Datenschutzerklärung .",
+"aus": "Fundstelle"
+}
+},
+"deadline": null,
+"deadline_satz": null,
+"org_name": null,
+"imprint": false,
+"privacy": false,
+"https": false,
+"form": false,
+"phone_field": false,
+"title_org": null,
+"formular": null,
+"bf": 7
+},
+"https://www.gewinnspielwelt.de/gewinnspiel/google-pixel-11-pro-samsung-galaxy-watch9-und-weitere-technikpreise-gewinnen/": {
+"checked": "2026-12-24T01:28Z",
+"read": [
+"https://www.gewinnspielwelt.de/gewinnspiel/google-pixel-11-pro-samsung-galaxy-watch9-und-weitere-technikpreise-gewinnen/"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": null,
+"terms_url": null,
+"ev": {},
+"deadline": "2027-01-26",
+"deadline_satz": "Dezember 2026 | von: Gewinnspielwelt-Team | läuft bis 26.01.2027 | verfügbar.",
+"org_name": null,
+"imprint": false,
+"privacy": false,
+"https": false,
+"form": false,
+"phone_field": false,
+"title_org": null,
+"formular": null,
+"bf": 7
+},
+"https://buchszene.de/adventskalender/": {
+"checked": "2026-12-24T01:28Z",
+"read": [
+"https://buchszene.de/adventskalender/"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://buchszene.de/adventskalender/",
+"terms_url": null,
+"ev": {},
+"deadline": null,
+"deadline_satz": null,
+"org_name": null,
+"imprint": false,
+"privacy": false,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "» Adventskalender",
+"formular": null,
+"bf": 7
+},
+"https://buchszene.de/ostern-osterkalender-ostergewinnspiel/": {
+"checked": "2026-12-24T01:28Z",
+"read": [
+"https://buchszene.de/ostern-osterkalender-ostergewinnspiel/"
+],
+"errors": [],
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://buchszene.de/ostern-osterkalender-ostergewinnspiel/",
+"terms_url": null,
+"ev": {},
+"deadline": null,
+"deadline_satz": null,
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Die BUCHSZENE.DE-Osteraktion – Tägliche Oster-Gewinnspiele | BUCHSZENE.DE",
+"formular": {
+"felder": [
+"text",
+"vorname",
+"nachname",
+"email"
+],
+"pflicht": 3,
+"checkboxen": [
+{
+"text": "Jetzt kostenlos anmelden",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://buchszene.de/wp-admin/admin-post.php",
+"aufwand": "gering"
+},
+"bf": 7
 }
 }
