@@ -1,4 +1,5 @@
 """Tests der Vorprüfung ohne Netz: Regeln, Urteil, Fundstellen-Parser."""
+import time
 import unittest
 from datetime import date
 
@@ -332,6 +333,53 @@ class NewsletterDoesNotBlockTest(unittest.TestCase):
     def test_newsletter_of_partners_still_needs_a_look(self):
         v, _why, _warn = enrich.verdict(ITEM, details(terms=self.BASE + " Voraussetzung ist die Anmeldung zum Newsletter unserer Partner.", struct={}), TODAY)
         self.assertEqual(v, "unklar")
+
+
+class PublisherWordingTest(unittest.TestCase):
+    """Schreibweise der Verlagsseiten: „Wert(e): … (459,00 €). Endet am: 24. Januar 2027 …“."""
+    PAGE = "Freue dich auf den Advent! Wert(e): KitchenAid (459,00 €). Endet am: 24. Januar 2027 um 23:59 Uhr. TEILNAHMEBEDINGUNGEN"
+
+    def test_value_after_werte_label(self):
+        self.assertEqual(enrich.money_page(self.PAGE), 459)
+
+    def test_largest_of_several_listed_prizes_counts(self):
+        self.assertEqual(enrich.money_page("Wert(e): Kochbuch (30,00 €), Küchenmaschine (1.299,00 €). Endet am: 1. März 2027"), 1299)
+
+    def test_date_with_month_name_is_not_split_apart(self):
+        dl, _satz = enrich.find_deadline([("Aktionsseite", self.PAGE)], date(2026, 12, 24))
+        self.assertEqual(dl, "2027-01-24")
+
+    def test_explicit_closing_date_beats_a_date_in_the_article(self):
+        page = "Im Programm ist vom 19. bis zum 25. Oktober kaum etwas los. Teilnahmeschluss: 18.12.2026."
+        self.assertEqual(enrich.find_deadline([("Aktionsseite", page)], date(2026, 12, 24))[0], "2026-12-18")
+
+    def test_date_in_the_article_alone_is_no_closing_date(self):
+        page = "Der Film ist seit 20. November und bis zum 26. Dezember in der Mediathek verfügbar."
+        self.assertIsNone(enrich.find_deadline([("Aktionsseite", page)], date(2026, 12, 24))[0])
+
+    def test_sentence_still_ends_after_a_year(self):
+        self.assertEqual(len(enrich.sentences("Die Aktion läuft im Jahr 2026. Teilnehmen darf jede Person.")), 2)
+
+
+class BackfillDeadlineTest(unittest.TestCase):
+    def run_backfill(self, entry, page):
+        orig = enrich.get
+        enrich.get = lambda url: (url, page) if page else (None, "")
+        try:
+            cache = {"k": entry}
+            enrich.backfill(cache, 10, time.time() + 60)
+            return cache["k"]
+        finally:
+            enrich.get = orig
+
+    def test_adds_missing_deadline_and_value(self):
+        e = self.run_backfill({"org_url": "https://x.de/a", "checked": "2026-12-20T00:00Z", "bf": 7},
+                              "<p>Wert(e): KitchenAid (459,00 €). Endet am: 24. Januar 2027 um 23:59 Uhr.</p>")
+        self.assertEqual((e["deadline"], e["value_page"], e["bf"]), ("2027-01-24", 459, enrich.BF_VERSION))
+
+    def test_unreachable_page_keeps_what_was_known(self):
+        e = self.run_backfill({"org_url": "https://x.de/a", "bf": 7, "value_page": 500, "deadline": "2027-02-01"}, None)
+        self.assertEqual((e["value_page"], e["deadline"]), (500, "2027-02-01"))
 
 
 if __name__ == "__main__":

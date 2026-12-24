@@ -132,7 +132,9 @@ def links_of(page, base):
 
 
 def sentences(text):
-    return [s.strip() for s in re.split(r"(?<=[.!?;])\s+(?=[A-ZÄÖÜ0-9„\"(])", text) if 15 < len(s.strip()) < 900]
+    # „24. Januar“ ist ein Datum, kein Satzende.
+    month = r"(?<=\d\.\s)(?:Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember)\b"
+    return [s.strip() for s in re.split(rf"(?<=[.!?;])\s+(?!{month})(?=[A-ZÄÖÜ0-9„\"(])", text) if 15 < len(s.strip()) < 900]
 
 
 def snip(s):
@@ -180,10 +182,18 @@ def find_rule(name, texts):
     return None
 
 
+# Sätze, die eindeutig vom Ende der Aktion sprechen – sie gehen Datumsangaben aus dem Fließtext vor.
+DL_CLEAR = re.compile(r"teilnahme|einsendeschluss|endet am|mitmachen|(?:gewinnspiel|verlosung|aktion)\b.{0,40}(?:läuft|endet|bis)", re.I)
+DL_ANY = re.compile(r"endet|läuft bis|bis zum|bis einschließlich|bis (?:spätestens|\d)", re.I)
+
+
 def find_deadline(texts, seen_day):
-    for _label, text in texts:
-        for s in sentences(text):
-            if re.search(r"teilnahmeschluss|einsendeschluss|endet|läuft bis|bis zum|bis einschließlich|bis (?:spätestens|\d)|teilnahme(?:zeitraum| ist)", s, re.I):
+    parts = [s for _label, text in texts for s in sentences(text)]
+    # Im Fließtext zählt wie bisher nichts über ein „24. Januar“ hinweg (sonst Sendetermine als Frist).
+    loose = [x for s in parts for x in re.split(r"(?<=\d\.)\s+(?=[A-ZÄÖÜ])", s)]
+    for wanted, pool in ((DL_CLEAR, parts), (DL_ANY, loose)):
+        for s in pool:
+            if wanted.search(s):
                 dl = prefilter.find_deadline(s, seen_day)
                 if dl:
                     return dl.isoformat(), snip(s)
@@ -210,10 +220,16 @@ def money(text):
 VALUE_CTX = re.compile(r"(?:gesamtwert|im wert von|wert von|hauptgewinn|preise? (?:im|mit einem) |gewinne? (?:im|mit einem) |gewinnsumme|preispool|insgesamt|gewinnen sie|gewinne? ?:)[^.]{0,60}?(\d{1,3}(?:[.\s]\d{3})+|\d{3,6})(?:,\d{2})?\s?(?:€|euro\b|eur\b)", re.I)
 
 
+# Verlagsseiten: „Wert(e): Gewinn A (30,00 €), Gewinn B (459,00 €). Endet am: …“ – der wertvollste Gewinn zählt.
+VALUE_LIST = re.compile(r"wert\(e\)\s*:(.{0,300}?)(?=endet am|teilnahmebedingungen|$)", re.I | re.S)
+AMOUNT = re.compile(r"(\d{1,3}(?:\.\d{3})+|\d{2,6})(?:,\d{2})?\s?(?:€|euro\b|eur\b)", re.I)
+
+
 def money_page(text):
     """Gewinnwert aus Aktions-/Bedingungstext, nur wenn die Zahl im Zusammenhang mit Gewinn/Wert steht (größte Zahl)."""
     best = None
-    for m in VALUE_CTX.finditer(text or ""):
+    listed = [m for part in VALUE_LIST.findall(text or "") for m in AMOUNT.finditer(part)]
+    for m in [*VALUE_CTX.finditer(text or ""), *listed]:
         v = int(re.sub(r"[.\s]", "", m.group(1)))
         if 50 <= v <= 500000:
             best = max(best or 0, v)
@@ -679,7 +695,7 @@ def order_todo(cands, cache):
     return fresh + retry
 
 
-BF_VERSION = 7  # 2: Formular, Rhythmus, „Nur für Kunden“ aus Aktionsseite und Bedingungen
+BF_VERSION = 8  # 2: Formular, Rhythmus, „Nur für Kunden“ aus Aktionsseite und Bedingungen; 8: Wert(e)/Frist der Verlagsseiten
 
 
 def backfill(cache, budget, deadline_ts):
@@ -694,6 +710,8 @@ def backfill(cache, budget, deadline_ts):
         out = {"bf": BF_VERSION}
         try:
             u, page = get(v["org_url"])
+            if not u:
+                return k, out  # nicht erreichbar: Bekanntes behalten
             out["formular"] = formscan.scan(page, u) if u else None
             if u and is_terms_url(u):
                 pu, pp = participation_page(page, u)
@@ -712,6 +730,11 @@ def backfill(cache, budget, deadline_ts):
             if u and page:
                 texts.append(("Aktionsseite", text_of(page)[:20000]))
             out["value_page"] = money_page(" ".join(t[1][:15000] for t in texts if t[1]))
+            if not v.get("deadline"):
+                seen = date.fromisoformat((v.get("checked") or "")[:10] or date.today().isoformat())
+                dl, dl_s = find_deadline([t for t in texts if t[1]], seen)
+                if dl:
+                    out.update(deadline=dl, deadline_satz=dl_s)
             for name in ("freq_daily", "freq_weekly", "freq_once", "customer_only", "effort", "email", "local_only", "app_only"):
                 hit = find_rule(name, [t for t in texts if t[1]])
                 if hit:
