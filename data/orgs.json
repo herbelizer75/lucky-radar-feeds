@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-24T11:11:30Z",
+ "updated": "2026-12-24T12:44:03Z",
  "orgs": {
+  "marieclaire.de": {
+   "name": "Marie Claire Deutschland",
+   "seen": 25,
+   "ok": 2,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 25
+  },
+  "funke.fun": {
+   "name": "9monate",
+   "seen": 120,
+   "ok": 57,
+   "raus": 4,
+   "gruende": {
+    "abgelaufen": 4,
+    "beendet": 1,
+    "Konto nötig": 1
+   },
+   "terms": 0,
+   "imprint": 120
+  },
+  "braut.de": {
+   "name": "braut.de",
+   "seen": 13,
+   "ok": 3,
+   "raus": 2,
+   "gruende": {
+    "abgelaufen": 2
+   },
+   "terms": 1,
+   "imprint": 13
+  },
   "funkelfaden.de": {
    "name": "Funkelfaden",
    "seen": 2,
@@ -49,15 +82,6 @@
    "gruende": {},
    "terms": 32,
    "imprint": 32
-  },
-  "braut.de": {
-   "name": "braut.de",
-   "seen": 9,
-   "ok": 3,
-   "raus": 0,
-   "gruende": {},
-   "terms": 1,
-   "imprint": 9
   },
   "einfach-sparsam.de": {
    "name": null,
@@ -355,19 +379,6 @@
    "gruende": {},
    "terms": 4,
    "imprint": 5
-  },
-  "funke.fun": {
-   "name": "9monate",
-   "seen": 104,
-   "ok": 57,
-   "raus": 4,
-   "gruende": {
-    "abgelaufen": 4,
-    "beendet": 1,
-    "Konto nötig": 1
-   },
-   "terms": 0,
-   "imprint": 104
   },
   "game7days.de": {
    "name": null,
@@ -760,15 +771,6 @@
    },
    "terms": 5,
    "imprint": 8
-  },
-  "marieclaire.de": {
-   "name": "Marie Claire Deutschland",
-   "seen": 22,
-   "ok": 2,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 22
   },
   "mibaby.de": {
    "name": "miBaby",

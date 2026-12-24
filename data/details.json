@@ -5434,7 +5434,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Win a Ferrari",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -5465,7 +5465,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Das große PlayStation-Weihnachtsgewinnspiel 2026: Täglich mitmachen & gewinnen – Der deutschsprachige PlayStation Blog",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [],
 "pflicht": 0,
@@ -5552,7 +5552,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Adventskalender | Suppligator",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "text"
@@ -5607,7 +5607,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Adventskalender 2026 - DADDYHERO.de",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -5636,7 +5636,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "caremare Ocean Glow Ritual: Meerespflege + Gewinnspiel",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "text",
@@ -5733,7 +5733,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "outdoor Adventskalender 2026 - Tag 11",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -5757,7 +5757,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "outdoor Adventskalender 2026 - Tag 10",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -5787,7 +5787,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "U2tour.de Adventskalender 2026",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -5811,7 +5811,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "MSV Medien Online-Adventskalender",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -5869,7 +5869,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Der große Kaufland-Adventskalender 2026: Jetzt mitmachen und gewinnen | Kaufland",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "email"
@@ -5916,7 +5916,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Adventskalender 2026: Jetzt kostenlos registrieren | FOCUS.de",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": 33000
 },
@@ -5947,9 +5947,9 @@
 "form": false,
 "phone_field": false,
 "title_org": "Sparkassen-Adventskalender | Förde Sparkasse",
-"bf": 7,
+"bf": 9,
 "formular": null,
-"value_page": 100000
+"value_page": null
 },
 "https://www.gewinnspielwelt.de/gewinnspiel/vw-tiguan-gewinnen/": {
 "checked": "2026-12-13T11:00Z",
@@ -5996,7 +5996,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Gewinnspiel Gratis: Gewinnen Sie ein neuen VW Tiguan",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "anrede",
@@ -6055,7 +6055,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Gewinnspiel iPhone 18 pro",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "email"
@@ -6068,7 +6068,7 @@
 "embed": null,
 "embed_url": null,
 "mailto": null,
-"action": "https://www.homeplaza.de/gewinnspiele/dyson-camerajet-zahnbuersten-set/mn_48894",
+"action": "https://www.homeplaza.de/gewinnspiele/apple-iphone-18burgunder/mn_48914",
 "aufwand": "gering"
 },
 "value_page": null
@@ -6118,7 +6118,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Nikon Z5IIC: Vollformatfotografie ganz intuitiv | HÖRZU",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "email"
@@ -6175,7 +6175,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Hapag-Lloyd Cruises | Hapag-Lloyd Cruises",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "anrede",
@@ -6237,9 +6237,9 @@
 "form": false,
 "phone_field": false,
 "title_org": "So funktioniert es – Ostseebad Trassenheide",
-"bf": 7,
+"bf": 9,
 "formular": null,
-"value_page": 1000
+"value_page": null
 },
 "https://www.4kleeblatt.de/beyond-pixels-gewinnspiel-harry-potter-puzzle-gewinnen/": {
 "checked": "2026-12-13T11:00Z",
@@ -6261,11 +6261,11 @@
 "form": true,
 "phone_field": false,
 "title_org": "XMAS-Gewinnspiel: Wir verlosen ein Harry Potter Puzzle von Ravensburger - Beyond Pixels",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
-"email",
 "name",
+"email",
 "strasse",
 "ort",
 "plz",
@@ -6311,7 +6311,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "green Lifestyle Adventskalender 2026",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -6400,16 +6400,16 @@
 "form": true,
 "phone_field": false,
 "title_org": "Gewinnspiel: Wir verlosen The Legend of Zelda: Ocarina of Time Fanpakete - Beyond Pixels",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
+"plz",
 "name",
 "email",
 "strasse",
 "ort",
-"antwort",
-"plz",
-"land"
+"land",
+"antwort"
 ],
 "pflicht": 3,
 "checkboxen": [
@@ -6420,7 +6420,7 @@
 }
 ],
 "upload": false,
-"frage": "erhalten? in unserem",
+"frage": "Wieviele Pixel hat das Spiel in unserem Test erhalten?",
 "optionen": [],
 "embed": null,
 "embed_url": null,
@@ -6456,7 +6456,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "FEILER Beauty PETRICHOR: Beauty-Set gewinnen",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "text",
@@ -6486,7 +6486,7 @@
 "action": "https://marieclaire.de/wp-json/mc/v1/gewinnspiel",
 "aufwand": "mittel"
 },
-"value_page": 206
+"value_page": null
 },
 "https://www.4kleeblatt.de/marie-claire-gewinnspiel-therabody-skinspa-gewinnen/": {
 "checked": "2026-12-13T11:00Z",
@@ -6517,7 +6517,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Therabody SkinSpa CryoCurrent: Mikrostrom + Kälte",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "text",
@@ -6574,7 +6574,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Posthotel Achenkirch: Wellness am Achensee gewinnen",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "text",
@@ -6631,7 +6631,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Stroblhof Lake Garda: Auszeit am Gardasee gewinnen",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "text",
@@ -6688,7 +6688,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Gozney Arc gewinnen: Pizzaofen im Adventskalender",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "text",
@@ -6745,7 +6745,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Oura Ring 5 gewinnen: Marie Claire Adventskalender",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "text",
@@ -6802,7 +6802,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Eight Sleep Pod 6 gewinnen: Marie Claire Adventskalender",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "text",
@@ -6854,7 +6854,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Adventskalender - Thema",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -6878,7 +6878,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Adventskalender Gewinnspiel: Der klingende Adventskalender - concerti.de",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -6927,7 +6927,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Worx Weihnachtsgewinnspiel: Worx Schlagbohrschrauber gewinnen | Service | BILD.de",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -6976,7 +6976,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Disney Weihnachtsgewinnspiel: Weihnachten mit Disney, Pixar, Marvel und Star Wars | Service | BILD.de",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": 550
 },
@@ -7025,7 +7025,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "IKEA Weihnachtsgewinnspiel: Neues Jahr, neuer Raum für schöne Dinge | Service | BILD.de",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": 250
 },
@@ -7074,7 +7074,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Bowers & Wilkins Weihnachtsgewinnspiel: Pi8 und Px7 S3 gewinnen | Service | BILD.de",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -7123,7 +7123,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Krombacher Weihnachtsgewinnspiel: Auf eine schöne Zeit! | Service | BILD.de",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -7172,7 +7172,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Playmobil Weihnachtsgewinnspiel: Interaktiver Spielspaß mit Playmobil hi! | Service | BILD.de",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -7221,7 +7221,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Hasbro Weihnachtsgewinnspiel: Gewinnen ein KPop Demon Hunters Paket! | Service | BILD.de",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -7270,7 +7270,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Fossil Weihnachtsgewinnspiel: Klares Profil und durchdachtes Design | Service | BILD.de",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -7319,7 +7319,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "waipu.tv Weihnachtsgewinnspiel: waipu.tv Sticks gewinnen! | Service | BILD.de",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -7368,7 +7368,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "fischer Weihnachtsgewinnspiel: Halt fürs Leben: Der fischer Dübel-Allrounder | Service | BILD.de",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": 500
 },
@@ -7417,7 +7417,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Tchibo Weihnachtsgewinnspiel: Spiel, Spaß und Partyfieber mit Tchibo! | Service | BILD.de",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": 100
 },
@@ -7469,7 +7469,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Lidl Gewinnspiele: Gewinne Preise und entdecke tolle Aktionen!",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [],
 "pflicht": 0,
@@ -7529,7 +7529,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Adventsgewinnspiel - Raiffeisenbank im Oberland eG",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [],
 "pflicht": 0,
@@ -7584,7 +7584,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Jetzt mitmachen | Krombacher+",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [],
 "pflicht": 0,
@@ -7597,7 +7597,7 @@
 "mailto": "service@krombacher.de",
 "aufwand": "gering"
 },
-"value_page": 8000
+"value_page": 2500
 },
 "https://gewinnspielchecker.de/gewinnspiel/missio-schaetzspiel-3-genusspakete-5981/": {
 "checked": "2026-12-13T11:01Z",
@@ -7648,7 +7648,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Advent-Gewinnspiel - Missio",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "vorname",
@@ -7745,7 +7745,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Viele tolle Gewinne im Ballermann Radio Adventskalender",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -7803,7 +7803,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Gong Erlebnis-Adventskalender 2026 | Radio Gong Würzburg",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -7855,7 +7855,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Stadtwerke Rüsselsheim GmbH · Adventszauber 2026",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "vorname",
@@ -7925,7 +7925,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Raiffeisenbank Pfaffenwinkel · Adventszauber 2026",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "vorname",
@@ -8003,7 +8003,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Der große Adventskalender 2026 / Amt Treptower Tollensewinkel",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "antwort"
@@ -8070,7 +8070,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "🎄Adventskalender 2026 🎅 | RADIO ENERGY",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [],
 "pflicht": 0,
@@ -8130,7 +8130,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Wer hat's gesagt? Gewinnt jeden Tag einen 100-€-Stadtgutschein in unserem Adventskalender - Radio Essen",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": 100
 },
@@ -8187,7 +8187,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Gewinnt täglich eine Autowäsche in unserem Adventskalender mit Mr. Wash - Radio Bochum",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": 249
 },
@@ -8236,7 +8236,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Der Radio Siegen Adventskalender - Radio Siegen",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -8285,7 +8285,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Der große Radio Leverkusen Adventskalender - Radio Leverkusen",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -8325,7 +8325,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Der große Radio Berg Adventskalender: Einkaufsgutscheine gewinnen! - Radio Berg",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": 500
 },
@@ -8365,7 +8365,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "PaulCamper Adventskalender 2026: 24 Türchen, 24 Gewinne",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -8411,7 +8411,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Der Kärcher Instagram-Adventskalender startet! | Kärcher",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -8451,7 +8451,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Adventskalender 2026 - Goebel Porzellan GmbH",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -8501,7 +8501,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Gewinnspiel – M.S. Nordwolle GmbH",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "name",
@@ -8579,7 +8579,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Adventskalender Archive - Frankfurtflyer.de",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "text",
@@ -8597,7 +8597,7 @@
 "form_id": "mc-embedded-subscribe-form",
 "aufwand": "gering"
 },
-"value_page": 3000
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/zoobesuche-adventskalender-2026-6008/": {
 "checked": "2026-12-13T11:02Z",
@@ -8643,7 +8643,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Adventskallender 2026",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [],
 "pflicht": 0,
@@ -8711,7 +8711,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Adventskalender 2026 | Genuss-Guide",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [],
 "pflicht": 0,
@@ -8724,7 +8724,7 @@
 "mailto": "tanya.kumst@kumst-media.de",
 "aufwand": "gering"
 },
-"value_page": 398
+"value_page": 250
 },
 "https://gewinnspielchecker.de/gewinnspiel/dressur-studien-adventskalender-2026-6010/": {
 "checked": "2026-12-13T11:02Z",
@@ -8767,9 +8767,9 @@
 "form": false,
 "phone_field": false,
 "title_org": "Der Adventskalender 2026 – Dressur-Studien | Fair zum Pferd",
-"bf": 7,
+"bf": 9,
 "formular": null,
-"value_page": 3400
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/waidbuch-jaeger-adventskalender-6012/": {
 "checked": "2026-12-13T11:02Z",
@@ -8811,7 +8811,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Adventskalender für Jäger 2026: 24 Türchen und Gewinnspiel – Waidbuch",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "email",
@@ -8896,7 +8896,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Adventskalender 2026 by edv-buchversand.de",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [],
 "pflicht": 0,
@@ -8950,7 +8950,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Aktionen",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -8990,7 +8990,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Adventskalender | Borussia Mönchengladbach",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -9030,7 +9030,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Adventskalender",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -9112,7 +9112,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Adventskalender 2026",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -9153,7 +9153,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Adventskalender - Geocaching Magazin - von Cachern für Cacher",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "email"
@@ -9235,7 +9235,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Krimi-Adventskalender mit Logikrätseln · Mordkästchen",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "email",
@@ -9244,7 +9244,7 @@
 "pflicht": 2,
 "checkboxen": [
 {
-"text": "Ja, ich möchte Friedas Newsletter: neue Fälle zuerst, exklusive Akten und Buch-News. Im Advent jeden Sonntag, danach etwa einmal im Monat. A",
+"text": "Ja, ich möchte Friedas Newsletter: neue Fälle zuerst, exklusive Akten und Buch-News. Im Dezember jede Woche, danach etwa einmal im Monat. Ab",
 "pflicht": true,
 "werbung": true
 }
@@ -9364,7 +9364,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "LINDANI Adventskalender | LINDA Apotheken",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -9388,7 +9388,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Gewinnspiele - Apple Watch SE 3 GPS - Reiseplaza – Schöne Reiseziele in der Nähe",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "email"
@@ -9444,7 +9444,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Teilnahme Konsumenten | Schweizer Käse",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -9527,7 +9527,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Adventskalender Gewinnspiel 2026 - HolidayCheck",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": 2500
 },
@@ -9606,7 +9606,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Gewinnspiel \"Teilnehmen lohnt sich doppelt\" von REWE und Ferrero",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "email"
@@ -9640,7 +9640,7 @@
 "gz": 1,
 "struct": {},
 "link_hinweis": null,
-"value_page": null,
+"value_page": 125,
 "org_url": "https://www.lecker.de/gewinnspiele/gewinne-italienische-molinari-kaffees-mit-zubehor",
 "terms_url": "https://www.lecker.de/gewinnspiele/gewinne-italienische-molinari-kaffees-mit-zubehor",
 "ev": {
@@ -9680,7 +9680,7 @@
 "mailto": null,
 "aufwand": "mittel"
 },
-"bf": 7
+"bf": 9
 },
 "https://www.4kleeblatt.de/marie-claire-gewinnspiel-kaffeevollautomat-gewinnen/": {
 "checked": "2026-12-13T11:03Z",
@@ -9711,7 +9711,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "KitchenAid KF2 gewinnen: Kaffeevollautomat mit Iced Coffee",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "text",
@@ -9785,7 +9785,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "LEONARDO Online Adventskalender 2026 – Gewinnspiel – LEONARDO",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "strasse",
@@ -9833,7 +9833,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Gewinne mit nutella eine KitchenAid | FUNKE FUN",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "email"
@@ -171742,6 +171742,1201 @@
 "mailto": null,
 "aufwand": "mittel"
 },
+"bf": 9
+},
+"https://www.4kleeblatt.de/marie-claire-gewinnspiel-hunkemoeller-shirt-gewinnen/": {
+"checked": "2026-12-24T12:45Z",
+"read": [
+"https://www.4kleeblatt.de/marie-claire-gewinnspiel-hunkemoeller-shirt-gewinnen/",
+"https://marieclaire.de/fashion/trends/hunkemoeller-super-soft-world-gewinnen/"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://marieclaire.de/fashion/trends/hunkemoeller-super-soft-world-gewinnen/",
+"terms_url": null,
+"ev": {
+"social_alt": {
+"satz": "Ohne Newsletter kannst du alternativ über Instagram mitmachen.",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Am Gewinnspiel dürfen nur volljährige Nutzerinnen mit Postadresse in D/AT/CH teilnehmen.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-01-06",
+"deadline_satz": "Das Marie Claire-Gewinnspiel läuft vom 22. Dezember 2026 bis 6. Januar 2027.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Hunkemöller Super Soft World: Shirt gewinnen",
+"formular": {
+"felder": [
+"text",
+"vorname",
+"nachname",
+"email"
+],
+"pflicht": 5,
+"checkboxen": [
+{
+"text": "Ich habe die Allgemeinen Bedingungen und AGB gelesen und stimme zu.",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "Am Gewinnspiel dürfen nur volljährige Nutzerinnen mit Postadresse in D/AT/CH teilnehmen. Eine Barauszahlung ist nicht möglich. Die Gewinner ",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://marieclaire.de/wp-json/mc/v1/gewinnspiel",
+"aufwand": "mittel"
+},
+"bf": 9
+},
+"https://www.4kleeblatt.de/marie-claire-gewinnspiel-haarpflege-paket-gewinnen/": {
+"checked": "2026-12-24T12:45Z",
+"read": [
+"https://www.4kleeblatt.de/marie-claire-gewinnspiel-haarpflege-paket-gewinnen/",
+"https://marieclaire.de/beauty/haare/loreal-professionnel-absolut-repair-molecular-gewinnen/"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": 196,
+"org_url": "https://marieclaire.de/beauty/haare/loreal-professionnel-absolut-repair-molecular-gewinnen/",
+"terms_url": null,
+"ev": {
+"social_alt": {
+"satz": "Ohne Newsletter kannst du alternativ über Instagram mitmachen.",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Am Gewinnspiel dürfen nur volljährige Nutzerinnen mit Postadresse in D/AT/CH teilnehmen.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-01-06",
+"deadline_satz": "Das Marie Claire-Gewinnspiel läuft vom 23. Dezember 2026 bis 6. Januar 2027.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Absolut Repair Molecular von L’Oréal Professionnel gewinnen",
+"formular": {
+"felder": [
+"text",
+"vorname",
+"nachname",
+"email"
+],
+"pflicht": 5,
+"checkboxen": [
+{
+"text": "Ich habe die Allgemeinen Bedingungen und AGB gelesen und stimme zu.",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "Am Gewinnspiel dürfen nur volljährige Nutzerinnen mit Postadresse in D/AT/CH teilnehmen. Eine Barauszahlung ist nicht möglich. Die Gewinner ",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://marieclaire.de/wp-json/mc/v1/gewinnspiel",
+"aufwand": "mittel"
+},
+"bf": 9
+},
+"https://www.4kleeblatt.de/marie-claire-gewinnspiel-hotelauszeit-in-meransen-gewinnen/": {
+"checked": "2026-12-24T12:45Z",
+"read": [
+"https://www.4kleeblatt.de/marie-claire-gewinnspiel-hotelauszeit-in-meransen-gewinnen/",
+"https://marieclaire.de/travel/milla-montis-gewinnen/"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://marieclaire.de/travel/milla-montis-gewinnen/",
+"terms_url": null,
+"ev": {
+"social_alt": {
+"satz": "Ohne Newsletter kannst du alternativ über Instagram mitmachen.",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Am Gewinnspiel dürfen nur volljährige Nutzerinnen mit Postadresse in D/AT/CH teilnehmen.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-01-10",
+"deadline_satz": "Das Marie Claire-Gewinnspiel läuft vom 24. Dezember 2026 bis 10. Januar 2027.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Milla Montis in Südtirol: zwei Nächte gewinnen",
+"formular": {
+"felder": [
+"text",
+"vorname",
+"nachname",
+"email"
+],
+"pflicht": 5,
+"checkboxen": [
+{
+"text": "Ich habe die Allgemeinen Bedingungen und AGB gelesen und stimme zu.",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "Am Gewinnspiel dürfen nur volljährige Nutzerinnen mit Postadresse in D/AT/CH teilnehmen. Eine Barauszahlung ist nicht möglich. Die Gewinner ",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://marieclaire.de/wp-json/mc/v1/gewinnspiel",
+"aufwand": "mittel"
+},
+"bf": 9
+},
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-tee-paket-mit-gutschein-gewinnen/": {
+"checked": "2026-12-24T12:45Z",
+"read": [
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-tee-paket-mit-gutschein-gewinnen/",
+"https://www.funke.fun/gewinnspiele/hoerzu/detail-124"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.funke.fun/gewinnspiele/hoerzu/detail-124",
+"terms_url": null,
+"ev": {
+"de": {
+"satz": "Wer darf mitmachen ab 18 Jahren, Wohnsitz in Deutschland .",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Die Teilnahme ist nur aus Deutschland und für Teilnehmer ab 18 Jahren möglich.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-01-27",
+"deadline_satz": "Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 27.01.2027, 23:59 Uhr .",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Winterliche Tee-Momente gewinnen: Sichere dir eines von 5 Genuss-Sets von TeeGschwendner! | HÖRZU",
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-nintendo-switch-2-gewinnen/": {
+"checked": "2026-12-24T12:45Z",
+"read": [
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-nintendo-switch-2-gewinnen/",
+"https://www.funke.fun/gewinnspiele/hoerzu/detail-123"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": 559,
+"org_url": "https://www.funke.fun/gewinnspiele/hoerzu/detail-123",
+"terms_url": null,
+"ev": {
+"de": {
+"satz": "Wer darf mitmachen ab 18 Jahren, Wohnsitz in Deutschland .",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Die Teilnahme ist nur aus Deutschland und für Teilnehmer ab 18 Jahren möglich.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-01-27",
+"deadline_satz": "Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 27.01.2027, 23:59 Uhr .",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Gewinne eine Nintendo Switch 2 mit The Legend of Zelda: Ocarina of Time | HÖRZU",
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-schweppes-paket-gewinnen/": {
+"checked": "2026-12-24T12:45Z",
+"read": [
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-schweppes-paket-gewinnen/",
+"https://www.funke.fun/gewinnspiele/hoerzu/detail-122"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.funke.fun/gewinnspiele/hoerzu/detail-122",
+"terms_url": null,
+"ev": {
+"de": {
+"satz": "Wer darf mitmachen ab 18 Jahren, Wohnsitz in Deutschland .",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Die Teilnahme ist nur aus Deutschland und für Teilnehmer ab 18 Jahren möglich.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-01-27",
+"deadline_satz": "Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 27.01.2027, 23:59 Uhr .",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Mach deine Momente extra. Gewinne ein Schweppes Genusspaket. | HÖRZU",
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-warmluftbuerste-gewinnen/": {
+"checked": "2026-12-24T12:45Z",
+"read": [
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-warmluftbuerste-gewinnen/",
+"https://www.funke.fun/gewinnspiele/hoerzu/detail-121"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.funke.fun/gewinnspiele/hoerzu/detail-121",
+"terms_url": null,
+"ev": {
+"de": {
+"satz": "Wer darf mitmachen ab 18 Jahren, Wohnsitz in Deutschland .",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Die Teilnahme ist nur aus Deutschland und für Teilnehmer ab 18 Jahren möglich.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-01-27",
+"deadline_satz": "Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 27.01.2027, 23:59 Uhr .",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Gewinne 1 von 3 Remington One Power Dry & Smooth Warmluftbürsten für deinen Weihnachtsfeier-Look | HÖRZU",
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-honor-smartwatch-gewinnen/": {
+"checked": "2026-12-24T12:45Z",
+"read": [
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-honor-smartwatch-gewinnen/",
+"https://www.funke.fun/gewinnspiele/hoerzu/detail-120"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.funke.fun/gewinnspiele/hoerzu/detail-120",
+"terms_url": null,
+"ev": {
+"age": {
+"satz": "Die Teilnahme ist nur aus Deutschland und für Teilnehmer ab 18 Jahren möglich.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-01-27",
+"deadline_satz": "Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 27.01.2027, 23:59 Uhr .",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "HONOR Watch 6 Pro: Gewinne die Premium-Smartwatch | HÖRZU",
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-kitchenaid-gewinnen/": {
+"checked": "2026-12-24T12:45Z",
+"read": [
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-kitchenaid-gewinnen/",
+"https://www.funke.fun/gewinnspiele/hoerzu/detail-119"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.funke.fun/gewinnspiele/hoerzu/detail-119",
+"terms_url": null,
+"ev": {
+"de": {
+"satz": "Wer darf mitmachen ab 18 Jahren, Wohnsitz in Deutschland .",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Die Teilnahme ist nur aus Deutschland und für Teilnehmer ab 18 Jahren möglich.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-01-27",
+"deadline_satz": "Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 27.01.2027, 23:59 Uhr .",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Gewinne mit nutella eine KitchenAid | HÖRZU",
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-geschirr-set-gewinnen/": {
+"checked": "2026-12-24T12:45Z",
+"read": [
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-geschirr-set-gewinnen/",
+"https://www.funke.fun/gewinnspiele/hoerzu/detail-118"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": 560,
+"org_url": "https://www.funke.fun/gewinnspiele/hoerzu/detail-118",
+"terms_url": null,
+"ev": {
+"de": {
+"satz": "Wer darf mitmachen ab 18 Jahren, Wohnsitz in Deutschland .",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Die Teilnahme ist nur aus Deutschland und für Teilnehmer ab 18 Jahren möglich.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-01-27",
+"deadline_satz": "Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 27.01.2027, 23:59 Uhr .",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Ferrero bringt festliche Freude auf den Tisch | HÖRZU",
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-pukka-tee-set-gewinnen/": {
+"checked": "2026-12-24T12:45Z",
+"read": [
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-pukka-tee-set-gewinnen/",
+"https://www.funke.fun/gewinnspiele/hoerzu/detail-117"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.funke.fun/gewinnspiele/hoerzu/detail-117",
+"terms_url": null,
+"ev": {
+"de": {
+"satz": "Wer darf mitmachen ab 18 Jahren, Wohnsitz in Deutschland .",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Die Teilnahme ist nur aus Deutschland und für Teilnehmer ab 18 Jahren möglich.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-01-27",
+"deadline_satz": "Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 27.01.2027, 23:59 Uhr .",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Gewinne winterliche Genussmomente mit Pukka Bio-Tee und Bio-Matcha | HÖRZU",
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-wasserkocher-gewinnen/": {
+"checked": "2026-12-24T12:45Z",
+"read": [
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-wasserkocher-gewinnen/",
+"https://www.funke.fun/gewinnspiele/hoerzu/detail-116"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.funke.fun/gewinnspiele/hoerzu/detail-116",
+"terms_url": null,
+"ev": {
+"de": {
+"satz": "Wer darf mitmachen ab 18 Jahren, Wohnsitz in Deutschland .",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Die Teilnahme ist nur aus Deutschland und für Teilnehmer ab 18 Jahren möglich.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-01-27",
+"deadline_satz": "Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 27.01.2027, 23:59 Uhr .",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Gewinne 1 von 2 Russell Hobbs Calm™ Connected Wasserkochern für deine Adventszeit | HÖRZU",
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-sonos-play-gewinnen/": {
+"checked": "2026-12-24T12:45Z",
+"read": [
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-sonos-play-gewinnen/",
+"https://www.funke.fun/gewinnspiele/hoerzu/detail-115"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.funke.fun/gewinnspiele/hoerzu/detail-115",
+"terms_url": null,
+"ev": {
+"de": {
+"satz": "Wer darf mitmachen ab 18 Jahren, Wohnsitz in Deutschland .",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Die Teilnahme ist nur aus Deutschland und für Teilnehmer ab 18 Jahren möglich.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-01-27",
+"deadline_satz": "Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 27.01.2027, 23:59 Uhr .",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Lieblingsmusik für die schönsten Weihnachtsmomente: Jetzt Sonos Play gewinnen | HÖRZU",
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-wacom-tablet-gewinnen/": {
+"checked": "2026-12-24T12:45Z",
+"read": [
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-wacom-tablet-gewinnen/",
+"https://www.funke.fun/gewinnspiele/hoerzu/detail-114"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.funke.fun/gewinnspiele/hoerzu/detail-114",
+"terms_url": null,
+"ev": {
+"de": {
+"satz": "Wer darf mitmachen ab 18 Jahren, Wohnsitz in Deutschland .",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Die Teilnahme ist nur aus Deutschland und für Teilnehmer ab 18 Jahren möglich.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-01-27",
+"deadline_satz": "Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 27.01.2027, 23:59 Uhr .",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Einfach Zeichnen. Digital und ohne Grenzen. Mit dem vielseitigen Android Tablet von Wacom | HÖRZU",
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-kia-ev4-testfahrt-gewinnen/": {
+"checked": "2026-12-24T12:45Z",
+"read": [
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-kia-ev4-testfahrt-gewinnen/",
+"https://www.funke.fun/gewinnspiele/hoerzu/detail-113"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": 815,
+"org_url": "https://www.funke.fun/gewinnspiele/hoerzu/detail-113",
+"terms_url": null,
+"ev": {
+"de": {
+"satz": "Wer darf mitmachen ab 18 Jahren, Wohnsitz in Deutschland .",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Die Teilnahme ist nur aus Deutschland und für Teilnehmer ab 18 Jahren möglich.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-01-27",
+"deadline_satz": "Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 27.01.2027, 23:59 Uhr .",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Einsteigen und losfahren: Gewinne zwei Wochen Fahrspaß im Kia EV4* | HÖRZU",
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-kindle-paperwhite-gewinnen/": {
+"checked": "2026-12-24T12:45Z",
+"read": [
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-kindle-paperwhite-gewinnen/",
+"https://www.funke.fun/gewinnspiele/hoerzu/detail-112"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.funke.fun/gewinnspiele/hoerzu/detail-112",
+"terms_url": null,
+"ev": {
+"de": {
+"satz": "Wer darf mitmachen ab 18 Jahren, Wohnsitz in Deutschland .",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Die Teilnahme ist nur aus Deutschland und für Teilnehmer ab 18 Jahren möglich.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-01-27",
+"deadline_satz": "Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 27.01.2027, 23:59 Uhr .",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Gewinne mit FEMANNOSE® dein pinkes Winter-Wohlfühlpaket | HÖRZU",
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-braun-rasierer-gewinnen/": {
+"checked": "2026-12-24T12:45Z",
+"read": [
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-braun-rasierer-gewinnen/",
+"https://www.funke.fun/gewinnspiele/hoerzu/detail-111"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": 869,
+"org_url": "https://www.funke.fun/gewinnspiele/hoerzu/detail-111",
+"terms_url": null,
+"ev": {
+"de": {
+"satz": "Wer darf mitmachen ab 18 Jahren, Wohnsitz in Deutschland .",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Die Teilnahme ist nur aus Deutschland und für Teilnehmer ab 18 Jahren möglich.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-01-27",
+"deadline_satz": "Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 27.01.2027, 23:59 Uhr .",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Erlebe die Zukunft der Rasur: Gewinne den neuen Braun NEVO Premium-Elektrorasierer! | HÖRZU",
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-sebamed-pflegeset-gewinnen/": {
+"checked": "2026-12-24T12:45Z",
+"read": [
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-sebamed-pflegeset-gewinnen/",
+"https://www.funke.fun/gewinnspiele/hoerzu/detail-110"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.funke.fun/gewinnspiele/hoerzu/detail-110",
+"terms_url": null,
+"ev": {
+"de": {
+"satz": "Wer darf mitmachen ab 18 Jahren, Wohnsitz in Deutschland .",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Die Teilnahme ist nur aus Deutschland und für Teilnehmer ab 18 Jahren möglich.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-01-27",
+"deadline_satz": "Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 27.01.2027, 23:59 Uhr .",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Schenk dir schöne Haut: Gewinne eine Extraportion Pflege von sebamed! | HÖRZU",
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-tchibo-esperto-mini-gewinnen/": {
+"checked": "2026-12-24T12:45Z",
+"read": [
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-tchibo-esperto-mini-gewinnen/",
+"https://www.funke.fun/gewinnspiele/hoerzu/detail-109"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.funke.fun/gewinnspiele/hoerzu/detail-109",
+"terms_url": null,
+"ev": {
+"de": {
+"satz": "Wer darf mitmachen ab 18 Jahren, Wohnsitz in Deutschland .",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Die Teilnahme ist nur aus Deutschland und für Teilnehmer ab 18 Jahren möglich.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-01-27",
+"deadline_satz": "Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 27.01.2027, 23:59 Uhr .",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Dein Dreamteam von Tchibo: Großartig mini trifft Spitzenaromen | HÖRZU",
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://www.kostenlos.de/fondue-gewinnspiel": {
+"checked": "2026-12-24T12:45Z",
+"read": [
+"https://www.kostenlos.de/fondue-gewinnspiel"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": null,
+"terms_url": null,
+"ev": {
+"freq_weekly": {
+"satz": "So werde ich mindestens einmal pro Woche gefragt: \"Claudi, wo gibt's das kostenlos?!\".",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-01-31",
+"deadline_satz": "Teilnahmezeitraum: bis 31.01.2027.",
+"org_name": null,
+"imprint": false,
+"privacy": false,
+"https": false,
+"form": false,
+"phone_field": false,
+"title_org": null,
+"formular": null,
+"bf": 9
+},
+"https://braut.de/ostergewinnspiel-2026-dein-perfekter-hochzeitsanzug-gewinne-einen-150-euro-gutschein-von-digel/": {
+"checked": "2026-12-24T12:45Z",
+"read": [
+"https://braut.de/ostergewinnspiel-2026-dein-perfekter-hochzeitsanzug-gewinne-einen-150-euro-gutschein-von-digel/"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": 150,
+"org_url": "https://braut.de/ostergewinnspiel-2026-dein-perfekter-hochzeitsanzug-gewinne-einen-150-euro-gutschein-von-digel/",
+"terms_url": null,
+"ev": {},
+"deadline": null,
+"deadline_satz": null,
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Ostergewinnspiel 2026: Dein perfekter … | braut.de",
+"formular": null,
+"bf": 9
+},
+"https://braut.de/weihnachtsgewinnspiel-gewinnt-ein-hochwertiges-langlebiges-rasur-und-pflegeset-mit-muehle/": {
+"checked": "2026-12-24T12:45Z",
+"read": [
+"https://braut.de/weihnachtsgewinnspiel-gewinnt-ein-hochwertiges-langlebiges-rasur-und-pflegeset-mit-muehle/"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://braut.de/weihnachtsgewinnspiel-gewinnt-ein-hochwertiges-langlebiges-rasur-und-pflegeset-mit-muehle/",
+"terms_url": null,
+"ev": {},
+"deadline": "2025-12-21",
+"deadline_satz": "Teilnehmen kannst du vom 11.12.2025 bis 21.12.2025.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Weihnachtsgewinnspiel: Gewinnt ein … | braut.de",
+"formular": null,
+"bf": 9
+},
+"https://braut.de/weihnachtsgewinnspiel-gewinnt-hochzeitspapeterie-im-wert-von-100-euro-mit-cotton-bird/": {
+"checked": "2026-12-24T12:45Z",
+"read": [
+"https://braut.de/weihnachtsgewinnspiel-gewinnt-hochzeitspapeterie-im-wert-von-100-euro-mit-cotton-bird/"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": 100,
+"org_url": "https://braut.de/weihnachtsgewinnspiel-gewinnt-hochzeitspapeterie-im-wert-von-100-euro-mit-cotton-bird/",
+"terms_url": null,
+"ev": {},
+"deadline": "2025-12-12",
+"deadline_satz": "Teilnehmen kannst du vom 02.12.2025 bis 12.12.2025.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Weihnachtsgewinnspiel: Gewinnt … | braut.de",
+"formular": null,
+"bf": 9
+},
+"https://braut.de/weihnachtsgewinnspiel-gewinnt-individualisierte-schokotafeln-mit-myrittersport/": {
+"checked": "2026-12-24T12:45Z",
+"read": [
+"https://braut.de/weihnachtsgewinnspiel-gewinnt-individualisierte-schokotafeln-mit-myrittersport/"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://braut.de/weihnachtsgewinnspiel-gewinnt-individualisierte-schokotafeln-mit-myrittersport/",
+"terms_url": null,
+"ev": {},
+"deadline": "2027-12-14",
+"deadline_satz": "Und das Beste: ihr könnt noch bis zum 14.12. eure personalisierten Weihnachtsbestellungen aufgeben – mit garantierter Lieferung bis zum 24.12.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Weihnachtsgewinnspiel: Gewinnt … | braut.de",
+"formular": null,
 "bf": 9
 }
 }

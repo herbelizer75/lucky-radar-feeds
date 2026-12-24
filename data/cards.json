@@ -1,13 +1,1924 @@
 {
 "schema": 1,
-"updated": "2026-12-24T11:11:30Z",
-"count": 2647,
+"updated": "2026-12-24T12:44:03Z",
+"count": 2671,
 "urteile": {
-"raus": 743,
-"unklar": 438,
-"ok": 1466
+"ok": 1486,
+"unklar": 440,
+"raus": 745
 },
 "cards": [
+{
+"link": "https://www.4kleeblatt.de/marie-claire-gewinnspiel-hunkemoeller-shirt-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-24T12:44:03Z",
+"title": "Marie Claire Gewinnspiel: Eines von vier Super Soft Shirts von Hunkemöller gewinnen",
+"summary": "Teilnahmeschluss 06.01.2027 · 4 × Super Soft Shirt (je 29,99 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://marieclaire.de/fashion/trends/hunkemoeller-super-soft-world-gewinnen/",
+"terms_url": null,
+"domain": "marieclaire.de",
+"page_title": "Hunkemöller Super Soft World: Shirt gewinnen",
+"prize": "Eines von vier Super Soft Shirts von Hunkemöller – 4 × Super Soft Shirt (je 29,99 €)",
+"cat": "Familienerlebnisse",
+"value": 29,
+"count": 4,
+"about": null,
+"ort": null,
+"deadline": "2027-01-06",
+"method": "webformular",
+"minAge": 18,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"text",
+"vorname",
+"nachname",
+"email"
+],
+"pflicht": 5,
+"checkboxen": [
+{
+"text": "Ich habe die Allgemeinen Bedingungen und AGB gelesen und stimme zu.",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "Am Gewinnspiel dürfen nur volljährige Nutzerinnen mit Postadresse in D/AT/CH teilnehmen. Eine Barauszahlung ist nicht möglich. Die Gewinner ",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://marieclaire.de/wp-json/mc/v1/gewinnspiel",
+"aufwand": "mittel"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"social_alt (Fundstelle): Ohne Newsletter kannst du alternativ über Instagram mitmachen.",
+"Frist: Das Marie Claire-Gewinnspiel läuft vom 22. Dezember 2026 bis 6. Januar 2027."
+],
+"read": [
+"https://www.4kleeblatt.de/marie-claire-gewinnspiel-hunkemoeller-shirt-gewinnen/",
+"https://marieclaire.de/fashion/trends/hunkemoeller-super-soft-world-gewinnen/"
+],
+"errors": [],
+"checked": "2026-12-24T12:45Z",
+"org_memory": {
+"gesehen": 25,
+"ok": 2,
+"raus": 0
+}
+},
+{
+"link": "https://www.4kleeblatt.de/marie-claire-gewinnspiel-hotelauszeit-in-meransen-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-24T12:44:03Z",
+"title": "Marie Claire Gewinnspiel: Zwei Nächte für zwei im Hotel Milla Montis gewinnen",
+"summary": "Teilnahmeschluss 10.01.2027 · 1 × 2 Nächte für 2 mit Halbpension.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://marieclaire.de/travel/milla-montis-gewinnen/",
+"terms_url": null,
+"domain": "marieclaire.de",
+"page_title": "Milla Montis in Südtirol: zwei Nächte gewinnen",
+"prize": "Zwei Nächte für zwei im Hotel Milla Montis – 1 × 2 Nächte für 2 mit Halbpension",
+"cat": "Reisen, Urlaub & Hotel",
+"value": null,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-01-10",
+"method": "webformular",
+"minAge": 18,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"text",
+"vorname",
+"nachname",
+"email"
+],
+"pflicht": 5,
+"checkboxen": [
+{
+"text": "Ich habe die Allgemeinen Bedingungen und AGB gelesen und stimme zu.",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "Am Gewinnspiel dürfen nur volljährige Nutzerinnen mit Postadresse in D/AT/CH teilnehmen. Eine Barauszahlung ist nicht möglich. Die Gewinner ",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://marieclaire.de/wp-json/mc/v1/gewinnspiel",
+"aufwand": "mittel"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"social_alt (Fundstelle): Ohne Newsletter kannst du alternativ über Instagram mitmachen.",
+"Frist: Das Marie Claire-Gewinnspiel läuft vom 24. Dezember 2026 bis 10. Januar 2027."
+],
+"read": [
+"https://www.4kleeblatt.de/marie-claire-gewinnspiel-hotelauszeit-in-meransen-gewinnen/",
+"https://marieclaire.de/travel/milla-montis-gewinnen/"
+],
+"errors": [],
+"checked": "2026-12-24T12:45Z",
+"org_memory": {
+"gesehen": 25,
+"ok": 2,
+"raus": 0
+}
+},
+{
+"link": "https://www.4kleeblatt.de/marie-claire-gewinnspiel-haarpflege-paket-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-24T12:44:03Z",
+"title": "Marie Claire Gewinnspiel: Haarpflege-Paket von L’Oréal Professionnel gewinnen",
+"summary": "Teilnahmeschluss 06.01.2027 · 1 × Haarpflege-Paket (196,50 €).",
+"also": [],
+"flags": [],
+"topic_drop": "Rasierer, Haarpflege & Bartpflege",
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://marieclaire.de/beauty/haare/loreal-professionnel-absolut-repair-molecular-gewinnen/",
+"terms_url": null,
+"domain": "marieclaire.de",
+"page_title": "Absolut Repair Molecular von L’Oréal Professionnel gewinnen",
+"prize": "Haarpflege-Paket von L’Oréal Professionnel – 1 × Haarpflege-Paket (196,50 €)",
+"cat": "Familienerlebnisse",
+"value": 196,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-01-06",
+"method": "webformular",
+"minAge": 18,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"text",
+"vorname",
+"nachname",
+"email"
+],
+"pflicht": 5,
+"checkboxen": [
+{
+"text": "Ich habe die Allgemeinen Bedingungen und AGB gelesen und stimme zu.",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "Am Gewinnspiel dürfen nur volljährige Nutzerinnen mit Postadresse in D/AT/CH teilnehmen. Eine Barauszahlung ist nicht möglich. Die Gewinner ",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://marieclaire.de/wp-json/mc/v1/gewinnspiel",
+"aufwand": "mittel"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"social_alt (Fundstelle): Ohne Newsletter kannst du alternativ über Instagram mitmachen.",
+"Frist: Das Marie Claire-Gewinnspiel läuft vom 23. Dezember 2026 bis 6. Januar 2027."
+],
+"read": [
+"https://www.4kleeblatt.de/marie-claire-gewinnspiel-haarpflege-paket-gewinnen/",
+"https://marieclaire.de/beauty/haare/loreal-professionnel-absolut-repair-molecular-gewinnen/"
+],
+"errors": [],
+"checked": "2026-12-24T12:45Z",
+"org_memory": {
+"gesehen": 25,
+"ok": 2,
+"raus": 0
+}
+},
+{
+"link": "https://www.4kleeblatt.de/hoerzu-gewinnspiel-tee-paket-mit-gutschein-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-24T12:44:03Z",
+"title": "HÖRZU Gewinnspiel: Tee-Präsent mit 50-Euro-Gutschein von TeeGschwendner gewinnen",
+"summary": "Teilnahmeschluss 27.01.2027 · 5 × Tee-Präsent mit 50-€-Gutschein (gesamt 349,50 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.funke.fun/gewinnspiele/hoerzu/detail-124",
+"terms_url": null,
+"domain": "funke.fun",
+"page_title": "Winterliche Tee-Momente gewinnen: Sichere dir eines von 5 Genuss-Sets von TeeGschwendner! | HÖRZU",
+"prize": "Tee-Präsent mit 50-Euro-Gutschein von TeeGschwendner – 5 × Tee-Präsent mit 50-€-Gutschein (gesamt 349,50 €)",
+"cat": "Einkaufsgutscheine",
+"value": null,
+"count": 5,
+"about": null,
+"ort": null,
+"deadline": "2027-01-27",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 27.01.2027, 23:59 Uhr ."
+],
+"read": [
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-tee-paket-mit-gutschein-gewinnen/",
+"https://www.funke.fun/gewinnspiele/hoerzu/detail-124"
+],
+"errors": [],
+"checked": "2026-12-24T12:45Z",
+"org_memory": {
+"gesehen": 120,
+"ok": 57,
+"raus": 4
+}
+},
+{
+"link": "https://www.4kleeblatt.de/hoerzu-gewinnspiel-nintendo-switch-2-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-24T12:44:03Z",
+"title": "HÖRZU Gewinnspiel: Nintendo Switch 2 mit Zelda: Ocarina of Time gewinnen",
+"summary": "Teilnahmeschluss 27.01.2027 · 1 × Nintendo Switch 2 mit Zelda (559,98 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.funke.fun/gewinnspiele/hoerzu/detail-123",
+"terms_url": null,
+"domain": "funke.fun",
+"page_title": "Gewinne eine Nintendo Switch 2 mit The Legend of Zelda: Ocarina of Time | HÖRZU",
+"prize": "Nintendo Switch 2 mit Zelda: Ocarina of Time – 1 × Nintendo Switch 2 mit Zelda (559,98 €)",
+"cat": "Technik & Elektronik",
+"value": 559,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-01-27",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 27.01.2027, 23:59 Uhr ."
+],
+"read": [
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-nintendo-switch-2-gewinnen/",
+"https://www.funke.fun/gewinnspiele/hoerzu/detail-123"
+],
+"errors": [],
+"checked": "2026-12-24T12:45Z",
+"org_memory": {
+"gesehen": 120,
+"ok": 57,
+"raus": 4
+}
+},
+{
+"link": "https://www.4kleeblatt.de/hoerzu-gewinnspiel-schweppes-paket-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-24T12:44:03Z",
+"title": "HÖRZU Gewinnspiel: Eines von zwei Schweppes-Genusspaketen gewinnen",
+"summary": "Teilnahmeschluss 27.01.2027 · 2 × Schweppes Genusspaket (gesamt 280 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.funke.fun/gewinnspiele/hoerzu/detail-122",
+"terms_url": null,
+"domain": "funke.fun",
+"page_title": "Mach deine Momente extra. Gewinne ein Schweppes Genusspaket. | HÖRZU",
+"prize": "Eines von zwei Schweppes-Genusspaketen – 2 × Schweppes Genusspaket (gesamt 280 €)",
+"cat": "Kulinarik & Restaurants",
+"value": null,
+"count": 2,
+"about": null,
+"ort": null,
+"deadline": "2027-01-27",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 27.01.2027, 23:59 Uhr ."
+],
+"read": [
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-schweppes-paket-gewinnen/",
+"https://www.funke.fun/gewinnspiele/hoerzu/detail-122"
+],
+"errors": [],
+"checked": "2026-12-24T12:45Z",
+"org_memory": {
+"gesehen": 120,
+"ok": 57,
+"raus": 4
+}
+},
+{
+"link": "https://www.4kleeblatt.de/hoerzu-gewinnspiel-warmluftbuerste-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-24T12:44:03Z",
+"title": "HÖRZU Gewinnspiel: Remington-Warmluftbürste One Power Dry & Smooth gewinnen",
+"summary": "Teilnahmeschluss 27.01.2027 · Remington-Warmluftbürsten (gesamt 599,95 €).",
+"also": [],
+"flags": [],
+"topic_drop": "Rasierer, Haarpflege & Bartpflege",
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.funke.fun/gewinnspiele/hoerzu/detail-121",
+"terms_url": null,
+"domain": "funke.fun",
+"page_title": "Gewinne 1 von 3 Remington One Power Dry & Smooth Warmluftbürsten für deinen Weihnachtsfeier-Look | HÖRZU",
+"prize": "Remington-Warmluftbürste One Power Dry & Smooth",
+"cat": "Familienerlebnisse",
+"value": null,
+"count": null,
+"about": "Remington-Warmluftbürsten (gesamt 599,95 €).",
+"ort": null,
+"deadline": "2027-01-27",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 27.01.2027, 23:59 Uhr ."
+],
+"read": [
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-warmluftbuerste-gewinnen/",
+"https://www.funke.fun/gewinnspiele/hoerzu/detail-121"
+],
+"errors": [],
+"checked": "2026-12-24T12:45Z",
+"org_memory": {
+"gesehen": 120,
+"ok": 57,
+"raus": 4
+}
+},
+{
+"link": "https://www.4kleeblatt.de/hoerzu-gewinnspiel-honor-smartwatch-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-24T12:44:03Z",
+"title": "HÖRZU Gewinnspiel: Smartwatch HONOR Watch 6 Pro gewinnen",
+"summary": "Teilnahmeschluss 27.01.2027 · 1 × HONOR Watch 6 Pro (250 €).",
+"also": [],
+"flags": [],
+"topic_drop": "Smartwatch & Wearables",
+"verdict": "unklar",
+"why": [
+"Teilnahme aus Deutschland nicht belegt",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://www.funke.fun/gewinnspiele/hoerzu/detail-120",
+"terms_url": null,
+"domain": "funke.fun",
+"page_title": "HONOR Watch 6 Pro: Gewinne die Premium-Smartwatch | HÖRZU",
+"prize": "Smartwatch HONOR Watch 6 Pro – 1 × HONOR Watch 6 Pro (250 €)",
+"cat": "Technik & Elektronik",
+"value": 250,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-01-27",
+"method": "webformular",
+"minAge": 18,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 27.01.2027, 23:59 Uhr ."
+],
+"read": [
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-honor-smartwatch-gewinnen/",
+"https://www.funke.fun/gewinnspiele/hoerzu/detail-120"
+],
+"errors": [],
+"checked": "2026-12-24T12:45Z",
+"org_memory": {
+"gesehen": 120,
+"ok": 57,
+"raus": 4
+}
+},
+{
+"link": "https://www.4kleeblatt.de/hoerzu-gewinnspiel-kitchenaid-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-24T12:44:03Z",
+"title": "HÖRZU Gewinnspiel: Rote KitchenAid im Wert von 459 Euro gewinnen",
+"summary": "Teilnahmeschluss 27.01.2027 · 1 × KitchenAid in Rot (459 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.funke.fun/gewinnspiele/hoerzu/detail-119",
+"terms_url": null,
+"domain": "funke.fun",
+"page_title": "Gewinne mit nutella eine KitchenAid | HÖRZU",
+"prize": "Rote KitchenAid im Wert von 459 Euro – 1 × KitchenAid in Rot (459 €)",
+"cat": "Kulinarik & Restaurants",
+"value": 459,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-01-27",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 27.01.2027, 23:59 Uhr ."
+],
+"read": [
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-kitchenaid-gewinnen/",
+"https://www.funke.fun/gewinnspiele/hoerzu/detail-119"
+],
+"errors": [],
+"checked": "2026-12-24T12:45Z",
+"org_memory": {
+"gesehen": 120,
+"ok": 57,
+"raus": 4
+}
+},
+{
+"link": "https://www.4kleeblatt.de/hoerzu-gewinnspiel-geschirr-set-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-24T12:44:03Z",
+"title": "HÖRZU Gewinnspiel: Geschirr-Set von Villeroy & Boch im Wert von 560 Euro gewinnen",
+"summary": "Teilnahmeschluss 27.01.2027 · 1 × Villeroy & Boch Geschirr-Set mit Ferrero-Produkten (560 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.funke.fun/gewinnspiele/hoerzu/detail-118",
+"terms_url": null,
+"domain": "funke.fun",
+"page_title": "Ferrero bringt festliche Freude auf den Tisch | HÖRZU",
+"prize": "Geschirr-Set von Villeroy & Boch im Wert von 560 Euro – 1 × Villeroy & Boch Geschirr-Set mit Ferrero-Produkten (560 €)",
+"cat": "Familienerlebnisse",
+"value": 560,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-01-27",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 27.01.2027, 23:59 Uhr ."
+],
+"read": [
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-geschirr-set-gewinnen/",
+"https://www.funke.fun/gewinnspiele/hoerzu/detail-118"
+],
+"errors": [],
+"checked": "2026-12-24T12:45Z",
+"org_memory": {
+"gesehen": 120,
+"ok": 57,
+"raus": 4
+}
+},
+{
+"link": "https://www.4kleeblatt.de/hoerzu-gewinnspiel-pukka-tee-set-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-24T12:44:03Z",
+"title": "HÖRZU Gewinnspiel: Wohlfühl-Set mit Bio-Tee und Bio-Matcha von Pukka gewinnen",
+"summary": "Teilnahmeschluss 27.01.2027 · 5 × Pukka Wohlfühl-Set (gesamt 300 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.funke.fun/gewinnspiele/hoerzu/detail-117",
+"terms_url": null,
+"domain": "funke.fun",
+"page_title": "Gewinne winterliche Genussmomente mit Pukka Bio-Tee und Bio-Matcha | HÖRZU",
+"prize": "Wohlfühl-Set mit Bio-Tee und Bio-Matcha von Pukka – 5 × Pukka Wohlfühl-Set (gesamt 300 €)",
+"cat": "Familienerlebnisse",
+"value": null,
+"count": 5,
+"about": null,
+"ort": null,
+"deadline": "2027-01-27",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 27.01.2027, 23:59 Uhr ."
+],
+"read": [
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-pukka-tee-set-gewinnen/",
+"https://www.funke.fun/gewinnspiele/hoerzu/detail-117"
+],
+"errors": [],
+"checked": "2026-12-24T12:45Z",
+"org_memory": {
+"gesehen": 120,
+"ok": 57,
+"raus": 4
+}
+},
+{
+"link": "https://www.4kleeblatt.de/hoerzu-gewinnspiel-wasserkocher-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-24T12:44:03Z",
+"title": "HÖRZU Gewinnspiel: Einen von zwei Russell-Hobbs-Wasserkochern gewinnen",
+"summary": "Teilnahmeschluss 27.01.2027 · 2 × Russell Hobbs Calm Connected (gesamt 359,98 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.funke.fun/gewinnspiele/hoerzu/detail-116",
+"terms_url": null,
+"domain": "funke.fun",
+"page_title": "Gewinne 1 von 2 Russell Hobbs Calm™ Connected Wasserkochern für deine Adventszeit | HÖRZU",
+"prize": "Einen von zwei Russell-Hobbs-Wasserkochern – 2 × Russell Hobbs Calm Connected (gesamt 359,98 €)",
+"cat": "Familienerlebnisse",
+"value": null,
+"count": 2,
+"about": null,
+"ort": null,
+"deadline": "2027-01-27",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 27.01.2027, 23:59 Uhr ."
+],
+"read": [
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-wasserkocher-gewinnen/",
+"https://www.funke.fun/gewinnspiele/hoerzu/detail-116"
+],
+"errors": [],
+"checked": "2026-12-24T12:45Z",
+"org_memory": {
+"gesehen": 120,
+"ok": 57,
+"raus": 4
+}
+},
+{
+"link": "https://www.4kleeblatt.de/hoerzu-gewinnspiel-sonos-play-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-24T12:44:03Z",
+"title": "HÖRZU Gewinnspiel: Lautsprecher Sonos Play im Wert von 349 Euro gewinnen",
+"summary": "Teilnahmeschluss 27.01.2027 · 1 × Sonos Play (349 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.funke.fun/gewinnspiele/hoerzu/detail-115",
+"terms_url": null,
+"domain": "funke.fun",
+"page_title": "Lieblingsmusik für die schönsten Weihnachtsmomente: Jetzt Sonos Play gewinnen | HÖRZU",
+"prize": "Lautsprecher Sonos Play im Wert von 349 Euro – 1 × Sonos Play (349 €)",
+"cat": "Technik & Elektronik",
+"value": 349,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-01-27",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 27.01.2027, 23:59 Uhr ."
+],
+"read": [
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-sonos-play-gewinnen/",
+"https://www.funke.fun/gewinnspiele/hoerzu/detail-115"
+],
+"errors": [],
+"checked": "2026-12-24T12:45Z",
+"org_memory": {
+"gesehen": 120,
+"ok": 57,
+"raus": 4
+}
+},
+{
+"link": "https://www.4kleeblatt.de/hoerzu-gewinnspiel-wacom-tablet-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-24T12:44:03Z",
+"title": "HÖRZU Gewinnspiel: Zeichentablet Wacom MovinkPad 11 gewinnen",
+"summary": "Teilnahmeschluss 27.01.2027 · 1 × Wacom MovinkPad 11 (499 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.funke.fun/gewinnspiele/hoerzu/detail-114",
+"terms_url": null,
+"domain": "funke.fun",
+"page_title": "Einfach Zeichnen. Digital und ohne Grenzen. Mit dem vielseitigen Android Tablet von Wacom | HÖRZU",
+"prize": "Zeichentablet Wacom MovinkPad 11 – 1 × Wacom MovinkPad 11 (499 €)",
+"cat": "Technik & Elektronik",
+"value": 499,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-01-27",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 27.01.2027, 23:59 Uhr ."
+],
+"read": [
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-wacom-tablet-gewinnen/",
+"https://www.funke.fun/gewinnspiele/hoerzu/detail-114"
+],
+"errors": [],
+"checked": "2026-12-24T12:45Z",
+"org_memory": {
+"gesehen": 120,
+"ok": 57,
+"raus": 4
+}
+},
+{
+"link": "https://www.4kleeblatt.de/hoerzu-gewinnspiel-kia-ev4-testfahrt-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-24T12:44:03Z",
+"title": "HÖRZU Gewinnspiel: Zwei Wochen Testfahrt im Kia EV4 gewinnen",
+"summary": "Teilnahmeschluss 27.01.2027 · 1 × zwei Wochen Kia EV4 (815,98 €).",
+"also": [],
+"flags": [],
+"topic_drop": "Autos & Probefahrten",
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.funke.fun/gewinnspiele/hoerzu/detail-113",
+"terms_url": null,
+"domain": "funke.fun",
+"page_title": "Einsteigen und losfahren: Gewinne zwei Wochen Fahrspaß im Kia EV4* | HÖRZU",
+"prize": "Zwei Wochen Testfahrt im Kia EV4 – 1 × zwei Wochen Kia EV4 (815,98 €)",
+"cat": "Auto & Mobilität",
+"value": 815,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-01-27",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 27.01.2027, 23:59 Uhr ."
+],
+"read": [
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-kia-ev4-testfahrt-gewinnen/",
+"https://www.funke.fun/gewinnspiele/hoerzu/detail-113"
+],
+"errors": [],
+"checked": "2026-12-24T12:45Z",
+"org_memory": {
+"gesehen": 120,
+"ok": 57,
+"raus": 4
+}
+},
+{
+"link": "https://www.4kleeblatt.de/hoerzu-gewinnspiel-kindle-paperwhite-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-24T12:44:03Z",
+"title": "HÖRZU Gewinnspiel: Wohlfühlpaket mit Kindle Paperwhite gewinnen",
+"summary": "Teilnahmeschluss 27.01.2027 · 1 × Winterpaket mit Kindle Paperwhite (300 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.funke.fun/gewinnspiele/hoerzu/detail-112",
+"terms_url": null,
+"domain": "funke.fun",
+"page_title": "Gewinne mit FEMANNOSE® dein pinkes Winter-Wohlfühlpaket | HÖRZU",
+"prize": "Wohlfühlpaket mit Kindle Paperwhite – 1 × Winterpaket mit Kindle Paperwhite (300 €)",
+"cat": "Familienerlebnisse",
+"value": 300,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-01-27",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 27.01.2027, 23:59 Uhr ."
+],
+"read": [
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-kindle-paperwhite-gewinnen/",
+"https://www.funke.fun/gewinnspiele/hoerzu/detail-112"
+],
+"errors": [],
+"checked": "2026-12-24T12:45Z",
+"org_memory": {
+"gesehen": 120,
+"ok": 57,
+"raus": 4
+}
+},
+{
+"link": "https://www.4kleeblatt.de/hoerzu-gewinnspiel-braun-rasierer-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-24T12:44:03Z",
+"title": "HÖRZU Gewinnspiel: Elektrorasierer Braun NEVO im Wert von 870 Euro gewinnen",
+"summary": "Teilnahmeschluss 27.01.2027 · 1 × Braun NEVO (869,99 €).",
+"also": [],
+"flags": [],
+"topic_drop": "Rasierer, Haarpflege & Bartpflege",
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.funke.fun/gewinnspiele/hoerzu/detail-111",
+"terms_url": null,
+"domain": "funke.fun",
+"page_title": "Erlebe die Zukunft der Rasur: Gewinne den neuen Braun NEVO Premium-Elektrorasierer! | HÖRZU",
+"prize": "Elektrorasierer Braun NEVO im Wert von 870 Euro – 1 × Braun NEVO (869,99 €)",
+"cat": "Familienerlebnisse",
+"value": 870,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-01-27",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 27.01.2027, 23:59 Uhr ."
+],
+"read": [
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-braun-rasierer-gewinnen/",
+"https://www.funke.fun/gewinnspiele/hoerzu/detail-111"
+],
+"errors": [],
+"checked": "2026-12-24T12:45Z",
+"org_memory": {
+"gesehen": 120,
+"ok": 57,
+"raus": 4
+}
+},
+{
+"link": "https://www.4kleeblatt.de/hoerzu-gewinnspiel-sebamed-pflegeset-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-24T12:44:03Z",
+"title": "HÖRZU Gewinnspiel: Hautpflege-Set von sebamed mit Duschtuch gewinnen",
+"summary": "Teilnahmeschluss 27.01.2027 · 5 × sebamed-Hautpflege-Set (gesamt 271,75 €).",
+"also": [],
+"flags": [],
+"topic_drop": "Kosmetik, Parfum & Pflege",
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.funke.fun/gewinnspiele/hoerzu/detail-110",
+"terms_url": null,
+"domain": "funke.fun",
+"page_title": "Schenk dir schöne Haut: Gewinne eine Extraportion Pflege von sebamed! | HÖRZU",
+"prize": "Hautpflege-Set von sebamed mit Duschtuch – 5 × sebamed-Hautpflege-Set (gesamt 271,75 €)",
+"cat": "Familienerlebnisse",
+"value": null,
+"count": 5,
+"about": null,
+"ort": null,
+"deadline": "2027-01-27",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 27.01.2027, 23:59 Uhr ."
+],
+"read": [
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-sebamed-pflegeset-gewinnen/",
+"https://www.funke.fun/gewinnspiele/hoerzu/detail-110"
+],
+"errors": [],
+"checked": "2026-12-24T12:45Z",
+"org_memory": {
+"gesehen": 120,
+"ok": 57,
+"raus": 4
+}
+},
+{
+"link": "https://www.4kleeblatt.de/hoerzu-gewinnspiel-tchibo-esperto-mini-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-24T12:44:03Z",
+"title": "HÖRZU Gewinnspiel: Tchibo Esperto mini mit Kaffeevorrat im Wert von 500 Euro gewinnen",
+"summary": "Teilnahmeschluss 27.01.2027 · 1 × Tchibo Esperto mini mit Kaffee (500 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.funke.fun/gewinnspiele/hoerzu/detail-109",
+"terms_url": null,
+"domain": "funke.fun",
+"page_title": "Dein Dreamteam von Tchibo: Großartig mini trifft Spitzenaromen | HÖRZU",
+"prize": "Tchibo Esperto mini mit Kaffeevorrat im Wert von 500 Euro – 1 × Tchibo Esperto mini mit Kaffee (500 €)",
+"cat": "Kulinarik & Restaurants",
+"value": 500,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-01-27",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 27.01.2027, 23:59 Uhr ."
+],
+"read": [
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-tchibo-esperto-mini-gewinnen/",
+"https://www.funke.fun/gewinnspiele/hoerzu/detail-109"
+],
+"errors": [],
+"checked": "2026-12-24T12:45Z",
+"org_memory": {
+"gesehen": 120,
+"ok": 57,
+"raus": 4
+}
+},
+{
+"link": "https://www.kostenlos.de/fondue-gewinnspiel",
+"source": "kostenlos.de",
+"first_seen": "2026-12-24T12:44:03Z",
+"title": "Kuhn Rikon Fondue-Game: 1 von 3 Käsefondue-Sets Wald gewinnen",
+"summary": "Brot darf rein , Gummibärchen eher nicht: Beim Fondue-Game von Kuhn Rikon testet ihr euer Käsefondue-Wissen und habt die Chance auf eines von drei Käsefondue-Sets … weiterlesen>> Der Beitrag Kuhn Rikon Fondue-Game: 1 vo…",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Veranstalterseite nicht gelesen",
+"Teilnahme aus Deutschland nicht belegt",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": null,
+"terms_url": null,
+"domain": null,
+"page_title": null,
+"prize": "Kuhn Rikon Fondue-Game: 1 von 3 Käsefondue-Sets Wald",
+"cat": "Sonstiges",
+"value": null,
+"count": null,
+"about": "Brot darf rein , Gummibärchen eher nicht: Beim Fondue-Game von Kuhn Rikon testet ihr euer Käsefondue-Wissen und habt die Chance auf eines von drei Käsefondue-Sets",
+"ort": null,
+"deadline": "2027-01-31",
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": false,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "wöchentlich",
+"freq_satz": "So werde ich mindestens einmal pro Woche gefragt: \"Claudi, wo gibt's das kostenlos?!\".",
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmezeitraum: bis 31.01.2027."
+],
+"read": [
+"https://www.kostenlos.de/fondue-gewinnspiel"
+],
+"errors": [],
+"checked": "2026-12-24T12:45Z",
+"org_memory": null
+},
+{
+"link": "https://braut.de/ostergewinnspiel-2026-dein-perfekter-hochzeitsanzug-gewinne-einen-150-euro-gutschein-von-digel/",
+"source": "Veranstalter-Beobachtung",
+"first_seen": "2026-12-24T12:44:03Z",
+"title": "Ostergewinnspiel 2026: Dein perfekter Hochzeitsanzug – Gewinne einen 150-Euro-Gutschein von Digel!",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://braut.de/ostergewinnspiel-2026-dein-perfekter-hochzeitsanzug-gewinne-einen-150-euro-gutschein-von-digel/",
+"terms_url": null,
+"domain": "braut.de",
+"page_title": "Ostergewinnspiel 2026: Dein perfekter … | braut.de",
+"prize": "Ostergewinnspiel 2026: Dein perfekter Hochzeitsanzug – Gewinne einen 150-Euro-Gutschein von Digel!",
+"cat": "Einkaufsgutscheine",
+"value": 150,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": null,
+"method": "webformular",
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [],
+"read": [
+"https://braut.de/ostergewinnspiel-2026-dein-perfekter-hochzeitsanzug-gewinne-einen-150-euro-gutschein-von-digel/"
+],
+"errors": [],
+"checked": "2026-12-24T12:45Z",
+"org_memory": {
+"gesehen": 13,
+"ok": 3,
+"raus": 2
+}
+},
+{
+"link": "https://braut.de/weihnachtsgewinnspiel-gewinnt-ein-hochwertiges-langlebiges-rasur-und-pflegeset-mit-muehle/",
+"source": "Veranstalter-Beobachtung",
+"first_seen": "2026-12-24T12:44:03Z",
+"title": "Weihnachtsgewinnspiel: Gewinnt ein hochwertiges, langlebiges Rasur- und Pflegeset mit MÜHLE!",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "raus",
+"why": [
+"abgelaufen"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://braut.de/weihnachtsgewinnspiel-gewinnt-ein-hochwertiges-langlebiges-rasur-und-pflegeset-mit-muehle/",
+"terms_url": null,
+"domain": "braut.de",
+"page_title": "Weihnachtsgewinnspiel: Gewinnt ein … | braut.de",
+"prize": "Weihnachtsgewinnspiel: Gewinnt ein hochwertiges, langlebiges Rasur- und Pflegeset mit MÜHLE!",
+"cat": "Familienerlebnisse",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2025-12-21",
+"method": "webformular",
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnehmen kannst du vom 11.12.2025 bis 21.12.2025."
+],
+"read": [
+"https://braut.de/weihnachtsgewinnspiel-gewinnt-ein-hochwertiges-langlebiges-rasur-und-pflegeset-mit-muehle/"
+],
+"errors": [],
+"checked": "2026-12-24T12:45Z",
+"org_memory": {
+"gesehen": 13,
+"ok": 3,
+"raus": 2
+}
+},
+{
+"link": "https://braut.de/weihnachtsgewinnspiel-gewinnt-hochzeitspapeterie-im-wert-von-100-euro-mit-cotton-bird/",
+"source": "Veranstalter-Beobachtung",
+"first_seen": "2026-12-24T12:44:03Z",
+"title": "Weihnachtsgewinnspiel: Gewinnt Hochzeitspapeterie im Wert von 100 Euro mit Cotton Bird!",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "raus",
+"why": [
+"abgelaufen"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://braut.de/weihnachtsgewinnspiel-gewinnt-hochzeitspapeterie-im-wert-von-100-euro-mit-cotton-bird/",
+"terms_url": null,
+"domain": "braut.de",
+"page_title": "Weihnachtsgewinnspiel: Gewinnt … | braut.de",
+"prize": "Weihnachtsgewinnspiel: Gewinnt Hochzeitspapeterie im Wert von 100 Euro mit Cotton Bird!",
+"cat": "Familienerlebnisse",
+"value": 100,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2025-12-12",
+"method": "webformular",
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnehmen kannst du vom 02.12.2025 bis 12.12.2025."
+],
+"read": [
+"https://braut.de/weihnachtsgewinnspiel-gewinnt-hochzeitspapeterie-im-wert-von-100-euro-mit-cotton-bird/"
+],
+"errors": [],
+"checked": "2026-12-24T12:45Z",
+"org_memory": {
+"gesehen": 13,
+"ok": 3,
+"raus": 2
+}
+},
+{
+"link": "https://braut.de/weihnachtsgewinnspiel-gewinnt-individualisierte-schokotafeln-mit-myrittersport/",
+"source": "Veranstalter-Beobachtung",
+"first_seen": "2026-12-24T12:44:03Z",
+"title": "Weihnachtsgewinnspiel: Gewinnt individualisierte Schokotafeln mit myRitterSport!",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://braut.de/weihnachtsgewinnspiel-gewinnt-individualisierte-schokotafeln-mit-myrittersport/",
+"terms_url": null,
+"domain": "braut.de",
+"page_title": "Weihnachtsgewinnspiel: Gewinnt … | braut.de",
+"prize": "Weihnachtsgewinnspiel: Gewinnt individualisierte Schokotafeln mit myRitterSport!",
+"cat": "Familienerlebnisse",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2027-12-14",
+"method": "webformular",
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Und das Beste: ihr könnt noch bis zum 14.12. eure personalisierten Weihnachtsbestellungen aufgeben – mit garantierter Lieferung bis zum 24.12."
+],
+"read": [
+"https://braut.de/weihnachtsgewinnspiel-gewinnt-individualisierte-schokotafeln-mit-myrittersport/"
+],
+"errors": [],
+"checked": "2026-12-24T12:45Z",
+"org_memory": {
+"gesehen": 13,
+"ok": 3,
+"raus": 2
+}
+},
 {
 "link": "https://www.4kleeblatt.de/funkelfaden-gewinnspiel-amazon-gutschein-gewinnen/",
 "source": "4kleeblatt.de",
@@ -814,9 +2725,9 @@
 "errors": [],
 "checked": "2026-12-24T10:55Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 13,
 "ok": 3,
-"raus": 0
+"raus": 2
 }
 },
 {
@@ -874,9 +2785,9 @@
 "errors": [],
 "checked": "2026-12-24T10:55Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 13,
 "ok": 3,
-"raus": 0
+"raus": 2
 }
 },
 {
@@ -934,9 +2845,9 @@
 "errors": [],
 "checked": "2026-12-24T10:55Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 13,
 "ok": 3,
-"raus": 0
+"raus": 2
 }
 },
 {
@@ -994,9 +2905,9 @@
 "errors": [],
 "checked": "2026-12-24T10:55Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 13,
 "ok": 3,
-"raus": 0
+"raus": 2
 }
 },
 {
@@ -5387,7 +7298,7 @@
 "errors": [],
 "checked": "2026-12-23T20:41Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -5724,7 +7635,7 @@
 "errors": [],
 "checked": "2026-12-23T20:41Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -5807,7 +7718,7 @@
 "errors": [],
 "checked": "2026-12-23T20:41Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -5890,7 +7801,7 @@
 "errors": [],
 "checked": "2026-12-23T20:41Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -5974,7 +7885,7 @@
 "errors": [],
 "checked": "2026-12-23T20:41Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -6057,7 +7968,7 @@
 "errors": [],
 "checked": "2026-12-23T20:41Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -6141,7 +8052,7 @@
 "errors": [],
 "checked": "2026-12-23T20:41Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -7596,7 +9507,7 @@
 "errors": [],
 "checked": "2026-12-23T05:59Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -8158,7 +10069,7 @@
 "errors": [],
 "checked": "2026-12-23T06:00Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -8245,7 +10156,7 @@
 "errors": [],
 "checked": "2026-12-23T06:00Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -8328,7 +10239,7 @@
 "errors": [],
 "checked": "2026-12-23T06:00Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -8489,7 +10400,7 @@
 "errors": [],
 "checked": "2026-12-23T06:00Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -9164,7 +11075,7 @@
 "errors": [],
 "checked": "2026-12-23T06:00Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -9492,7 +11403,7 @@
 "errors": [],
 "checked": "2026-12-23T06:00Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -11570,7 +13481,7 @@
 "errors": [],
 "checked": "2026-12-22T23:04Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -12087,7 +13998,7 @@
 "errors": [],
 "checked": "2026-12-22T12:56Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -12408,7 +14319,7 @@
 "errors": [],
 "checked": "2026-12-22T12:56Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -13258,7 +15169,7 @@
 "errors": [],
 "checked": "2026-12-21T22:39Z",
 "org_memory": {
-"gesehen": 22,
+"gesehen": 25,
 "ok": 2,
 "raus": 0
 }
@@ -13403,7 +15314,7 @@
 "errors": [],
 "checked": "2026-12-21T15:14Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -15099,7 +17010,7 @@
 "errors": [],
 "checked": "2026-12-21T05:38Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -15181,7 +17092,7 @@
 "errors": [],
 "checked": "2026-12-21T05:38Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -15388,7 +17299,7 @@
 "errors": [],
 "checked": "2026-12-21T05:38Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -16168,7 +18079,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -16571,7 +18482,7 @@
 "errors": [],
 "checked": "2026-12-22T06:43Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -16653,7 +18564,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -16735,7 +18646,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -16817,7 +18728,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -16899,7 +18810,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -16981,7 +18892,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -17063,7 +18974,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -17145,7 +19056,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -17227,7 +19138,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -17309,7 +19220,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -17391,7 +19302,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -17473,7 +19384,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -17555,7 +19466,7 @@
 "errors": [],
 "checked": "2026-12-21T05:40Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -17637,7 +19548,7 @@
 "errors": [],
 "checked": "2026-12-21T05:40Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -17719,7 +19630,7 @@
 "errors": [],
 "checked": "2026-12-21T05:40Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -21734,7 +23645,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -21818,7 +23729,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -21902,7 +23813,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -21986,7 +23897,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -22070,7 +23981,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -22154,7 +24065,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -22238,7 +24149,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -22322,7 +24233,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -22406,7 +24317,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -22490,7 +24401,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -22574,7 +24485,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -22660,7 +24571,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -22744,7 +24655,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -22828,7 +24739,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -23648,7 +25559,7 @@
 "errors": [],
 "checked": "2026-12-20T21:35Z",
 "org_memory": {
-"gesehen": 22,
+"gesehen": 25,
 "ok": 2,
 "raus": 0
 }
@@ -23943,7 +25854,7 @@
 "errors": [],
 "checked": "2026-12-20T21:35Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -24434,7 +26345,7 @@
 "errors": [],
 "checked": "2026-12-20T17:21Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -24763,9 +26674,9 @@
 ],
 "checked": "2026-12-20T17:21Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 13,
 "ok": 3,
-"raus": 0
+"raus": 2
 }
 },
 {
@@ -24828,9 +26739,9 @@
 ],
 "checked": "2026-12-20T17:21Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 13,
 "ok": 3,
-"raus": 0
+"raus": 2
 }
 },
 {
@@ -29775,7 +31686,7 @@
 "errors": [],
 "checked": "2026-12-19T19:07Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -30688,7 +32599,7 @@
 "errors": [],
 "checked": "2026-12-19T15:01Z",
 "org_memory": {
-"gesehen": 22,
+"gesehen": 25,
 "ok": 2,
 "raus": 0
 }
@@ -30972,7 +32883,7 @@
 "errors": [],
 "checked": "2026-12-19T09:13Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -37662,7 +39573,7 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 22,
+"gesehen": 25,
 "ok": 2,
 "raus": 0
 }
@@ -37753,7 +39664,7 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 22,
+"gesehen": 25,
 "ok": 2,
 "raus": 0
 }
@@ -37844,7 +39755,7 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 22,
+"gesehen": 25,
 "ok": 2,
 "raus": 0
 }
@@ -37935,7 +39846,7 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 22,
+"gesehen": 25,
 "ok": 2,
 "raus": 0
 }
@@ -38030,7 +39941,7 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 22,
+"gesehen": 25,
 "ok": 2,
 "raus": 0
 }
@@ -38125,7 +40036,7 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 22,
+"gesehen": 25,
 "ok": 2,
 "raus": 0
 }
@@ -46184,7 +48095,7 @@
 "errors": [],
 "checked": "2026-12-18T19:52Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -46267,7 +48178,7 @@
 "errors": [],
 "checked": "2026-12-18T19:52Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -51186,7 +53097,7 @@
 "errors": [],
 "checked": "2026-12-18T12:43Z",
 "org_memory": {
-"gesehen": 22,
+"gesehen": 25,
 "ok": 2,
 "raus": 0
 }
@@ -52589,7 +54500,7 @@
 "errors": [],
 "checked": "2026-12-18T12:43Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -53005,7 +54916,7 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -54467,7 +56378,7 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -62949,7 +64860,7 @@
 "errors": [],
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -63101,7 +65012,7 @@
 "errors": [],
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
-"gesehen": 22,
+"gesehen": 25,
 "ok": 2,
 "raus": 0
 }
@@ -72571,7 +74482,7 @@
 "errors": [],
 "checked": "2026-12-18T05:25Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -74003,7 +75914,7 @@
 "errors": [],
 "checked": "2026-12-18T05:26Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -74597,7 +76508,7 @@
 "errors": [],
 "checked": "2026-12-18T05:26Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -75297,7 +77208,7 @@
 "errors": [],
 "checked": "2026-12-18T05:26Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -75379,7 +77290,7 @@
 "errors": [],
 "checked": "2026-12-18T05:26Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -76078,7 +77989,7 @@
 "errors": [],
 "checked": "2026-12-18T05:27Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -76760,7 +78671,7 @@
 "errors": [],
 "checked": "2026-12-17T22:06Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -79144,7 +81055,7 @@
 "errors": [],
 "checked": "2026-12-17T22:07Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -83639,7 +85550,7 @@
 "errors": [],
 "checked": "2026-12-17T22:12Z",
 "org_memory": {
-"gesehen": 22,
+"gesehen": 25,
 "ok": 2,
 "raus": 0
 }
@@ -89857,7 +91768,7 @@
 "errors": [],
 "checked": "2026-12-17T17:57Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -100890,7 +102801,7 @@
 "errors": [],
 "checked": "2026-12-18T05:27Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -102366,9 +104277,9 @@
 ],
 "checked": "2026-12-17T09:48Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 13,
 "ok": 3,
-"raus": 0
+"raus": 2
 }
 },
 {
@@ -103243,9 +105154,9 @@
 ],
 "checked": "2026-12-17T09:48Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 13,
 "ok": 3,
-"raus": 0
+"raus": 2
 }
 },
 {
@@ -126580,7 +128491,7 @@
 "errors": [],
 "checked": "2026-12-16T19:30Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -128336,7 +130247,7 @@
 "errors": [],
 "checked": "2026-12-16T19:31Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -146749,7 +148660,7 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -147312,7 +149223,7 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -149023,7 +150934,7 @@
 "errors": [],
 "checked": "2026-12-16T10:41Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -154218,9 +156129,9 @@
 "errors": [],
 "checked": "2026-12-16T10:45Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 13,
 "ok": 3,
-"raus": 0
+"raus": 2
 }
 },
 {
@@ -171308,7 +173219,7 @@
 "errors": [],
 "checked": "2026-12-16T08:32Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -171392,7 +173303,7 @@
 "errors": [],
 "checked": "2026-12-16T08:32Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -171478,7 +173389,7 @@
 "errors": [],
 "checked": "2026-12-16T08:32Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -174966,7 +176877,7 @@
 "errors": [],
 "checked": "2026-12-15T15:26Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -177162,7 +179073,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -177246,7 +179157,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -177330,7 +179241,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -177414,7 +179325,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -177498,7 +179409,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -177582,7 +179493,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -178279,7 +180190,7 @@
 "errors": [],
 "checked": "2026-12-14T19:09Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -179235,7 +181146,7 @@
 "errors": [],
 "checked": "2026-12-14T00:53Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -180274,7 +182185,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -180358,7 +182269,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -180442,7 +182353,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -180526,7 +182437,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -182072,7 +183983,7 @@
 "errors": [],
 "checked": "2026-12-13T11:00Z",
 "org_memory": {
-"gesehen": 22,
+"gesehen": 25,
 "ok": 2,
 "raus": 0
 }
@@ -182685,7 +184596,7 @@
 "page_title": "Sparkassen-Adventskalender | Förde Sparkasse",
 "prize": "Sparkasse Adventskalender 2026 – Gewinne im Wert von 100.000 € sichern",
 "cat": "Reisen, Urlaub & Hotel",
-"value": 100000,
+"value": null,
 "count": null,
 "about": "Beim großen Sparkasse Adventskalender 2026 erwarten dich attraktive Preise im Gesamtwert von 100.000 Euro. Neben hochwertigen Sachpreisen werden insgesamt 2,4 Millionen PAYBACK-Punkte verlost. Öffne bis Heiligabend tägl…",
 "ort": null,
@@ -182890,7 +184801,7 @@
 "embed": null,
 "embed_url": null,
 "mailto": null,
-"action": "https://www.homeplaza.de/gewinnspiele/dyson-camerajet-zahnbuersten-set/mn_48894",
+"action": "https://www.homeplaza.de/gewinnspiele/apple-iphone-18burgunder/mn_48914",
 "aufwand": "gering"
 },
 "form_read": true,
@@ -183048,7 +184959,7 @@
 "errors": [],
 "checked": "2026-12-13T11:00Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -183260,8 +185171,8 @@
 "freq_satz": null,
 "formular": {
 "felder": [
-"email",
 "name",
+"email",
 "strasse",
 "ort",
 "plz",
@@ -183628,7 +185539,7 @@
 "errors": [],
 "checked": "2026-12-13T11:00Z",
 "org_memory": {
-"gesehen": 22,
+"gesehen": 25,
 "ok": 2,
 "raus": 0
 }
@@ -183719,7 +185630,7 @@
 "errors": [],
 "checked": "2026-12-13T11:00Z",
 "org_memory": {
-"gesehen": 22,
+"gesehen": 25,
 "ok": 2,
 "raus": 0
 }
@@ -183810,7 +185721,7 @@
 "errors": [],
 "checked": "2026-12-13T11:00Z",
 "org_memory": {
-"gesehen": 22,
+"gesehen": 25,
 "ok": 2,
 "raus": 0
 }
@@ -183901,7 +185812,7 @@
 "errors": [],
 "checked": "2026-12-13T11:00Z",
 "org_memory": {
-"gesehen": 22,
+"gesehen": 25,
 "ok": 2,
 "raus": 0
 }
@@ -183992,7 +185903,7 @@
 "errors": [],
 "checked": "2026-12-13T11:01Z",
 "org_memory": {
-"gesehen": 22,
+"gesehen": 25,
 "ok": 2,
 "raus": 0
 }
@@ -184083,7 +185994,7 @@
 "errors": [],
 "checked": "2026-12-13T11:01Z",
 "org_memory": {
-"gesehen": 22,
+"gesehen": 25,
 "ok": 2,
 "raus": 0
 }
@@ -184174,7 +186085,7 @@
 "errors": [],
 "checked": "2026-12-13T11:01Z",
 "org_memory": {
-"gesehen": 22,
+"gesehen": 25,
 "ok": 2,
 "raus": 0
 }
@@ -185562,7 +187473,7 @@
 "page_title": "Adventskalender Archive - Frankfurtflyer.de",
 "prize": "Frankfurtflyer Adventskalender 2026",
 "cat": "Reisen, Urlaub & Hotel",
-"value": 3000,
+"value": null,
 "count": null,
 "about": "Frankfurtflyer Adventskalender 2026: Flüge, Hotels, Gutscheine. Von Frankfurtflyer.de, Teilnahme bis 24.12.. Kein Kauf nötig.",
 "ort": null,
@@ -185716,7 +187627,7 @@
 "page_title": "Adventskalender 2026 | Genuss-Guide",
 "prize": "Genuss-Guide Hamburg Adventskalender",
 "cat": "Einkaufsgutscheine",
-"value": 398,
+"value": 250,
 "count": null,
 "about": null,
 "ort": null,
@@ -186433,7 +188344,7 @@
 "pflicht": 2,
 "checkboxen": [
 {
-"text": "Ja, ich möchte Friedas Newsletter: neue Fälle zuerst, exklusive Akten und Buch-News. Im Advent jeden Sonntag, danach etwa einmal im Monat. A",
+"text": "Ja, ich möchte Friedas Newsletter: neue Fälle zuerst, exklusive Akten und Buch-News. Im Dezember jede Woche, danach etwa einmal im Monat. Ab",
 "pflicht": true,
 "werbung": true
 }
@@ -187247,7 +189158,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 22,
+"gesehen": 25,
 "ok": 2,
 "raus": 0
 }
@@ -187414,7 +189325,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -187497,7 +189408,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -187580,7 +189491,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -187663,7 +189574,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -188679,7 +190590,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -193854,7 +195765,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -193937,7 +195848,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -194020,7 +195931,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -194103,7 +196014,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -194186,7 +196097,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -194269,7 +196180,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 104,
+"gesehen": 120,
 "ok": 57,
 "raus": 4
 }
@@ -195678,7 +197589,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 22,
+"gesehen": 25,
 "ok": 2,
 "raus": 0
 }
