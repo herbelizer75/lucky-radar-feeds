@@ -1,13 +1,764 @@
 {
 "schema": 1,
-"updated": "2026-12-24T10:53:48Z",
-"count": 2637,
+"updated": "2026-12-24T11:11:30Z",
+"count": 2647,
 "urteile": {
-"ok": 1460,
-"raus": 742,
-"unklar": 435
+"raus": 743,
+"unklar": 438,
+"ok": 1466
 },
 "cards": [
+{
+"link": "https://www.4kleeblatt.de/funkelfaden-gewinnspiel-amazon-gutschein-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-24T11:11:30Z",
+"title": "Funkelfaden Gewinnspiel: Amazon-Gutscheine im Wert von je 20 Euro gewinnen",
+"summary": "Teilnahmeschluss 30.12.2026 · 4 × Amazon-Gutschein (20 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "raus",
+"why": [
+"Social Media"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://funkelfaden.de/danke-fuer-ein-tolles-jahr-adventskalender-tuerchen-24/",
+"terms_url": null,
+"domain": "funkelfaden.de",
+"page_title": "Danke für ein tolles Jahr – das 24. Türchen im Funkelfaden Adventskalender - Funkelfaden",
+"prize": "Amazon-Gutscheine im Wert von je 20 Euro – 4 × Amazon-Gutschein (20 €)",
+"cat": "Einkaufsgutscheine",
+"value": 20,
+"count": 4,
+"about": null,
+"ort": null,
+"deadline": "2026-12-30",
+"method": "webformular",
+"minAge": 18,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Ja, ich möchte den kostenlosen Funkelfaden Newsletter erhalten. Abmeldung jederzeit möglich. Infos in der Datenschutzerklärung.",
+"pflicht": false,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://3dcee3bb.sibforms.com/serve/MUIFAPZqOMPVYETNBjA1O3tHicvWzYPc8ka1WmQhbHXTuY0IMs8TtbY8c4uCm-R8y8p-Pe0Wce9dBT91eSm0rdfK1_HmdeGxhf4pjjHXy3qKjQgh49RjGhIuqwxECICwrv-b02xaHadKTdAnndVZjKBHcMcWSqudLqrZ6CcrTrQpemiS1yTKX5muppvd4mi83KO4B-VVliUXt2xV",
+"form_id": "sib-form",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"social (Aktionsseite): TikTok . ‼️WHATSAPP Folge hier dem Funkelfaden Kanal auf WhatsApp .",
+"Frist: Teilnahmeschluss ist der 30.12.2026."
+],
+"read": [
+"https://www.4kleeblatt.de/funkelfaden-gewinnspiel-amazon-gutschein-gewinnen/",
+"https://funkelfaden.de/danke-fuer-ein-tolles-jahr-adventskalender-tuerchen-24/"
+],
+"errors": [],
+"checked": "2026-12-24T11:12Z",
+"org_memory": {
+"gesehen": 2,
+"ok": 0,
+"raus": 2
+}
+},
+{
+"link": "https://www.4kleeblatt.de/time-for-metal-gewinnspiel-metal-fanartikel-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-24T11:11:30Z",
+"title": "Time For Metal Gewinnspiel: Metal-Fanpreise mit CDs, Vinyl und Shirts gewinnen",
+"summary": "Teilnahmeschluss 27.12.2026 · CDs, Vinyl, Shirts und weitere Fanartikel.",
+"also": [],
+"flags": [],
+"topic_drop": "Fußball, Eishockey & andere Fan-Artikel",
+"verdict": "unklar",
+"why": [
+"Teilnahme aus Deutschland nicht belegt",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://time-for-metal.eu/adventskalender-2026-tuere-24",
+"terms_url": null,
+"domain": "time-for-metal.eu",
+"page_title": "Adventskalender 2026 – Türe 24 – Time For Metal – Das Metal Magazin & Metal Podcast",
+"prize": "Metal-Fanpreise mit CDs, Vinyl und Shirts – CDs, Vinyl, Shirts und weitere Fanartikel",
+"cat": "Reisen, Urlaub & Hotel",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2026-12-27",
+"method": null,
+"minAge": 18,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Angemeldet bleiben",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://time-for-metal.eu/wp-login.php",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Einsendeschluss: 27.12.2026."
+],
+"read": [
+"https://www.4kleeblatt.de/time-for-metal-gewinnspiel-metal-fanartikel-gewinnen/",
+"https://time-for-metal.eu/adventskalender-2026-tuere-24"
+],
+"errors": [],
+"checked": "2026-12-24T11:12Z",
+"org_memory": {
+"gesehen": 2,
+"ok": 1,
+"raus": 0
+}
+},
+{
+"link": "https://www.4kleeblatt.de/in-muenchen-gewinnspiel-hellabrunn-jahreskarte-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-24T11:11:30Z",
+"title": "in München Gewinnspiel: Erdmännchen-Patenschaft und Hellabrunn-Jahreskarte gewinnen",
+"summary": "Teilnahmeschluss 25.12.2026 · 1 × Patenschaft und Jahreskarte (320 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Veranstalterseite nicht gelesen",
+"Teilnahme aus Deutschland nicht belegt",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": null,
+"terms_url": null,
+"domain": null,
+"page_title": null,
+"prize": "Erdmännchen-Patenschaft und Hellabrunn-Jahreskarte – 1 × Patenschaft und Jahreskarte (320 €)",
+"cat": "Familienerlebnisse",
+"value": 320,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2026-12-25",
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": false,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss 25.12.2026 · 1 × Patenschaft und Jahreskarte (320 €)."
+],
+"read": [
+"https://www.4kleeblatt.de/in-muenchen-gewinnspiel-hellabrunn-jahreskarte-gewinnen/"
+],
+"errors": [
+"Aktion: HTTP 403"
+],
+"checked": "2026-12-24T11:12Z",
+"org_memory": null
+},
+{
+"link": "https://www.4kleeblatt.de/in-muenchen-gewinnspiel-hotelaufenthalt-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-24T11:11:30Z",
+"title": "in München Gewinnspiel: Zwei Nächte im Hotel DAS STEIN in Amerang gewinnen",
+"summary": "Teilnahmeschluss 26.12.2026 · 1 × 2 Übernachtungen im Doppelzimmer mit Frühstück.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Veranstalterseite nicht gelesen",
+"Teilnahme aus Deutschland nicht belegt",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": null,
+"terms_url": null,
+"domain": null,
+"page_title": null,
+"prize": "Zwei Nächte im Hotel DAS STEIN in Amerang – 1 × 2 Übernachtungen im Doppelzimmer mit Frühstück",
+"cat": "Reisen, Urlaub & Hotel",
+"value": null,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2026-12-26",
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": false,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss 26.12.2026 · 1 × 2 Übernachtungen im Doppelzimmer mit Frühstück."
+],
+"read": [
+"https://www.4kleeblatt.de/in-muenchen-gewinnspiel-hotelaufenthalt-gewinnen/"
+],
+"errors": [
+"Aktion: HTTP 403"
+],
+"checked": "2026-12-24T11:12Z",
+"org_memory": null
+},
+{
+"link": "https://www.4kleeblatt.de/gipfelfieber-gewinnspiel-ski-und-wandersocken-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-24T11:11:30Z",
+"title": "Gipfelfieber Gewinnspiel: Skistrümpfe und Wandersocken von Hirsch Natur gewinnen",
+"summary": "Teilnahmeschluss 25.12.2026 · 1 × Skistrümpfe und Wandersocken.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://gipfelfieber.com/outdoor-adventskalender-2026-21/",
+"terms_url": "https://gipfelfieber.com/outdoor-adventskalender-teilnahmebedingungen/",
+"domain": "gipfelfieber.com",
+"page_title": "Outdoor Adventskalender 2026: Wollsocken von Hirsch Natur",
+"prize": "Skistrümpfe und Wandersocken von Hirsch Natur – 1 × Skistrümpfe und Wandersocken",
+"cat": "Familienerlebnisse",
+"value": null,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2026-12-25",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "andreas@gipfelfieber.com",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss ist am 25.12.2026, 23:59 Uhr."
+],
+"read": [
+"https://www.4kleeblatt.de/gipfelfieber-gewinnspiel-ski-und-wandersocken-gewinnen/",
+"https://gipfelfieber.com/outdoor-adventskalender-2026-21/",
+"https://gipfelfieber.com/outdoor-adventskalender-teilnahmebedingungen/"
+],
+"errors": [],
+"checked": "2026-12-24T11:12Z",
+"org_memory": {
+"gesehen": 12,
+"ok": 6,
+"raus": 6
+}
+},
+{
+"link": "https://www.4kleeblatt.de/gipfelfieber-gewinnspiel-skipaesse-mit-fruehstueck-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-24T11:11:30Z",
+"title": "Gipfelfieber Gewinnspiel: Zwei Tagesskipässe für die Patscherkofelbahn mit Frühstück gewinnen",
+"summary": "Teilnahmeschluss 26.12.2026 · 2 × Tagesskipass mit Genussfrühstück.",
+"also": [],
+"flags": [
+"thema_konflikt"
+],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://gipfelfieber.com/outdoor-adventskalender-2026-22/",
+"terms_url": "https://gipfelfieber.com/outdoor-adventskalender-teilnahmebedingungen/",
+"domain": "gipfelfieber.com",
+"page_title": "Outdoor Adventskalender 2026: Skitag am Patscherkofel",
+"prize": "Zwei Tagesskipässe für die Patscherkofelbahn mit Frühstück – 2 × Tagesskipass mit Genussfrühstück",
+"cat": "Kulinarik & Restaurants",
+"value": null,
+"count": 2,
+"about": null,
+"ort": null,
+"deadline": "2026-12-26",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "andreas@gipfelfieber.com",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss ist am 26.12.2026, 23:59 Uhr."
+],
+"read": [
+"https://www.4kleeblatt.de/gipfelfieber-gewinnspiel-skipaesse-mit-fruehstueck-gewinnen/",
+"https://gipfelfieber.com/outdoor-adventskalender-2026-22/",
+"https://gipfelfieber.com/outdoor-adventskalender-teilnahmebedingungen/"
+],
+"errors": [],
+"checked": "2026-12-24T11:12Z",
+"org_memory": {
+"gesehen": 12,
+"ok": 6,
+"raus": 6
+}
+},
+{
+"link": "https://www.4kleeblatt.de/gipfelfieber-gewinnspiel-200-euro-gutschein-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-24T11:11:30Z",
+"title": "Gipfelfieber Gewinnspiel: Gutschein für Alpine Welten im Wert von 200 Euro gewinnen",
+"summary": "Teilnahmeschluss 27.12.2026 · 1 × Gutschein (200 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://gipfelfieber.com/outdoor-adventskalender-2026-23/",
+"terms_url": "https://gipfelfieber.com/outdoor-adventskalender-teilnahmebedingungen/",
+"domain": "gipfelfieber.com",
+"page_title": "Outdoor Adventskalender 2026: Reisegutschein für Alpine Welten",
+"prize": "Gutschein für Alpine Welten im Wert von 200 Euro – 1 × Gutschein (200 €)",
+"cat": "Einkaufsgutscheine",
+"value": 200,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2026-12-27",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "andreas@gipfelfieber.com",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss ist am 27.12.2026, 23:59 Uhr."
+],
+"read": [
+"https://www.4kleeblatt.de/gipfelfieber-gewinnspiel-200-euro-gutschein-gewinnen/",
+"https://gipfelfieber.com/outdoor-adventskalender-2026-23/",
+"https://gipfelfieber.com/outdoor-adventskalender-teilnahmebedingungen/"
+],
+"errors": [],
+"checked": "2026-12-24T11:12Z",
+"org_memory": {
+"gesehen": 12,
+"ok": 6,
+"raus": 6
+}
+},
+{
+"link": "https://www.4kleeblatt.de/gipfelfieber-gewinnspiel-kurzurlaub-im-grossarltal-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-24T11:11:30Z",
+"title": "Gipfelfieber Gewinnspiel: Kurzurlaub für zwei im Großarltal gewinnen",
+"summary": "Teilnahmeschluss 28.12.2026 · 1 × 2 Übernachtungen für 2 mit Frühstück.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://gipfelfieber.com/outdoor-adventskalender-2026-24/",
+"terms_url": "https://gipfelfieber.com/outdoor-adventskalender-teilnahmebedingungen/",
+"domain": "gipfelfieber.com",
+"page_title": "Outdoor Adventskalender 2026: Kurzurlaub im Großarltal",
+"prize": "Kurzurlaub für zwei im Großarltal – 1 × 2 Übernachtungen für 2 mit Frühstück",
+"cat": "Reisen, Urlaub & Hotel",
+"value": null,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2026-12-28",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "andreas@gipfelfieber.com",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss ist am 28.12.2026, 23:59 Uhr."
+],
+"read": [
+"https://www.4kleeblatt.de/gipfelfieber-gewinnspiel-kurzurlaub-im-grossarltal-gewinnen/",
+"https://gipfelfieber.com/outdoor-adventskalender-2026-24/",
+"https://gipfelfieber.com/outdoor-adventskalender-teilnahmebedingungen/"
+],
+"errors": [],
+"checked": "2026-12-24T11:12Z",
+"org_memory": {
+"gesehen": 12,
+"ok": 6,
+"raus": 6
+}
+},
+{
+"link": "https://www.4kleeblatt.de/beyond-pixels-gewinnspiel-familien-hotelnacht-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-24T11:11:30Z",
+"title": "Beyond Pixels Gewinnspiel: Familienübernachtung in Maria Alm am Hochkönig gewinnen",
+"summary": "Teilnahmeschluss 31.12.2026 · 1 × Übernachtung für 2 Erwachsene und 2 Kinder.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.beyondpixels.de/adventkalender-gewinnspiel-tuerchen-24-12-2026-hauptpreis/",
+"terms_url": null,
+"domain": "beyondpixels.de",
+"page_title": "Adventkalender-Gewinnspiel: Türchen 24.12.2026 - HAUPTPREIS - Beyond Pixels",
+"prize": "Familienübernachtung in Maria Alm am Hochkönig – 1 × Übernachtung für 2 Erwachsene und 2 Kinder",
+"cat": "Reisen, Urlaub & Hotel",
+"value": null,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2026-12-31",
+"method": "webformular",
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"name",
+"email",
+"strasse",
+"ort",
+"plz",
+"land",
+"text"
+],
+"pflicht": 3,
+"checkboxen": [
+{
+"text": "( function() { const style = document.createElement( 'style' ); style.appendChild( document.createTextNode( '#wpforms-151064-field_1-contain",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.beyondpixels.de/adventkalender-gewinnspiel-tuerchen-24-12-2026-hauptpreis/",
+"form_id": "wpforms-form-151064",
+"aufwand": "mittel"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss ist der 31.12.2026 um 23:59 Uhr."
+],
+"read": [
+"https://www.4kleeblatt.de/beyond-pixels-gewinnspiel-familien-hotelnacht-gewinnen/",
+"https://www.beyondpixels.de/adventkalender-gewinnspiel-tuerchen-24-12-2026-hauptpreis/"
+],
+"errors": [],
+"checked": "2026-12-24T11:12Z",
+"org_memory": {
+"gesehen": 6,
+"ok": 0,
+"raus": 0
+}
+},
+{
+"link": "https://www.lecker.de/der-grosse-lecker-adventskalender-132473.html",
+"source": "Veranstalter-Beobachtung",
+"first_seen": "2026-12-24T11:11:30Z",
+"title": "LECKER-Adventskalender 2026",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.lecker.de/der-grosse-lecker-adventskalender-132473.html",
+"terms_url": "https://www.lecker.de/nutzungsbedingungen",
+"domain": "lecker.de",
+"page_title": "Das große LECKER Adventskalender Gewinnspiel 2026 | LECKER",
+"prize": "LECKER-Adventskalender 2026",
+"cat": "Sonstiges",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": null,
+"method": null,
+"minAge": 18,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"antwort"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": "Worauf hast du heute Lust?",
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "mittel"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [],
+"read": [
+"https://www.lecker.de/der-grosse-lecker-adventskalender-132473.html",
+"https://www.lecker.de/nutzungsbedingungen"
+],
+"errors": [],
+"checked": "2026-12-24T11:12Z",
+"org_memory": {
+"gesehen": 32,
+"ok": 16,
+"raus": 0
+}
+},
 {
 "link": "https://braut.de/weihnachtsgewinnspiel-gewinne-eines-von-drei-paar-tickets-fuer-die-hochzeitstage-messen/",
 "source": "Veranstalter-Beobachtung",
@@ -717,7 +1468,9 @@
 "summary": "",
 "also": [
 "https://www.cosmopolitan.de/gewinnspiele/gewinne-aufenthalt-im-europa-park-erlebnis-resort",
-"https://www.autozeitung.de/gewinnspiele/gewinne-aufenthalt-im-europa-park-erlebnis-resort"
+"https://www.autozeitung.de/gewinnspiele/gewinne-aufenthalt-im-europa-park-erlebnis-resort",
+"https://www.lecker.de/gewinnspiele/gewinne-aufenthalt-im-europa-park-erlebnis-resort",
+"https://www.tvmovie.de/gewinnspiele/gewinne-aufenthalt-im-europa-park-erlebnis-resort"
 ],
 "flags": [],
 "topic_drop": null,
@@ -4189,7 +4942,7 @@
 "page_title": null,
 "prize": "Porsche Cayenne im Wert von 200.000 € und Traumreisen",
 "cat": "Reisen, Urlaub & Hotel",
-"value": 500000,
+"value": 200000,
 "count": null,
 "about": "Beim großen Gewinnspiel „ab! ins Glück“ von ab in den Urlaub erwarten dich sensationelle Preise im Gesamtwert von 500.000 €. Als Hauptgewinn lockt ein Porsche Cayenne S E-Hybrid Black Edition im Wert von rund 200.000 €.…",
 "ort": null,
@@ -5588,7 +6341,7 @@
 "errors": [],
 "checked": "2026-12-24T10:35Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 16,
 "raus": 0
 }
@@ -6001,7 +6754,7 @@
 "errors": [],
 "checked": "2026-12-24T10:35Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 16,
 "raus": 0
 }
@@ -9402,7 +10155,9 @@
 "also": [
 "https://www.astrowoche.de/gewinnspiele/gewinne-die-neue-panini-fifa-365-axl-kollektion",
 "https://www.cosmopolitan.de/gewinnspiele/gewinne-die-neue-panini-fifa-365-axl-kollektion",
-"https://www.autozeitung.de/gewinnspiele/gewinne-die-neue-panini-fifa-365-axl-kollektion"
+"https://www.autozeitung.de/gewinnspiele/gewinne-die-neue-panini-fifa-365-axl-kollektion",
+"https://www.lecker.de/gewinnspiele/gewinne-die-neue-panini-fifa-365-axl-kollektion",
+"https://www.tvmovie.de/gewinnspiele/gewinne-die-neue-panini-fifa-365-axl-kollektion"
 ],
 "flags": [],
 "topic_drop": null,
@@ -9467,7 +10222,7 @@
 "errors": [],
 "checked": "2026-12-24T10:35Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 16,
 "raus": 0
 }
@@ -11480,7 +12235,7 @@
 "errors": [],
 "checked": "2026-12-22T12:56Z",
 "org_memory": {
-"gesehen": 5,
+"gesehen": 6,
 "ok": 0,
 "raus": 0
 }
@@ -11569,7 +12324,7 @@
 "errors": [],
 "checked": "2026-12-22T12:56Z",
 "org_memory": {
-"gesehen": 5,
+"gesehen": 6,
 "ok": 0,
 "raus": 0
 }
@@ -20020,7 +20775,7 @@
 "errors": [],
 "checked": "2026-12-24T10:37Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 16,
 "raus": 0
 }
@@ -20369,7 +21124,7 @@
 "errors": [],
 "checked": "2026-12-24T10:37Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 16,
 "raus": 0
 }
@@ -20895,7 +21650,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 16,
 "raus": 0
 }
@@ -23755,7 +24510,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 16,
 "raus": 0
 }
@@ -29110,7 +29865,7 @@
 "errors": [],
 "checked": "2026-12-19T19:07Z",
 "org_memory": {
-"gesehen": 5,
+"gesehen": 6,
 "ok": 0,
 "raus": 0
 }
@@ -29199,7 +29954,7 @@
 "errors": [],
 "checked": "2026-12-19T19:07Z",
 "org_memory": {
-"gesehen": 5,
+"gesehen": 6,
 "ok": 0,
 "raus": 0
 }
@@ -44988,7 +45743,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 16,
 "raus": 0
 }
@@ -45062,7 +45817,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 16,
 "raus": 0
 }
@@ -49812,7 +50567,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 16,
 "raus": 0
 }
@@ -50340,7 +51095,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 16,
 "raus": 0
 }
@@ -52192,7 +52947,7 @@
 "page_title": "Eine neue Ära von Wonka: Entdecke sechs fantasievolle Süßwarenkreationen und gewinne! | Bild der Frau",
 "prize": "2 Wonka-Pakete + Popcornmaschine + Netflix",
 "cat": "Einkaufsgutscheine",
-"value": 300,
+"value": null,
 "count": null,
 "about": null,
 "ort": null,
@@ -52775,7 +53530,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 16,
 "raus": 0
 }
@@ -53154,7 +53909,7 @@
 "errors": [],
 "checked": "2026-12-24T10:39Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 16,
 "raus": 0
 }
@@ -53449,7 +54204,7 @@
 "errors": [],
 "checked": "2026-12-24T10:39Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 16,
 "raus": 0
 }
@@ -64621,7 +65376,7 @@
 "page_title": null,
 "prize": "ECOVACS Adventskalender 2026 – Saugroboter und Preise im Wert von 7.500 Euro",
 "cat": "Reisen, Urlaub & Hotel",
-"value": 7500,
+"value": null,
 "count": null,
 "about": "Beim großen ECOVACS Adventskalender 2026 erwarten dich unter dem Motto „Merry Cleanmas“ attraktive Weihnachtsgewinne im Gesamtwert von über 7.500 Euro. Mit etwas Glück kannst du moderne Saugroboter, Fensterputzroboter u…",
 "ort": null,
@@ -64831,7 +65586,7 @@
 "page_title": null,
 "prize": "touriDat Adventskalender 2026 – 310 Preise im Wert von über 74.000 Euro",
 "cat": "Reisen, Urlaub & Hotel",
-"value": 74000,
+"value": null,
 "count": 310,
 "about": "Beim touriDat Adventskalender 2026 erwarten dich zahlreiche traumhafte Reisegewinne und attraktive Gutscheine. Insgesamt verlost der Reiseanbieter 310 Preise im Gesamtwert von über 74.000 Euro. Neben 50 abwechslungsreic…",
 "ort": null,
@@ -67780,7 +68535,7 @@
 "errors": [],
 "checked": "2026-12-18T05:21Z",
 "org_memory": {
-"gesehen": 1,
+"gesehen": 2,
 "ok": 1,
 "raus": 0
 }
@@ -71611,7 +72366,7 @@
 "errors": [],
 "checked": "2026-12-24T10:39Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 16,
 "raus": 0
 }
@@ -74906,7 +75661,7 @@
 "errors": [],
 "checked": "2026-12-24T10:39Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 16,
 "raus": 0
 }
@@ -75057,7 +75812,7 @@
 "errors": [],
 "checked": "2026-12-24T10:39Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 16,
 "raus": 0
 }
@@ -75241,7 +75996,7 @@
 "errors": [],
 "checked": "2026-12-24T10:39Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 16,
 "raus": 0
 }
@@ -82145,7 +82900,7 @@
 "errors": [],
 "checked": "2026-12-24T10:39Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 16,
 "raus": 0
 }
@@ -121919,8 +122674,8 @@
 "errors": [],
 "checked": "2026-12-17T01:57Z",
 "org_memory": {
-"gesehen": 8,
-"ok": 2,
+"gesehen": 12,
+"ok": 6,
 "raus": 6
 }
 },
@@ -121993,8 +122748,8 @@
 "errors": [],
 "checked": "2026-12-17T01:57Z",
 "org_memory": {
-"gesehen": 8,
-"ok": 2,
+"gesehen": 12,
+"ok": 6,
 "raus": 6
 }
 },
@@ -122067,8 +122822,8 @@
 "errors": [],
 "checked": "2026-12-17T01:57Z",
 "org_memory": {
-"gesehen": 8,
-"ok": 2,
+"gesehen": 12,
+"ok": 6,
 "raus": 6
 }
 },
@@ -147168,8 +147923,8 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 8,
-"ok": 2,
+"gesehen": 12,
+"ok": 6,
 "raus": 6
 }
 },
@@ -147242,8 +147997,8 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 8,
-"ok": 2,
+"gesehen": 12,
+"ok": 6,
 "raus": 6
 }
 },
@@ -147316,8 +148071,8 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 8,
-"ok": 2,
+"gesehen": 12,
+"ok": 6,
 "raus": 6
 }
 },
@@ -147390,8 +148145,8 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 8,
-"ok": 2,
+"gesehen": 12,
+"ok": 6,
 "raus": 6
 }
 },
@@ -152780,7 +153535,7 @@
 "errors": [],
 "checked": "2026-12-24T10:40Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 16,
 "raus": 0
 }
@@ -161521,7 +162276,7 @@
 "errors": [],
 "checked": "2026-12-24T10:40Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 16,
 "raus": 0
 }
@@ -168653,8 +169408,8 @@
 "errors": [],
 "checked": "2026-12-16T10:10Z",
 "org_memory": {
-"gesehen": 8,
-"ok": 2,
+"gesehen": 12,
+"ok": 6,
 "raus": 6
 }
 },
@@ -170469,7 +171224,7 @@
 "errors": [],
 "checked": "2026-12-24T10:40Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 16,
 "raus": 0
 }
@@ -172209,7 +172964,7 @@
 "page_title": "Online Adventskalender Gewinnspiel 2026 | connect",
 "prize": "connect Adventskalender 2026 – täglich attraktive Technikpreise",
 "cat": "Reisen, Urlaub & Hotel",
-"value": 27250,
+"value": 5000,
 "count": null,
 "about": "Beim connect Adventskalender 2026 erwarten dich attraktive Gewinne im Gesamtwert von 27.250 Euro. Als Hauptgewinn winkt eine zehntägige Kreuzfahrt für zwei Personen im Wert von 5.000 Euro. Darüber hinaus kannst du hochw…",
 "ort": null,
@@ -172762,7 +173517,7 @@
 "page_title": "Adventskalender-Gewinnspiel 2026: Jetzt mitmachen – kostenlos online",
 "prize": "t-online Adventskalender 2026 – Gewinne im Gesamtwert von 37.000 Euro",
 "cat": "Reisen, Urlaub & Hotel",
-"value": 37000,
+"value": 10000,
 "count": null,
 "about": "Beim t-online Adventskalender 2026 erwarten dich attraktive Gewinne im Gesamtwert von 37.000 Euro. Als Hauptpreis winkt eine traumhafte Malediven-Reise für zwei Personen im Wert von 10.000 Euro. Darüber hinaus kannst du…",
 "ort": null,
@@ -177887,7 +178642,7 @@
 "page_title": "Adventskalender Gewinnspiel 2026 online | ZAPHIRA GAMES",
 "prize": "Zaphira Games Adventskalender 2026: 5.000€ Bargeld von ATU & vieles mehr",
 "cat": "Bargeld",
-"value": 21000,
+"value": 5000,
 "count": null,
 "about": "Ganz ohne Einsatz um 5.000€ in bar spielen: Das geht im Online-Adventskalender von Zaphira Games . Dazu kommen jeden Tag neue Preise, insgesamt stecken 21.000€",
 "ort": null,
@@ -178095,7 +178850,7 @@
 "page_title": null,
 "prize": "GameStar Adventskalender 2026 – Gaming-PCs, Hardware und Spiele",
 "cat": "Reisen, Urlaub & Hotel",
-"value": 15000,
+"value": null,
 "count": null,
 "about": "Beim großen GameStar Adventskalender 2026 erwarten dich täglich neue Gewinnchancen auf hochwertige Gaming-Hardware und attraktives PC-Zubehör. Insgesamt werden Preise im Gesamtwert von über 15.000 Euro verlost. Hinter d…",
 "ort": null,
@@ -178269,7 +179024,7 @@
 "errors": [],
 "checked": "2026-12-24T10:40Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 16,
 "raus": 0
 }
@@ -178717,9 +179472,9 @@
 "errors": [],
 "checked": "2026-12-14T00:55Z",
 "org_memory": {
-"gesehen": 1,
+"gesehen": 2,
 "ok": 0,
-"raus": 1
+"raus": 2
 }
 },
 {
@@ -179399,7 +180154,7 @@
 "page_title": "Adventskalender 2026: Gewinne im Wert von über 3.000 € - TestingBuddies",
 "prize": "TestingBuddies-Kalender: Gaming-Zubehör und Spiele – 31 Tagespreise, Gesamtwert über 3.000 €",
 "cat": "Reisen, Urlaub & Hotel",
-"value": 3000,
+"value": null,
 "count": 31,
 "about": null,
 "ort": null,
@@ -179547,7 +180302,7 @@
 "page_title": "Gewinne 1 von 2 Russell Hobbs Calm™ Connected Wasserkochern für deine Adventszeit | FUNKE FUN",
 "prize": "Russell-Hobbs-Wasserkocher – 2 × Russell Hobbs Calm Connected (Gesamtwert 359,98 €)",
 "cat": "Familienerlebnisse",
-"value": 359,
+"value": null,
 "count": 2,
 "about": null,
 "ort": null,
@@ -179631,7 +180386,7 @@
 "page_title": "Gewinne 1 von 3 Remington One Power Dry & Smooth Warmluftbürsten für deinen Weihnachtsfeier-Look | FUNKE FUN",
 "prize": "Remington-Warmluftbürste",
 "cat": "Familienerlebnisse",
-"value": 599,
+"value": null,
 "count": null,
 "about": null,
 "ort": null,
@@ -179950,7 +180705,7 @@
 "errors": [],
 "checked": "2026-12-24T10:40Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 16,
 "raus": 0
 }
@@ -180029,7 +180784,7 @@
 "errors": [],
 "checked": "2026-12-24T10:40Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 16,
 "raus": 0
 }
@@ -180108,7 +180863,7 @@
 "errors": [],
 "checked": "2026-12-24T10:40Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 16,
 "raus": 0
 }
@@ -180184,7 +180939,7 @@
 "errors": [],
 "checked": "2026-12-24T10:40Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 16,
 "raus": 0
 }
@@ -180260,7 +181015,7 @@
 "errors": [],
 "checked": "2026-12-24T10:40Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 16,
 "raus": 0
 }
@@ -180601,7 +181356,7 @@
 "page_title": "Adventskalender 2026: Preise im Gesamtwert von 10.000 Euro zu gewinnen | NETZWELT",
 "prize": "Netzwelt Adventskalender 2026 – Täglich attraktive Technikpreise",
 "cat": "Reisen, Urlaub & Hotel",
-"value": 10000,
+"value": null,
 "count": null,
 "about": "Beim Netzwelt Adventskalender 2026 erwarten dich gemeinsam mit MediaMarkt zahlreiche attraktive Technikgewinne im Gesamtwert von über 10.000 Euro. Hinter den 24 Türchen verbergen sich unter anderem Smartphones, Smartwat…",
 "ort": null,
@@ -181863,7 +182618,7 @@
 "page_title": "Adventskalender 2026: Jetzt kostenlos registrieren | FOCUS.de",
 "prize": "FOCUS Adventskalender 2026 – täglich tolle Preise",
 "cat": "Bargeld",
-"value": 33000,
+"value": 10000,
 "count": null,
 "about": "Beim FOCUS Adventskalender 2026 erwarten dich attraktive Gewinne im Gesamtwert von 33.000 Euro. Neben 10.000 Euro Bargeld kannst du unter anderem Reisen, eine Nintendo Switch 2, hochwertige Technikprodukte und Gutschein…",
 "ort": null,
@@ -182543,7 +183298,7 @@
 "errors": [],
 "checked": "2026-12-13T11:00Z",
 "org_memory": {
-"gesehen": 5,
+"gesehen": 6,
 "ok": 0,
 "raus": 0
 }
@@ -185444,7 +186199,7 @@
 "page_title": null,
 "prize": "Rund ums Baby Adventskalender 2026",
 "cat": "Sonstiges",
-"value": 6000,
+"value": null,
 "count": null,
 "about": null,
 "ort": null,
@@ -186201,7 +186956,7 @@
 "page_title": null,
 "prize": "AUTO BILD Gewinnspiel – CUPRA Raval und smart #2",
 "cat": "Auto & Mobilität",
-"value": 69740,
+"value": null,
 "count": null,
 "about": "Beim großen AUTO BILD Gewinnspiel 2026/2027 kannst du eines von zwei neuen Elektroautos im Gesamtwert von 69.740 Euro gewinnen. Zur Verlosung stehen ein sportlicher CUPRA Raval VZ und ein kompakter smart #2. Bewerte die…",
 "ort": null,
@@ -186400,7 +187155,7 @@
 "errors": [],
 "checked": "2026-12-24T10:40Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 16,
 "raus": 0
 }
@@ -191639,7 +192394,7 @@
 "page_title": "Adventskalender Friesoythe 2026 | Der digitale Adventskalender",
 "prize": "Adventskalender Friesoythe",
 "cat": "Reisen, Urlaub & Hotel",
-"value": 2500,
+"value": null,
 "count": null,
 "about": null,
 "ort": null,
@@ -193375,7 +194130,7 @@
 "page_title": "Gewinne winterliche Genussmomente mit Pukka Bio-Tee und Bio-Matcha | FUNKE FUN",
 "prize": "Adventskalender-Türchen: Pukka-Wohlfühlsets – 5 × Pukka-Wohlfühlset (gesamt 300 €)",
 "cat": "Familienerlebnisse",
-"value": 300,
+"value": null,
 "count": 5,
 "about": null,
 "ort": null,
@@ -194451,7 +195206,7 @@
 "errors": [],
 "checked": "2026-12-24T10:40Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 16,
 "raus": 0
 }
@@ -195013,7 +195768,7 @@
 "page_title": "Adventskalender 2026: Tägliche Gewinne im Wert von bis zu 250 Euro! | Abendzeitung München",
 "prize": "Täglich Geschenkkarten bis 250 Euro",
 "cat": "Einkaufsgutscheine",
-"value": 5000,
+"value": 250,
 "count": null,
 "about": "Täglich Geschenkkarten (150–250 €), gesamt über 5.000 €.",
 "ort": null,
@@ -195903,7 +196658,7 @@
 "errors": [],
 "checked": "2026-12-24T10:40Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 16,
 "raus": 0
 }
@@ -196305,7 +197060,7 @@
 "page_title": null,
 "prize": "LASCANA Weihnachtsgewinnspiel 2026 – 70 Preise im Wert von 15.000 Euro",
 "cat": "Reisen, Urlaub & Hotel",
-"value": 15000,
+"value": null,
 "count": 70,
 "about": "Beim LASCANA Weihnachtsgewinnspiel 2026 erwarten dich 70 attraktive Preise im Gesamtwert von 15.000 Euro. Mit etwas Glück kannst du traumhafte Wellnessreisen, eine Flusskreuzfahrt für zwei Personen oder luxuriöse Hotela…",
 "ort": null,
@@ -196365,7 +197120,7 @@
 "page_title": null,
 "prize": "hessnatur Adventskalender 2026 – über 230 Preise im Wert von 18.000 Euro",
 "cat": "Reisen, Urlaub & Hotel",
-"value": 18000,
+"value": null,
 "count": 230,
 "about": "Beim hessnatur Adventskalender 2026 erwarten dich 24 Tage voller Gewinnchancen und weihnachtlicher Überraschungen. Insgesamt werden über 230 attraktive Preise im Gesamtwert von rund 18.000 Euro verlost. Freue dich auf h…",
 "ort": null,
@@ -198378,7 +199133,7 @@
 "page_title": null,
 "prize": "connect Adventskalender 2026: Kreuzfahrt auf der Mein Schiff Flow & vieles mehr",
 "cat": "Reisen, Urlaub & Hotel",
-"value": 27250,
+"value": null,
 "count": null,
 "about": "Der Adventskalender von connect ist zurück und legt 2026 noch eine Schippe drauf: Insgesamt stecken Preise im Wert von 27.250€ hinter den Türchen. Auf euch",
 "ort": null,

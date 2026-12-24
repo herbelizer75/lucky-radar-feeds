@@ -1,6 +1,55 @@
 {
- "updated": "2026-12-24T10:53:48Z",
+ "updated": "2026-12-24T11:11:30Z",
  "orgs": {
+  "funkelfaden.de": {
+   "name": "Funkelfaden",
+   "seen": 2,
+   "ok": 0,
+   "raus": 2,
+   "gruende": {
+    "Social Media": 2
+   },
+   "terms": 0,
+   "imprint": 2
+  },
+  "time-for-metal.eu": {
+   "name": "Time For Metal",
+   "seen": 2,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 2
+  },
+  "gipfelfieber.com": {
+   "name": "Gipfelfieber",
+   "seen": 12,
+   "ok": 6,
+   "raus": 6,
+   "gruende": {
+    "abgelaufen": 6
+   },
+   "terms": 12,
+   "imprint": 9
+  },
+  "beyondpixels.de": {
+   "name": null,
+   "seen": 6,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 6
+  },
+  "lecker.de": {
+   "name": "LECKER",
+   "seen": 32,
+   "ok": 16,
+   "raus": 0,
+   "gruende": {},
+   "terms": 32,
+   "imprint": 32
+  },
   "braut.de": {
    "name": "braut.de",
    "seen": 9,
@@ -339,15 +388,6 @@
    "gruende": {},
    "terms": 4,
    "imprint": 4
-  },
-  "lecker.de": {
-   "name": "LECKER",
-   "seen": 31,
-   "ok": 16,
-   "raus": 0,
-   "gruende": {},
-   "terms": 31,
-   "imprint": 31
   },
   "teekanne.de": {
    "name": "TEEKANNE",
@@ -691,15 +731,6 @@
    "gruende": {},
    "terms": 0,
    "imprint": 9
-  },
-  "beyondpixels.de": {
-   "name": null,
-   "seen": 5,
-   "ok": 0,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 5
   },
   "fellbacher-weine.de": {
    "name": "Fellbacher Weingärtner eG",
@@ -3338,15 +3369,6 @@
     "Konto nötig": 1
    },
    "terms": 1,
-   "imprint": 1
-  },
-  "time-for-metal.eu": {
-   "name": "Time For Metal",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
    "imprint": 1
   },
   "rhein-ruhr-bahn.de": {
@@ -7943,17 +7965,6 @@
    "terms": 0,
    "imprint": 1
   },
-  "gipfelfieber.com": {
-   "name": "Gipfelfieber",
-   "seen": 8,
-   "ok": 2,
-   "raus": 6,
-   "gruende": {
-    "abgelaufen": 6
-   },
-   "terms": 8,
-   "imprint": 6
-  },
   "knax.de": {
    "name": null,
    "seen": 1,
@@ -11882,17 +11893,6 @@
    "ok": 0,
    "raus": 0,
    "gruende": {},
-   "terms": 0,
-   "imprint": 1
-  },
-  "funkelfaden.de": {
-   "name": "Funkelfaden",
-   "seen": 1,
-   "ok": 0,
-   "raus": 1,
-   "gruende": {
-    "Social Media": 1
-   },
    "terms": 0,
    "imprint": 1
   },
