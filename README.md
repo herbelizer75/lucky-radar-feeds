@@ -74,6 +74,10 @@ Cloud-Session muss `--out` unter `/home/user` liegen, sonst lehnt `db_write_file
 bereinigt um Links, die der Sammler nicht mehr liefert, höchstens `SEEN_LIMIT` Einträge. Alte Listen mit ganzen
 Adressen werden beim ersten Lauf umgestellt.
 
+Wertgrenze: Der Hilfsagent der Ortsprüfung schätzt je Aktion `wert` (größter Einzelpreis in Euro, sonst `null`).
+`finish` verwirft Aktionen, deren höchster bekannter Wert unter `minValue` (Einstellung, Standard 100 €, 0 = aus) liegt.
+Ohne Wert bleibt die Aktion erhalten.
+
 
 ## Marken-Beobachtung und Gewinnwert
 

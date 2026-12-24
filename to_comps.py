@@ -3,7 +3,7 @@
 Schritt 1 (vorbereiten):
   python to_comps.py prepare --cards cards.json --settings settings.json --known known.json --seen seen.json \
                              --today YYYY-MM-DD --out OUT
-    settings.json  Daten von config/settings (categories, regions, excludedOrgs, skipTopics; das Profil wird nicht gelesen)
+    settings.json  Daten von config/settings (categories, regions, excludedOrgs, skipTopics, minValue; das Profil wird nicht gelesen)
     known.json     Liste bekannter comps: [{"id","url","dir","domain","title"}]
     seen.json      Liste bereits bewerteter Links (config/feedstate.seen): Kürzel (siehe kurz) oder, alt, ganze Adressen
     states.json    optional: [{"id","obs"}] – Vermerke des Nutzers je Eintrag (Konto/Social/Kassenbon), gelten für den Veranstalter
@@ -12,7 +12,8 @@ Schritt 1 (vorbereiten):
 
 Schritt 2 (Ortsprüfung einarbeiten, Schreibaufträge bauen):
   python to_comps.py finish --out OUT [--classified classified.json] [--url ARTEFAKT-URL] [--versions versions.json]
-    classified.json  {"<n>": {"ort": "Hamburg"|null, "ortsgebunden": true|false, "cat": "<Kategorie>"}}
+    classified.json  {"<n>": {"ort": "Hamburg"|null, "ortsgebunden": true|false, "cat": "<Kategorie>", "wert": 250|null}}
+                     wert = geschätzter Wert des größten Einzelpreises in Euro; unter minValue (Standard 100, 0 = aus) raus
     versions.json    optional: {"<id>": <Dokumentversion>} der comps; damit entstehen die Pflege-Aufträge
   schreibt OUT/writes_1.json … (je höchstens 50 Dokumente):
     "writes"  Format für ArtifactData batch
@@ -50,6 +51,14 @@ def clean_url(url):
     from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
     p = urlparse(url)
     return urlunparse(p._replace(query=urlencode([(k, v) for k, v in parse_qsl(p.query, keep_blank_values=True) if not TRACKING.match(k)])))
+
+
+MIN_VALUE = 100  # Euro; Einstellung minValue überschreibt, 0 = keine Wertgrenze
+
+
+def euro(x):
+    """Schätzwert des Hilfsagenten: nur eine positive Zahl zählt, alles andere heißt unbekannt."""
+    return round(x) if isinstance(x, (int, float)) and not isinstance(x, bool) and x > 0 else None
 
 
 SEEN_LIMIT = 10000  # Notbremse: 10.000 Kürzel sind rund 150 KB, ein Datenbank-Dokument darf 256 KB groß sein
@@ -256,6 +265,7 @@ def prepare(a):
     excl = set(st.get("excludedOrgs", []))
     topics = [x for x in st.get("skipTopics", []) if isinstance(x, str)]
     worth = int(st.get("accountWorth", 1000) or 0)
+    min_value = int(st.get("minValue", MIN_VALUE) or 0)
     states = json.loads(Path(a.states).read_text(encoding="utf-8")) if a.states else []
     observed = observed_blocks(known, states)
     pre_of = {k.get("id"): k.get("pre") for k in known}
@@ -318,11 +328,12 @@ def prepare(a):
         (out / "docs" / f"{i}.json").write_text(json.dumps(doc, ensure_ascii=False), encoding="utf-8")
         n = len(rows) + 1
         rows.append({"n": n, "id": i, "link": c["link"], "also": c.get("also", []), "pre": c["verdict"]})
-        hint = " ".join(x for x in [(c.get("about") or "")[:90], f"[Ort: {c['ort']}]" if c.get("ort") else ""] if x)
+        hint = " ".join(x for x in [(c.get("about") or "")[:90], f"[Ort: {c['ort']}]" if c.get("ort") else "",
+                                 f"[Gewinn: {doc['prize'][:90]}]" if doc["prize"] != c["title"][:200] else ""] if x)
         orgs[n] = f"{n} | {c['title'][:110]}{(' – ' + hint) if hint else ''} | {(c.get('org') or c.get('domain') or '-')[:40]} | {doc['cat']}"
     (out / "classify.txt").write_text("\n".join(orgs.values()) + "\n", encoding="utf-8")
     (out / "state.json").write_text(json.dumps({"rows": rows, "count": count, "new_seen": new_seen, "regions": regions,
-                                                "cats": list(cats), "expired": expired, "kept": kept}, ensure_ascii=False), encoding="utf-8")
+                                                "cats": list(cats), "expired": expired, "kept": kept, "min_value": min_value}, ensure_ascii=False), encoding="utf-8")
     print(json.dumps({"zu_klaeren": len(rows), **count}, ensure_ascii=False))
 
 
@@ -344,6 +355,16 @@ def finish(a):
             new_seen.append(r["link"])
             new_seen.extend(r["also"])
             continue
+        est, min_value = euro(k.get("wert")), state.get("min_value", MIN_VALUE)
+        top = max((x for x in (doc.get("value"), est) if x), default=None)  # im Zweifel zählt der höhere Wert
+        if min_value and top is not None and top < min_value:
+            why = f"Wert unter {min_value} €"
+            count["raus"][why] = count["raus"].get(why, 0) + 1
+            new_seen.append(r["link"])
+            new_seen.extend(r["also"])
+            continue
+        if est and not doc.get("value"):
+            doc["value"], doc["valueBasis"], doc["facts"]["value"] = est, "geschätzt", "geschätzt"
         if local and not doc.get("regional"):
             doc["regional"] = next(rg for rg in regions if rg.split(" ")[0].lower() in ort.lower())
         if k.get("cat") in cats:

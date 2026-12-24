@@ -257,3 +257,60 @@ class GeseheneLinks(unittest.TestCase):
 
     def test_obergrenze_behaelt_die_neuesten(self):
         self.assertEqual(to_comps.merge_seen(["a", "b"], ["c"], limit=2), ["b", "c"])
+
+
+class Wertgrenze(unittest.TestCase):
+    """Kleinpreise (Schätzung des Hilfsagenten bzw. Wert aus dem Sammler) kommen nicht ins Dashboard."""
+
+    def lauf(self, d, werte, settings=None, karten=None):
+        import json
+        import subprocess
+        import sys
+        from pathlib import Path
+        d = Path(d)
+        cards = karten or [{"link": f"https://v.de/{i}", "verdict": "ok", "title": f"Gewinn {i}", "domain": "marke.de",
+                            "org_url": f"https://marke.de/{i}"} for i in range(1, len(werte) + 1)]
+        cls = {str(i): {"ortsgebunden": False, "ort": None, "wert": w} for i, w in enumerate(werte, 1)}
+        for name, data in (("cards.json", {"schema": 1, "cards": cards}), ("settings.json", {"categories": [], "regions": [], **(settings or {})}), ("cls.json", cls)):
+            (d / name).write_text(json.dumps(data), encoding="utf-8")
+        skript = str(Path(to_comps.__file__).resolve())
+        for args in (["prepare", "--cards", "cards.json", "--settings", "settings.json", "--today", "2026-12-24", "--out", "out"],
+                     ["finish", "--out", "out", "--classified", "cls.json"]):
+            r = subprocess.run([sys.executable, "-I", skript, *args], cwd=d, capture_output=True, encoding="utf-8")
+            self.assertEqual(r.returncode, 0, r.stderr)
+        s = json.loads((d / "out" / "summary.json").read_text(encoding="utf-8"))
+        docs = {p: json.loads((d / "out" / "docs" / f"{p}.json").read_text(encoding="utf-8")) for p in s["ids"]}
+        return s, docs, (d / "out" / "classify.txt").read_text(encoding="utf-8")
+
+    def test_unter_100_raus_unbekannt_bleibt(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            s, docs, _ = self.lauf(d, [15, 99, 100, 800, None, "viel"])
+        self.assertEqual(sorted(x["title"] for x in docs.values()), ["Gewinn 3", "Gewinn 4", "Gewinn 5", "Gewinn 6"])
+        self.assertEqual(s["count"]["raus"], {"Wert unter 100 €": 2})
+        self.assertIn(to_comps.kurz("https://v.de/1"), s["seen"])
+        nach = {x["title"]: (x["value"], x["valueBasis"]) for x in docs.values()}
+        self.assertEqual(nach["Gewinn 4"], (800, "geschätzt"))
+        self.assertEqual(nach["Gewinn 5"], (None, "unbekannt"))
+
+    def test_hoeherer_wert_zaehlt(self):
+        import tempfile
+        karten = [{"link": "https://v.de/1", "verdict": "ok", "title": "Gewinn 1", "domain": "m.de", "value": 5000},
+                  {"link": "https://v.de/2", "verdict": "ok", "title": "Gewinn 2", "domain": "m.de", "value": 20}]
+        with tempfile.TemporaryDirectory() as d:
+            s, docs, _ = self.lauf(d, [30, None], karten=karten)
+        self.assertEqual([x["value"] for x in docs.values()], [5000])
+
+    def test_einstellung_minValue_und_aus(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            self.assertEqual(len(self.lauf(d, [15, 200], {"minValue": 0})[1]), 2)
+        with tempfile.TemporaryDirectory() as d:
+            self.assertEqual(len(self.lauf(d, [15, 200], {"minValue": 250})[1]), 0)
+
+    def test_gewinn_steht_in_der_pruefliste(self):
+        import tempfile
+        karten = [{"link": "https://v.de/1", "verdict": "ok", "title": "Großes Herbsträtsel", "domain": "m.de", "prize": "3x ein Kochbuch"}]
+        with tempfile.TemporaryDirectory() as d:
+            _, _, zeilen = self.lauf(d, [None], karten=karten)
+        self.assertIn("[Gewinn: 3x ein Kochbuch]", zeilen)
