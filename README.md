@@ -65,6 +65,11 @@ Bei einem falschen Urteil: Satz mit `python rules_check.py add REGEL nomatch "Sa
 Läuft in der täglichen Cloud-Recherche: `prepare` wandelt neue Steckbriefe in Dashboard-Einträge um (ohne Netz, ohne
 Profil), `finish` arbeitet die Ortsprüfung des Hilfsagenten ein und erzeugt die Schreibaufträge (je 50 Dokumente).
 
+Jede `writes_N.json` enthält die Aufträge zweimal: `writes` (ArtifactData batch) und `files` (`db_write_files`, Pfad
+`comps/<id>`, absoluter `file_path` unter `--out`). Mit `finish --versions versions.json` (`{"<id>": <version>}`) entstehen
+zusätzlich `pflege_N.json` mit `ops` für `db_write`, die abgelaufene Einträge auf `active: "nein"` setzen. In der
+Cloud-Session muss `--out` unter `/home/user` liegen, sonst lehnt `db_write_files` die Dateien ab.
+
 
 ## Marken-Beobachtung und Gewinnwert
 

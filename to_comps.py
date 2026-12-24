@@ -11,9 +11,13 @@ Schritt 1 (vorbereiten):
   OUT/state.json (Zwischenstand)
 
 Schritt 2 (Ortsprüfung einarbeiten, Schreibaufträge bauen):
-  python to_comps.py finish --out OUT [--classified classified.json] [--url ARTEFAKT-URL]
+  python to_comps.py finish --out OUT [--classified classified.json] [--url ARTEFAKT-URL] [--versions versions.json]
     classified.json  {"<n>": {"ort": "Hamburg"|null, "ortsgebunden": true|false, "cat": "<Kategorie>"}}
-  schreibt OUT/writes_1.json … (je höchstens 50 Dokumente, Format für ArtifactData batch),
+    versions.json    optional: {"<id>": <Dokumentversion>} der comps; damit entstehen die Pflege-Aufträge
+  schreibt OUT/writes_1.json … (je höchstens 50 Dokumente):
+    "writes"  Format für ArtifactData batch
+    "files"   dasselbe im Format für db_write_files: [{"op", "path": "comps/<id>", "file_path": <absolut, unter OUT>}]
+  OUT/pflege_1.json … (nur mit --versions; je höchstens 50): "ops" für db_write, setzt abgelaufene Einträge auf active "nein",
   OUT/summary.json (Zahlen fürs Protokoll, neue seen-Links)
 
 Nur Python-Standardbibliothek. Keine Netzabrufe, keine personenbezogenen Daten.
@@ -242,6 +246,7 @@ def prepare(a):
     k_urls = {u for k in known for u in (k.get("url"), k.get("dir")) if u}
     k_titles = {norm(k.get("title"))[:40] for k in known if k.get("title")}
     orgs = {}
+    expired = [k["id"] for k in known if k.get("id") and k.get("deadline") and k["deadline"] < a.today and k.get("active") != "nein"]
     out = Path(a.out)
     (out / "docs").mkdir(parents=True, exist_ok=True)
     count = {"schema": schema, "karten": len(cards), "offen": 0, "schon_bekannt": 0, "raus": {}, "eingetragen_ok": 0, "eingetragen_selbst_pruefen": 0,
@@ -299,7 +304,7 @@ def prepare(a):
         orgs[n] = f"{n} | {c['title'][:110]}{(' – ' + hint) if hint else ''} | {(c.get('org') or c.get('domain') or '-')[:40]} | {doc['cat']}"
     (out / "classify.txt").write_text("\n".join(orgs.values()) + "\n", encoding="utf-8")
     (out / "state.json").write_text(json.dumps({"rows": rows, "count": count, "new_seen": new_seen, "regions": regions,
-                                                "cats": list(cats)}, ensure_ascii=False), encoding="utf-8")
+                                                "cats": list(cats), "expired": expired}, ensure_ascii=False), encoding="utf-8")
     print(json.dumps({"zu_klaeren": len(rows), **count}, ensure_ascii=False))
 
 
@@ -333,14 +338,33 @@ def finish(a):
     files = []
     for i in range(0, len(writes), 50):
         f = out / f"writes_{i // 50 + 1}.json"
-        body = {"action": "batch", "writes": writes[i:i + 50]}
+        chunk = writes[i:i + 50]
+        body = {"action": "batch", "writes": chunk,
+                "files": [{"op": w["op"], "path": f"{w['collection']}/{w['doc_id']}", "file_path": w["file_path"]} for w in chunk]}
         if a.url:
             body["url"] = a.url
         f.write_text(json.dumps(body, ensure_ascii=False), encoding="utf-8")
         files.append(os.path.abspath(f))
     summary = {"count": count, "write_files": files, "ids": [w["doc_id"] for w in writes], "new_seen": list(dict.fromkeys(new_seen))}
+    report = {"count": count, "write_files": files}
+    if a.versions:
+        summary["pflege_files"] = report["pflege_files"] = maintenance(out, state.get("expired", []), a.versions, count)
     (out / "summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(json.dumps({"count": count, "write_files": files}, ensure_ascii=False))
+    print(json.dumps(report, ensure_ascii=False))
+
+
+def maintenance(out, expired, versions_path, count):
+    """Abgelaufene Einträge auf active "nein" setzen (Format db_write). Ohne bekannte Version wird nichts geschrieben,
+    weil db_write für vorhandene Dokumente ifVersion verlangt."""
+    versions = json.loads(Path(versions_path).read_text(encoding="utf-8"))
+    ops = [{"op": "merge", "path": f"comps/{i}", "data": {"active": "nein"}, "ifVersion": versions[i]} for i in expired if versions.get(i)]
+    count["pflege"] = {"inaktiv": len(ops), "ohne_version": len(expired) - len(ops)}
+    files = []
+    for n in range(0, len(ops), 50):
+        f = out / f"pflege_{n // 50 + 1}.json"
+        f.write_text(json.dumps({"ops": ops[n:n + 50]}, ensure_ascii=False), encoding="utf-8")
+        files.append(os.path.abspath(f))
+    return files
 
 
 if __name__ == "__main__":
@@ -357,5 +381,6 @@ if __name__ == "__main__":
     p2.add_argument("--out", required=True)
     p2.add_argument("--classified")
     p2.add_argument("--url")
+    p2.add_argument("--versions")
     a = ap.parse_args()
     prepare(a) if a.cmd == "prepare" else finish(a)

@@ -133,3 +133,77 @@ class KontoLohntTest(unittest.TestCase):
         self.assertFalse(to_comps.account_worth({"why": ["Konto nötig"], "value": 500}, 1000))
         self.assertFalse(to_comps.account_worth({"why": ["Konto nötig", "Social Media"], "value": 5000}, 1000))
         self.assertFalse(to_comps.account_worth(c, 0))
+
+
+class CloudAusgabe(unittest.TestCase):
+    """Aufruf wie in der Cloud-Routine: python3 -I to_comps.py prepare/finish, mit relativem --out."""
+
+    def run_skript(self, d, *args):
+        import subprocess
+        import sys
+        from pathlib import Path
+        skript = str(Path(to_comps.__file__).resolve())
+        r = subprocess.run([sys.executable, "-I", skript, *args], cwd=d, capture_output=True, encoding="utf-8")
+        self.assertEqual(r.returncode, 0, r.stderr)
+
+    def lauf(self, d, finish_extra=(), versions=None, known=()):
+        import json
+        from pathlib import Path
+        d = Path(d)
+        cards = [{"link": f"https://v.de/{i}", "verdict": "ok", "title": f"Gewinn Nummer {i:03d}", "domain": "marke.de",
+                  "org_url": f"https://marke.de/aktion-{i:03d}", "deadline": "2027-01-31"} for i in range(55)]
+        for name, data in (("cards.json", {"schema": 1, "cards": cards}), ("settings.json", {"data": {"categories": [], "regions": []}}),
+                           ("known.json", list(known)), ("versions.json", versions or {})):
+            (d / name).write_text(json.dumps(data), encoding="utf-8")
+        self.run_skript(d, "prepare", "--cards", "cards.json", "--settings", "settings.json", "--known", "known.json",
+                        "--today", "2026-12-24", "--out", "out")
+        self.run_skript(d, "finish", "--out", "out", "--url", "https://claude.ai/artifact/x", *finish_extra)
+        read = lambda n: json.loads((d / "out" / n).read_text(encoding="utf-8"))  # noqa: E731
+        return d, read
+
+    def test_files_im_format_von_db_write_files(self):
+        import os
+        import tempfile
+        from pathlib import Path
+        with tempfile.TemporaryDirectory() as tmp:
+            d, read = self.lauf(tmp)
+            a, b = read("writes_1.json"), read("writes_2.json")
+            self.assertEqual((len(a["files"]), len(b["files"])), (50, 5))
+            self.assertEqual((a["action"], a["url"]), ("batch", "https://claude.ai/artifact/x"))
+            for body in (a, b):
+                for w, f in zip(body["writes"], body["files"]):
+                    self.assertEqual(set(w), {"collection", "doc_id", "file_path", "op"})  # alt unverändert
+                    self.assertEqual(f, {"op": "set", "path": "comps/" + w["doc_id"], "file_path": w["file_path"]})
+                    self.assertTrue(os.path.isabs(f["file_path"]))
+                    self.assertTrue(Path(f["file_path"]).is_file())
+                    self.assertEqual(Path(f["file_path"]).parent.resolve(), (d / "out" / "docs").resolve())
+
+    KNOWN = [{"id": "alt--1", "deadline": "2026-12-23", "active": "ja"}, {"id": "alt--2", "deadline": "2026-12-01", "active": "unbekannt"},
+             {"id": "schon-nein", "deadline": "2026-12-01", "active": "nein"}, {"id": "heute", "deadline": "2026-12-24", "active": "ja"},
+             {"id": "ohne-frist", "deadline": None, "active": "ja"}, {"id": "ohne-version", "deadline": "2026-12-01", "active": "ja"}]
+
+    def test_pflege_nur_abgelaufene_mit_version(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            versions = {"alt--1": 3, "alt--2": 1, "schon-nein": 2, "heute": 1, "ohne-frist": 1}
+            d, read = self.lauf(tmp, ("--versions", "versions.json"), versions, self.KNOWN)
+            self.assertEqual(read("pflege_1.json"), {"ops": [
+                {"op": "merge", "path": "comps/alt--1", "data": {"active": "nein"}, "ifVersion": 3},
+                {"op": "merge", "path": "comps/alt--2", "data": {"active": "nein"}, "ifVersion": 1}]})
+            summary = read("summary.json")
+            self.assertEqual(len(summary["pflege_files"]), 1)
+            self.assertEqual(summary["count"]["pflege"], {"inaktiv": 2, "ohne_version": 1})
+
+    def test_pflege_je_50(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            known = [{"id": f"k{i}", "deadline": "2026-12-01", "active": "ja"} for i in range(51)]
+            d, read = self.lauf(tmp, ("--versions", "versions.json"), {k["id"]: 1 for k in known}, known)
+            self.assertEqual((len(read("pflege_1.json")["ops"]), len(read("pflege_2.json")["ops"])), (50, 1))
+
+    def test_ohne_versions_keine_pflege(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            d, read = self.lauf(tmp, known=self.KNOWN)
+            self.assertFalse((d / "out" / "pflege_1.json").exists())
+            self.assertNotIn("pflege_files", read("summary.json"))
