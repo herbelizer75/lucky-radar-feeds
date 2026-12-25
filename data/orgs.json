@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-25T10:27:09Z",
+ "updated": "2026-12-25T12:32:06Z",
  "orgs": {
+  "funke.fun": {
+   "name": "9monate",
+   "seen": 123,
+   "ok": 57,
+   "raus": 4,
+   "gruende": {
+    "abgelaufen": 4,
+    "beendet": 1,
+    "Konto nötig": 1
+   },
+   "terms": 0,
+   "imprint": 123
+  },
+  "nachhaltig-leben-magazin.de": {
+   "name": "Nachhaltig Leben",
+   "seen": 2,
+   "ok": 2,
+   "raus": 0,
+   "gruende": {},
+   "terms": 2,
+   "imprint": 2
+  },
+  "lecker.de": {
+   "name": "LECKER",
+   "seen": 35,
+   "ok": 15,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
+   "terms": 35,
+   "imprint": 35
+  },
+  "hitchecker.de": {
+   "name": "hitchecker",
+   "seen": 96,
+   "ok": 65,
+   "raus": 31,
+   "gruende": {
+    "abgelaufen": 31
+   },
+   "terms": 0,
+   "imprint": 96
+  },
   "liqui-moly.com": {
    "name": null,
    "seen": 1,
@@ -40,19 +84,6 @@
    "gruende": {},
    "terms": 4,
    "imprint": 4
-  },
-  "funke.fun": {
-   "name": "9monate",
-   "seen": 122,
-   "ok": 57,
-   "raus": 4,
-   "gruende": {
-    "abgelaufen": 4,
-    "beendet": 1,
-    "Konto nötig": 1
-   },
-   "terms": 0,
-   "imprint": 122
   },
   "nestle-produkttests.de": {
    "name": null,
@@ -203,17 +234,6 @@
    "gruende": {},
    "terms": 0,
    "imprint": 1
-  },
-  "hitchecker.de": {
-   "name": "hitchecker",
-   "seen": 95,
-   "ok": 64,
-   "raus": 31,
-   "gruende": {
-    "abgelaufen": 31
-   },
-   "terms": 0,
-   "imprint": 95
   },
   "heimatverein-grosserkmannsdorf.de": {
    "name": "Heimatverein Großerkmannsdorf e. V.",
@@ -564,17 +584,6 @@
    "gruende": {},
    "terms": 2,
    "imprint": 2
-  },
-  "lecker.de": {
-   "name": "LECKER",
-   "seen": 33,
-   "ok": 15,
-   "raus": 1,
-   "gruende": {
-    "abgelaufen": 1
-   },
-   "terms": 33,
-   "imprint": 33
   },
   "wir-leben-outdoor.de": {
    "name": "MSV Medien (Bike&Travel) × BZEN",
@@ -3388,15 +3397,6 @@
    "raus": 0,
    "gruende": {},
    "terms": 0,
-   "imprint": 1
-  },
-  "nachhaltig-leben-magazin.de": {
-   "name": "Nachhaltig Leben",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 1,
    "imprint": 1
   },
   "gardena.com": {
