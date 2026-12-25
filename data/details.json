@@ -29557,28 +29557,21 @@
 "form": true,
 "phone_field": true,
 "title_org": "Der FFH-Weihnachtsflug mit Lufthansa",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
-"email",
-"antwort"
+"text"
 ],
-"pflicht": 7,
-"checkboxen": [
-{
-"text": "Infos zum",
-"pflicht": true,
-"werbung": false
-}
-],
+"pflicht": 0,
+"checkboxen": [],
 "upload": false,
-"frage": "Wen wollt ihr unbedingt wiedersehen und wo?*",
+"frage": null,
 "optionen": [],
 "embed": null,
 "embed_url": null,
 "mailto": null,
-"action": "https://www.ffh.de/aktionen/ffh-aktionen/486606-der-ffh-weihnachtsflug-mit-lufthansa.html?tx_powermail_pi1%5Baction%5D=create&tx_powermail_pi1%5Bcontroller%5D=Form&cHash=92f69fdc240f53f121699f9e891c4fbf#c397119",
-"aufwand": "hoch"
+"action": "https://www.ffh.de/suche.html",
+"aufwand": "gering"
 },
 "value_page": null
 },
@@ -29634,9 +29627,9 @@
 "form": true,
 "phone_field": false,
 "title_org": "Kreuzfahrt Weihnachtsgewinnspiel 2026 – 1.500 € gewinnen | Der Kreuzfahrttester",
-"bf": 7,
+"bf": 9,
 "formular": null,
-"value_page": 1500
+"value_page": 500
 },
 "https://gewinnspielchecker.de/gewinnspiel/rnv-weihnachtsgewinnspiel-gutscheine-6967/": {
 "checked": "2026-12-16T08:33Z",
@@ -29688,7 +29681,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Weihnachtsgewinnspiel 2026 der rnv - Datenschutzinformationen und Teilnahmebedingungen · rnv Online",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "text"
@@ -29756,7 +29749,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Teilnahmebedingungen Gewinnspiel „Der ENERGY Sachsen Cash Dealer\" | RADIO ENERGY",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [],
 "pflicht": 0,
@@ -29817,7 +29810,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Gewinne eine Blu-ray von \"Die Strandflitzer & Die Ski-Flitzer\"",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -29858,7 +29851,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Adventskalender - Käfer Die Zeitung",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "email"
@@ -29928,7 +29921,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Adventskalender 2026 - rhoen.info - Urlaub, Reisen, Tagen",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -29981,7 +29974,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Oberlausitz: Adventskalender",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "text"
@@ -30050,23 +30043,22 @@
 "form": false,
 "phone_field": true,
 "title_org": "Gewinne eine Blu-ray von \"Die Strandflitzer & Die Ski-Flitzer\"",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
-"plz",
-"email"
+"antwort",
+"text"
 ],
-"pflicht": 2,
+"pflicht": 0,
 "checkboxen": [],
 "upload": false,
-"frage": null,
+"frage": "Party oder Tanztee?",
 "optionen": [],
 "embed": null,
 "embed_url": null,
 "mailto": null,
-"action": "https://nl.freiepresse.de/optin/optin/execute",
-"form_id": "newsletterSingleList",
-"aufwand": "gering"
+"action": "https://www.freiepresse.de/wohin/veranstaltungen/",
+"aufwand": "mittel"
 },
 "value_page": null
 },
@@ -30120,23 +30112,22 @@
 "form": false,
 "phone_field": true,
 "title_org": "Gewinne eine Blu-ray von \"Inside Llewyn Davis\"",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
-"plz",
-"email"
+"antwort",
+"text"
 ],
-"pflicht": 2,
+"pflicht": 0,
 "checkboxen": [],
 "upload": false,
-"frage": null,
+"frage": "Party oder Tanztee?",
 "optionen": [],
 "embed": null,
 "embed_url": null,
 "mailto": null,
-"action": "https://nl.freiepresse.de/optin/optin/execute",
-"form_id": "newsletterSingleList",
-"aufwand": "gering"
+"action": "https://www.freiepresse.de/wohin/veranstaltungen/",
+"aufwand": "mittel"
 },
 "value_page": null
 },
@@ -30186,7 +30177,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Gewinne deine eigene Capy-Tasse!",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -30236,7 +30227,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Gewinne eine Blu-ray von \"Inside Llewyn Davis\"",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -30286,7 +30277,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Gewinne eine DVD von \"Das Ende der Sterne\"",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -30343,7 +30334,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Produkte bewerten und gewinnen | Schrot&Korn",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "text",
@@ -30413,7 +30404,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Weihnachtsgewinnspiele 2026 - 15.12. Nintendo Switch 2 plus Splatoon Raiders in der Box | Eurogamer.de",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -30453,7 +30444,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Weihnachtsgewinnspiel 2026 am 14.12.: Orbitals als physische Switch-2-Box | Eurogamer.de",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -30493,7 +30484,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Weihnachtsgewinnspiele 2026 - 8.12. Gewinnt eine von 3 Ace Combat 8: Wings of Theve Vinyl Collection | Eurogamer.de",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -30533,7 +30524,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Weihnachtsgewinnspiele 2026 - 11.12. Life is Strange Doppelpack: Reunion Collector's Edition PS5 und True Colors Vinyl |",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -30573,7 +30564,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Weihnachtsgewinnspiele 2026 - 12.12. Wir verlosen zusammen mit Square Enix eine Xbox Series S | Eurogamer.de",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -30613,7 +30604,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Weihnachtsgewinnspiele 2026 - 13.12. Gewinnt Zelda: Ocarina of Time Remake in der Box plus Ocarina-Merch | Eurogamer.de",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -30661,7 +30652,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "‎Fotowettbewerb: Weihnachtsmütze | Samsung Community",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -30690,7 +30681,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Adventskalender | ALTERNATE",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -30714,9 +30705,9 @@
 "form": false,
 "phone_field": false,
 "title_org": "Online Adventskalender Gewinnspiel 2026 | connect",
-"bf": 7,
+"bf": 9,
 "formular": null,
-"value_page": 27250
+"value_page": 22250
 },
 "https://www.gewinnspielwelt.de/gewinnspiel/impericon-adventskalender-2026-taeglich-coole-preise-gewinnen/": {
 "checked": "2026-12-16T08:34Z",
@@ -30785,7 +30776,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "LASCANA Weihnachtsmarkt",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -30819,7 +30810,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Outdoor Adventskalender 2026: Outdoor-Kochset von Katadyn",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [],
 "pflicht": 0,
@@ -30928,7 +30919,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "dm-drogerie markt - dauerhaft günstig online kaufen",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -30972,9 +30963,9 @@
 "form": false,
 "phone_field": false,
 "title_org": "Adventskalender 2026",
-"bf": 7,
+"bf": 9,
 "formular": null,
-"value_page": 25000
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/jagdreise-nach-namibia-bei-frankonia-3909/": {
 "checked": "2026-12-16T10:04Z",
@@ -31021,7 +31012,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Parforce Gewinnspiel – Jagd Shop – FRANKONIA",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "email"
@@ -31074,7 +31065,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "HARIBO-Gewinnspiel – Spiel dich bunt und gewinne mit den HARIBO Goldbären",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -31103,7 +31094,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Gewinnspiel E-Bike",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "email"
@@ -31193,7 +31184,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Geschenktipp-Special: Unvergessliche Theatermomente verschenken – die Winter- und Frühjahrshighlights im Deutschen Theat",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -31243,7 +31234,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Muffat Winterfest am 5.1.27 im Muffatwerk - IN München",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -31283,8 +31274,36 @@
 "form": false,
 "phone_field": false,
 "title_org": "Einen Moment bitte …",
-"bf": 7,
-"formular": null,
+"bf": 9,
+"formular": {
+"felder": [
+"nachname",
+"email",
+"text"
+],
+"pflicht": 3,
+"checkboxen": [
+{
+"text": "Ich akzeptiere die Teilnahmebedingungen und habe die Datenschutzhinweise zur Kenntnis genommen. *",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "Ja, ich möchte per E-Mail über neue Verlosungen, Gewinnspiele und interessante Neuigkeiten aus der Getränkewelt von getraenke-post.de inform",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://getraenke-post.de/verlosung.html?tx_form_formframework%5Baction%5D=perform&tx_form_formframework%5Bcontroller%5D=FormFrontend&cHash=fe3022b0bcfb67166e5330e1353c40b0#buchverlosung-1319",
+"form_id": "buchverlosung-1319",
+"aufwand": "gering"
+},
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/urlaubsguru-team-challenge-10-000-eur-6873/": {
@@ -31335,7 +31354,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Urlaubsguru Team-Challenge - Gewinnt 10.000€ | Urlaubsguru",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [],
 "pflicht": 0,
@@ -31348,7 +31367,7 @@
 "mailto": "socialmedia@urlaubsguru.de",
 "aufwand": "gering"
 },
-"value_page": 10000
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/haute-fromagerie-rubbellos-1-000-euro-6903/": {
 "checked": "2026-12-16T10:04Z",
@@ -31396,7 +31415,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Rubbellos Gewinnspiel",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": 100
 },
@@ -31441,7 +31460,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "EINFACH MITMACHEN. EINFACH APPSAHNEN. | SWK",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "vorname",
@@ -31516,7 +31535,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Punkte sammeln & VIP-Tickets fürs DEL2-Hessenderby gewinnen",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "text"
@@ -31579,7 +31598,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Teilnahmebedingungen für Gewinnspiel Dezember | MyWellness",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "link_hinweis": "nur_bedingungen",
 "value_page": 100
@@ -31630,7 +31649,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Paul Holland am 17.1.27 im Heppel & Ettlich - IN München",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -31680,7 +31699,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "The Warning am 18.3.27 im Zenith - IN München",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -31730,7 +31749,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Sleeping With Sirens am 22.2.27 in der Tonhalle - IN München",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -31780,7 +31799,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Helge Schneider am 9.2.27 in der Isarphilharmonie - IN München",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -31830,7 +31849,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Editors am 7.2.27 in der Muffathalle - IN München",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -31880,7 +31899,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Wein-Comedy am 6.2.27 bei Garibaldi Nymphenburg - IN München",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -31930,7 +31949,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Die Csárdásfürstin am 22. Januar in der Pasinger Fabrik - IN München",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -31974,7 +31993,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Gewinnspiel moin!-Magazin Dezember 2026 | moingiro",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "text"
@@ -32038,7 +32057,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Malaka Hostel am 22.1.27 in der Backstage Halle - IN München",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -32091,7 +32110,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Gewinnspiel: \"Best of Musicals\"",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "email"
@@ -32151,7 +32170,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Gewinnspiele Heft 1&2/2027 | freundin.de",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -32205,7 +32224,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Gewinne 2×1 VIP-Ticket für JURASSIC im IMMERSIUM:WIEN | 1000things",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "vorname",
@@ -32240,7 +32259,7 @@
 "form_id": "gform_364",
 "aufwand": "mittel"
 },
-"value_page": 180
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/europa-park-hotelumfrage-uebernachtung-fuer-4-6874/": {
 "checked": "2026-12-16T10:05Z",
@@ -32282,7 +32301,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Take part in the competition after the Europa-Park hotel survey | Europa-Park Erlebnis-Resort",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "anrede",
@@ -32362,7 +32381,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Dave Hause & The Mermaid am 28.1.27 im Technikum - IN München",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -32412,7 +32431,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Tricky am 30.1.27 in der Muffathalle - IN München",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -32453,12 +32472,11 @@
 "form": true,
 "phone_field": false,
 "title_org": "„Navy CIS: New York“ feiert Deutschlandpremiere bei Paramount+",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "email",
-"text",
-"telefon"
+"text"
 ],
 "pflicht": 3,
 "checkboxen": [
@@ -32516,12 +32534,12 @@
 "form": true,
 "phone_field": false,
 "title_org": "Prange 2 – Man ist ja jetzt Paar: Fortsetzung des ARD-Erfolgs mit Bjarne Mädel",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "email",
 "text",
-"telefon"
+"name"
 ],
 "pflicht": 3,
 "checkboxen": [
@@ -32579,7 +32597,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Trauriger Abschied von Katharina im Staffelfinale von „Die Bergretter“",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "email",
@@ -32627,7 +32645,7 @@
 "zitat": "Die Gewinner sind damit einverstanden, dass die Heinrich Bauer Verlag KG ihre persönlichen Daten an den Kooperationspartner übermittelt, um so die Auslieferung des Gewinns zu ermöglichen."
 },
 "link_hinweis": null,
-"value_page": null,
+"value_page": 413,
 "org_url": "https://www.lecker.de/gewinnspiele/klagenfurt-kann-winter",
 "terms_url": "https://www.lecker.de/gewinnspiele/klagenfurt-kann-winter",
 "ev": {
@@ -32667,7 +32685,7 @@
 "mailto": null,
 "aufwand": "mittel"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/axa-my-axa-iphone-18-pro-airpods-6908/": {
 "checked": "2026-12-16T10:05Z",
@@ -32752,7 +32770,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Toppits Promotion 2026",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "anrede",
@@ -32889,7 +32907,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Mit Radio Hamburg for free zu HOLIDAY ON ICE | Radio Hamburg",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -32938,7 +32956,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Tickets für Riverdance gewinnen - Antenne Sachsen",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "vorname",
@@ -32988,7 +33006,7 @@
 "embed": null,
 "embed_url": null,
 "mailto": null,
-"action": "https://www.antennesachsen.de/beitrag/tickets-fuer-riverdance-gewinnen-778028/#form_555",
+"action": "https://www.antennesachsen.de/beitrag/tickets-fuer-riverdance-gewinnen-778028/?_=1798216711145#form_555",
 "aufwand": "mittel"
 },
 "value_page": null
@@ -33030,7 +33048,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Einen Moment bitte …",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "antwort",
@@ -33112,7 +33130,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Rundreisen.de - Gewinnspiel",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "anrede",
@@ -33140,7 +33158,7 @@
 "action": "https://newsletter.rundreisen.de/f/2111-181633/wcs/",
 "aufwand": "mittel"
 },
-"value_page": 5199
+"value_page": 2599
 },
 "https://gewinnspielchecker.de/gewinnspiel/markant-signiertes-holstein-kiel-trikot-6983/": {
 "checked": "2026-12-16T10:06Z",
@@ -33183,7 +33201,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Spieler des Monats • Markant",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "nachname",
@@ -33249,7 +33267,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Gewinnspiel: 1x ein Kochgeschirr-Set von KitchenAid im Wert von 320 €",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": 320
 },
@@ -33292,7 +33310,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Was fürs Herz: DVDs gewinnen – Drei Männer für Vilma - Nürnberg",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "email",
@@ -33350,7 +33368,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Zum 70. Geburtstag: 5x2 Tickets für \"FALCO MEETS AMADEUS\" gewinnen! - Erlangen",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "strasse",
@@ -33410,7 +33428,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Newsletter „Stadt mit K“: Wir verlosen 10 x 2 Tickets für die China-Lights im Kölner Zoo | Kölner Stadt-Anzeiger",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "text"
@@ -33468,7 +33486,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Tickets für Martin Rütter gewinnen - Antenne Sachsen",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -33522,7 +33540,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Gemeinsame Zeit zu Weihnachten: Das perfekte Geschenk – empfohlen von Paul Janke - Augsburg",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -33571,7 +33589,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Ronan Keating mit seiner „Just Getting Started“-Welttournee in München - wir verlosen Tickets",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -33619,7 +33637,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Unter Feinden: „Tatort“-Kommissarin Şahin wagt gefährlichen Alleingang",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -33667,7 +33685,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Under Salt Marsh: Deutschlandstart der Thrillerserie mit „Yellowstone“-Star Kelly Reilly",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -33715,7 +33733,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Dr. Nice: So geht es in der ZDF-Serie weiter",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -33763,7 +33781,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Wir verlosen: 2 x 2 Tickets für BIBAVON FEAT | CityGuide",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -33814,7 +33832,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Gewinne eine Reise nach Levi für zwei | Halti – Halti Germany",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -33853,7 +33871,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Gewinnspiel Auto Audi Q3",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -33894,6 +33912,10 @@
 "age": {
 "satz": "Teilnehmen dürfen natürliche Personen ab 18 Jahren mit Wohnsitz in Deutschland.",
 "aus": "Bedingungen"
+},
+"freq_once": {
+"satz": "Jede Person darf sich nur einmal anmelden.",
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-16",
@@ -33905,7 +33927,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "AI.OnAir Gewinnspiel: Jetzt Kopfhörer & Web-Tarife gewinnen",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -33961,7 +33983,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Gewinnspiele",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -34001,7 +34023,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Heimkinostart der französischen Komödie „Couscous und Geheimnisse“",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -34041,7 +34063,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Zurück in die Anderwelt: Zwei neue Folgen von „Wäldern“ laufen mittwochs zur Primetime",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -178347,6 +178369,585 @@
 "embed_url": null,
 "mailto": null,
 "form_id": "cf13",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://www.4kleeblatt.de/allround-pc-gewinnspiel-soundcore-kopfhoerer-gewinnen/": {
+"checked": "2026-12-25T18:43Z",
+"read": [
+"https://www.4kleeblatt.de/allround-pc-gewinnspiel-soundcore-kopfhoerer-gewinnen/",
+"https://www.allround-pc.com/aktionen/30-adventskalendertuerchen-ein-fest-fuer-die-ohren-mit-soundcore",
+"https://www.allround-pc.com/teilnahmebedingungen"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.allround-pc.com/aktionen/30-adventskalendertuerchen-ein-fest-fuer-die-ohren-mit-soundcore",
+"terms_url": "https://www.allround-pc.com/teilnahmebedingungen",
+"ev": {
+"social": {
+"satz": "Abonniere unseren YouTube-Kanal YouTube · Abonnieren · Bearbeiten +2 Lose ✓ Eingelöst ✗ Leider falsch Kanal öffnen & abonnieren .",
+"aus": "Aktionsseite"
+},
+"de": {
+"satz": "Teilnahmeberechtigt sind nur Personen mit einem Wohnsitz in Deutschland oder Österreich, die mindestens 14 Jahre alt sind.",
+"aus": "Bedingungen"
+},
+"age": {
+"satz": "Teilnahmeberechtigt sind nur Personen mit einem Wohnsitz in Deutschland oder Österreich, die mindestens 14 Jahre alt sind.",
+"aus": "Bedingungen"
+},
+"freq_daily": {
+"satz": "Unser XXL-Adventskalender läuft bereits seit dem 24. November bis einschließlich 24. Dezember und bringt euch insgesamt 31 tägliche Gewinnchancen.",
+"aus": "Aktionsseite"
+},
+"freq_weekly": {
+"satz": "Garantiert kein lästiger Spam oder ähnlicher Quatsch, sondern maximal 1x pro Woche die wichtigsten Infos und die besten Angebote!.",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2026-12-26",
+"deadline_satz": "Das Gewinnspiel startet am 23. Dezember 2026 um 6:00 Uhr und endet am 26. Dezember 2026 um 23:59 Uhr.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "30. Adventskalendertürchen: Klangvolle Bescherung mit Soundcore",
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"email",
+"text"
+],
+"pflicht": 4,
+"checkboxen": [
+{
+"text": "Jetzt teilnehmen",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "mittel"
+},
+"bf": 9
+},
+"https://www.4kleeblatt.de/allround-pc-gewinnspiel-asus-zenbook-duo-14-gewinnen/": {
+"checked": "2026-12-25T18:43Z",
+"read": [
+"https://www.4kleeblatt.de/allround-pc-gewinnspiel-asus-zenbook-duo-14-gewinnen/",
+"https://www.allround-pc.com/aktionen/31-adventskalendertuerchen-doppelt-haelt-besser-mit-asus",
+"https://www.allround-pc.com/teilnahmebedingungen"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.allround-pc.com/aktionen/31-adventskalendertuerchen-doppelt-haelt-besser-mit-asus",
+"terms_url": "https://www.allround-pc.com/teilnahmebedingungen",
+"ev": {
+"social": {
+"satz": "Abonniere unseren YouTube-Kanal YouTube · Abonnieren · Bearbeiten +2 Lose ✓ Eingelöst ✗ Leider falsch Kanal öffnen & abonnieren .",
+"aus": "Aktionsseite"
+},
+"de": {
+"satz": "Teilnahmeberechtigt sind nur Personen mit einem Wohnsitz in Deutschland oder Österreich, die mindestens 14 Jahre alt sind.",
+"aus": "Bedingungen"
+},
+"age": {
+"satz": "Teilnahmeberechtigt sind nur Personen mit einem Wohnsitz in Deutschland oder Österreich, die mindestens 14 Jahre alt sind.",
+"aus": "Bedingungen"
+},
+"freq_daily": {
+"satz": "Unser XXL-Adventskalender läuft bis einschließlich 24. Dezember und bringt euch insgesamt 31 tägliche Gewinnchancen.",
+"aus": "Aktionsseite"
+},
+"freq_weekly": {
+"satz": "Garantiert kein lästiger Spam oder ähnlicher Quatsch, sondern maximal 1x pro Woche die wichtigsten Infos und die besten Angebote!.",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2026-12-26",
+"deadline_satz": "Das Gewinnspiel startet am 24. Dezember 2026 um 6:00 Uhr und endet am 26. Dezember 2026 um 23:59 Uhr.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "31. Adventskalendertürchen: Doppelt hält besser mit ASUS",
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"email",
+"text"
+],
+"pflicht": 4,
+"checkboxen": [
+{
+"text": "Jetzt teilnehmen",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "mittel"
+},
+"bf": 9
+},
+"https://www.4kleeblatt.de/4p-gewinnspiel-wonka-filmabendpaket-gewinnen/": {
+"checked": "2026-12-25T18:43Z",
+"read": [
+"https://www.4kleeblatt.de/4p-gewinnspiel-wonka-filmabendpaket-gewinnen/",
+"https://www.funke.fun/gewinnspiele/4p/detail-11"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.funke.fun/gewinnspiele/4p/detail-11",
+"terms_url": null,
+"ev": {
+"purchase": {
+"satz": "Lebensmittel Gewinnspiele KLUTH Gewinnspiel: Garmin vívoactive 6 mit Fit-Food-Kassenbon gewinnen .",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Die Teilnahme ist nur aus Deutschland und für Teilnehmer ab 18 Jahren möglich.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-01-10",
+"deadline_satz": "Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 10.01.2027, 23:59 Uhr .",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Eine neue Ära von Wonka: Entdecke sechs fantasievolle Süßwarenkreationen und gewinne! | 4P",
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://www.4kleeblatt.de/tv-movie-gewinnspiel-tolino-e-reader-gewinnen/": {
+"checked": "2026-12-25T18:43Z",
+"read": [
+"https://www.4kleeblatt.de/tv-movie-gewinnspiel-tolino-e-reader-gewinnen/",
+"https://www.tvmovie.de/gewinnspiele/eine-weihnachtliche-leseauszeit-mit-deinem-tolino"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": 318,
+"org_url": "https://www.tvmovie.de/gewinnspiele/eine-weihnachtliche-leseauszeit-mit-deinem-tolino",
+"terms_url": "https://www.tvmovie.de/gewinnspiele/eine-weihnachtliche-leseauszeit-mit-deinem-tolino",
+"ev": {
+"de": {
+"satz": "Berechtigt zur persönlichen Teilnahme sind Personen über 18 Jahren und einem Wohnsitz in Deutschland, mit Ausnahme der Mitarbeiter der Unternehmen der Bauer Media Group sowie der teilnehmenden Unternehmen (nachfolgend „…",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2027-01-12",
+"deadline_satz": "Endet am: 12. Januar 2027 um 23:59 Uhr.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Eine weihnachtliche Leseauszeit mit deinem tolino",
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://www.4kleeblatt.de/reiseplaza-gewinnspiel-apple-watch-se-3-gewinnen/": {
+"checked": "2026-12-25T18:43Z",
+"read": [
+"https://www.4kleeblatt.de/reiseplaza-gewinnspiel-apple-watch-se-3-gewinnen/",
+"https://www.reiseplaza.de/gewinnspiele/apple-watch-se-3-gps/mn_48902"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.reiseplaza.de/gewinnspiele/apple-watch-se-3-gps/mn_48902",
+"terms_url": null,
+"ev": {},
+"deadline": "2027-01-21",
+"deadline_satz": "Teilnahmeschluss ist der 21.01.2027 , die Gewinner werden schriftlich benachrichtigt.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Gewinnspiele - Apple Watch SE 3 GPS - Reiseplaza – Schöne Reiseziele in der Nähe",
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Ja, informieren Sie mich bitte regelmäßig über neue Gewinnspiele. Den Newsletter kann ich jederzeit wieder abbestellen.",
+"pflicht": false,
+"werbung": true
+},
+{
+"text": "Ich habe die Datenschutzerklärung gelesen und akzeptiert.",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.reiseplaza.de/gewinnspiele/apple-watch-se-3-gps/mn_48902",
+"form_id": "form-bac1acbe838b710e60d58528c52da8c6",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://www.4kleeblatt.de/tv-movie-gewinnspiel-villeroy-boch-geschirr-gewinnen/": {
+"checked": "2026-12-25T18:43Z",
+"read": [
+"https://www.4kleeblatt.de/tv-movie-gewinnspiel-villeroy-boch-geschirr-gewinnen/",
+"https://www.tvmovie.de/gewinnspiele/ferrero-bringt-festliche-freude-auf-den-tisch"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": 560,
+"org_url": "https://www.tvmovie.de/gewinnspiele/ferrero-bringt-festliche-freude-auf-den-tisch",
+"terms_url": "https://www.tvmovie.de/gewinnspiele/ferrero-bringt-festliche-freude-auf-den-tisch",
+"ev": {
+"purchase": {
+"satz": "Lebensmittel Gewinnspiele KLUTH Gewinnspiel: Garmin vívoactive 6 mit Fit-Food-Kassenbon gewinnen .",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Berechtigt zur persönlichen Teilnahme sind Personen über 18 Jahren und einem Wohnsitz in Deutschland, mit Ausnahme der Mitarbeiter der Unternehmen der Bauer Media Group sowie der teilnehmenden Unternehmen (nachfolgend „…",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2027-01-22",
+"deadline_satz": "Endet am: 22. Januar 2027 um 23:59 Uhr.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Ferrero bringt festliche Freude auf den Tisch",
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://www.4kleeblatt.de/tv-movie-gewinnspiel-kitchenaid-gewinnen/": {
+"checked": "2026-12-25T18:43Z",
+"read": [
+"https://www.4kleeblatt.de/tv-movie-gewinnspiel-kitchenaid-gewinnen/",
+"https://www.tvmovie.de/gewinnspiele/gewinne-mit-nutella-eine-kitchenaid-2"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": 459,
+"org_url": "https://www.tvmovie.de/gewinnspiele/gewinne-mit-nutella-eine-kitchenaid-2",
+"terms_url": "https://www.tvmovie.de/gewinnspiele/gewinne-mit-nutella-eine-kitchenaid-2",
+"ev": {
+"purchase": {
+"satz": "Teilnahme bis 31.12.2026 mit Kaufbeleg. kinder Überraschung Gewinnspiel: Einen von 555 Ü-Ei-Trolleys gewinnen . kinder Überraschung Gewinnspiel: Eine von 1.110 personalisierten Mepal-Trinkflaschen gewinnen . kinder Scho…",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Berechtigt zur persönlichen Teilnahme sind Personen über 18 Jahren und einem Wohnsitz in Deutschland, mit Ausnahme der Mitarbeiter der Unternehmen der Bauer Media Group sowie der teilnehmenden Unternehmen (nachfolgend „…",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2027-01-24",
+"deadline_satz": "Endet am: 24. Januar 2027 um 23:59 Uhr.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Gewinne mit nutella eine KitchenAid",
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://www.4kleeblatt.de/lzo-gewinnspiel-rasta-vechta-tickets-gewinnen/": {
+"checked": "2026-12-25T18:43Z",
+"read": [
+"https://www.4kleeblatt.de/lzo-gewinnspiel-rasta-vechta-tickets-gewinnen/",
+"https://gewinnspiele.lzo.com/gewinnspiel/index.php?load_game=rastavssky&SessID=mrgn56haoctd9iakudrts53i5d"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://gewinnspiele.lzo.com/gewinnspiel/index.php?load_game=rastavssky&SessID=mrgn56haoctd9iakudrts53i5d",
+"terms_url": null,
+"ev": {},
+"deadline": "2027-01-24",
+"deadline_satz": "Teilnahmeschluss 24.01.2027 · 10 × 2 Karten.",
+"org_name": null,
+"imprint": false,
+"privacy": false,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "LzO Gewinnspiele",
+"formular": null,
+"bf": 9
+},
+"https://www.4kleeblatt.de/wuestenrot-gewinnspiel-top-smartphone-gewinnen-2/": {
+"checked": "2026-12-25T18:43Z",
+"read": [
+"https://www.4kleeblatt.de/wuestenrot-gewinnspiel-top-smartphone-gewinnen-2/",
+"https://cloud.info.wuestenrot.de/spiel-2026"
+],
+"errors": [
+"Bedingungen: kein HTML (application/pdf)"
+],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://cloud.info.wuestenrot.de/spiel-2026",
+"terms_url": "https://cloud.info.wuestenrot.de/spiel-2026",
+"ev": {
+"de": {
+"satz": "Teilnahme ab 18 Jahren und nur für Nutzer mit Wohnsitz in Deutschland.",
+"aus": "Bedingungen"
+},
+"age": {
+"satz": "Teilnahme ab 18 Jahren und nur für Nutzer mit Wohnsitz in Deutschland.",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2027-02-28",
+"deadline_satz": "Teilnahmeschluss 28.02.2027 · 2 × iPhone 17 Pro, 2 × Galaxy S25 Ultra (gesamt 5.000 €).",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Wüstenrot Bausparkasse",
+"formular": {
+"felder": [
+"anrede",
+"vorname",
+"nachname",
+"strasse",
+"plz",
+"ort",
+"email",
+"telefon"
+],
+"pflicht": 9,
+"checkboxen": [
+{
+"text": "CheckEmail",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ja, ich bin einverstanden, dass mich Wüstenrot, der mich betreuende Kooperationspartner und die für mich regional jeweils zuständigen Vermit",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "Ja, ich bin einverstanden, dass mich Wüstenrot, der mich betreuende Kooperationspartner und die für mich regional jeweils zuständigen Vermit",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://cloud.info.wuestenrot.de/gewinn-2026-fh",
+"form_id": "smartcapture-block-kfqvwgl4le",
+"aufwand": "hoch"
+},
+"bf": 9
+},
+"https://www.kostenlos.de/mueller-gewinnspiel": {
+"checked": "2026-12-25T18:43Z",
+"read": [
+"https://www.kostenlos.de/mueller-gewinnspiel"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": null,
+"terms_url": null,
+"ev": {
+"post": {
+"satz": "Jede Person darf einmal mitmachen, die Gewinner werden per Post oder E-Mail benachrichtigt.",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Mitmachen könnt ihr ab 18 Jahren, unter anderem aus Deutschland, Österreich und der Schweiz.",
+"aus": "Fundstelle"
+},
+"freq_weekly": {
+"satz": "So werde ich mindestens einmal pro Woche gefragt: \"Claudi, wo gibt's das kostenlos?!\".",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2026-12-27",
+"deadline_satz": "Teilnahmezeitraum: bis 27.12.2026.",
+"org_name": null,
+"imprint": false,
+"privacy": false,
+"https": false,
+"form": false,
+"phone_field": false,
+"title_org": null,
+"formular": null,
+"bf": 9
+},
+"https://www.einfach-sparsam.de/gewinnspiele/es/hinweise-tipps": {
+"checked": "2026-12-25T18:43Z",
+"read": [
+"https://www.einfach-sparsam.de/gewinnspiele/es/hinweise-tipps"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.einfach-sparsam.de/gewinnspiele/es/hinweise-tipps",
+"terms_url": null,
+"ev": {
+"post": {
+"satz": "Es ist unkalkulierbar, wie viel Werbung per Post, E-Mail oder Telefon folgt.",
+"aus": "Aktionsseite"
+},
+"captcha": {
+"satz": "Extra Angaben wie die Lösung oder Captchas müssen trotzdem selbst ausgefüllt werden.",
+"aus": "Aktionsseite"
+},
+"freq_daily": {
+"satz": "Alle Gewinnspiele . 🎄 Adventskalender 2026 Tägliche Teilnahme Wöchentliche Teilnahme Monatliche Teilnahme 🐷 Einfach-Sparsam Gewinnspiele 💰 Bezahlte Umfragen Anleitung zum Prämienshop 🛒 Produktkauf-Gewinnspiele.",
+"aus": "Aktionsseite"
+},
+"freq_weekly": {
+"satz": "Alle Gewinnspiele . 🎄 Adventskalender 2026 Tägliche Teilnahme Wöchentliche Teilnahme Monatliche Teilnahme 🐷 Einfach-Sparsam Gewinnspiele 💰 Bezahlte Umfragen Anleitung zum Prämienshop 🛒 Produktkauf-Gewinnspiele.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": null,
+"deadline_satz": null,
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Gewinnspiele: Chancen erhöhen, schnellere Teilnahme & Spam vermeiden",
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "warsteiner-gs@gmx.de",
 "aufwand": "gering"
 },
 "bf": 9

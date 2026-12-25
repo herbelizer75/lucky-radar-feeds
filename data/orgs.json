@@ -1,9 +1,57 @@
 {
- "updated": "2026-12-25T12:32:06Z",
+ "updated": "2026-12-25T18:42:17Z",
  "orgs": {
+  "tvmovie.de": {
+   "name": "TV Movie",
+   "seen": 26,
+   "ok": 18,
+   "raus": 0,
+   "gruende": {},
+   "terms": 26,
+   "imprint": 26
+  },
+  "allround-pc.com": {
+   "name": "Allround-PC",
+   "seen": 3,
+   "ok": 0,
+   "raus": 3,
+   "gruende": {
+    "Social Media": 2,
+    "abgelaufen": 1
+   },
+   "terms": 2,
+   "imprint": 3
+  },
+  "wuestenrot.de": {
+   "name": "Wüstenrot Bausparkasse",
+   "seen": 2,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 2,
+   "imprint": 2
+  },
+  "reiseplaza.de": {
+   "name": "Reiseplaza",
+   "seen": 10,
+   "ok": 6,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 10
+  },
+  "lzo.com": {
+   "name": null,
+   "seen": 3,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 0
+  },
   "funke.fun": {
    "name": "9monate",
-   "seen": 123,
+   "seen": 124,
    "ok": 57,
    "raus": 4,
    "gruende": {
@@ -12,7 +60,16 @@
     "Konto nötig": 1
    },
    "terms": 0,
-   "imprint": 123
+   "imprint": 124
+  },
+  "einfach-sparsam.de": {
+   "name": null,
+   "seen": 20,
+   "ok": 11,
+   "raus": 0,
+   "gruende": {},
+   "terms": 14,
+   "imprint": 20
   },
   "nachhaltig-leben-magazin.de": {
    "name": "Nachhaltig Leben",
@@ -556,15 +613,6 @@
    "terms": 0,
    "imprint": 4
   },
-  "tvmovie.de": {
-   "name": "TV Movie",
-   "seen": 23,
-   "ok": 18,
-   "raus": 0,
-   "gruende": {},
-   "terms": 23,
-   "imprint": 23
-  },
   "genussmaenner.de": {
    "name": "Genussmänner",
    "seen": 10,
@@ -604,15 +652,6 @@
    },
    "terms": 30,
    "imprint": 30
-  },
-  "einfach-sparsam.de": {
-   "name": null,
-   "seen": 19,
-   "ok": 11,
-   "raus": 0,
-   "gruende": {},
-   "terms": 14,
-   "imprint": 19
   },
   "marieclaire.de": {
    "name": "Marie Claire Deutschland",
@@ -1255,15 +1294,6 @@
    },
    "terms": 1,
    "imprint": 5
-  },
-  "reiseplaza.de": {
-   "name": "Reiseplaza",
-   "seen": 9,
-   "ok": 6,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 9
   },
   "fellbacher-weine.de": {
    "name": "Fellbacher Weingärtner eG",
@@ -5954,15 +5984,6 @@
    "terms": 0,
    "imprint": 1
   },
-  "wuestenrot.de": {
-   "name": "Wüstenrot Bausparkasse",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 1,
-   "imprint": 1
-  },
   "ich-liebe-kaese.de": {
    "name": "Savencia (Géramont)",
    "seen": 4,
@@ -7203,17 +7224,6 @@
    },
    "terms": 0,
    "imprint": 2
-  },
-  "allround-pc.com": {
-   "name": "Allround-PC",
-   "seen": 1,
-   "ok": 0,
-   "raus": 1,
-   "gruende": {
-    "abgelaufen": 1
-   },
-   "terms": 0,
-   "imprint": 1
   },
   "elevator.de": {
    "name": "Elevator",
@@ -13006,15 +13016,6 @@
     "abgelaufen": 1
    },
    "terms": 1,
-   "imprint": 0
-  },
-  "lzo.com": {
-   "name": null,
-   "seen": 2,
-   "ok": 0,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
    "imprint": 0
   },
   "ab-in-den-urlaub.de": {
