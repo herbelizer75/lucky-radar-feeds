@@ -14687,7 +14687,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Adventskalender 2026 -",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [],
 "pflicht": 0,
@@ -14738,7 +14738,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Adventskalender | BaySF",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "nachricht"
@@ -14792,9 +14792,9 @@
 "form": false,
 "phone_field": false,
 "title_org": "Adventskalender 2026 Archiv - Deskmodder.de",
-"bf": 7,
+"bf": 9,
 "formular": null,
-"value_page": 269
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/freizeitpark-tickets-im-parkscout-kalender-5601/": {
 "checked": "2026-12-13T11:07Z",
@@ -14832,7 +14832,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Adventskalender-Gewinnspiel 2026",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -14901,19 +14901,12 @@
 "form": true,
 "phone_field": false,
 "title_org": "Strohhut-Welt | Spielwaren, Bekleidung & Gebrauchtes",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
-"vorname",
-"nachname",
-"strasse",
-"plz",
-"ort",
-"text",
-"land",
-"telefon"
+"text"
 ],
-"pflicht": 8,
+"pflicht": 0,
 "checkboxen": [],
 "upload": false,
 "frage": null,
@@ -14921,9 +14914,9 @@
 "embed": null,
 "embed_url": null,
 "mailto": null,
-"action": "https://shop.strohhut-welt.com/SHEventPublic/ConfirmAddress",
-"form_id": "shem-dp-address-form",
-"aufwand": "hoch"
+"action": "https://shop.strohhut-welt.com/search",
+"form_id": "small-search-box-form",
+"aufwand": "gering"
 },
 "value_page": null
 },
@@ -14971,7 +14964,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "‎Ready, Set, Play! Samsung Gaming Challenge: Adventskalender Edition | Samsung Community",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -15018,7 +15011,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Advent calendar | marc-cain.com/en",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "email",
@@ -15094,7 +15087,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Adventskalender ⋆ Yeans Halle",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "email",
@@ -15171,30 +15164,22 @@
 "form": false,
 "phone_field": false,
 "title_org": "Der große Luna mum Adventskalender - Luna mum | Das Lifestylemagazin für Schwangere und Babymütter",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
-"vorname",
-"nachname",
-"text",
-"name"
+"email",
+"text"
 ],
-"pflicht": 3,
-"checkboxen": [
-{
-"text": "Hidden",
-"pflicht": false,
-"werbung": false
-}
-],
+"pflicht": 1,
+"checkboxen": [],
 "upload": false,
 "frage": null,
 "optionen": [],
 "embed": null,
 "embed_url": null,
 "mailto": null,
-"action": "https://lunamum.de/gewinnspiele/der-grosse-luna-mum-adventskalender/#gf_9",
-"form_id": "gform_9",
+"action": "https://lunamum.de/gewinnspiele/der-grosse-luna-mum-adventskalender/",
+"form_id": "gform_13",
 "aufwand": "gering"
 },
 "value_page": 103
@@ -15242,7 +15227,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Dräger Feuerwehr-Adventskalender 2026: Jeden Tag Gewinne",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -15289,7 +15274,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "König Pilsener Adventskalender 2026",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [],
 "pflicht": 0,
@@ -15347,7 +15332,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "YBPN Adventskalender 2026: 24 Türchen, tolle Beauty-Preise",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "antwort"
@@ -15410,7 +15395,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Adventskalender",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -15470,7 +15455,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "TAW-Adventskalender 2026 | 24 Türchen voller Überraschungen",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": 750
 },
@@ -15530,7 +15515,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Adventskalender Friesoythe 2026 | Der digitale Adventskalender",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "email",
@@ -15603,7 +15588,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Digitaler Adventskalender Stadtmarketing | Stadt Springe",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -15709,7 +15694,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Frosted Games Adventsaktion - Frosted Games",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "vorname",
@@ -15817,7 +15802,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Adventskalender - Lumao",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": 120
 },
@@ -15881,7 +15866,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Teilnahmebedingungen Gewinnspiel „Adventskalender Türchen 24“ – Solakon",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "vorname",
@@ -15954,7 +15939,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Online-Adventskalender 2026: Gewinne und Rätsel entdecken – Wunschbäumchen Berlin –",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -16002,7 +15987,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Adventskalender 2026 - Eintracht Frankfurt Aktionen",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -16053,7 +16038,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "VR Bank Schleswig-Holstein Mitte eG · Adventszauber 2026",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -16104,7 +16089,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Volksbank Göppingen eG · Adventszauber 2026",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -16164,7 +16149,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Gewinnspiel",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -16266,9 +16251,9 @@
 "form": false,
 "phone_field": false,
 "title_org": "Vorwerk Adventskalender | Jeden Tag ein neuer Gewinn!",
-"bf": 7,
+"bf": 9,
 "formular": null,
-"value_page": 2498
+"value_page": null
 },
 "https://www.4kleeblatt.de/lecker-gewinnspiel-kitchenaid-gewinnen/": {
 "checked": "2026-12-24T10:40Z",
@@ -16280,7 +16265,7 @@
 "gz": 1,
 "struct": {},
 "link_hinweis": null,
-"value_page": null,
+"value_page": 459,
 "org_url": "https://www.lecker.de/gewinnspiele/gewinne-mit-nutella-eine-kitchenaid-2",
 "terms_url": "https://www.lecker.de/gewinnspiele/gewinne-mit-nutella-eine-kitchenaid-2",
 "ev": {
@@ -16320,7 +16305,7 @@
 "mailto": null,
 "aufwand": "mittel"
 },
-"bf": 7
+"bf": 9
 },
 "https://www.4kleeblatt.de/klettern-gewinnspiel-steigeisen-gewinnen/": {
 "checked": "2026-12-14T00:53Z",
@@ -16342,7 +16327,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Klettern Adventskalender 2026 - Tag 13",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -16366,7 +16351,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "outdoor Adventskalender 2026 - Tag 13",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -16399,7 +16384,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Feiertage voller Genuss: Entdecke die Festtagsvielfalt bei Netto | wmn",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "email"
@@ -16448,7 +16433,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Wellness Gewinnspiel | Wellnessfinder",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "anrede",
@@ -16498,7 +16483,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Aktion | Stiftung Warentest",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -16551,7 +16536,7 @@
 "form": true,
 "phone_field": true,
 "title_org": "moritz.de | Verlosungen",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -16604,7 +16589,7 @@
 "form": true,
 "phone_field": true,
 "title_org": "moritz.de | Verlosungen",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -16649,7 +16634,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "MOPO-Weihnachts-Gewinnspiel: Jahreslos gewinnen",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -16698,7 +16683,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "2x2 Tickets für „The Sound of Christmas“ in Berlin gewinnen | PRINZ Magazin",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "email",
@@ -16772,7 +16757,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Gewinnspiel: Electric Beats: Magic Hearts of Berlin - BücherTreff.de",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -16820,7 +16805,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Viba Adventskalender \"Weihnachtsmarkt\" | Gewinnspiel",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -16864,7 +16849,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Eva zu Beck: The Wilder Way – 4 Bücher zu gewinnen!",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "text",
@@ -16928,7 +16913,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "DER KATER MIT HUT: Ein Hut voller Quatsch und ein Fan-Paket für die ganze Familie! 🎩🍿 - DADDYHERO.de",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -16976,7 +16961,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Techsonar Weihnachtsverlosung 2026 ist da! - Techsonar",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -17025,7 +17010,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Journal Frankfurt Gewinnspiele - Buch Exemplar „Redet NICHT, Räumt NICHT auf, lieb ich TROTZDEM“",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "text"
@@ -17092,7 +17077,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Journal Frankfurt Gewinnspiele - 2 x 2 Plätze für eine Führung hinter die Kulissen des Europaturms",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "vorname",
@@ -17170,9 +17155,9 @@
 "form": false,
 "phone_field": false,
 "title_org": "Gewinnspiel: Duo Graceland mit Streichern - Simon & Garfunkel meets Classic - Speyer",
-"bf": 7,
+"bf": 9,
 "formular": null,
-"value_page": null
+"value_page": 3100
 },
 "https://gewinnspielchecker.de/gewinnspiel/rhythm-of-the-dance-landau-6660/": {
 "checked": "2026-12-14T00:54Z",
@@ -17223,7 +17208,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Gewinnspiel: Rhythm of the Dance - Irische Tanzshow - Landau",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -17267,7 +17252,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Schneider Gewinnspiel 2026: iPhone, iPad & All-in-One Sets gewinnen",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -17320,7 +17305,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Weihnachtsmarkt Ludwigshafen mit Feuerwerk [Fünftes großes Gewinnspiel u.a. mit Gringo-Mayer-Karten] - Ludwigshafen",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -17364,7 +17349,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Turm Gewinnspiel Germany",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -17410,7 +17395,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Regionale Geschenkideen und Geschichten von der Küste",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "text",
@@ -17474,7 +17459,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Journal Frankfurt Gewinnspiele - OAKS Skyline Acoustic Lounge",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "text"
@@ -17542,7 +17527,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Gewinnspiel: Die zwei von der Klangstelle im Schatzkistl - Mannheim",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -17592,7 +17577,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Gewinnspiel LR",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -17644,7 +17629,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "PCMasters.de Weihnachtsverlosung 2026 3: MSI FORGE GK600 TKL Wireless und FORGE GM340 Wireless",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "text"
@@ -17708,7 +17693,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Gewinne ein Fanpaket zu \"Jumanji: Open World\"",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -17766,7 +17751,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "GETRÄUMT Kinogutscheine duftende Lover-Sets | Gewinnspiel",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -17819,7 +17804,7 @@
 "form": true,
 "phone_field": true,
 "title_org": "moritz.de | Verlosungen",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -17872,7 +17857,7 @@
 "form": true,
 "phone_field": true,
 "title_org": "moritz.de | Verlosungen",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -17929,7 +17914,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Iron Maiden: \"Burning Ambition\"-Collector's Edition zu gewinnen - RockHard",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -17974,22 +17959,8 @@
 "form": true,
 "phone_field": false,
 "title_org": "Gewinnspiel: 1x Beyerdynamic DT 70 IE: - Bonedo",
-"bf": 7,
-"formular": {
-"felder": [
-"name",
-"email"
-],
-"pflicht": 1,
-"checkboxen": [],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"aufwand": "gering"
-},
+"bf": 9,
+"formular": null,
 "value_page": 498
 },
 "https://gewinnspielchecker.de/gewinnspiel/falco-meets-amadeus-tickets-6649/": {
@@ -18037,7 +18008,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Journal Frankfurt Gewinnspiele - FALCO MEETS AMADEUS",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "text"
@@ -18146,7 +18117,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Teilnahmebedingungen Weihnachts-Gewinnspiel 2026 – MyBrands24",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "email",
@@ -18215,7 +18186,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Gewinnspiel: Die Himmlische Nacht der Tenöre auf Jubiläumstournee - Ludwigshafen",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -18269,7 +18240,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Advent, Advent beim Wandermagazin 2026– 4 Verlosungen",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -18314,7 +18285,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Geniale Gebäude – Promi und Eventfotos",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [],
 "pflicht": 0,
@@ -18378,7 +18349,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Weihnachtsgewinnspiele 2026 – Relight Delight",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -18431,37 +18402,8 @@
 "form": true,
 "phone_field": true,
 "title_org": "moritz.de | Verlosungen",
-"bf": 7,
-"formular": {
-"felder": [
-"text",
-"anrede",
-"vorname",
-"nachname",
-"strasse",
-"plz",
-"ort",
-"telefon",
-"email",
-"land"
-],
-"pflicht": 10,
-"checkboxen": [
-{
-"text": "Ich akzeptiere die Teilnahmebedingungen und habe die Datenschutzhinweise gelesen.",
-"pflicht": true,
-"werbung": false
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://www2.moritz.de/wp-admin/admin-post.php",
-"aufwand": "hoch"
-},
+"bf": 9,
+"formular": null,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/roncalli-weihnachtscircus-berlin-6629/": {
@@ -18509,7 +18451,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Roncalli Weihnachtscircus Berlin: 2 x 2 Karten gewinnen | PRINZ Magazin",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "email",
@@ -18580,7 +18522,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "LAUT mit Karotte in Frankfurt: 2 x 2 Tickets gewinnen | PRINZ Magazin",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "email",
@@ -18655,37 +18597,8 @@
 "form": true,
 "phone_field": true,
 "title_org": "moritz.de | Verlosungen",
-"bf": 7,
-"formular": {
-"felder": [
-"text",
-"anrede",
-"vorname",
-"nachname",
-"strasse",
-"plz",
-"ort",
-"telefon",
-"email",
-"land"
-],
-"pflicht": 10,
-"checkboxen": [
-{
-"text": "Ich akzeptiere die Teilnahmebedingungen und habe die Datenschutzhinweise gelesen.",
-"pflicht": true,
-"werbung": false
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://www2.moritz.de/wp-admin/admin-post.php",
-"aufwand": "hoch"
-},
+"bf": 9,
+"formular": null,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/bobo-siebenschlaefer-stuttgart-6641/": {
@@ -18737,37 +18650,8 @@
 "form": true,
 "phone_field": true,
 "title_org": "moritz.de | Verlosungen",
-"bf": 7,
-"formular": {
-"felder": [
-"text",
-"anrede",
-"vorname",
-"nachname",
-"strasse",
-"plz",
-"ort",
-"telefon",
-"email",
-"land"
-],
-"pflicht": 10,
-"checkboxen": [
-{
-"text": "Ich akzeptiere die Teilnahmebedingungen und habe die Datenschutzhinweise gelesen.",
-"pflicht": true,
-"werbung": false
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://www2.moritz.de/wp-admin/admin-post.php",
-"aufwand": "hoch"
-},
+"bf": 9,
+"formular": null,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/10-2-tickets-china-lights-koeln-6728/": {
@@ -18810,7 +18694,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Kölner Zoo: Tickets für China Lights in App gewinnen | Express",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -18852,75 +18736,8 @@
 "form": true,
 "phone_field": false,
 "title_org": "",
-"bf": 7,
-"formular": {
-"felder": [
-"text",
-"anrede",
-"geburtsdatum",
-"vorname",
-"nachname",
-"plz",
-"email"
-],
-"pflicht": 6,
-"checkboxen": [
-{
-"text": "Gouda",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Maasdam",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Emmentaler",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Bergkäse",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Appenzeller",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Tilsiter",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Greyerzer",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "3. Was verbindest du mit der Marke Frico?",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "*Pflichtfelder",
-"pflicht": false,
-"werbung": false
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://frico-aktion.de/ajax/teilnahme",
-"form_id": "teilnahmeform",
-"aufwand": "mittel"
-},
+"bf": 9,
+"formular": null,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/sparbau-kalender-nur-mitglieder-6498/": {
@@ -18974,7 +18791,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Überraschungen im Advent | SPARBAU Dortmund",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "anrede",
@@ -19049,7 +18866,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Jetzt mitmachen | Krombacher+",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [],
 "pflicht": 0,
@@ -19109,7 +18926,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "3x2 Tickets für den Chinesischen Nationalcircus in Rostock gewinnen | PRINZ Magazin",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "email",
@@ -19187,7 +19004,7 @@
 "form": true,
 "phone_field": false,
 "title_org": "Funkelfaden Adventskalender 2026 – 24 Türchen voller Gewinnspiele & Freebies 🎄 - Funkelfaden",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [
 "email"
@@ -19269,7 +19086,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Adventskalender Archives - Handgemacht.blog",
-"bf": 7,
+"bf": 9,
 "formular": {
 "felder": [],
 "pflicht": 0,
@@ -19337,7 +19154,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "EP: Gerätemacher Adventskalender 2026 auf Instagram",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -19404,7 +19221,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "24 TAGE. 24 GEWINNCHANCEN. | Kaltbach",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -19465,7 +19282,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Wacken - X-Mas Calendar",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -19605,7 +19422,7 @@
 "form": false,
 "phone_field": false,
 "title_org": "Unser Adventskalender ist da! - kopfhoerer.de",
-"bf": 7,
+"bf": 9,
 "formular": null,
 "value_page": null
 },
@@ -173542,6 +173359,608 @@
 "form": false,
 "phone_field": false,
 "title_org": "Gewinnspiele mit täglicher Teilnahme - jetzt mitmachen!",
+"formular": null,
+"bf": 9
+},
+"https://www.4kleeblatt.de/funke-gewinnspiel-2-kinokarten-gewinnen/": {
+"checked": "2026-12-25T01:19Z",
+"read": [
+"https://www.4kleeblatt.de/funke-gewinnspiel-2-kinokarten-gewinnen/",
+"https://www.funke.fun/gewinnspiele/detail-22"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.funke.fun/gewinnspiele/detail-22",
+"terms_url": null,
+"ev": {
+"age": {
+"satz": "Die Teilnahme ist nur aus Deutschland und für Teilnehmer ab 18 Jahren möglich.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-01-05",
+"deadline_satz": "Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 05.01.2027, 23:59 Uhr .",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Gewinne 2 von 20 Kinokarten für die französische Liebeskomödie \"DIE VENUS VON PARIS\"! | FUNKE FUN",
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://www.4kleeblatt.de/genussmaenner-de-gewinnspiel-briston-damenuhr-gewinnen/": {
+"checked": "2026-12-25T01:19Z",
+"read": [
+"https://www.4kleeblatt.de/genussmaenner-de-gewinnspiel-briston-damenuhr-gewinnen/",
+"https://genussmaenner.de/aid=93150.phtml"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://genussmaenner.de/aid=93150.phtml",
+"terms_url": null,
+"ev": {},
+"deadline": "2027-01-13",
+"deadline_satz": "Die Verlosung endet am 13.1.2027, die Auslosung des Gewinners erfolgt am Folgetag.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Die \"Clubmaster Lady\" | Gewinnspiele | genussmaenner.de",
+"formular": null,
+"bf": 9
+},
+"https://www.4kleeblatt.de/tv-movie-gewinnspiel-febreze-winterpaket-gewinnen/": {
+"checked": "2026-12-25T01:19Z",
+"read": [
+"https://www.4kleeblatt.de/tv-movie-gewinnspiel-febreze-winterpaket-gewinnen/",
+"https://www.tvmovie.de/gewinnspiele/weihnachtsstimmung-liegt-in-der-luft"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": 50,
+"org_url": "https://www.tvmovie.de/gewinnspiele/weihnachtsstimmung-liegt-in-der-luft",
+"terms_url": "https://www.tvmovie.de/gewinnspiele/weihnachtsstimmung-liegt-in-der-luft",
+"ev": {
+"de": {
+"satz": "Berechtigt zur persönlichen Teilnahme sind Personen über 18 Jahren und einem Wohnsitz in Deutschland, mit Ausnahme der Mitarbeiter der Unternehmen der Bauer Media Group sowie der teilnehmenden Unternehmen (nachfolgend „…",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2027-01-18",
+"deadline_satz": "Endet am: 18. Januar 2027 um 23:59 Uhr.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Weihnachtsstimmung liegt in der Luft",
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://www.4kleeblatt.de/tv-movie-gewinnspiel-molinari-kaffee-set-gewinnen/": {
+"checked": "2026-12-25T01:19Z",
+"read": [
+"https://www.4kleeblatt.de/tv-movie-gewinnspiel-molinari-kaffee-set-gewinnen/",
+"https://www.tvmovie.de/gewinnspiele/gewinne-italienische-molinari-kaffees-mit-zubehor"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": 125,
+"org_url": "https://www.tvmovie.de/gewinnspiele/gewinne-italienische-molinari-kaffees-mit-zubehor",
+"terms_url": "https://www.tvmovie.de/gewinnspiele/gewinne-italienische-molinari-kaffees-mit-zubehor",
+"ev": {
+"de": {
+"satz": "Berechtigt zur persönlichen Teilnahme sind Personen über 18 Jahren und einem Wohnsitz in Deutschland, mit Ausnahme der Mitarbeiter der Unternehmen der Bauer Media Group sowie der teilnehmenden Unternehmen (nachfolgend „…",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2027-01-19",
+"deadline_satz": "Endet am: 19. Januar 2027 um 23:59 Uhr.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Gewinne italienische Molinari Kaffees mit Zubehör",
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://www.4kleeblatt.de/zuhause-wohnen-gewinnspiel-flusskreuzfahrt-gewinnen/": {
+"checked": "2026-12-25T01:19Z",
+"read": [
+"https://www.4kleeblatt.de/zuhause-wohnen-gewinnspiel-flusskreuzfahrt-gewinnen/",
+"https://zuhausewohnen.de/gewinnspiele/gewinnspiel-wellness-flusskreuzfahrt-mit-viva-cruises"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://zuhausewohnen.de/gewinnspiele/gewinnspiel-wellness-flusskreuzfahrt-mit-viva-cruises",
+"terms_url": null,
+"ev": {},
+"deadline": "2027-03-28",
+"deadline_satz": "Gleich mitmachen und mit ein bisschen Glück gewinnen:. • 4 Nächte Flusskreuzfahrt mit der „VIVA ONE“ (genauer Reiseverlauf unter. viva-cruises.com/reise/wellness-zwischen-metropolen-und-fachwerk) . • Start und Zielhafen…",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Wellness-Flusskreuzfahrt gewinnen: VIVA Cruises Auszeit",
+"formular": {
+"felder": [
+"text",
+"anrede",
+"vorname",
+"nachname",
+"email"
+],
+"pflicht": 5,
+"checkboxen": [
+{
+"text": "Ja, ich möchte an diesem Gewinnspiel der GeraNova Bruckmann Verlagshaus GmbH teilnehmen. Meine Daten werden nur verwendet, um das Gewinnspie",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "window.fluent_form_ff_form_instance_46_1 = {\"id\":\"46\",\"ajaxUrl\":\"https:\\/\\/zuhausewohnen.de\\/wp-admin\\/admin-ajax.php\",\"settings\":{\"layout\":",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "fluentform_46",
+"aufwand": "mittel"
+},
+"bf": 9
+},
+"https://www.4kleeblatt.de/zuhause-wohnen-gewinnspiel-grosse-zimmerpflanze-gewinnen/": {
+"checked": "2026-12-25T01:19Z",
+"read": [
+"https://www.4kleeblatt.de/zuhause-wohnen-gewinnspiel-grosse-zimmerpflanze-gewinnen/",
+"https://zuhausewohnen.de/gewinnspiele/gewinnspiel-luftreinigende-pflanzen"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": 120,
+"org_url": "https://zuhausewohnen.de/gewinnspiele/gewinnspiel-luftreinigende-pflanzen",
+"terms_url": null,
+"ev": {},
+"deadline": "2027-02-04",
+"deadline_satz": "Teilnahme bis zum 04.02.2027!.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Gewinnspiel: Pflanzen von Air So Pure - zuhausewohnen.de",
+"formular": {
+"felder": [
+"text",
+"anrede",
+"vorname",
+"nachname",
+"email"
+],
+"pflicht": 5,
+"checkboxen": [
+{
+"text": "Ja, ich möchte an diesem Gewinnspiel der GeraNova Bruckmann Verlagshaus GmbH teilnehmen. Meine Daten werden nur verwendet, um das Gewinnspie",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "window.fluent_form_ff_form_instance_47_1 = {\"id\":\"47\",\"ajaxUrl\":\"https:\\/\\/zuhausewohnen.de\\/wp-admin\\/admin-ajax.php\",\"settings\":{\"layout\":",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "fluentform_47",
+"aufwand": "mittel"
+},
+"bf": 9
+},
+"https://www.4kleeblatt.de/green-lifestyle-gewinnspiel-jahresvorrat-schokolade-gewinnen/": {
+"checked": "2026-12-25T01:19Z",
+"read": [
+"https://www.4kleeblatt.de/green-lifestyle-gewinnspiel-jahresvorrat-schokolade-gewinnen/",
+"https://green-lifestyle-magazin.de/gewinne-einen-jahresvorrat-schokolade/"
+],
+"errors": [
+"Bedingungen: kein HTML (application/pdf)"
+],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://green-lifestyle-magazin.de/gewinne-einen-jahresvorrat-schokolade/",
+"terms_url": null,
+"ev": {},
+"deadline": "2027-02-15",
+"deadline_satz": "Teilnahmeschluss ist der 15.02.2027 .",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Gewinne einen Jahresvorrat \"Die gute Schokolade\" - green Lifestyle Magazin",
+"formular": {
+"felder": [
+"email",
+"vorname",
+"nachname",
+"text"
+],
+"pflicht": 3,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://764e6a36.sibforms.com/serve/MUIFAKwoKwhWLIGD1ZYK1IoOGpm0SOSM0GOK_729TWs6DqlEmzhkbhOnktWfNmTzDCwagILjO-mIJmmwl3B3NGHd5c73MT-fjDi-vI05iQnpvEE_SAk9huncqyctMBs7lTFw5UgR2AJ2qOgmuqo7csRitoYuA8Gux-BrLQTbI8jEwdZmOFo22NNlMyYDgGvTHSC1uLUcWSQruNKX",
+"form_id": "sib-form",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://www.gewinnspielwelt.de/gewinnspiel/camp-david-soccx-adventskalender-2026/": {
+"checked": "2026-12-25T01:19Z",
+"read": [
+"https://www.gewinnspielwelt.de/gewinnspiel/camp-david-soccx-adventskalender-2026/",
+"https://www.campdavid-soccx.de/X-MAS/Gewinnspiel/"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.campdavid-soccx.de/X-MAS/Gewinnspiel/",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "So funktioniert die kostenlose Teilnahme.",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Hinweise zu den Teilnahmebedingungen: Teilnahmeberechtigt sind Personen ab 18 Jahren mit Wohnsitz in Deutschland, Ös",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Hinweise zu den Teilnahmebedingungen: Teilnahmeberechtigt sind Personen ab 18 Jahren mit Wohnsitz in Deutschland, Ös",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2026-12-24",
+"deadline_satz": "Dezember 2026 | von: Gewinnspielwelt-Team | läuft bis 24.12.2026 | nicht mehr verfügbar.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "CAMP DAVID & SOCCX | Gewinnspiel",
+"formular": {
+"felder": [
+"email",
+"text"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Passwort vergessen?",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.campdavid-soccx.de/index.php?force_sid=cdf665911498809eefaef4d5ce2a7f2c&",
+"form_id": "login_sidebar",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/landlust-weihnachtsgewinnspiel-5483/": {
+"checked": "2026-12-25T01:20Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/landlust-weihnachtsgewinnspiel-5483/",
+"https://gewinnspiel.dmmverlag.de/online-weihnachtsgewinnspiel-landlust",
+"https://gewinnspiel.dmmverlag.de/online-weihnachtsgewinnspiel-landlust/conditions-of-participation"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2026-12-24",
+"org": "Landlust (Deutsche Medien-Manufaktur)",
+"prize": "Landlust Weihnachtsgewinnspiel",
+"free": true,
+"de": "ja",
+"weg": "Quiz",
+"kauf": "Kein Kauf erwähnt",
+"news": "unklar",
+"ampel": "Offen",
+"ended": true
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://gewinnspiel.dmmverlag.de/online-weihnachtsgewinnspiel-landlust",
+"terms_url": "https://gewinnspiel.dmmverlag.de/online-weihnachtsgewinnspiel-landlust/conditions-of-participation",
+"ev": {
+"free": {
+"satz": "Die Teilnahme am Gewinnspiel ist kostenlos und es besteht kein Kaufzwang.",
+"aus": "Bedingungen"
+},
+"de": {
+"satz": "Nur Wohnsitz Deutschland, ab 18.",
+"aus": "Fundstelle"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Teilnahmeberechtigt sind ausschließlich volljährige natürliche Personen.",
+"aus": "Bedingungen"
+},
+"freq_daily": {
+"satz": "200-€-Gutschein für einen Handwebteppich) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Quiz Kauf Kein Kauf erwähnt Newsletter nötig unklar Mehrfach teilnehmen ja, einmal pro Tag .",
+"aus": "Fundstelle"
+},
+"freq_once": {
+"satz": "Jede Person kann (pro Tag) nur einmal teilnehmen und nur einen Preis gewinnen.",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2026-12-24",
+"deadline_satz": "Die Teilnahme ist bis zum 24. Dezember 2026 um 24:00 Uhr möglich.",
+"org_name": "Landlust (Deutsche Medien-Manufaktur)",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Weihnachtsgewinnspiel 2026",
+"formular": null,
+"bf": 9
+},
+"https://www.blick.de/gewinnspiele/gewinne-eine-blu-ray-von-die-strandflitzer-die-ski-flitzer-artikel14517102": {
+"checked": "2026-12-25T01:20Z",
+"read": [
+"https://www.blick.de/gewinnspiele"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.blick.de/gewinnspiele",
+"terms_url": null,
+"ev": {},
+"deadline": null,
+"deadline_satz": null,
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Gewinnspiele: Aktuelle Verlosungen & Preise gewinnen – BLICK.de",
+"formular": null,
+"bf": 9
+},
+"https://www.blick.de/gewinnspiele/gewinne-eine-blu-ray-von-inside-llewyn-davis-artikel14516975": {
+"checked": "2026-12-25T01:20Z",
+"read": [
+"https://www.blick.de/gewinnspiele"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.blick.de/gewinnspiele",
+"terms_url": null,
+"ev": {},
+"deadline": null,
+"deadline_satz": null,
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Gewinnspiele: Aktuelle Verlosungen & Preise gewinnen – BLICK.de",
+"formular": null,
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/outdoor-adventskalender-3535/": {
+"checked": "2026-12-25T01:20Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/outdoor-adventskalender-3535/",
+"https://www.outdoor-magazin.com/od-adventskalender/"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2026-12-24",
+"org": "Motor Presse Stuttgart (outdoor-magazin.com)",
+"prize": "OUTDOOR Adventskalender",
+"free": true,
+"de": "ja",
+"weg": "Online",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Offen",
+"ended": true
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.outdoor-magazin.com/od-adventskalender/",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Preis OUTDOOR Adventskalender 2026: 24 Preise (Gesamtwert über 5.000 €) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Online-Formular je Türchen Kauf Ohne Kauf bestätigt Newsletter nötig…",
+"aus": "Fundstelle"
+},
+"freq_daily": {
+"satz": "Preis OUTDOOR Adventskalender 2026: 24 Preise (Gesamtwert über 5.000 €) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Online-Formular je Türchen Kauf Ohne Kauf bestätigt Newsletter nötig…",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2026-12-24",
+"deadline_satz": "Status 2026 2026 bestätigt Start 01.12.2026 Ende 24.12.2026 Türchen täglich Kauf Ohne Kauf bestätigt Konto Ohne Konto Teilnahme aus Österreich unklar Teilnahme aus Deutschland aus DE 2026 bestätigt Geprüft am 08.12.2026…",
+"org_name": "Motor Presse Stuttgart (outdoor-magazin.com)",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "24 tolle Preise in unserem Adventskalender",
+"formular": null,
+"bf": 9
+},
+"https://www.gewinnspielwelt.de/gewinnspiel/casio-adventskalender-2026/": {
+"checked": "2026-12-25T01:20Z",
+"read": [
+"https://www.gewinnspielwelt.de/gewinnspiel/casio-adventskalender-2026/",
+"https://www.casio.com/de/advent-calendar/"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.casio.com/de/advent-calendar/",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "So funktioniert die kostenlose Teilnahme. ✓ Besuche die offizielle CASIO-Aktionsseite. ✓ Öffne das Türchen des aktuellen Adventstages. ✓ Entdecke den jeweiligen Tagesgewinn. ✓ Fülle das Teilnahmeformular aus. ✓ Bestätig…",
+"aus": "Fundstelle"
+},
+"freq_daily": {
+"satz": "Außerdem kannst du durch die tägliche Teilnahme mehrere Gewinnchancen während der Adventszeit nutzen.",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2026-12-26",
+"deadline_satz": "Hier können Sie Produkte vergleichen. <span class=\\\"cmp-text--size-14\\\">Verlängertes Rückgaberecht bis zum 15.01.2027 für Bestellungen ab dem 01.12.2026<br>\\r\\nBitte beachten Sie, dass vom 24.12.bis 26.12. keine Lieferu…",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "CASIO Adventskalender 2026",
+"formular": null,
+"bf": 9
+},
+"https://www.gewinnspielwelt.de/gewinnspiel/fressnapf-adventskalender-2026-taeglich-gewinnen/": {
+"checked": "2026-12-25T01:20Z",
+"read": [
+"https://www.gewinnspielwelt.de/gewinnspiel/fressnapf-adventskalender-2026-taeglich-gewinnen/"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": null,
+"terms_url": null,
+"ev": {},
+"deadline": "2026-12-24",
+"deadline_satz": "Dezember 2026 | von: Gewinnspielwelt-Team | läuft bis 24.12.2026 | nicht mehr verfügbar.",
+"org_name": null,
+"imprint": false,
+"privacy": false,
+"https": false,
+"form": false,
+"phone_field": false,
+"title_org": null,
 "formular": null,
 "bf": 9
 }
