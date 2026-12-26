@@ -1,6 +1,65 @@
 {
- "updated": "2026-12-26T17:39:39Z",
+ "updated": "2026-12-26T21:47:22Z",
  "orgs": {
+  "funke.fun": {
+   "name": "9monate",
+   "seen": 126,
+   "ok": 57,
+   "raus": 4,
+   "gruende": {
+    "abgelaufen": 4,
+    "beendet": 1,
+    "Konto nötig": 1
+   },
+   "terms": 0,
+   "imprint": 126
+  },
+  "familyflair.de": {
+   "name": "familyflair",
+   "seen": 4,
+   "ok": 1,
+   "raus": 3,
+   "gruende": {
+    "beendet": 2,
+    "abgelaufen": 2
+   },
+   "terms": 4,
+   "imprint": 4
+  },
+  "genussmaenner.de": {
+   "name": "Genussmänner",
+   "seen": 12,
+   "ok": 7,
+   "raus": 1,
+   "gruende": {
+    "Aufwand zu groß": 1
+   },
+   "terms": 0,
+   "imprint": 12
+  },
+  "hamburg-magazin.de": {
+   "name": "hamburg-magazin.de",
+   "seen": 13,
+   "ok": 0,
+   "raus": 13,
+   "gruende": {
+    "Aufwand zu groß": 13
+   },
+   "terms": 13,
+   "imprint": 13
+  },
+  "kluth-shop.de": {
+   "name": "Kluth",
+   "seen": 2,
+   "ok": 0,
+   "raus": 2,
+   "gruende": {
+    "Kauf nötig": 1,
+    "abgelaufen": 1
+   },
+   "terms": 2,
+   "imprint": 2
+  },
   "schweizerkaese.de": {
    "name": "Switzerland Cheese Marketing",
    "seen": 5,
@@ -12,30 +71,6 @@
    },
    "terms": 4,
    "imprint": 5
-  },
-  "genussmaenner.de": {
-   "name": "Genussmänner",
-   "seen": 11,
-   "ok": 7,
-   "raus": 1,
-   "gruende": {
-    "Aufwand zu groß": 1
-   },
-   "terms": 0,
-   "imprint": 11
-  },
-  "funke.fun": {
-   "name": "9monate",
-   "seen": 125,
-   "ok": 57,
-   "raus": 4,
-   "gruende": {
-    "abgelaufen": 4,
-    "beendet": 1,
-    "Konto nötig": 1
-   },
-   "terms": 0,
-   "imprint": 125
   },
   "marieclaire.de": {
    "name": "Marie Claire Deutschland",
@@ -910,18 +945,6 @@
    "terms": 6,
    "imprint": 8
   },
-  "familyflair.de": {
-   "name": "familyflair",
-   "seen": 3,
-   "ok": 1,
-   "raus": 2,
-   "gruende": {
-    "beendet": 1,
-    "abgelaufen": 1
-   },
-   "terms": 3,
-   "imprint": 3
-  },
   "schwaebisch-hall.de": {
    "name": "Wohnglück",
    "seen": 1,
@@ -1036,17 +1059,6 @@
    },
    "terms": 2,
    "imprint": 2
-  },
-  "hamburg-magazin.de": {
-   "name": "hamburg-magazin.de",
-   "seen": 12,
-   "ok": 0,
-   "raus": 12,
-   "gruende": {
-    "Aufwand zu groß": 12
-   },
-   "terms": 12,
-   "imprint": 12
   },
   "bahn.de": {
    "name": "Deutsche Bahn",
@@ -2274,9 +2286,9 @@
    "name": "BLICK",
    "seen": 24,
    "ok": 4,
-   "raus": 5,
+   "raus": 6,
    "gruende": {
-    "abgelaufen": 5
+    "abgelaufen": 6
    },
    "terms": 16,
    "imprint": 24
@@ -5180,17 +5192,6 @@
   },
   "klassik-stiftung.de": {
    "name": "Klassik Stiftung Weimar",
-   "seen": 1,
-   "ok": 0,
-   "raus": 1,
-   "gruende": {
-    "abgelaufen": 1
-   },
-   "terms": 1,
-   "imprint": 1
-  },
-  "kluth-shop.de": {
-   "name": "Kluth",
    "seen": 1,
    "ok": 0,
    "raus": 1,
