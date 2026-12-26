@@ -49720,36 +49720,21 @@
 "title_org": "Adventskalender | Homematic IP",
 "formular": {
 "felder": [
-"email",
-"anrede",
-"vorname",
-"nachname",
-"text"
+"antwort"
 ],
-"pflicht": 4,
-"checkboxen": [
-{
-"text": "Newsletter abonnieren",
-"pflicht": false,
-"werbung": true
-},
-{
-"text": "anzeigen",
-"pflicht": true,
-"werbung": false
-}
-],
+"pflicht": 0,
+"checkboxen": [],
 "upload": false,
-"frage": null,
+"frage": "Wonach möchten Sie suchen?",
 "optionen": [],
 "embed": null,
 "embed_url": null,
 "mailto": null,
 "action": "https://homematic-ip.com/de/adventskalender",
-"form_id": "webform-submission-adventskalender-taxonomy-term-1271-add-form",
+"form_id": "views-exposed-form-search-menu-block-content-search",
 "aufwand": "mittel"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/hassloch-taeglicher-tagespreis-5422/": {
@@ -49805,7 +49790,7 @@
 "phone_field": false,
 "title_org": "Online Adventskalender 2026",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/sz-adventskalender-dresden-5469/": {
@@ -49853,7 +49838,7 @@
 "phone_field": false,
 "title_org": "Adventskalender 2026",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/adventskalender-luebecker-nachrichten-5470/": {
@@ -49901,7 +49886,7 @@
 "phone_field": false,
 "title_org": "Adventskalender 2026",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/sn-adventskalender-e-bike-8-000-5472/": {
@@ -49949,7 +49934,7 @@
 "phone_field": false,
 "title_org": "Adventskalender 2026",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/lvz-adventskalender-leipzig-5473/": {
@@ -49997,7 +49982,7 @@
 "phone_field": false,
 "title_org": "LVZ-Adventskalender 2026",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/maz-adventskalender-potsdam-5474/": {
@@ -50045,7 +50030,7 @@
 "phone_field": false,
 "title_org": "Adventskalender 2026",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/kn-adventskalender-kiel-5475/": {
@@ -50093,7 +50078,7 @@
 "phone_field": false,
 "title_org": "Adventskalender 2026",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/dnn-adventskalender-dresden-5476/": {
@@ -50141,7 +50126,7 @@
 "phone_field": false,
 "title_org": "Adventskalender 2026",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/paz-adventskalender-peiner-gutscheine-5477/": {
@@ -50189,7 +50174,7 @@
 "phone_field": false,
 "title_org": "Adventskalender 2026",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/waz-adventskalender-wolfsburger-wecard-5478/": {
@@ -50237,7 +50222,7 @@
 "phone_field": false,
 "title_org": "Adventskalender 2026",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/adventskalender-sparkasse-westholstein-5482/": {
@@ -50357,7 +50342,7 @@
 "mailto": "marketing@schmidt-einfachgut.de",
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/24-preise-im-pikeur-eskadron-adventskalender-5508/": {
@@ -50405,7 +50390,7 @@
 "phone_field": false,
 "title_org": "PIKEUR | ESKADRON Advent Calendar",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/ps5-oder-jura-e4-im-ksk-freudenstadt-kalender-5526/": {
@@ -50449,8 +50434,8 @@
 "phone_field": false,
 "title_org": "Adventskalender 2026 | Kreissparkasse Freudenstadt",
 "formular": null,
-"bf": 7,
-"value_page": 1400
+"bf": 9,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/adventskalender-goettinger-tageblatt-5545/": {
 "checked": "2026-12-16T11:03Z",
@@ -50493,7 +50478,7 @@
 "phone_field": false,
 "title_org": "Adventskalender 2026",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/adventskalender-sparkasse-herford-5556/": {
@@ -50591,7 +50576,7 @@
 "phone_field": false,
 "title_org": "Hooger Adventskalender",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/op-marburg-adventskalender-5684/": {
@@ -50639,7 +50624,7 @@
 "phone_field": false,
 "title_org": "Adventskalender 2026",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/dewezet-adventskalender-5691/": {
@@ -50687,7 +50672,7 @@
 "phone_field": false,
 "title_org": "Adventskalender 2026",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/namensbaender-adventskalender-5707/": {
@@ -50757,7 +50742,7 @@
 "action": "https://www.namensbaender.de/blog/wp-admin/admin-post.php?action=mailpoet_subscription_form",
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/ritterladen-adventskalender-5710/": {
@@ -50831,7 +50816,7 @@
 "form_id": "login",
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/max-schultz-adventskalender-5717/": {
@@ -50877,7 +50862,7 @@
 "phone_field": false,
 "title_org": "MAX Adventskalender 2026: Täglich tolle Gewinne - Autohaus MAX SCHULTZ",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/reiff-adventskalender-5727/": {
@@ -50944,7 +50929,7 @@
 "mailto": "kunde@reiff-reifen.de",
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/reventix-adventskalender-5728/": {
@@ -51001,7 +50986,7 @@
 "phone_field": false,
 "title_org": "reventix-Adventskalender 2026",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/traumtaenzer-adventskalender-5743/": {
@@ -51074,7 +51059,7 @@
 "form_id": "mc4wp-form-1",
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/meyer-menue-adventskalender-5747/": {
@@ -51146,7 +51131,7 @@
 "action": "https://www.meyer-menue.de/adventskalender?tx_powermail_pi1%5Baction%5D=create&tx_powermail_pi1%5Bcontroller%5D=Form&cHash=8bc5ee94a5939b77bc42ef035042abf4#c",
 "aufwand": "hoch"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/erft-karree-adventskalender-5749/": {
@@ -51199,8 +51184,8 @@
 "phone_field": false,
 "title_org": "Erft Karree Kerpen: Adventskalender",
 "formular": null,
-"bf": 7,
-"value_page": 1000
+"bf": 9,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/drta-aquaristik-adventskalender-5760/": {
 "checked": "2026-12-16T11:04Z",
@@ -51247,7 +51232,7 @@
 "phone_field": false,
 "title_org": "▷ Adventskalender 2026 | Alle Infos und Details",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/paracelsus-adventskalender-5762/": {
@@ -51320,7 +51305,7 @@
 "mailto": null,
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/vier-jahreszeiten-starnberg-adventskalender-5770/": {
@@ -51364,7 +51349,7 @@
 "phone_field": false,
 "title_org": "Adventskalender - Hotel Vier Jahreszeiten Starnberg",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/soldan-adventskalender-5774/": {
@@ -51441,7 +51426,7 @@
 "form_id": "profilePersonalForm",
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/hogrefe-adventskalender-5775/": {
@@ -51501,7 +51486,7 @@
 "form_id": "login-form-large",
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/autohaus-socke-adventskalender-5776/": {
@@ -51545,7 +51530,7 @@
 "phone_field": false,
 "title_org": "Adventskalender – Autohaus Socke – Dein Volkswagen Händler & Audi Service Partner in Glauchau und Waldenburg",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/palmberg-adventskalender-5783/": {
@@ -51614,7 +51599,7 @@
 "mailto": null,
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/swm-magdeburg-adventskalender-5787/": {
@@ -51703,7 +51688,7 @@
 "phone_field": false,
 "title_org": "Der digitale Zucker&Jagdwurst Adventskalender 2026 | Zucker&Jagdwurst",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/stonewars-lego-adventskalender-5797/": {
@@ -51747,7 +51732,7 @@
 "phone_field": false,
 "title_org": "LEGO StoneWars Adventskalender - StoneWars",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/franken-fernsehen-adventskalender-5811/": {
@@ -51791,7 +51776,7 @@
 "phone_field": false,
 "title_org": "Adventskalender 2026 | Franken Fernsehen",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/uber-platz-adventskalender-5815/": {
@@ -51836,7 +51821,7 @@
 "phone_field": false,
 "title_org": "Adventskalender | Uber Platz",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/50-jahre-vtech-adventskalender-5824/": {
@@ -51888,7 +51873,7 @@
 "phone_field": false,
 "title_org": "VTech Adventskalender",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/donau-3-fm-adventskalender-5839/": {
@@ -51951,7 +51936,7 @@
 "mailto": "studio@donau3fm.de",
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/jacobs-rucksack-edeka-kissel-6404/": {
@@ -51990,7 +51975,7 @@
 "aus": "Aktionsseite"
 },
 "email": {
-"satz": "Dezember 2026 zum Edeka Kissel SBK Newsletter anmeldet und uns eine E-Mail an Marketing@kissel-landau.de schreibt, mit wem ihr am liebsten einen Jacobs-Kaffee trinkt.",
+"satz": "Wer sich spätestens bis zum 24. Dezember 2026 zum Edeka Kissel SBK Newsletter anmeldet und uns eine E-Mail an Marketing@kissel-landau.de schreibt, mit wem ihr am liebsten einen Jacobs-Kaffee trinkt.",
 "aus": "Bedingungen"
 },
 "age": {
@@ -52008,7 +51993,7 @@
 "phone_field": false,
 "title_org": "Dezember Newsletter-Gewinnspiel: Wir belohnen die Treue unserer Newsletter-Abonnenten. | Edeka Kissel SBK",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/adventure-treff-adventskalender-2026-6474/": {
@@ -52058,7 +52043,7 @@
 "phone_field": false,
 "title_org": "Kalender · Community-Adventure-Treff-Adventskalender 2026",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/2x2-karten-beat-it-saarlandhalle-saarbruecken-4443/": {
@@ -52151,7 +52136,7 @@
 "action": "https://www.wochenspiegelonline.de/gewinnspiele?tx_swvgewinnspiel_swvgewinnspielefe%5Baction%5D=create&tx_swvgewinnspiel_swvgewinnspielefe%5Bcontroller%5D=Teilnehmer&cHash=1b32438543ee847068d768b2142d456e",
 "aufwand": "mittel"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/hsv-goodies-im-dino-hermann-kalender-4194/": {
@@ -52212,7 +52197,7 @@
 "phone_field": false,
 "title_org": "Gewinnspiel „Dino Hermanns Adventskalender\" | HSV",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/3-fissler-kochpreise-weihnachtsgewinnspiel-4442/": {
@@ -52269,7 +52254,7 @@
 "phone_field": false,
 "title_org": "Weihnachtsgewinnspiel 2026",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/24-gewinne-im-ag-ems-adventskalender-5022/": {
@@ -52352,7 +52337,7 @@
 "form_id": "tx_indexedsearch",
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/tefal-optigrill-100-pullover-kaese-advent-4460/": {
@@ -52409,7 +52394,7 @@
 "phone_field": false,
 "title_org": "Adventsgewinnspiel 2026 von Ich liebe Käse",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/1x-playmake-4in1-workshop-2-materialpakete-1-4297/": {
@@ -52466,7 +52451,7 @@
 "phone_field": false,
 "title_org": "Adventsgewinnspiel 2026: vier Verlosungen für Oma und Enkel",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": 100
 },
 "https://gewinnspielchecker.de/gewinnspiel/bildband-the-alan-parsons-project-1629/": {
@@ -52506,7 +52491,7 @@
 "aus": "Fundstelle"
 },
 "email": {
-"satz": "Dezember 2026 eine Mail mit dem Stichwort: „Alan Parsons“ und Ihren Kontaktdaten an gewinnen@hellas-bote.de.",
+"satz": "Dann senden Sie uns bis zum 30. Dezember 2026 eine Mail mit dem Stichwort: „Alan Parsons“ und Ihren Kontaktdaten an gewinnen@hellas-bote.de.",
 "aus": "Aktionsseite"
 }
 },
@@ -52520,7 +52505,7 @@
 "phone_field": false,
 "title_org": "Buchtipp: THE ALAN PARSONS PROJECT – Der offizielle Bildband - Hellas Bote",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/lingener-sterntaler-seat-ibiza-e-bike-u-v-m-4371/": {
@@ -52561,7 +52546,7 @@
 "phone_field": false,
 "title_org": "Lingener Sterntaler - Das Weihnachtslos",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": 500
 },
 "https://gewinnspielchecker.de/gewinnspiel/5-one-piece-tragetaschen-bei-cerealkillerz-5807/": {
@@ -52628,7 +52613,7 @@
 "action": "https://cerealkillerz.org/wp-admin/admin-post.php",
 "aufwand": "mittel"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/schlummer-otter-pluesch-fisher-price-1217/": {
@@ -52710,7 +52695,7 @@
 "form_id": "gform_17",
 "aufwand": "mittel"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/iphones-und-technik-bei-mein-deal-5522/": {
@@ -52755,7 +52740,7 @@
 "phone_field": false,
 "title_org": "Telegram: Share Web Page",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/5-000-kreuzfahrt-gutschein-hapag-lloyd-581/": {
@@ -52836,7 +52821,7 @@
 "action": "https://www.hl-cruises.de/merian_gs_wg26",
 "aufwand": "hoch"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/8-tage-teneriffa-fuer-2-trendtours-582/": {
@@ -52921,7 +52906,7 @@
 "form_id": "wpforms-form-1000008441",
 "aufwand": "hoch"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/jahresvorrat-hundefutter-wert-500-711/": {
@@ -52990,7 +52975,7 @@
 "form_id": "newsletter-validate-detail-customdogs",
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": 500
 },
 "https://gewinnspielchecker.de/gewinnspiel/2-disney-puzzles-ravensburger-1209/": {
@@ -53022,7 +53007,7 @@
 "aus": "Fundstelle"
 },
 "email": {
-"satz": "Dezember 2026 eine Mail mit dem Stichwort: „Cars” oder “Lorcana” und Ihren Kontaktdaten an gewinnen@hellas-bote.de.",
+"satz": "Dann senden Sie uns bis zum 31. Dezember 2026 eine Mail mit dem Stichwort: „Cars” oder “Lorcana” und Ihren Kontaktdaten an gewinnen@hellas-bote.de.",
 "aus": "Aktionsseite"
 }
 },
@@ -53036,7 +53021,7 @@
 "phone_field": false,
 "title_org": "Puzzlespaß mit Disney-Magie – Zwei Disney-Puzzles von Ravensburger zu gewinnen - Hellas Bote",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/2x-buch-die-beste-meiner-welten-antje-herden-1210/": {
@@ -53068,7 +53053,7 @@
 "aus": "Fundstelle"
 },
 "email": {
-"satz": "Dezember 2026 eine Mail mit dem Stichwort: „Die beste meiner Welten“ und Ihren Kontaktdaten an gewinnen@hellas-bote.de.",
+"satz": "Dann senden Sie uns bis zum 31. Dezember 2026 eine Mail mit dem Stichwort: „Die beste meiner Welten“ und Ihren Kontaktdaten an gewinnen@hellas-bote.de.",
 "aus": "Aktionsseite"
 }
 },
@@ -53082,7 +53067,7 @@
 "phone_field": false,
 "title_org": "Buchtipp & Verlosung: Antje Herden – Die beste meiner Welten - Hellas Bote",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/5-kitchenaid-10-handmixer-500-schuerzen-1234/": {
@@ -53175,7 +53160,7 @@
 "form_id": "drb-main-form",
 "aufwand": "hoch"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/3-lieblingstitel-fruehpaedagogik-nach-wahl-1259/": {
@@ -53275,7 +53260,7 @@
 "form_id": "form1",
 "aufwand": "hoch"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/1-von-3-buchpaketen-ganztag-2-fachbuecher-1283/": {
@@ -53371,7 +53356,7 @@
 "form_id": "form1",
 "aufwand": "hoch"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/3x-sanotact-ueberraschungspaket-monatlich-1452/": {
@@ -53439,7 +53424,7 @@
 "mailto": "gewinnspiel@sanotact.de",
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/je-1x-disney-puzzle-ravensburger-1487/": {
@@ -53475,7 +53460,7 @@
 "aus": "Fundstelle"
 },
 "email": {
-"satz": "Dezember 2026 eine Mail mit dem Stichwort: „Cars” oder “Lorcana” und Ihren Kontaktdaten an gewinnen@kultur-macht.de.",
+"satz": "Dann senden Sie uns bis zum 31. Dezember 2026 eine Mail mit dem Stichwort: „Cars” oder “Lorcana” und Ihren Kontaktdaten an gewinnen@kultur-macht.de.",
 "aus": "Aktionsseite"
 }
 },
@@ -53500,7 +53485,7 @@
 "mailto": "gewinnen@kultur-macht.de",
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/gefu-slogan-gewinnspiel-1680/": {
@@ -53589,7 +53574,7 @@
 "action": "https://www.gefu.com/swag/cms-extensions/form",
 "aufwand": "hoch"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/2x-gutschein-100-medical-beauty-1694/": {
@@ -53652,7 +53637,7 @@
 "action": "https://www.medicalbeautyforcosmetics.com/mailster/subscribe",
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/3-nuernberg-reisen-fuer-2-bei-wicklein-1941/": {
@@ -53724,7 +53709,7 @@
 "mailto": "gewinnspiel@wicklein.de",
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/10-cannondale-e-bikes-bei-little-john-bikes-1942/": {
@@ -53798,7 +53783,7 @@
 "mailto": null,
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": 2499
 },
 "https://gewinnspielchecker.de/gewinnspiel/preise-bei-den-herlitz-alltagshelden-1946/": {
@@ -53848,7 +53833,7 @@
 "phone_field": false,
 "title_org": "herlitz Gewinnspiel – Deine Alltagshelden für Schule & Zuhause",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": 1000
 },
 "https://gewinnspielchecker.de/gewinnspiel/reise-nach-las-vegas-bei-wonka-1961/": {
@@ -53898,7 +53883,7 @@
 "phone_field": false,
 "title_org": "Startseite | Wonka",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/taeglich-5-einkaufsgutscheine-100-euro-2089/": {
@@ -53991,7 +53976,7 @@
 "action": "https://www.kuehne-gewinnspiel.de/submit",
 "aufwand": "hoch"
 },
-"bf": 7,
+"bf": 9,
 "value_page": 100
 },
 "https://gewinnspielchecker.de/gewinnspiel/thermomix-tm7-8x-2092/": {
@@ -54083,7 +54068,7 @@
 "action": "https://daks-w1.brand-factory.digital/f/x9IdBjvgQh4WnsSRrF8qkg",
 "aufwand": "hoch"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/120-jahre-wikana-jubilaeums-2115/": {
@@ -54162,10 +54147,10 @@
 "embed": null,
 "embed_url": null,
 "mailto": null,
-"form_id": "cidemos-form-8659cae5-00790606-e78316f3",
+"form_id": "cidemos-form-db1d837f-ea8a289f-1eb5544f",
 "aufwand": "hoch"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/dab-radio-albrecht-dr-455-2145/": {
@@ -54228,7 +54213,7 @@
 "action": "https://seu2.cleverreach.com/f/156485-179765/wcs/",
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/kaercher-produktbewertung-gewinnspiel-2026-2159/": {
@@ -54331,7 +54316,7 @@
 "mailto": "gewinnspiel@sport2000.de",
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/motorrad-zubehoer-jedes-los-gewinnt-2346/": {
@@ -54393,8 +54378,8 @@
 "action": "https://shop.ridelink.com/en/cart",
 "aufwand": "gering"
 },
-"bf": 7,
-"value_page": 100000
+"bf": 9,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/kuechenhelfer-und-thermomix-buecher-2476/": {
 "checked": "2026-12-16T11:07Z",
@@ -54451,7 +54436,7 @@
 "action": "https://www.mixx-online.de/search",
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/kronkorkenaktion-2483/": {
@@ -54518,7 +54503,7 @@
 "mailto": "greinerbraeu@t-online.de",
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/2-exklusive-naechte-2535/": {
@@ -54583,7 +54568,7 @@
 "action": "https://ahoi-leipzig.de/artikel/eine-suite-fuer-zwei-fuer-48-stunden-6268/?tx_powermail_pi1%5Baction%5D=confirmation&tx_powermail_pi1%5Bcontroller%5D=Form&cHash=a758ff2364fbde4210ec387247c7dcbc#c14234",
 "aufwand": "mittel"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/knabber-esspapier-lego-gewinnspielaktion-2539/": {
@@ -54681,7 +54666,7 @@
 "action": "https://www.gewinnspiel.knabbi.de/want-basicmix#basicmix",
 "aufwand": "hoch"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/jubilaeums-gewinnspiel-50-jahre-steuertipps-2542/": {
@@ -54758,7 +54743,7 @@
 "form_id": "gewinnspielForm",
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": 3000
 },
 "https://gewinnspielchecker.de/gewinnspiel/disneyland-paris-tickets-mit-hoteluebernachtungen-2676/": {
@@ -54852,8 +54837,8 @@
 "action": "https://gewinne-mit-lays.com/#wpcf7-f34975-p500-o1",
 "aufwand": "hoch"
 },
-"bf": 7,
-"value_page": 1000
+"bf": 9,
+"value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/monatlich-10-produktpakete-2684/": {
 "checked": "2026-12-16T11:07Z",
@@ -179556,6 +179541,352 @@
 "phone_field": false,
 "title_org": "ᐅ Übersicht über seriöse Gewinnspiele (mit Lösungen)",
 "formular": null,
+"bf": 9
+},
+"https://www.4kleeblatt.de/genussmaenner-de-gewinnspiel-herrenduft-von-lee-gewinnen/": {
+"checked": "2026-12-26T17:41Z",
+"read": [
+"https://www.4kleeblatt.de/genussmaenner-de-gewinnspiel-herrenduft-von-lee-gewinnen/",
+"https://genussmaenner.de/aid=92984.phtml"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://genussmaenner.de/aid=92984.phtml",
+"terms_url": null,
+"ev": {},
+"deadline": "2026-12-27",
+"deadline_satz": "Die Verlosung endet am 27.12.2026, die Auslosung des Gewinners erfolgt am Folgetag.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Besser schwarz duften als schwarz sehen | Gewinnspiele | genussmaenner.de",
+"formular": null,
+"bf": 9
+},
+"https://www.4kleeblatt.de/moviebreak-gewinnspiel-runner-hoodie-und-blu-ray-gewinnen/": {
+"checked": "2026-12-26T17:41Z",
+"read": [
+"https://www.4kleeblatt.de/moviebreak-gewinnspiel-runner-hoodie-und-blu-ray-gewinnen/",
+"https://www.moviebreak.de/gewinnspiele/ein-explosiver-wettlauf-gegen-die-zeit-gewinnt-runner-mit-alan-ritchson-auf-blu-ray-inklusive-hoodie"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.moviebreak.de/gewinnspiele/ein-explosiver-wettlauf-gegen-die-zeit-gewinnt-runner-mit-alan-ritchson-auf-blu-ray-inklusive-hoodie",
+"terms_url": null,
+"ev": {},
+"deadline": "2027-01-06",
+"deadline_satz": "Das Gewinnspiel läuft bis einschließlich 06.01.2027 .",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Ein explosiver Wettlauf gegen die Zeit: Gewinnt | Moviebreak.de",
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://www.4kleeblatt.de/marie-claire-gewinnspiel-braun-ipl-geraet-gewinnen/": {
+"checked": "2026-12-26T17:41Z",
+"read": [
+"https://www.4kleeblatt.de/marie-claire-gewinnspiel-braun-ipl-geraet-gewinnen/",
+"https://marieclaire.de/beauty/hautpflege/braun-skin-i-expert-ipl-gewinnen/"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://marieclaire.de/beauty/hautpflege/braun-skin-i-expert-ipl-gewinnen/",
+"terms_url": null,
+"ev": {
+"age": {
+"satz": "Am Gewinnspiel dürfen nur volljährige Nutzerinnen mit Postadresse in D/AT/CH teilnehmen.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-01-10",
+"deadline_satz": "Das Marie Claire-Gewinnspiel läuft vom 26. Dezember 2026 bis 10. Januar 2027.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Braun Skin i-expert IPL7 gewinnen: smarte Haarentfernung",
+"formular": {
+"felder": [
+"text",
+"vorname",
+"nachname",
+"email"
+],
+"pflicht": 5,
+"checkboxen": [
+{
+"text": "Ich habe die Allgemeinen Bedingungen und AGB gelesen und stimme zu.",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "Am Gewinnspiel dürfen nur volljährige Nutzerinnen mit Postadresse in D/AT/CH teilnehmen. Eine Barauszahlung ist nicht möglich. Die Gewinner ",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://marieclaire.de/wp-json/mc/v1/gewinnspiel",
+"aufwand": "mittel"
+},
+"bf": 9
+},
+"https://www.4kleeblatt.de/schweizer-kaese-gewinnspiel-schweiz-reise-fuer-zwei-gewinnen-2/": {
+"checked": "2026-12-26T17:41Z",
+"read": [
+"https://www.4kleeblatt.de/schweizer-kaese-gewinnspiel-schweiz-reise-fuer-zwei-gewinnen-2/",
+"https://www.schweizerkaese.de/storyroom/gewinnspiele/danke-schweizer-kaese-2610"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.schweizerkaese.de/storyroom/gewinnspiele/danke-schweizer-kaese-2610",
+"terms_url": null,
+"ev": {},
+"deadline": "2027-01-15",
+"deadline_satz": "Teilnahmeschluss: 15.01.2027 .",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Danke Schweizer Käse Gewinnspiel 2026 | Schweizer Käse",
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 2,
+"checkboxen": [
+{
+"text": "Endkunden",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Thekenpersonal",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Newsletter abonnieren",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.schweizerkaese.de/newsletter?tx_netvmailchimp_mailchimpsubscribe%5Baction%5D=subscribeForm&tx_netvmailchimp_mailchimpsubscribe%5Bcontroller%5D=Mailchimp&cHash=f25f51d93ba1dfb236fa57aa0c9984fb",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://www.4kleeblatt.de/futurezone-gewinnspiel-50-euro-dm-gutschein-gewinnen/": {
+"checked": "2026-12-26T17:41Z",
+"read": [
+"https://www.4kleeblatt.de/futurezone-gewinnspiel-50-euro-dm-gutschein-gewinnen/",
+"https://www.funke.fun/gewinnspiele/futurezone/detail-16"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.funke.fun/gewinnspiele/futurezone/detail-16",
+"terms_url": null,
+"ev": {
+"de": {
+"satz": "Wer darf mitmachen ab 18 Jahren, Wohnsitz in Deutschland .",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Die Teilnahme ist nur aus Deutschland und für Teilnehmer ab 18 Jahren möglich.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-02-05",
+"deadline_satz": "Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 05.02.2027, 23:59 Uhr .",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Gewinnspiel: Deine Chance auf strahlend weiße Zähne – dein Leben lang! | futurezone.de",
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://www.kostenlos.de/burda-gewinnspiel-auto-gewinnen": {
+"checked": "2026-12-26T17:41Z",
+"read": [
+"https://www.kostenlos.de/burda-gewinnspiel-auto-gewinnen"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": null,
+"terms_url": null,
+"ev": {
+"news_req": {
+"satz": "Teilnahmezeitraum : bis 31.12.2026. ⚠️ Werbeeinwilligung erforderlich (s.u.).",
+"aus": "Fundstelle"
+},
+"post": {
+"satz": "Es kann also durchaus sein, dass ihr im Anschluss via Telefon, per E-Mail oder per Post von verschiedenen Sponsoren kontaktiert werdet.",
+"aus": "Fundstelle"
+},
+"freq_weekly": {
+"satz": "So werde ich mindestens einmal pro Woche gefr",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2026-12-31",
+"deadline_satz": "Teilnahmezeitraum : bis 31.12.2026. ⚠️ Werbeeinwilligung erforderlich (s.u.).",
+"org_name": null,
+"imprint": false,
+"privacy": false,
+"https": false,
+"form": false,
+"phone_field": false,
+"title_org": null,
+"formular": null,
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/das-grosse-true-crime-quiz-5963/": {
+"checked": "2026-12-26T17:41Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/das-grosse-true-crime-quiz-5963/",
+"https://www.hitchecker.de/tv-film/neuigkeiten/aktenzeichen-xy-ungeloest-ausgabe-im-dezember-2026.html"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-17",
+"org": "hitchecker",
+"prize": "Das große True Crime Quiz",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Gelb",
+"zitat": "„hitchecker.de ist berechtigt, die Daten des Gewinners an Kooperationspartner / Preissponsoren zu übermitteln, um so die Auslieferung des Gewinns zu ermöglichen. Für die Gewinnspielabwicklung erklären sich die Teilnehme…"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.hitchecker.de/tv-film/neuigkeiten/aktenzeichen-xy-ungeloest-ausgabe-im-dezember-2026.html",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Preis hitchecker.de Verlosung: „Das große True Crime Quiz“ Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig nein Konto nötig nein .",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Nur Wohnsitz Deutschland, ab 18.",
+"aus": "Fundstelle"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-01-17",
+"deadline_satz": "Teilnahmeschluss: 17.01.2027.",
+"org_name": "hitchecker",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Aktenzeichen XY… Ungelöst: Das sind die Fälle in der Live-Sendung am 9. Dezember",
+"formular": {
+"felder": [
+"email",
+"text",
+"nachname"
+],
+"pflicht": 3,
+"checkboxen": [
+{
+"text": "Abschicken",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cf13",
+"aufwand": "gering"
+},
 "bf": 9
 }
 }

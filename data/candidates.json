@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-26T11:52:51Z",
- "count": 2599,
+ "updated": "2026-12-26T17:39:39Z",
+ "count": 2606,
  "items": [
+  {
+   "title": "Schweizer Käse Gewinnspiel: Schweiz-Reise mit Käsereibesuch für zwei gewinnen",
+   "link": "https://www.4kleeblatt.de/schweizer-kaese-gewinnspiel-schweiz-reise-fuer-zwei-gewinnen-2/",
+   "published": "2026-12-26T16:52:21Z",
+   "summary": "Teilnahmeschluss 15.01.2027 · 1 × Schweiz-Reise für 2, 49 × Käsekorb.",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-26T17:39:39Z",
+   "deadline": "2027-01-15",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "genussmaenner.de Gewinnspiel: Herrenduft LEE 1889 URBAN BLACK gewinnen",
+   "link": "https://www.4kleeblatt.de/genussmaenner-de-gewinnspiel-herrenduft-von-lee-gewinnen/",
+   "published": "2026-12-26T15:34:42Z",
+   "summary": "Teilnahmeschluss 27.12.2026 · 1 × LEE 1889 URBAN BLACK, 50 ml (29,95 €).",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-26T17:39:39Z",
+   "deadline": "2026-12-27",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "futurezone Gewinnspiel: dm-Gutschein und PERLWEISS-Paket gewinnen",
+   "link": "https://www.4kleeblatt.de/futurezone-gewinnspiel-50-euro-dm-gutschein-gewinnen/",
+   "published": "2026-12-26T15:34:42Z",
+   "summary": "Teilnahmeschluss 05.02.2027 · 5 × dm-Gutschein (je 50 €) mit PERLWEISS-Paket.",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-26T17:39:39Z",
+   "deadline": "2027-02-05",
+   "excluded": null,
+   "dup_of": null,
+   "flags": [
+    "thema_konflikt"
+   ]
+  },
+  {
+   "title": "Marie Claire Gewinnspiel: IPL-Gerät Braun Skin i-expert gewinnen",
+   "link": "https://www.4kleeblatt.de/marie-claire-gewinnspiel-braun-ipl-geraet-gewinnen/",
+   "published": "2026-12-26T15:34:41Z",
+   "summary": "Teilnahmeschluss 10.01.2027 · 1 × Braun Skin i-expert IPL7 (UVP ab 719,99 €).",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-26T17:39:39Z",
+   "deadline": "2027-01-10",
+   "excluded": null,
+   "dup_of": null,
+   "flags": [],
+   "topic_drop": "Kosmetik, Parfum & Pflege"
+  },
+  {
+   "title": "Moviebreak Gewinnspiel: Hoodie und Blu-ray zum Actionfilm Runner gewinnen",
+   "link": "https://www.4kleeblatt.de/moviebreak-gewinnspiel-runner-hoodie-und-blu-ray-gewinnen/",
+   "published": "2026-12-26T14:17:51Z",
+   "summary": "Teilnahmeschluss 06.01.2027 · 1 × Fanpaket (Hoodie und Blu-ray).",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-26T17:39:39Z",
+   "deadline": "2027-01-06",
+   "excluded": null,
+   "dup_of": null,
+   "flags": [],
+   "topic_drop": "DVD, Blu-ray & Serien"
+  },
+  {
+   "title": "Bei BurdaDirect 50.000€ in bar oder VW Tiguan gewinnen",
+   "link": "https://www.kostenlos.de/burda-gewinnspiel-auto-gewinnen",
+   "published": "2018-12-29T07:38:12Z",
+   "summary": "Bei BurdaDirect habt ihr jetzt die Chance, einen nagelneuen VW Tiguan zu gewinnen . Beachtet bitte, dass die Teilnahme an der Verlosung an eine Werbeeinwilligung … weiterlesen>> Der Beitrag Bei BurdaDirect 50.000€ in ba…",
+   "source": "kostenlos.de",
+   "first_seen": "2026-12-26T17:39:39Z",
+   "deadline": null,
+   "excluded": null,
+   "dup_of": null,
+   "flags": [
+    "thema_konflikt"
+   ]
+  },
+  {
+   "title": "Das große True Crime Quiz",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/das-grosse-true-crime-quiz-5963/",
+   "published": null,
+   "summary": "",
+   "source": "gewinnspielchecker.de Listen",
+   "first_seen": "2026-12-26T17:39:39Z",
+   "deadline": null,
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
   {
    "title": "24 Tagesgewinne im Online-Adventskalender",
    "link": "https://gewinnspielchecker.de/gewinnspiel/24-tagesgewinne-im-online-adventskalender-843/",
@@ -5480,11 +5570,17 @@
    "summary": "",
    "source": "gewinnspielchecker.de Listen",
    "first_seen": "2026-12-21T05:36:23Z",
-   "deadline": null,
+   "deadline": "2027-02-05",
    "excluded": null,
    "dup_of": null,
    "flags": [
     "thema_konflikt"
+   ],
+   "also": [
+    {
+     "source": "4kleeblatt.de",
+     "link": "https://www.4kleeblatt.de/tv-digital-gewinnspiel-dm-gutschein-mit-paket-gewinnen/"
+    }
    ]
   },
   {

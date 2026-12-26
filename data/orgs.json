@@ -1,6 +1,74 @@
 {
- "updated": "2026-12-26T11:52:51Z",
+ "updated": "2026-12-26T17:39:39Z",
  "orgs": {
+  "schweizerkaese.de": {
+   "name": "Switzerland Cheese Marketing",
+   "seen": 5,
+   "ok": 1,
+   "raus": 2,
+   "gruende": {
+    "Kauf nötig": 1,
+    "abgelaufen": 1
+   },
+   "terms": 4,
+   "imprint": 5
+  },
+  "genussmaenner.de": {
+   "name": "Genussmänner",
+   "seen": 11,
+   "ok": 7,
+   "raus": 1,
+   "gruende": {
+    "Aufwand zu groß": 1
+   },
+   "terms": 0,
+   "imprint": 11
+  },
+  "funke.fun": {
+   "name": "9monate",
+   "seen": 125,
+   "ok": 57,
+   "raus": 4,
+   "gruende": {
+    "abgelaufen": 4,
+    "beendet": 1,
+    "Konto nötig": 1
+   },
+   "terms": 0,
+   "imprint": 125
+  },
+  "marieclaire.de": {
+   "name": "Marie Claire Deutschland",
+   "seen": 27,
+   "ok": 2,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 27
+  },
+  "moviebreak.de": {
+   "name": "Moviebreak",
+   "seen": 28,
+   "ok": 0,
+   "raus": 27,
+   "gruende": {
+    "Konto nötig": 20,
+    "abgelaufen": 8
+   },
+   "terms": 0,
+   "imprint": 28
+  },
+  "hitchecker.de": {
+   "name": "hitchecker",
+   "seen": 99,
+   "ok": 65,
+   "raus": 34,
+   "gruende": {
+    "abgelaufen": 34
+   },
+   "terms": 0,
+   "imprint": 99
+  },
   "agravis.de": {
    "name": "AGRAVIS Raiffeisen AG",
    "seen": 1,
@@ -9,17 +77,6 @@
    "gruende": {},
    "terms": 0,
    "imprint": 1
-  },
-  "hitchecker.de": {
-   "name": "hitchecker",
-   "seen": 98,
-   "ok": 64,
-   "raus": 34,
-   "gruende": {
-    "abgelaufen": 34
-   },
-   "terms": 0,
-   "imprint": 98
   },
   "kaefer-die-zeitung.de": {
    "name": null,
@@ -58,15 +115,6 @@
    "gruende": {},
    "terms": 1,
    "imprint": 1
-  },
-  "marieclaire.de": {
-   "name": "Marie Claire Deutschland",
-   "seen": 26,
-   "ok": 2,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 26
   },
   "green-lifestyle-magazin.de": {
    "name": "green Lifestyle (mit Plant-for-the-Planet)",
@@ -126,19 +174,6 @@
    "gruende": {},
    "terms": 0,
    "imprint": 0
-  },
-  "funke.fun": {
-   "name": "9monate",
-   "seen": 124,
-   "ok": 57,
-   "raus": 4,
-   "gruende": {
-    "abgelaufen": 4,
-    "beendet": 1,
-    "Konto nötig": 1
-   },
-   "terms": 0,
-   "imprint": 124
   },
   "nachhaltig-leben-magazin.de": {
    "name": "Nachhaltig Leben",
@@ -662,17 +697,6 @@
    "terms": 0,
    "imprint": 4
   },
-  "genussmaenner.de": {
-   "name": "Genussmänner",
-   "seen": 10,
-   "ok": 7,
-   "raus": 1,
-   "gruende": {
-    "Aufwand zu groß": 1
-   },
-   "terms": 0,
-   "imprint": 10
-  },
   "u2tour.de": {
    "name": null,
    "seen": 2,
@@ -786,18 +810,6 @@
    },
    "terms": 1,
    "imprint": 14
-  },
-  "moviebreak.de": {
-   "name": "Moviebreak",
-   "seen": 27,
-   "ok": 0,
-   "raus": 27,
-   "gruende": {
-    "Konto nötig": 20,
-    "abgelaufen": 8
-   },
-   "terms": 0,
-   "imprint": 27
   },
   "hallo-muenchen.de": {
    "name": "Hallo München",
@@ -11046,18 +11058,6 @@
    "gruende": {},
    "terms": 1,
    "imprint": 1
-  },
-  "schweizerkaese.de": {
-   "name": "Switzerland Cheese Marketing",
-   "seen": 4,
-   "ok": 1,
-   "raus": 2,
-   "gruende": {
-    "Kauf nötig": 1,
-    "abgelaufen": 1
-   },
-   "terms": 4,
-   "imprint": 4
   },
   "appenzeller.ch": {
    "name": "Appenzeller",
