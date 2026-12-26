@@ -1,6 +1,44 @@
 {
- "updated": "2026-12-26T01:09:34Z",
+ "updated": "2026-12-26T09:54:26Z",
  "orgs": {
+  "agravis.de": {
+   "name": "AGRAVIS Raiffeisen AG",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "hitchecker.de": {
+   "name": "hitchecker",
+   "seen": 98,
+   "ok": 64,
+   "raus": 34,
+   "gruende": {
+    "abgelaufen": 34
+   },
+   "terms": 0,
+   "imprint": 98
+  },
+  "kaefer-die-zeitung.de": {
+   "name": null,
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "einfach-sparsam.de": {
+   "name": null,
+   "seen": 23,
+   "ok": 11,
+   "raus": 0,
+   "gruende": {},
+   "terms": 14,
+   "imprint": 23
+  },
   "gq-magazin.de": {
    "name": "GQ",
    "seen": 3,
@@ -102,15 +140,6 @@
    "terms": 0,
    "imprint": 124
   },
-  "einfach-sparsam.de": {
-   "name": null,
-   "seen": 20,
-   "ok": 11,
-   "raus": 0,
-   "gruende": {},
-   "terms": 14,
-   "imprint": 20
-  },
   "nachhaltig-leben-magazin.de": {
    "name": "Nachhaltig Leben",
    "seen": 2,
@@ -130,17 +159,6 @@
    },
    "terms": 35,
    "imprint": 35
-  },
-  "hitchecker.de": {
-   "name": "hitchecker",
-   "seen": 96,
-   "ok": 62,
-   "raus": 34,
-   "gruende": {
-    "abgelaufen": 34
-   },
-   "terms": 0,
-   "imprint": 96
   },
   "liqui-moly.com": {
    "name": null,
