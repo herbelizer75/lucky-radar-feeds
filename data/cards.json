@@ -1,6 +1,6 @@
 {
 "schema": 1,
-"updated": "2026-12-26T09:54:26Z",
+"updated": "2026-12-26T11:52:51Z",
 "count": 2599,
 "urteile": {
 "ok": 1034,
@@ -144599,35 +144599,7 @@
 "mehrfach": null,
 "freq": "täglich",
 "freq_satz": "Preis Breitsamer Online-Adventskalender 2026: täglich ein Honig-Gewinn Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Kein Kauf erwähnt Newsletter nötig unklar Mehrfach teil…",
-"formular": {
-"felder": [
-"vorname",
-"nachname",
-"email",
-"text"
-],
-"pflicht": 1,
-"checkboxen": [
-{
-"text": "Für den Newsletter anmelden.",
-"pflicht": false,
-"werbung": true
-},
-{
-"text": "Ich habe die Erklärung zum Datenschutz gelesen. *",
-"pflicht": false,
-"werbung": false
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://www.breitsamer.de/online-adventskalender-2026/#wpcf7-f14820-p51745-o1",
-"aufwand": "gering"
-},
+"formular": null,
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -165356,12 +165328,12 @@
 "vorname",
 "name",
 "strasse",
+"text",
 "plz",
 "ort",
 "land",
 "email",
-"telefon",
-"text"
+"telefon"
 ],
 "pflicht": 9,
 "checkboxen": [
@@ -165945,30 +165917,19 @@
 "freq_satz": "Preis NDR Niedersachsen Adventskalender: Preise bis 200 € Wert 200 € Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Kein Kauf erwähnt Newsletter nötig nein Mehrfach teilnehm…",
 "formular": {
 "felder": [
-"vorname",
-"geburtsdatum",
-"ort",
-"telefon",
-"email",
-"antwort"
+"nachricht"
 ],
-"pflicht": 7,
-"checkboxen": [
-{
-"text": "Unsere Datenschutzerklärung, Ihre Rechte und weitere Informationen zum Datenschutz finden Sie unter",
-"pflicht": true,
-"werbung": false
-}
-],
+"pflicht": 0,
+"checkboxen": [],
 "upload": false,
-"frage": "Wen möchten Sie überraschen und warum? (Gerne nicht aus der eigenen Familie.) *",
+"frage": null,
 "optionen": [],
 "embed": null,
 "embed_url": null,
 "mailto": null,
-"action": "https://www.ndr.de/forms/submitForm",
-"form_id": "article-form",
-"aufwand": "hoch"
+"action": "https://www.ndr.de/suche",
+"form_id": "main-search",
+"aufwand": "gering"
 },
 "form_read": true,
 "lokal": false,
@@ -166327,20 +166288,19 @@
 "freq_satz": "Jede teilnahmeberechtigte Person darf nur einmal am Gewinnspiel teilnehmen.",
 "formular": {
 "felder": [
-"plz",
-"email"
+"antwort",
+"text"
 ],
-"pflicht": 2,
+"pflicht": 0,
 "checkboxen": [],
 "upload": false,
-"frage": null,
+"frage": "Party oder Tanztee?",
 "optionen": [],
 "embed": null,
 "embed_url": null,
 "mailto": null,
-"action": "https://nl.freiepresse.de/optin/optin/execute",
-"form_id": "newsletterSingleList",
-"aufwand": "gering"
+"action": "https://www.freiepresse.de/wohin/veranstaltungen/",
+"aufwand": "mittel"
 },
 "form_read": true,
 "lokal": false,
@@ -166467,7 +166427,7 @@
 "freq_satz": "Jede Person darf nur einmal am Gewinnspiel teilnehmen.",
 "formular": {
 "felder": [
-"name",
+"text",
 "vorname",
 "nachname",
 "strasse",
@@ -166581,36 +166541,7 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": {
-"felder": [
-"text",
-"anrede",
-"vorname",
-"nachname",
-"strasse",
-"plz",
-"ort",
-"telefon",
-"email",
-"land"
-],
-"pflicht": 10,
-"checkboxen": [
-{
-"text": "Ich akzeptiere die Teilnahmebedingungen und habe die Datenschutzhinweise gelesen.",
-"pflicht": true,
-"werbung": false
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://www2.moritz.de/wp-admin/admin-post.php",
-"aufwand": "hoch"
-},
+"formular": null,
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -166677,36 +166608,7 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": {
-"felder": [
-"text",
-"anrede",
-"vorname",
-"nachname",
-"strasse",
-"plz",
-"ort",
-"telefon",
-"email",
-"land"
-],
-"pflicht": 10,
-"checkboxen": [
-{
-"text": "Ich akzeptiere die Teilnahmebedingungen und habe die Datenschutzhinweise gelesen.",
-"pflicht": true,
-"werbung": false
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://www2.moritz.de/wp-admin/admin-post.php",
-"aufwand": "hoch"
-},
+"formular": null,
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -166773,36 +166675,7 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": {
-"felder": [
-"text",
-"anrede",
-"vorname",
-"nachname",
-"strasse",
-"plz",
-"ort",
-"telefon",
-"email",
-"land"
-],
-"pflicht": 10,
-"checkboxen": [
-{
-"text": "Ich akzeptiere die Teilnahmebedingungen und habe die Datenschutzhinweise gelesen.",
-"pflicht": true,
-"werbung": false
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://www2.moritz.de/wp-admin/admin-post.php",
-"aufwand": "hoch"
-},
+"formular": null,
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -167317,36 +167190,7 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": {
-"felder": [
-"vorname",
-"email",
-"strasse",
-"plz",
-"land"
-],
-"pflicht": 7,
-"checkboxen": [
-{
-"text": "Ja, ich möchte den Newsletter „Lust auf Görlitz – Ihre Reisetipps“ abonnieren (4x jährlich)",
-"pflicht": false,
-"werbung": true
-},
-{
-"text": "$(\"#gwform\").submit(function (e) { submitGW(); return false; }); function submitGW() { //e.preventDefault(); $.post(\"https://www.goerlitz.de",
-"pflicht": true,
-"werbung": false
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"form_id": "gwform",
-"aufwand": "hoch"
-},
+"formular": null,
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -168517,7 +168361,7 @@
 "page_title": "Adventskalender 2026 | RENNSTEIG Werkzeuge",
 "prize": "4 Werkzeugpakete an den Adventsonntagen",
 "cat": "Haus & Garten",
-"value": 2000,
+"value": null,
 "count": null,
 "about": null,
 "ort": null,
@@ -168541,19 +168385,29 @@
 "freq_satz": "Preis RENNSTEIG Adventskalender 2026 (Adventsonntage): 1 von 4 Werkzeugpaketen, Gesamtwert über 2.000 € Wert Geschätzter Wert: 500 € Teilnahme aus Deutschland ja · Österreich ja · Schweiz ja So machst du mit Formular Ka…",
 "formular": {
 "felder": [
-"text"
+"email"
 ],
-"pflicht": 1,
-"checkboxen": [],
+"pflicht": 5,
+"checkboxen": [
+{
+"text": "Ich bin damit einverstanden, dass meine mitgeteilten Daten gespeichert und zur Bearbeitung meiner Anfrage und Kontaktaufnahme telefonisch od",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "Ja, ich möchte künftig den Newsletter der Rennsteig Werkzeuge GmbH mit Informationen zu Produkten, Aktionen und Angeboten per E-Mail erhalte",
+"pflicht": false,
+"werbung": true
+}
+],
 "upload": false,
 "frage": null,
 "optionen": [],
 "embed": null,
 "embed_url": null,
 "mailto": null,
-"action": "https://www.rennsteig.com/suche/results.html",
-"form_id": "tx_indexedsearch",
-"aufwand": "gering"
+"action": "https://www.rennsteig.com/adventskalender.html?tx_powermail_pi1%5Baction%5D=checkCreate&tx_powermail_pi1%5Bcontroller%5D=Form&cHash=757b10e610b0c841f7f1093882f3235f#c4079",
+"aufwand": "mittel"
 },
 "form_read": true,
 "lokal": false,
