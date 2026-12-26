@@ -1,13 +1,523 @@
 {
 "schema": 1,
-"updated": "2026-12-25T18:42:17Z",
-"count": 2590,
+"updated": "2026-12-26T01:09:34Z",
+"count": 2592,
 "urteile": {
-"unklar": 310,
-"ok": 1033,
-"raus": 1247
+"ok": 1027,
+"unklar": 304,
+"raus": 1261
 },
 "cards": [
+{
+"link": "https://www.gewinnspielwelt.de/gewinnspiel/samsung-galaxy-z-fold8-im-wert-von-1-999-e-gewinnen/",
+"source": "gewinnspielwelt.de",
+"first_seen": "2026-12-26T01:09:34Z",
+"title": "Samsung Galaxy Z Fold8 im Wert von 1.999 € gewinnen",
+"summary": "Beim aktuellen GQ Gewinnspiel hast du die Chance, ein Samsung Galaxy Z Fold8 im Wert von 1.999 Euro zu gewinnen. Das faltbare Premium-Smartphone kombiniert moderne Technik mit einem großzügigen Display und vielseitigen…",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.gq-magazin.de/artikel/adventskalender-2026-tuerchen06",
+"terms_url": null,
+"domain": "gq-magazin.de",
+"page_title": "Gewinnen Sie das Samsung Galaxy Z Fold8! | GQ Germany",
+"prize": "Samsung Galaxy Z Fold8 im Wert von 1.999 €",
+"cat": "Technik & Elektronik",
+"value": 1999,
+"count": null,
+"about": "Beim aktuellen GQ Gewinnspiel hast du die Chance, ein Samsung Galaxy Z Fold8 im Wert von 1.999 Euro zu gewinnen. Das faltbare Premium-Smartphone kombiniert moderne Technik mit einem großzügigen Display und vielseitigen…",
+"ort": null,
+"deadline": "2027-01-06",
+"method": null,
+"minAge": null,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "einmalig",
+"freq_satz": "Pro Person wird nur eine Teilnahme berücksichtigt.",
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Der Teilnahmeschluss ist der 06.01.2027. *Pflichtfelder zur Teilnahme."
+],
+"read": [
+"https://www.gewinnspielwelt.de/gewinnspiel/samsung-galaxy-z-fold8-im-wert-von-1-999-e-gewinnen/",
+"https://www.gq-magazin.de/artikel/adventskalender-2026-tuerchen06"
+],
+"errors": [],
+"checked": "2026-12-26T01:10Z",
+"org_memory": {
+"gesehen": 3,
+"ok": 1,
+"raus": 1
+}
+},
+{
+"link": "https://www.gewinnspielwelt.de/gewinnspiel/citti-markt-gewinnspiel/",
+"source": "gewinnspielwelt.de",
+"first_seen": "2026-12-26T01:09:34Z",
+"title": "CITTI Markt Gewinnspiel – 22 Tickets und tolle Wundertüten gewinnen",
+"summary": "Beim aktuellen CITTI Markt Gewinnspiel kannst du wieder attraktive Preise gewinnen. Neben Eintrittskarten für spannende Veranstaltungen werden außerdem monatlich prall gefüllte Wundertüten verlost. Wähle einfach dein ge…",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://cittimarkt.de/gewinnspiele",
+"terms_url": "https://cittimarkt.de/gewinnspielteilnahmebedingungen",
+"domain": "cittimarkt.de",
+"page_title": "Gewinnspiele | CITTI Markt",
+"prize": "CITTI Markt Gewinnspiel – 22 Tickets und tolle Wundertüten",
+"cat": "Reisen, Urlaub & Hotel",
+"value": null,
+"count": 22,
+"about": "Beim aktuellen CITTI Markt Gewinnspiel kannst du wieder attraktive Preise gewinnen. Neben Eintrittskarten für spannende Veranstaltungen werden außerdem monatlich prall gefüllte Wundertüten verlost. Wähle einfach dein ge…",
+"ort": null,
+"deadline": "2027-02-12",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "ja",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"text",
+"anrede",
+"vorname",
+"nachname",
+"strasse",
+"email",
+"telefon",
+"nachricht"
+],
+"pflicht": 6,
+"checkboxen": [
+{
+"text": "Ja, ich möchte mit dem CITTI Markt Newsletter über die neusten Aktionen und Angebote informiert werden.",
+"pflicht": false,
+"werbung": true
+},
+{
+"text": "Jetzt absenden",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://cittimarkt.de/gewinnspiele?formular=abgeschickt",
+"aufwand": "mittel"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss: 16.01.2027. » Romance the Show: 2 × 2 Logenkarten für die Vorstellung am 12.02.2027 in Grömitz."
+],
+"read": [
+"https://www.gewinnspielwelt.de/gewinnspiel/citti-markt-gewinnspiel/",
+"https://cittimarkt.de/gewinnspiele",
+"https://cittimarkt.de/gewinnspielteilnahmebedingungen"
+],
+"errors": [],
+"checked": "2026-12-26T01:10Z",
+"org_memory": {
+"gesehen": 1,
+"ok": 0,
+"raus": 0
+}
+},
+{
+"link": "https://www.4kleeblatt.de/marie-claire-gewinnspiel-lamy-kugelschreiber-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-26T01:09:34Z",
+"title": "Marie Claire Gewinnspiel: LAMY pico Kugelschreiber mit Lederetui gewinnen",
+"summary": "Teilnahmeschluss 10.01.2027 · 1 × LAMY pico mit Lederetui.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://marieclaire.de/fashion/accessories/lamy-pico-chrome-gewinnen/",
+"terms_url": null,
+"domain": "marieclaire.de",
+"page_title": "LAMY pico chrome mit Lederetui gewinnen",
+"prize": "LAMY pico Kugelschreiber mit Lederetui – 1 × LAMY pico mit Lederetui",
+"cat": "Familienerlebnisse",
+"value": null,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-01-10",
+"method": "webformular",
+"minAge": 18,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"text",
+"vorname",
+"nachname",
+"email"
+],
+"pflicht": 5,
+"checkboxen": [
+{
+"text": "Ich habe die Allgemeinen Bedingungen und AGB gelesen und stimme zu.",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "Am Gewinnspiel dürfen nur volljährige Nutzerinnen mit Postadresse in D/AT/CH teilnehmen. Eine Barauszahlung ist nicht möglich. Die Gewinner ",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://marieclaire.de/wp-json/mc/v1/gewinnspiel",
+"aufwand": "mittel"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Das Marie Claire-Gewinnspiel läuft vom 25. Dezember 2026 bis 10. Januar 2027."
+],
+"read": [
+"https://www.4kleeblatt.de/marie-claire-gewinnspiel-lamy-kugelschreiber-gewinnen/",
+"https://marieclaire.de/fashion/accessories/lamy-pico-chrome-gewinnen/"
+],
+"errors": [],
+"checked": "2026-12-26T01:10Z",
+"org_memory": {
+"gesehen": 26,
+"ok": 2,
+"raus": 0
+}
+},
+{
+"link": "https://www.4kleeblatt.de/green-lifestyle-gewinnspiel-winterpaket-mit-muetze-schal/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-26T01:09:34Z",
+"title": "green Lifestyle Gewinnspiel: Winterpaket mit Mütze, Schal und Gutschein gewinnen",
+"summary": "Teilnahmeschluss 26.12.2026 · 1 × Winterpaket (rund 100 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://green-lifestyle-magazin.de/adventskalender-2026-tuer-21/",
+"terms_url": null,
+"domain": "green-lifestyle-magazin.de",
+"page_title": "Adventskalender 2026: Tür 21 - green Lifestyle Magazin",
+"prize": "Winterpaket mit Mütze, Schal und Gutschein – 1 × Winterpaket (rund 100 €)",
+"cat": "Einkaufsgutscheine",
+"value": 100,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2026-12-26",
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Die Teilnahme ist vom 21.12.2026 bis 26.12.2026 möglich."
+],
+"read": [
+"https://www.4kleeblatt.de/green-lifestyle-gewinnspiel-winterpaket-mit-muetze-schal/",
+"https://green-lifestyle-magazin.de/adventskalender-2026-tuer-21/"
+],
+"errors": [
+"Bedingungen: kein HTML (application/pdf)"
+],
+"checked": "2026-12-26T01:10Z",
+"org_memory": {
+"gesehen": 16,
+"ok": 2,
+"raus": 8
+}
+},
+{
+"link": "https://www.4kleeblatt.de/green-lifestyle-gewinnspiel-magazin-jahresabo-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-26T01:09:34Z",
+"title": "green Lifestyle Gewinnspiel: Jahresabo des Magazins green Lifestyle gewinnen",
+"summary": "Teilnahmeschluss 27.12.2026 · 3 × Jahresabo (je 30 €).",
+"also": [],
+"flags": [],
+"topic_drop": "Romane, Krimis & Sachbücher",
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://green-lifestyle-magazin.de/adventskalender-2026-tuer-22/",
+"terms_url": null,
+"domain": "green-lifestyle-magazin.de",
+"page_title": "Adventskalender 2026: Tür 22 - green Lifestyle Magazin",
+"prize": "Jahresabo des Magazins green Lifestyle – 3 × Jahresabo (je 30 €)",
+"cat": "Familienerlebnisse",
+"value": 30,
+"count": 3,
+"about": null,
+"ort": null,
+"deadline": "2026-12-27",
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Die Teilnahme ist vom 22.12.2026 bis 27.12.2026 möglich."
+],
+"read": [
+"https://www.4kleeblatt.de/green-lifestyle-gewinnspiel-magazin-jahresabo-gewinnen/",
+"https://green-lifestyle-magazin.de/adventskalender-2026-tuer-22/"
+],
+"errors": [
+"Bedingungen: kein HTML (application/pdf)"
+],
+"checked": "2026-12-26T01:10Z",
+"org_memory": {
+"gesehen": 16,
+"ok": 2,
+"raus": 8
+}
+},
+{
+"link": "https://www.4kleeblatt.de/green-lifestyle-gewinnspiel-250-euro-hotelgutschein-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-26T01:09:34Z",
+"title": "green Lifestyle Gewinnspiel: Gutschein der BIO HOTELS über 250 Euro gewinnen",
+"summary": "Teilnahmeschluss 28.12.2026 · 1 × BIO-HOTELS-Gutschein (250 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://green-lifestyle-magazin.de/adventskalender-2026-tuer-23/",
+"terms_url": null,
+"domain": "green-lifestyle-magazin.de",
+"page_title": "Adventskalender 2026: Tür 23 - green Lifestyle Magazin",
+"prize": "Gutschein der BIO HOTELS über 250 Euro – 1 × BIO-HOTELS-Gutschein (250 €)",
+"cat": "Reisen, Urlaub & Hotel",
+"value": 250,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2026-12-28",
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Die Teilnahme ist vom 23.12.2026 bis 28.12.2026 möglich."
+],
+"read": [
+"https://www.4kleeblatt.de/green-lifestyle-gewinnspiel-250-euro-hotelgutschein-gewinnen/",
+"https://green-lifestyle-magazin.de/adventskalender-2026-tuer-23/"
+],
+"errors": [
+"Bedingungen: kein HTML (application/pdf)"
+],
+"checked": "2026-12-26T01:10Z",
+"org_memory": {
+"gesehen": 16,
+"ok": 2,
+"raus": 8
+}
+},
+{
+"link": "https://www.4kleeblatt.de/green-lifestyle-gewinnspiel-spa-kurzurlaub-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-26T01:09:34Z",
+"title": "green Lifestyle Gewinnspiel: Zwei Nächte in der Seezeitlodge Hotel & Spa gewinnen",
+"summary": "Teilnahmeschluss 29.12.2026 · 1 × 2 Nächte für 2 Personen (1.500 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://green-lifestyle-magazin.de/adventskalender-2026-tuer-24/",
+"terms_url": null,
+"domain": "green-lifestyle-magazin.de",
+"page_title": "Adventskalender 2026: Tür 24 - green Lifestyle Magazin",
+"prize": "Zwei Nächte in der Seezeitlodge Hotel & Spa – 1 × 2 Nächte für 2 Personen (1.500 €)",
+"cat": "Reisen, Urlaub & Hotel",
+"value": 1500,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2026-12-29",
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Die Teilnahme ist vom 24.12.2026 bis 29.12.2026 möglich."
+],
+"read": [
+"https://www.4kleeblatt.de/green-lifestyle-gewinnspiel-spa-kurzurlaub-gewinnen/",
+"https://green-lifestyle-magazin.de/adventskalender-2026-tuer-24/"
+],
+"errors": [
+"Bedingungen: kein HTML (application/pdf)"
+],
+"checked": "2026-12-26T01:10Z",
+"org_memory": {
+"gesehen": 16,
+"ok": 2,
+"raus": 8
+}
+},
 {
 "link": "https://www.4kleeblatt.de/tv-movie-gewinnspiel-kitchenaid-gewinnen/",
 "source": "4kleeblatt.de",
@@ -1348,8 +1858,8 @@
 "checked": "2026-12-25T12:33Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -1911,8 +2421,8 @@
 "checked": "2026-12-25T10:28Z",
 "org_memory": {
 "gesehen": 3,
-"ok": 3,
-"raus": 0
+"ok": 2,
+"raus": 1
 }
 },
 {
@@ -2125,8 +2635,8 @@
 "errors": [],
 "checked": "2026-12-25T10:28Z",
 "org_memory": {
-"gesehen": 2,
-"ok": 2,
+"gesehen": 1,
+"ok": 1,
 "raus": 0
 }
 },
@@ -3095,8 +3605,10 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "ok",
-"why": [],
+"verdict": "raus",
+"why": [
+"abgelaufen"
+],
 "warn": [],
 "schwach": false,
 "org": "hitchecker",
@@ -3166,8 +3678,8 @@
 "checked": "2026-12-25T10:29Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -3179,8 +3691,10 @@
 "also": [],
 "flags": [],
 "topic_drop": "DVD, Blu-ray & Serien",
-"verdict": "ok",
-"why": [],
+"verdict": "raus",
+"why": [
+"abgelaufen"
+],
 "warn": [],
 "schwach": false,
 "org": "hitchecker",
@@ -3251,8 +3765,8 @@
 "checked": "2026-12-25T10:29Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -3402,8 +3916,8 @@
 "checked": "2026-12-25T10:29Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -3487,8 +4001,8 @@
 "checked": "2026-12-25T10:29Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -4043,8 +4557,8 @@
 "checked": "2026-12-25T10:29Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -6548,7 +7062,7 @@
 ],
 "checked": "2026-12-25T01:19Z",
 "org_memory": {
-"gesehen": 12,
+"gesehen": 16,
 "ok": 2,
 "raus": 8
 }
@@ -8150,7 +8664,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 2,
 "raus": 0
 }
@@ -8242,7 +8756,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 2,
 "raus": 0
 }
@@ -8334,7 +8848,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 2,
 "raus": 0
 }
@@ -10144,68 +10658,6 @@
 }
 },
 {
-"link": "https://www.4kleeblatt.de/in-muenchen-gewinnspiel-hellabrunn-jahreskarte-gewinnen/",
-"source": "4kleeblatt.de",
-"first_seen": "2026-12-24T11:11:30Z",
-"title": "in München Gewinnspiel: Erdmännchen-Patenschaft und Hellabrunn-Jahreskarte gewinnen",
-"summary": "Teilnahmeschluss 25.12.2026 · 1 × Patenschaft und Jahreskarte (320 €).",
-"also": [],
-"flags": [],
-"topic_drop": null,
-"verdict": "unklar",
-"why": [
-"Veranstalterseite nicht gelesen",
-"Teilnahme aus Deutschland nicht belegt",
-"Kostenfreiheit nicht belegt"
-],
-"warn": [],
-"schwach": false,
-"org": null,
-"org_url": null,
-"terms_url": null,
-"domain": null,
-"page_title": null,
-"prize": "Erdmännchen-Patenschaft und Hellabrunn-Jahreskarte – 1 × Patenschaft und Jahreskarte (320 €)",
-"cat": "Familienerlebnisse",
-"value": 320,
-"count": 1,
-"about": null,
-"ort": null,
-"deadline": "2026-12-25",
-"method": null,
-"minAge": null,
-"de": "unbekannt",
-"kauf": "unbekannt",
-"news": "unbekannt",
-"konto": "unbekannt",
-"captcha": "unbekannt",
-"checks": {
-"imprint": false,
-"privacy": false,
-"https": false,
-"terms": false
-},
-"ampel": null,
-"mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": null,
-"form_read": true,
-"lokal": false,
-"link_hinweis": null,
-"belege": [
-"Frist: Teilnahmeschluss 25.12.2026 · 1 × Patenschaft und Jahreskarte (320 €)."
-],
-"read": [
-"https://www.4kleeblatt.de/in-muenchen-gewinnspiel-hellabrunn-jahreskarte-gewinnen/"
-],
-"errors": [
-"Aktion: HTTP 403"
-],
-"checked": "2026-12-24T11:12Z",
-"org_memory": null
-},
-{
 "link": "https://www.4kleeblatt.de/in-muenchen-gewinnspiel-hotelaufenthalt-gewinnen/",
 "source": "4kleeblatt.de",
 "first_seen": "2026-12-24T11:11:30Z",
@@ -10266,79 +10718,6 @@
 ],
 "checked": "2026-12-24T11:12Z",
 "org_memory": null
-},
-{
-"link": "https://www.4kleeblatt.de/gipfelfieber-gewinnspiel-ski-und-wandersocken-gewinnen/",
-"source": "4kleeblatt.de",
-"first_seen": "2026-12-24T11:11:30Z",
-"title": "Gipfelfieber Gewinnspiel: Skistrümpfe und Wandersocken von Hirsch Natur gewinnen",
-"summary": "Teilnahmeschluss 25.12.2026 · 1 × Skistrümpfe und Wandersocken.",
-"also": [],
-"flags": [],
-"topic_drop": null,
-"verdict": "ok",
-"why": [],
-"warn": [],
-"schwach": false,
-"org": null,
-"org_url": "https://gipfelfieber.com/outdoor-adventskalender-2026-21/",
-"terms_url": "https://gipfelfieber.com/outdoor-adventskalender-teilnahmebedingungen/",
-"domain": "gipfelfieber.com",
-"page_title": "Outdoor Adventskalender 2026: Wollsocken von Hirsch Natur",
-"prize": "Skistrümpfe und Wandersocken von Hirsch Natur – 1 × Skistrümpfe und Wandersocken",
-"cat": "Familienerlebnisse",
-"value": null,
-"count": 1,
-"about": null,
-"ort": null,
-"deadline": "2026-12-25",
-"method": "webformular",
-"minAge": null,
-"de": "ja",
-"kauf": "nein",
-"news": "unbekannt",
-"konto": "unbekannt",
-"captcha": "unbekannt",
-"checks": {
-"imprint": false,
-"privacy": true,
-"https": true,
-"terms": true
-},
-"ampel": null,
-"mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": {
-"felder": [],
-"pflicht": 0,
-"checkboxen": [],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": "andreas@gipfelfieber.com",
-"aufwand": "gering"
-},
-"form_read": true,
-"lokal": false,
-"link_hinweis": null,
-"belege": [
-"Frist: Teilnahmeschluss ist am 25.12.2026, 23:59 Uhr."
-],
-"read": [
-"https://www.4kleeblatt.de/gipfelfieber-gewinnspiel-ski-und-wandersocken-gewinnen/",
-"https://gipfelfieber.com/outdoor-adventskalender-2026-21/",
-"https://gipfelfieber.com/outdoor-adventskalender-teilnahmebedingungen/"
-],
-"errors": [],
-"checked": "2026-12-24T11:12Z",
-"org_memory": {
-"gesehen": 5,
-"ok": 4,
-"raus": 1
-}
 },
 {
 "link": "https://www.4kleeblatt.de/gipfelfieber-gewinnspiel-skipaesse-mit-fruehstueck-gewinnen/",
@@ -10410,8 +10789,8 @@
 "errors": [],
 "checked": "2026-12-24T11:12Z",
 "org_memory": {
-"gesehen": 5,
-"ok": 4,
+"gesehen": 4,
+"ok": 3,
 "raus": 1
 }
 },
@@ -10483,8 +10862,8 @@
 "errors": [],
 "checked": "2026-12-24T11:12Z",
 "org_memory": {
-"gesehen": 5,
-"ok": 4,
+"gesehen": 4,
+"ok": 3,
 "raus": 1
 }
 },
@@ -10556,8 +10935,8 @@
 "errors": [],
 "checked": "2026-12-24T11:12Z",
 "org_memory": {
-"gesehen": 5,
-"ok": 4,
+"gesehen": 4,
+"ok": 3,
 "raus": 1
 }
 },
@@ -13521,8 +13900,8 @@
 "checked": "2026-12-24T09:59Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -13603,8 +13982,8 @@
 "checked": "2026-12-24T09:59Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -14060,8 +14439,8 @@
 "checked": "2026-12-24T09:59Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -19342,8 +19721,8 @@
 "checked": "2026-12-23T06:01Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -19425,8 +19804,8 @@
 "checked": "2026-12-23T06:01Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -19741,8 +20120,8 @@
 "checked": "2026-12-23T06:01Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -19824,8 +20203,8 @@
 "checked": "2026-12-23T06:01Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -19907,8 +20286,8 @@
 "checked": "2026-12-23T06:01Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -20442,8 +20821,8 @@
 "checked": "2026-12-23T06:01Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -20527,8 +20906,8 @@
 "checked": "2026-12-23T06:01Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -20612,8 +20991,8 @@
 "checked": "2026-12-23T06:01Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -20772,7 +21151,7 @@
 "org_memory": {
 "gesehen": 4,
 "ok": 0,
-"raus": 1
+"raus": 2
 }
 },
 {
@@ -20971,9 +21350,9 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "unklar",
+"verdict": "raus",
 "why": [
-"Hinweise prüfen"
+"abgelaufen"
 ],
 "warn": [
 "Newsletter/Werbeeinwilligung evtl. Pflicht"
@@ -21024,7 +21403,7 @@
 "org_memory": {
 "gesehen": 3,
 "ok": 0,
-"raus": 2
+"raus": 3
 }
 },
 {
@@ -22959,7 +23338,7 @@
 "errors": [],
 "checked": "2026-12-21T22:39Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 2,
 "raus": 0
 }
@@ -24077,195 +24456,6 @@
 "org_memory": null
 },
 {
-"link": "https://gewinnspielchecker.de/gewinnspiel/2x-dvd-resident-evil-7390/",
-"source": "gewinnspielchecker.de",
-"first_seen": "2026-12-21T05:36:23Z",
-"title": "2x je eine DVD RESIDENT EVIL (Entertainment Base)",
-"summary": "2x je eine DVD RESIDENT EVIL (Entertainment Base). Von Entertainment Base, Teilnahme bis 25.12.. Kein Kauf nötig.",
-"also": [],
-"flags": [],
-"topic_drop": "DVD, Blu-ray & Serien",
-"verdict": "ok",
-"why": [],
-"warn": [],
-"schwach": false,
-"org": "Entertainment Base",
-"org_url": "https://www.entertainment-base.de/2026/12/18/gewinnt-2x-je-eine-dvd-von-resident-evil/",
-"terms_url": null,
-"domain": "entertainment-base.de",
-"page_title": "Gewinnt 2x je eine DVD von RESIDENT EVIL – ENTERTAINMENT BASE – Life & Style Magazine",
-"prize": "2x DVD RESIDENT EVIL",
-"cat": "Bücher & Medien",
-"value": null,
-"count": 2,
-"about": null,
-"ort": null,
-"deadline": "2026-12-25",
-"method": "webformular",
-"minAge": null,
-"de": "ja",
-"kauf": "nein",
-"news": "nein",
-"konto": "nein",
-"captcha": "unbekannt",
-"checks": {
-"imprint": true,
-"privacy": true,
-"https": true,
-"terms": false
-},
-"ampel": "Grün",
-"mehrfach": null,
-"freq": "einmalig",
-"freq_satz": "Preis 2x je eine DVD RESIDENT EVIL (Entertainment Base) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig nein Konto nötig nein Mehrfach te…",
-"formular": {
-"felder": [
-"vorname",
-"nachname",
-"email",
-"strasse",
-"plz",
-"text"
-],
-"pflicht": 7,
-"checkboxen": [
-{
-"text": "Ich habe die Datenschutzerklärung gelesen und stimme der Verarbeitung meiner persönlichen Daten zu.",
-"pflicht": true,
-"werbung": false
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://www.entertainment-base.de/2026/12/18/gewinnt-2x-je-eine-dvd-von-resident-evil/",
-"form_id": "wpforms-form-120356",
-"aufwand": "hoch"
-},
-"form_read": true,
-"lokal": false,
-"link_hinweis": null,
-"belege": [
-"Verzeichnis: Adressangaben werden nicht an Dritte weitergegeben.",
-"Frist: Einsendeschluss ist der 25.12.2026 | Der Rechtsweg ist ausgeschlossen."
-],
-"read": [
-"https://gewinnspielchecker.de/gewinnspiel/2x-dvd-resident-evil-7390/",
-"https://www.entertainment-base.de/2026/12/18/gewinnt-2x-je-eine-dvd-von-resident-evil/"
-],
-"errors": [],
-"checked": "2026-12-21T05:38Z",
-"org_memory": {
-"gesehen": 2,
-"ok": 2,
-"raus": 0
-}
-},
-{
-"link": "https://gewinnspielchecker.de/gewinnspiel/1x-dvd-steckerlfischfiasko-7391/",
-"source": "gewinnspielchecker.de",
-"first_seen": "2026-12-21T05:36:23Z",
-"title": "1x DVD „Steckerlfischfiasko“ (Daily-Media.net)",
-"summary": "1x DVD „Steckerlfischfiasko“ (Daily-Media.net). Von Daily-Media.net, Teilnahme bis 25.12.. Kein Kauf nötig.",
-"also": [],
-"flags": [],
-"topic_drop": "DVD, Blu-ray & Serien",
-"verdict": "raus",
-"why": [
-"Social Media"
-],
-"warn": [],
-"schwach": false,
-"org": "Daily-Media.net",
-"org_url": "https://www.daily-media.net/gewinnspiele/gewinnspiel-steckerlfischfiasko-dvd",
-"terms_url": null,
-"domain": "daily-media.net",
-"page_title": "Gewinnspiel: Wir verlosen „Steckerlfischfiasko“ auf DVD",
-"prize": "1x DVD Steckerlfischfiasko",
-"cat": "Bücher & Medien",
-"value": null,
-"count": 1,
-"about": "1x DVD „Steckerlfischfiasko“ (Daily-Media.net). Von Daily-Media.net, Teilnahme bis 25.12.. Kein Kauf nötig.",
-"ort": null,
-"deadline": "2026-12-25",
-"method": "webformular",
-"minAge": 18,
-"de": "ja",
-"kauf": "nein",
-"news": "nein",
-"konto": "nein",
-"captcha": "unbekannt",
-"checks": {
-"imprint": true,
-"privacy": true,
-"https": true,
-"terms": false
-},
-"ampel": "Gelb",
-"mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": {
-"felder": [
-"vorname",
-"nachname",
-"strasse",
-"plz",
-"ort",
-"email",
-"text"
-],
-"pflicht": 11,
-"checkboxen": [
-{
-"text": "Ich folge Daily-Media auf Instagram. *",
-"pflicht": true,
-"werbung": false
-},
-{
-"text": "Ich folge Daily-Media auf Facebook. *",
-"pflicht": true,
-"werbung": false
-},
-{
-"text": "Ich habe die Teilnahmebedingungen und die Datenschutzerklärung gelesen und akzeptiere diese. *",
-"pflicht": true,
-"werbung": false
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://www.daily-media.net/gewinnspiele/gewinnspiel-steckerlfischfiasko-dvd#contest-heading",
-"aufwand": "hoch"
-},
-"form_read": true,
-"lokal": false,
-"link_hinweis": null,
-"belege": [
-"Verzeichnis: Eine Weitergabe personenbezogener Daten an Dritte erfolgt nicht, sofern dies nicht zur Abwicklung des Gewinns erforderlich ist oder eine gesetzliche Verpflichtung besteht.",
-"social (Aktionsseite): Ich folge Daily-Media auf Instagram. * Facebook-Benutzername * Daily-Media auf Facebook öffnen .",
-"Frist: Teilnahmeschluss: 25.12.2026."
-],
-"read": [
-"https://gewinnspielchecker.de/gewinnspiel/1x-dvd-steckerlfischfiasko-7391/",
-"https://www.daily-media.net/gewinnspiele/gewinnspiel-steckerlfischfiasko-dvd"
-],
-"errors": [],
-"checked": "2026-12-21T05:38Z",
-"org_memory": {
-"gesehen": 2,
-"ok": 1,
-"raus": 1
-}
-},
-{
 "link": "https://gewinnspielchecker.de/gewinnspiel/drk-weihnachts-rubbellos-e-scooter-u-a-7383/",
 "source": "gewinnspielchecker.de",
 "first_seen": "2026-12-21T05:36:23Z",
@@ -24579,8 +24769,8 @@
 "checked": "2026-12-21T05:38Z",
 "org_memory": {
 "gesehen": 3,
-"ok": 3,
-"raus": 0
+"ok": 2,
+"raus": 1
 }
 },
 {
@@ -30212,8 +30402,8 @@
 "checked": "2026-12-21T05:42Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -32548,8 +32738,8 @@
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -33220,7 +33410,7 @@
 "errors": [],
 "checked": "2026-12-20T21:35Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 2,
 "raus": 0
 }
@@ -35983,8 +36173,8 @@
 "checked": "2026-12-20T11:07Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -36153,8 +36343,8 @@
 "checked": "2026-12-20T11:07Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -36240,8 +36430,8 @@
 "checked": "2026-12-20T11:07Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -36324,8 +36514,8 @@
 "checked": "2026-12-20T11:07Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -36409,8 +36599,8 @@
 "checked": "2026-12-20T11:07Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -36496,8 +36686,8 @@
 "checked": "2026-12-20T11:07Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -36581,8 +36771,8 @@
 "checked": "2026-12-20T11:07Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -36743,8 +36933,8 @@
 "checked": "2026-12-20T11:07Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -37001,8 +37191,8 @@
 "checked": "2026-12-20T11:08Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -39174,7 +39364,7 @@
 ],
 "checked": "2026-12-19T19:07Z",
 "org_memory": {
-"gesehen": 12,
+"gesehen": 16,
 "ok": 2,
 "raus": 8
 }
@@ -39238,7 +39428,7 @@
 ],
 "checked": "2026-12-19T19:07Z",
 "org_memory": {
-"gesehen": 12,
+"gesehen": 16,
 "ok": 2,
 "raus": 8
 }
@@ -39302,7 +39492,7 @@
 ],
 "checked": "2026-12-19T19:07Z",
 "org_memory": {
-"gesehen": 12,
+"gesehen": 16,
 "ok": 2,
 "raus": 8
 }
@@ -39366,7 +39556,7 @@
 ],
 "checked": "2026-12-19T19:07Z",
 "org_memory": {
-"gesehen": 12,
+"gesehen": 16,
 "ok": 2,
 "raus": 8
 }
@@ -39457,7 +39647,7 @@
 "errors": [],
 "checked": "2026-12-19T15:01Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 2,
 "raus": 0
 }
@@ -40729,8 +40919,10 @@
 "also": [],
 "flags": [],
 "topic_drop": "Spielzeug, LEGO & Fanpakete",
-"verdict": "ok",
-"why": [],
+"verdict": "raus",
+"why": [
+"abgelaufen"
+],
 "warn": [],
 "schwach": false,
 "org": "queer.de",
@@ -40790,8 +40982,8 @@
 "checked": "2026-12-19T09:14Z",
 "org_memory": {
 "gesehen": 3,
-"ok": 3,
-"raus": 0
+"ok": 2,
+"raus": 1
 }
 },
 {
@@ -40803,9 +40995,9 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "unklar",
+"verdict": "raus",
 "why": [
-"Veranstalterseite nicht gelesen"
+"abgelaufen"
 ],
 "warn": [],
 "schwach": false,
@@ -46322,7 +46514,7 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 2,
 "raus": 0
 }
@@ -46413,7 +46605,7 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 2,
 "raus": 0
 }
@@ -46504,7 +46696,7 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 2,
 "raus": 0
 }
@@ -46595,7 +46787,7 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 2,
 "raus": 0
 }
@@ -46690,7 +46882,7 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 2,
 "raus": 0
 }
@@ -46785,7 +46977,7 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 2,
 "raus": 0
 }
@@ -46945,8 +47137,8 @@
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -47029,8 +47221,8 @@
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -47113,8 +47305,8 @@
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -47620,8 +47812,8 @@
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -48403,8 +48595,8 @@
 "checked": "2026-12-18T19:47Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -48489,8 +48681,8 @@
 "checked": "2026-12-18T19:47Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -48662,8 +48854,8 @@
 "checked": "2026-12-18T19:47Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -48746,8 +48938,8 @@
 "checked": "2026-12-18T19:47Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -48830,8 +49022,8 @@
 "checked": "2026-12-18T19:47Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -49070,8 +49262,8 @@
 "checked": "2026-12-18T19:47Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -49153,8 +49345,8 @@
 "checked": "2026-12-18T19:47Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -49237,8 +49429,8 @@
 "checked": "2026-12-18T19:48Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -49380,8 +49572,8 @@
 "checked": "2026-12-18T19:48Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -49463,8 +49655,8 @@
 "checked": "2026-12-18T19:48Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -49547,8 +49739,8 @@
 "checked": "2026-12-18T19:48Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -49631,8 +49823,8 @@
 "checked": "2026-12-18T19:48Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -49715,8 +49907,8 @@
 "checked": "2026-12-18T19:48Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -49799,8 +49991,8 @@
 "checked": "2026-12-18T19:48Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -49882,8 +50074,8 @@
 "checked": "2026-12-18T19:48Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -58488,7 +58680,7 @@
 "errors": [],
 "checked": "2026-12-18T19:55Z",
 "org_memory": {
-"gesehen": 12,
+"gesehen": 16,
 "ok": 2,
 "raus": 8
 }
@@ -58552,7 +58744,7 @@
 ],
 "checked": "2026-12-18T19:55Z",
 "org_memory": {
-"gesehen": 12,
+"gesehen": 16,
 "ok": 2,
 "raus": 8
 }
@@ -58616,7 +58808,7 @@
 ],
 "checked": "2026-12-18T19:55Z",
 "org_memory": {
-"gesehen": 12,
+"gesehen": 16,
 "ok": 2,
 "raus": 8
 }
@@ -58680,7 +58872,7 @@
 ],
 "checked": "2026-12-18T19:55Z",
 "org_memory": {
-"gesehen": 12,
+"gesehen": 16,
 "ok": 2,
 "raus": 8
 }
@@ -59336,7 +59528,7 @@
 "errors": [],
 "checked": "2026-12-18T12:43Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 2,
 "raus": 0
 }
@@ -61597,8 +61789,8 @@
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -62248,8 +62440,8 @@
 "checked": "2026-12-18T12:45Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -62335,8 +62527,8 @@
 "checked": "2026-12-18T12:45Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -62421,8 +62613,8 @@
 "checked": "2026-12-18T12:45Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -62506,8 +62698,8 @@
 "checked": "2026-12-18T12:45Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -64276,7 +64468,7 @@
 ],
 "checked": "2026-12-18T12:46Z",
 "org_memory": {
-"gesehen": 12,
+"gesehen": 16,
 "ok": 2,
 "raus": 8
 }
@@ -65237,8 +65429,8 @@
 "checked": "2026-12-18T12:47Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -66238,8 +66430,8 @@
 "checked": "2026-12-18T12:48Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -68286,7 +68478,7 @@
 "org_memory": {
 "gesehen": 4,
 "ok": 0,
-"raus": 1
+"raus": 2
 }
 },
 {
@@ -70713,7 +70905,7 @@
 "errors": [],
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 2,
 "raus": 0
 }
@@ -70889,8 +71081,8 @@
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -70975,8 +71167,8 @@
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -71060,8 +71252,8 @@
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -71145,8 +71337,8 @@
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -71231,8 +71423,8 @@
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -71413,8 +71605,8 @@
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -71499,8 +71691,8 @@
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -71585,8 +71777,8 @@
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -71671,8 +71863,8 @@
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -71757,8 +71949,8 @@
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -71841,8 +72033,8 @@
 "checked": "2026-12-18T12:52Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -71930,8 +72122,8 @@
 "checked": "2026-12-18T12:52Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -72014,8 +72206,8 @@
 "checked": "2026-12-18T12:52Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -72097,8 +72289,8 @@
 "checked": "2026-12-18T12:52Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -72180,8 +72372,8 @@
 "checked": "2026-12-18T12:52Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -72264,8 +72456,8 @@
 "checked": "2026-12-18T12:52Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -72347,8 +72539,8 @@
 "checked": "2026-12-18T12:52Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -72431,8 +72623,8 @@
 "checked": "2026-12-18T12:52Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -72515,8 +72707,8 @@
 "checked": "2026-12-18T12:52Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -72599,8 +72791,8 @@
 "checked": "2026-12-18T12:52Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -76730,7 +76922,8 @@
 "topic_drop": null,
 "verdict": "raus",
 "why": [
-"Konto nötig"
+"Konto nötig",
+"abgelaufen"
 ],
 "warn": [
 "Newsletter/Werbeeinwilligung evtl. Pflicht"
@@ -76822,8 +77015,10 @@
 "also": [],
 "flags": [],
 "topic_drop": "Spielzeug, LEGO & Fanpakete",
-"verdict": "ok",
-"why": [],
+"verdict": "raus",
+"why": [
+"abgelaufen"
+],
 "warn": [],
 "schwach": false,
 "org": "VEDES",
@@ -76873,8 +77068,8 @@
 "checked": "2026-12-18T05:22Z",
 "org_memory": {
 "gesehen": 2,
-"ok": 2,
-"raus": 0
+"ok": 0,
+"raus": 2
 }
 },
 {
@@ -79120,7 +79315,8 @@
 "topic_drop": null,
 "verdict": "raus",
 "why": [
-"Konto nötig"
+"Konto nötig",
+"abgelaufen"
 ],
 "warn": [],
 "schwach": false,
@@ -84654,7 +84850,8 @@
 "topic_drop": null,
 "verdict": "raus",
 "why": [
-"Konto nötig"
+"Konto nötig",
+"abgelaufen"
 ],
 "warn": [],
 "schwach": false,
@@ -86660,7 +86857,8 @@
 "verdict": "raus",
 "why": [
 "Konto nötig",
-"Social Media"
+"Social Media",
+"abgelaufen"
 ],
 "warn": [],
 "schwach": false,
@@ -87764,7 +87962,7 @@
 "errors": [],
 "checked": "2026-12-17T22:09Z",
 "org_memory": {
-"gesehen": 12,
+"gesehen": 16,
 "ok": 2,
 "raus": 8
 }
@@ -91496,7 +91694,7 @@
 "errors": [],
 "checked": "2026-12-17T22:12Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 2,
 "raus": 0
 }
@@ -103809,8 +104007,8 @@
 "checked": "2026-12-17T18:02Z",
 "org_memory": {
 "gesehen": 3,
-"ok": 2,
-"raus": 1
+"ok": 1,
+"raus": 2
 }
 },
 {
@@ -107797,8 +107995,8 @@
 "checked": "2026-12-17T09:46Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -107862,8 +108060,8 @@
 "checked": "2026-12-17T09:46Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -108081,8 +108279,8 @@
 "checked": "2026-12-17T09:46Z",
 "org_memory": {
 "gesehen": 3,
-"ok": 2,
-"raus": 1
+"ok": 1,
+"raus": 2
 }
 },
 {
@@ -108208,8 +108406,8 @@
 "checked": "2026-12-17T09:46Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -108335,8 +108533,8 @@
 "checked": "2026-12-17T09:46Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -111784,7 +111982,7 @@
 "errors": [],
 "checked": "2026-12-17T09:49Z",
 "org_memory": {
-"gesehen": 2,
+"gesehen": 3,
 "ok": 1,
 "raus": 1
 }
@@ -113615,7 +113813,7 @@
 "org_memory": {
 "gesehen": 3,
 "ok": 0,
-"raus": 2
+"raus": 3
 }
 },
 {
@@ -116147,7 +116345,8 @@
 "verdict": "raus",
 "why": [
 "Konto nötig",
-"Aufwand zu groß"
+"Aufwand zu groß",
+"abgelaufen"
 ],
 "warn": [
 "Link führt nur zu den Teilnahmebedingungen"
@@ -116211,8 +116410,10 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "ok",
-"why": [],
+"verdict": "raus",
+"why": [
+"abgelaufen"
+],
 "warn": [],
 "schwach": false,
 "org": "hitchecker",
@@ -116281,8 +116482,8 @@
 "checked": "2026-12-17T09:53Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -116294,8 +116495,10 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "ok",
-"why": [],
+"verdict": "raus",
+"why": [
+"abgelaufen"
+],
 "warn": [
 "Newsletter/Werbeeinwilligung evtl. Pflicht"
 ],
@@ -116378,8 +116581,8 @@
 "checked": "2026-12-17T09:53Z",
 "org_memory": {
 "gesehen": 1,
-"ok": 1,
-"raus": 0
+"ok": 0,
+"raus": 1
 }
 },
 {
@@ -116438,9 +116641,9 @@
 "errors": [],
 "checked": "2026-12-17T09:53Z",
 "org_memory": {
-"gesehen": 2,
+"gesehen": 1,
 "ok": 1,
-"raus": 1
+"raus": 0
 }
 },
 {
@@ -117846,7 +118049,7 @@
 "errors": [],
 "checked": "2026-12-17T09:54Z",
 "org_memory": {
-"gesehen": 2,
+"gesehen": 3,
 "ok": 1,
 "raus": 1
 }
@@ -122486,7 +122689,8 @@
 "topic_drop": null,
 "verdict": "raus",
 "why": [
-"Konto nötig"
+"Konto nötig",
+"abgelaufen"
 ],
 "warn": [],
 "schwach": false,
@@ -122532,8 +122736,8 @@
 "errors": [],
 "checked": "2026-12-17T01:50Z",
 "org_memory": {
-"gesehen": 2,
-"ok": 1,
+"gesehen": 1,
+"ok": 0,
 "raus": 1
 }
 },
@@ -122546,8 +122750,10 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "ok",
-"why": [],
+"verdict": "raus",
+"why": [
+"abgelaufen"
+],
 "warn": [],
 "schwach": false,
 "org": "BRIGITTE",
@@ -122592,8 +122798,8 @@
 "checked": "2026-12-17T01:51Z",
 "org_memory": {
 "gesehen": 3,
-"ok": 2,
-"raus": 1
+"ok": 1,
+"raus": 2
 }
 },
 {
@@ -122607,7 +122813,8 @@
 "topic_drop": null,
 "verdict": "raus",
 "why": [
-"Konto nötig"
+"Konto nötig",
+"abgelaufen"
 ],
 "warn": [],
 "schwach": false,
@@ -123848,8 +124055,8 @@
 "checked": "2026-12-17T01:52Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -124825,8 +125032,8 @@
 "checked": "2026-12-17T01:52Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -130502,7 +130709,7 @@
 ],
 "checked": "2026-12-17T01:57Z",
 "org_memory": {
-"gesehen": 12,
+"gesehen": 16,
 "ok": 2,
 "raus": 8
 }
@@ -138276,7 +138483,7 @@
 "org_memory": {
 "gesehen": 3,
 "ok": 0,
-"raus": 2
+"raus": 3
 }
 },
 {
@@ -139240,8 +139447,8 @@
 "checked": "2026-12-16T19:33Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -147074,9 +147281,9 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "unklar",
+"verdict": "raus",
 "why": [
-"Hinweise prüfen"
+"abgelaufen"
 ],
 "warn": [
 "Telefonnummer evtl. Pflicht"
@@ -147163,7 +147370,7 @@
 "org_memory": {
 "gesehen": 4,
 "ok": 0,
-"raus": 1
+"raus": 2
 }
 },
 {
@@ -159985,8 +160192,10 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "ok",
-"why": [],
+"verdict": "raus",
+"why": [
+"abgelaufen"
+],
 "warn": [],
 "schwach": false,
 "org": "myheimat",
@@ -160034,8 +160243,8 @@
 "checked": "2026-12-16T10:43Z",
 "org_memory": {
 "gesehen": 2,
-"ok": 1,
-"raus": 1
+"ok": 0,
+"raus": 2
 }
 },
 {
@@ -160047,9 +160256,9 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "unklar",
+"verdict": "raus",
 "why": [
-"Hinweise prüfen"
+"abgelaufen"
 ],
 "warn": [
 "Telefonnummer evtl. Pflicht"
@@ -160118,7 +160327,7 @@
 "org_memory": {
 "gesehen": 1,
 "ok": 0,
-"raus": 0
+"raus": 1
 }
 },
 {
@@ -160132,7 +160341,8 @@
 "topic_drop": "DVD, Blu-ray & Serien",
 "verdict": "raus",
 "why": [
-"Aufwand zu groß"
+"Aufwand zu groß",
+"abgelaufen"
 ],
 "warn": [],
 "schwach": false,
@@ -160205,8 +160415,10 @@
 "also": [],
 "flags": [],
 "topic_drop": "Brett- & Kartenspiele, Puzzle",
-"verdict": "ok",
-"why": [],
+"verdict": "raus",
+"why": [
+"abgelaufen"
+],
 "warn": [],
 "schwach": false,
 "org": "H@LL9000",
@@ -160279,8 +160491,8 @@
 "checked": "2026-12-16T10:44Z",
 "org_memory": {
 "gesehen": 1,
-"ok": 1,
-"raus": 0
+"ok": 0,
+"raus": 1
 }
 },
 {
@@ -169855,8 +170067,8 @@
 "checked": "2026-12-16T10:05Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -169939,8 +170151,8 @@
 "checked": "2026-12-16T10:05Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -170023,8 +170235,8 @@
 "checked": "2026-12-16T10:05Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -171180,8 +171392,8 @@
 "checked": "2026-12-16T10:06Z",
 "org_memory": {
 "gesehen": 2,
-"ok": 1,
-"raus": 1
+"ok": 0,
+"raus": 2
 }
 },
 {
@@ -171311,8 +171523,8 @@
 "checked": "2026-12-16T10:06Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -171376,8 +171588,8 @@
 "checked": "2026-12-16T10:06Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -171445,8 +171657,8 @@
 "checked": "2026-12-16T10:06Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -171771,7 +171983,7 @@
 "org_memory": {
 "gesehen": 4,
 "ok": 0,
-"raus": 1
+"raus": 2
 }
 },
 {
@@ -171834,8 +172046,8 @@
 "checked": "2026-12-16T10:06Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -171898,8 +172110,8 @@
 "checked": "2026-12-16T10:06Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -172335,7 +172547,7 @@
 "embed": null,
 "embed_url": null,
 "mailto": null,
-"action": "https://www.eseltreiber.de/gehe/produkte/nutzen.php",
+"action": "https://www.eseltreiber.de/fehler.php",
 "aufwand": "gering"
 },
 "form_read": true,
@@ -173856,18 +174068,7 @@
 "mehrfach": null,
 "freq": "einmalig",
 "freq_satz": "Pro Person ist nur eine Teilnahme erlaubt.",
-"formular": {
-"felder": [],
-"pflicht": 0,
-"checkboxen": [],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": "win@blick-punkt.com",
-"aufwand": "gering"
-},
+"formular": null,
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -173931,7 +174132,18 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "actionfreunde@gmx.de",
+"aufwand": "gering"
+},
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -173992,9 +174204,48 @@
 },
 "ampel": "Grün",
 "mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": null,
+"freq": "einmalig",
+"freq_satz": "Pro Person ist die Teilnahme nur einmal möglich.",
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Essentiell",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Funktional",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Youtube",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Marketing",
+"pflicht": false,
+"werbung": true
+},
+{
+"text": "Essentiell",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "gering"
+},
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -174694,82 +174945,7 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": {
-"felder": [
-"anrede",
-"vorname",
-"nachname",
-"geburtsdatum",
-"email",
-"strasse"
-],
-"pflicht": 5,
-"checkboxen": [
-{
-"text": "1x eine Nacht für 2 Personen inkl. veganer Halbpension im Naturidyll Hotel Steinschalerhof",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "1x ein veganes 3-Gänge Überraschungsmenü (für 1 Person, exkl. Getränke) im Haus26",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "10x Monatskarte für das Wien Taekwondo Centre",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "3x 2 Eintrittskarten für den Wiener Vegan Ball",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "8x Winterduette von unverschwendet",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "10x Recheis Original Tyroler Teigwaren Pakete bestehend aus vier verschiedenen Nudelsorten",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "1x Winterpaket von Sonnentor",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Adresse",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Ich stimme zu, dass meine personenbezogenen Daten, nämlich Name und E-Mail-Adresse, zum Zweck der Zusendung des VEGAN.AT-Newsletters bei der",
-"pflicht": false,
-"werbung": true
-},
-{
-"text": "Ich stimme zu, dass meine personenbezogenen Daten, nämlich Name, Adresse und E-Mail-Adresse zum Zweck der Zusendung des VEGAN.AT-Magazins be",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Ich stimme zu, dass meine personenbezogenen Daten, nämlich Name und E-Mail-Adresse, von der Veganen Gesellschaft Österreich gespeichert und ",
-"pflicht": true,
-"werbung": false
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://www.vegan.at/wintergewinnspiel?fbclid=IwYWZsZQWTSgRleHRuA2FlbQEwAHBkb2YFYWRpZAGrOHgAwGfvc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfjRrtRO2GYBSqx2-TEjRmS4EZDx4kFpZ_fmNcYxOf-svUUS3wWl9dqvOz2EA_aem_dVXmMErI-bHt8LCIYAbPLg&utm_medium=paid&utm_source=fb&utm_id=120251902410650607&utm_content=120251902410640607&utm_term=120251902410660607&utm_campaign=120251902410650607",
-"aufwand": "mittel"
-},
+"formular": null,
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -174802,6 +174978,7 @@
 "topic_drop": null,
 "verdict": "raus",
 "why": [
+"Aufwand zu groß",
 "abgelaufen"
 ],
 "warn": [],
@@ -174835,13 +175012,25 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "gewinnspiel@event-magazin.com",
+"aufwand": "gering"
+},
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
 "Verzeichnis: Natürlich werden Adressangaben werden nicht an Dritte weitergegeben!",
-"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post)."
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"email (Bedingungen): Schickt uns eine E-Mail mit Eurer Adresse unter dem Kennwort „Xucker Feine Schokopralinen“ an gewinnspiel@event-magazin.com ."
 ],
 "read": [
 "https://gewinnspielchecker.de/gewinnspiel/3x-xucker-feine-schokopralinen-6050/",
@@ -175089,6 +175278,7 @@
 "topic_drop": "Romane, Krimis & Sachbücher",
 "verdict": "raus",
 "why": [
+"Aufwand zu groß",
 "abgelaufen"
 ],
 "warn": [],
@@ -175122,11 +175312,24 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "gewinnspiel@event-magazin.com",
+"aufwand": "gering"
+},
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
-"belege": [],
+"belege": [
+"email (Bedingungen): Schickt uns eine E-Mail mit Eurer Adresse unter dem Kennwort „Die Krone des ewigen Winters“ an gewinnspiel@event-magazin.com ."
+],
 "read": [
 "https://gewinnspielchecker.de/gewinnspiel/3-buecher-krone-des-ewigen-winters-event-magazin-6078/",
 "https://promi-eventfotos.de/2026/11/die-krone-des-ewigen-winters-erscheinungsdatum-30-11-2026-2/"
@@ -175150,6 +175353,7 @@
 "topic_drop": "Fitness & Sportnahrung",
 "verdict": "raus",
 "why": [
+"Aufwand zu groß",
 "abgelaufen"
 ],
 "warn": [],
@@ -175183,11 +175387,24 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "gewinnspiel@event-magazin.com",
+"aufwand": "gering"
+},
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
-"belege": [],
+"belege": [
+"email (Bedingungen): Schickt uns eine E-Mail mit Eurer Adresse unter dem Kennwort „MEN´S HEALTH Functional Gymnastics für Fortgeschrittene“ an gewinnspiel@event-magazin.com ."
+],
 "read": [
 "https://gewinnspielchecker.de/gewinnspiel/3x-buch-functional-gymnastics-6179/",
 "https://promi-eventfotos.de/2026/11/mens-health-functional-gymnastics-fuer-fortgeschrittene-erscheinungstermin-25-11-2026/"
@@ -175211,6 +175428,7 @@
 "topic_drop": "Kinder- & Bilderbücher, Hörspiele",
 "verdict": "raus",
 "why": [
+"Aufwand zu groß",
 "abgelaufen"
 ],
 "warn": [],
@@ -175244,11 +175462,24 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "gewinnspiel@event-magazin.com",
+"aufwand": "gering"
+},
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
-"belege": [],
+"belege": [
+"email (Bedingungen): Schickt uns eine E-Mail mit Eurer Adresse unter dem Kennwort „Sherlock Holmes“ an gewinnspiel@event-magazin.com ."
+],
 "read": [
 "https://gewinnspielchecker.de/gewinnspiel/3x-hoerspiel-sherlock-holmes-75-6180/",
 "https://promi-eventfotos.de/2026/11/sherlock-holmes-die-geheimen-faelle-des-meisterdetektivs-folge-75-der-fall-oscar-brodski-voe-2"
@@ -175307,36 +175538,7 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": {
-"felder": [
-"text",
-"anrede",
-"vorname",
-"nachname",
-"strasse",
-"plz",
-"ort",
-"telefon",
-"email",
-"land"
-],
-"pflicht": 10,
-"checkboxen": [
-{
-"text": "Ich akzeptiere die Teilnahmebedingungen und habe die Datenschutzhinweise gelesen.",
-"pflicht": true,
-"werbung": false
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://www2.moritz.de/wp-admin/admin-post.php",
-"aufwand": "hoch"
-},
+"formular": null,
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -175367,6 +175569,7 @@
 "topic_drop": "Romane, Krimis & Sachbücher",
 "verdict": "raus",
 "why": [
+"Aufwand zu groß",
 "abgelaufen"
 ],
 "warn": [],
@@ -175400,11 +175603,24 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "gewinnspiel@event-magazin.com",
+"aufwand": "gering"
+},
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
-"belege": [],
+"belege": [
+"email (Bedingungen): Schickt uns eine E-Mail mit Eurer Adresse unter dem Kennwort „Echo of breaking Ice“ an gewinnspiel@event-magazin.com ."
+],
 "read": [
 "https://gewinnspielchecker.de/gewinnspiel/buch-echo-of-breaking-ice-6210/",
 "https://promi-eventfotos.de/2026/12/echo-of-breaking-ice-erscheint-am-04-12-2026/"
@@ -175428,6 +175644,7 @@
 "topic_drop": "Romane, Krimis & Sachbücher",
 "verdict": "raus",
 "why": [
+"Aufwand zu groß",
 "abgelaufen"
 ],
 "warn": [],
@@ -175461,11 +175678,24 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "gewinnspiel@event-magazin.com",
+"aufwand": "gering"
+},
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
-"belege": [],
+"belege": [
+"email (Bedingungen): Schickt uns eine E-Mail mit Eurer Adresse unter dem Kennwort „Get Back“ an gewinnspiel@event-magazin.com ."
+],
 "read": [
 "https://gewinnspielchecker.de/gewinnspiel/buch-get-back-6211/",
 "https://promi-eventfotos.de/2026/12/hunter-davies-get-back-erscheint-am-04-12-2026/"
@@ -175489,6 +175719,7 @@
 "topic_drop": "Romane, Krimis & Sachbücher",
 "verdict": "raus",
 "why": [
+"Aufwand zu groß",
 "abgelaufen"
 ],
 "warn": [],
@@ -175522,11 +175753,24 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "gewinnspiel@event-magazin.com",
+"aufwand": "gering"
+},
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
-"belege": [],
+"belege": [
+"email (Bedingungen): Schickt uns eine E-Mail mit Eurer Adresse unter dem Kennwort „Deep Sea“ an gewinnspiel@event-magazin.com ."
+],
 "read": [
 "https://gewinnspielchecker.de/gewinnspiel/buch-deep-sea-6212/",
 "https://promi-eventfotos.de/2026/12/james-nestor-deep-sea-erscheint-am-04-12-2026/"
@@ -175550,6 +175794,7 @@
 "topic_drop": "Romane, Krimis & Sachbücher",
 "verdict": "raus",
 "why": [
+"Aufwand zu groß",
 "abgelaufen"
 ],
 "warn": [],
@@ -175583,11 +175828,24 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "gewinnspiel@event-magazin.com",
+"aufwand": "gering"
+},
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
-"belege": [],
+"belege": [
+"email (Bedingungen): Schickt uns eine E-Mail mit Eurer Adresse unter dem Kennwort „Run for Voices“ an gewinnspiel@event-magazin.com ."
+],
 "read": [
 "https://gewinnspielchecker.de/gewinnspiel/buch-run-for-voices-6213/",
 "https://promi-eventfotos.de/2026/12/run-for-voices-mein-lauf-um-die-welt-erscheinungsdatum-04-12-2026/"
@@ -175611,6 +175869,7 @@
 "topic_drop": "Romane, Krimis & Sachbücher",
 "verdict": "raus",
 "why": [
+"Aufwand zu groß",
 "abgelaufen"
 ],
 "warn": [],
@@ -175644,11 +175903,24 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "gewinnspiel@event-magazin.com",
+"aufwand": "gering"
+},
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
-"belege": [],
+"belege": [
+"email (Bedingungen): Schickt uns eine E-Mail mit Eurer Adresse unter dem Kennwort „Todeswald – Wo niemand dich vermisst“ an gewinnspiel@event-magazin.com ."
+],
 "read": [
 "https://gewinnspielchecker.de/gewinnspiel/buch-todeswald-wo-niemand-dich-ve-6214/",
 "https://promi-eventfotos.de/2026/12/todeswald-wo-niemand-dich-vermisst-erscheint-am-04-12-2026/"
@@ -175713,7 +175985,7 @@
 "belege": [
 "Verzeichnis: durch die Iris Kater Verlag & Medien GmbH genutzt und gespeichert.",
 "news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
-"email (Aktionsseite): Dezember 2026 eine Mail mit dem Stichwort: „Hoch hinaus“ und Ihren Kontaktdaten an gewinnen@hellas-bote.de."
+"email (Aktionsseite): Dann senden Sie uns bis zum 20. Dezember 2026 eine Mail mit dem Stichwort: „Hoch hinaus“ und Ihren Kontaktdaten an gewinnen@hellas-bote.de."
 ],
 "read": [
 "https://gewinnspielchecker.de/gewinnspiel/3x-hoerspiel-die-schule-der-magischen-tiere-6258/",
@@ -175739,6 +176011,7 @@
 "topic_drop": "Romane, Krimis & Sachbücher",
 "verdict": "raus",
 "why": [
+"Aufwand zu groß",
 "abgelaufen"
 ],
 "warn": [],
@@ -175772,13 +176045,25 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "gewinnspiel@event-magazin.com",
+"aufwand": "gering"
+},
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
 "Verzeichnis: Natürlich werden Adressangaben werden nicht an Dritte weitergegeben!",
-"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post)."
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"email (Bedingungen): Schickt uns eine E-Mail mit Eurer Adresse unter dem Kennwort „Radikal ehrlich führen“ an gewinnspiel@event-magazin.com ."
 ],
 "read": [
 "https://gewinnspielchecker.de/gewinnspiel/buch-radikal-ehrlich-fuehren-6261/",
@@ -175803,6 +176088,7 @@
 "topic_drop": "Romane, Krimis & Sachbücher",
 "verdict": "raus",
 "why": [
+"Aufwand zu groß",
 "abgelaufen"
 ],
 "warn": [],
@@ -175836,13 +176122,25 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "gewinnspiel@event-magazin.com",
+"aufwand": "gering"
+},
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
 "Verzeichnis: Natürlich werden Adressangaben werden nicht an Dritte weitergegeben!",
-"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post)."
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"email (Bedingungen): Schickt uns eine E-Mail mit Eurer Adresse unter dem Kennwort „Unsterblich sind wir jetzt“ an gewinnspiel@event-magazin.com ."
 ],
 "read": [
 "https://gewinnspielchecker.de/gewinnspiel/2x-buch-unsterblich-sind-wir-jetzt-6262/",
@@ -175867,6 +176165,7 @@
 "topic_drop": "DVD, Blu-ray & Serien",
 "verdict": "raus",
 "why": [
+"Aufwand zu groß",
 "abgelaufen"
 ],
 "warn": [],
@@ -175900,11 +176199,24 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "gewinnspiel@event-magazin.com",
+"aufwand": "gering"
+},
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
-"belege": [],
+"belege": [
+"email (Bedingungen): Schickt uns eine E-Mail mit Eurer Adresse unter dem Kennwort „Paw Patrol: Der Dino Film“ an gewinnspiel@event-magazin.com ."
+],
 "read": [
 "https://gewinnspielchecker.de/gewinnspiel/2x-dvd-paw-patrol-der-dino-film-6273/",
 "https://promi-eventfotos.de/2026/12/paw-patrol-der-dino-film-ab-dem-20-11-2026-im-handel/"
@@ -175928,6 +176240,7 @@
 "topic_drop": "Musik (CD, Vinyl, Merch)",
 "verdict": "raus",
 "why": [
+"Aufwand zu groß",
 "abgelaufen"
 ],
 "warn": [],
@@ -175961,12 +176274,24 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "gewinnspiel@event-magazin.com",
+"aufwand": "gering"
+},
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
-"Verzeichnis: Natürlich werden Adressangaben werden nicht an Dritte weitergegeben!"
+"Verzeichnis: Natürlich werden Adressangaben werden nicht an Dritte weitergegeben!",
+"email (Bedingungen): Schickt uns eine E-Mail mit Eurer Adresse unter dem Kennwort „Take That“ an gewinnspiel@event-magazin.com ."
 ],
 "read": [
 "https://gewinnspielchecker.de/gewinnspiel/take-that-album-dreamers-6282/",
@@ -175991,6 +176316,7 @@
 "topic_drop": "Romane, Krimis & Sachbücher",
 "verdict": "raus",
 "why": [
+"Aufwand zu groß",
 "abgelaufen"
 ],
 "warn": [],
@@ -176024,12 +176350,24 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "gewinnspiel@event-magazin.com",
+"aufwand": "gering"
+},
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
-"Verzeichnis: Natürlich werden Adressangaben werden nicht an Dritte weitergegeben!"
+"Verzeichnis: Natürlich werden Adressangaben werden nicht an Dritte weitergegeben!",
+"email (Bedingungen): Schickt uns eine E-Mail mit Eurer Adresse unter dem Kennwort „Game Point (Clean Point 2)“ an gewinnspiel@event-magazin.com ."
 ],
 "read": [
 "https://gewinnspielchecker.de/gewinnspiel/buch-game-point-6283/",
@@ -176054,6 +176392,7 @@
 "topic_drop": "Romane, Krimis & Sachbücher",
 "verdict": "raus",
 "why": [
+"Aufwand zu groß",
 "abgelaufen"
 ],
 "warn": [],
@@ -176087,12 +176426,24 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "gewinnspiel@event-magazin.com",
+"aufwand": "gering"
+},
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
 "belege": [
-"Verzeichnis: Adressangaben werden nicht an Dritte weitergegeben!"
+"Verzeichnis: Adressangaben werden nicht an Dritte weitergegeben!",
+"email (Bedingungen): Schickt uns eine E-Mail mit Eurer Adresse unter dem Kennwort „A Curse of Blood & Stone (Fate & Flame 2)“ an gewinnspiel@event-magazin.com ."
 ],
 "read": [
 "https://gewinnspielchecker.de/gewinnspiel/buch-a-curse-of-blood-stone-6290/",
@@ -176117,6 +176468,7 @@
 "topic_drop": null,
 "verdict": "raus",
 "why": [
+"Aufwand zu groß",
 "abgelaufen"
 ],
 "warn": [],
@@ -176150,11 +176502,24 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "gewinnspiel@event-magazin.com",
+"aufwand": "gering"
+},
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
-"belege": [],
+"belege": [
+"email (Bedingungen): Schickt uns eine E-Mail mit Eurer Adresse unter dem Kennwort „ bilou Happy Moodie-Set “ an gewinnspiel@event-magazin.com ."
+],
 "read": [
 "https://gewinnspielchecker.de/gewinnspiel/bilou-happy-moodie-set-6363/",
 "https://promi-eventfotos.de/2026/11/bilou-happy-moodie/"
@@ -176561,55 +176926,7 @@
 "mehrfach": null,
 "freq": "einmalig",
 "freq_satz": "Einmalige Teilnahme pro Kassenbon.",
-"formular": {
-"felder": [
-"datei",
-"text",
-"plz",
-"name",
-"vorname",
-"nachname",
-"email",
-"anrede",
-"geburtsdatum"
-],
-"pflicht": 1,
-"checkboxen": [
-{
-"text": "Ich möchte von der Ferrero Deutschland GmbH (\"Ferrero\") möglichst zielgenau auf mich zugeschnittene Informationen und Angebote per E-Mail, P",
-"pflicht": false,
-"werbung": true
-},
-{
-"text": "Ich bin einverstanden, dass Ferrero Deutschland GmbH (\"Ferrero\") mir personalisierte Informationen über Ferrero-Produkte und -Aktionen sowie",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Ich bin einverstanden, dass Ferrero die personalisierten Informationen auch dazu nutzt, um mich auf postalischem Wege über Ferrero-Produkte ",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Ich bin einverstanden, dass Ferrero die personalisierten Informationen auch für die Ausspielung von zielgenauen Informationen und Angeboten ",
-"pflicht": false,
-"werbung": true
-},
-{
-"text": "Ich bin einverstanden, dass Ferrero die über mich gewonnenen Informationen mit bei Partnerunternehmen vorhandenen Informationen abgleicht, w",
-"pflicht": false,
-"werbung": false
-}
-],
-"upload": true,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://www.ferrero-weihnachten.de/senden",
-"aufwand": "hoch"
-},
+"formular": null,
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -176921,7 +177238,7 @@
 "link_hinweis": null,
 "belege": [
 "news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
-"email (Bedingungen): Dezember 2026 per E-Mail an feiernmitbayern@gmx.de."
+"email (Bedingungen): Schickt eure Antwort bis zum 21. Dezember 2026 per E-Mail an feiernmitbayern@gmx.de."
 ],
 "read": [
 "https://gewinnspielchecker.de/gewinnspiel/fc-bayern-heimtrikot-6455/",
@@ -177114,34 +177431,7 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": {
-"felder": [
-"vorname",
-"nachname",
-"geburtsdatum",
-"ort",
-"telefon",
-"email",
-"nachricht"
-],
-"pflicht": 7,
-"checkboxen": [
-{
-"text": "Teilnahmeschluss ist der 24.12.2026, 09.40 Uhr",
-"pflicht": false,
-"werbung": false
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://www1.wdr.de/radio/wdr4/aktionen/weihnachtsbonus/wdr-vier-weihnachtsbonus-100.jsp#cptblock-custom-cptblockwdr-vier-weihnachtsbonus-1004",
-"form_id": "custom-cptblockwdr-vier-weihnachtsbonus-1004",
-"aufwand": "hoch"
-},
+"formular": null,
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -177233,8 +177523,8 @@
 "errors": [],
 "checked": "2026-12-16T10:10Z",
 "org_memory": {
-"gesehen": 5,
-"ok": 4,
+"gesehen": 4,
+"ok": 3,
 "raus": 1
 }
 },
@@ -177650,7 +177940,7 @@
 "page_title": "Adventskalender | Regensburger Nachrichten",
 "prize": "Regensburger Nachrichten Adventskalender",
 "cat": "Sonstiges",
-"value": 400,
+"value": null,
 "count": null,
 "about": null,
 "ort": null,
@@ -177672,38 +177962,7 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": {
-"felder": [
-"nachricht",
-"vorname",
-"nachname",
-"strasse",
-"plz",
-"ort",
-"email"
-],
-"pflicht": 0,
-"checkboxen": [
-{
-"text": "Ich habe die Hinweise zum Datenschutz gelesen.",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Bitte überprüfen Sie regelmäßig auch Ihren",
-"pflicht": false,
-"werbung": false
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"form_id": "adventskalender_form",
-"aufwand": "mittel"
-},
+"formular": null,
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -177829,14 +178088,14 @@
 "freq_satz": null,
 "formular": {
 "felder": [
+"text",
 "email",
-"vorname",
-"text"
+"nachname"
 ],
-"pflicht": 2,
+"pflicht": 3,
 "checkboxen": [
 {
-"text": "Ich bin mindestens 18 Jahre alt und akzeptiere die Teilnahmebedingungen (öffnet in einem neuen Fenster).",
+"text": "Gebers Gruppe",
 "pflicht": true,
 "werbung": false
 }
@@ -177847,7 +178106,8 @@
 "embed": null,
 "embed_url": null,
 "mailto": null,
-"action": "https://gebers.de/advent/19",
+"action": "https://gebers.de/form/newsletter",
+"form_id": "twt-form-newsletter",
 "aufwand": "gering"
 },
 "form_read": true,
@@ -181607,8 +181867,8 @@
 "checked": "2026-12-15T15:26Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -182100,8 +182360,8 @@
 "checked": "2026-12-15T15:27Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -182184,8 +182444,8 @@
 "checked": "2026-12-15T15:27Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -182453,8 +182713,8 @@
 "checked": "2026-12-15T15:27Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -182541,8 +182801,8 @@
 "checked": "2026-12-15T15:27Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -182624,8 +182884,8 @@
 "checked": "2026-12-15T15:27Z",
 "org_memory": {
 "gesehen": 96,
-"ok": 65,
-"raus": 31
+"ok": 62,
+"raus": 34
 }
 },
 {
@@ -187173,6 +187433,71 @@
 }
 },
 {
+"link": "https://gewinnspiellotse.de/vedes-adventskalender-2026/",
+"source": "gewinnspiellotse.de",
+"first_seen": "2026-12-12T02:30:22Z",
+"title": "VEDES Adventskalender 2026",
+"summary": "Aktionszeitraum VEDES Adventskalender 2026 verbindet tägliche Spielzeuggewinne mit einer fortlaufenden Geschichte rund um VEDI und seine Freunde. Der gesamte Teilnahmezeitraum läuft laut Teilnahmebedingungen vom 1. bis…",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "raus",
+"why": [
+"abgelaufen"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://adventskalender.vedes.com/",
+"terms_url": "https://adventskalender.vedes.com/teilnahmebedingungen-datenschutz",
+"domain": "vedes.com",
+"page_title": "VEDES Adventskalender",
+"prize": "VEDES Adventskalender 2026",
+"cat": "Familienerlebnisse",
+"value": null,
+"count": null,
+"about": "Aktionszeitraum VEDES Adventskalender 2026 verbindet tägliche Spielzeuggewinne mit einer fortlaufenden Geschichte rund um VEDI und seine Freunde. Der gesamte Teilnahmezeitraum läuft laut Teilnahmebedingungen vom 1. bis…",
+"ort": null,
+"deadline": "2026-12-25",
+"method": "post",
+"minAge": null,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"post (Bedingungen): Der Gewinn wird per Post zugeschickt.",
+"Frist: Die Teilnahmemöglichkeit beginnt am jeweiligen Tag um 0:00 Uhr und endet am 25.12.2026 um 24:00 Uhr."
+],
+"read": [
+"https://gewinnspiellotse.de/vedes-adventskalender-2026/",
+"https://adventskalender.vedes.com/",
+"https://adventskalender.vedes.com/teilnahmebedingungen-datenschutz"
+],
+"errors": [],
+"checked": "2026-12-26T01:10Z",
+"org_memory": {
+"gesehen": 2,
+"ok": 0,
+"raus": 2
+}
+},
+{
 "link": "https://www.4kleeblatt.de/marie-claire-gewinnspiel-caremare-pflegeset-gewinnen/",
 "source": "4kleeblatt.de",
 "first_seen": "2026-12-12T02:30:22Z",
@@ -187258,7 +187583,7 @@
 "errors": [],
 "checked": "2026-12-13T11:00Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 2,
 "raus": 0
 }
@@ -188227,7 +188552,7 @@
 "errors": [],
 "checked": "2026-12-13T11:00Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 2,
 "raus": 0
 }
@@ -188318,7 +188643,7 @@
 "errors": [],
 "checked": "2026-12-13T11:00Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 2,
 "raus": 0
 }
@@ -188409,7 +188734,7 @@
 "errors": [],
 "checked": "2026-12-13T11:00Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 2,
 "raus": 0
 }
@@ -188500,7 +188825,7 @@
 "errors": [],
 "checked": "2026-12-13T11:00Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 2,
 "raus": 0
 }
@@ -188591,7 +188916,7 @@
 "errors": [],
 "checked": "2026-12-13T11:01Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 2,
 "raus": 0
 }
@@ -188682,7 +189007,7 @@
 "errors": [],
 "checked": "2026-12-13T11:01Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 2,
 "raus": 0
 }
@@ -188773,7 +189098,7 @@
 "errors": [],
 "checked": "2026-12-13T11:01Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 2,
 "raus": 0
 }
@@ -189792,7 +190117,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 2,
 "raus": 0
 }
@@ -191770,11 +192095,9 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "unklar",
+"verdict": "raus",
 "why": [
-"Veranstalterseite nicht gelesen",
-"Teilnahme aus Deutschland nicht belegt",
-"Kostenfreiheit nicht belegt"
+"abgelaufen"
 ],
 "warn": [],
 "schwach": false,
@@ -192559,68 +192882,6 @@
 "gesehen": 2,
 "ok": 0,
 "raus": 2
-}
-},
-{
-"link": "https://gewinnguide.de/gewinnspiele/viventura-weihnachtsgewinnspiel-2026/",
-"source": "gewinnguide Adventskalender",
-"first_seen": "2026-12-08T22:00:25Z",
-"title": "Viventura Weihnachtsgewinnspiel 2026: 25 Reisefragen, 5 Gruppenreisen zu gewinnen",
-"summary": "Zum 25-jährigen Jubiläum von Ventura TRAVEL, dem Berliner Anbieter von Kleingruppenreisen hinter Viventura, gibt es vom 1. bis 25. Dezember 2026 jeden Tag eine Reisefrage. Wer die meisten …",
-"also": [],
-"flags": [],
-"topic_drop": null,
-"verdict": "ok",
-"why": [],
-"warn": [],
-"schwach": false,
-"org": null,
-"org_url": "https://www.viventura.de/game",
-"terms_url": "https://www.viventura.de/teilnahmebedingungen-weihnachtsgewinnspiel",
-"domain": "viventura.de",
-"page_title": "Nimm an unserem Adventskalender-Spiel teil - Viventura",
-"prize": "Viventura Weihnachtsgewinnspiel 2026: 25 Reisefragen, 5 Gruppenreisen zu",
-"cat": "Reisen, Urlaub & Hotel",
-"value": null,
-"count": null,
-"about": "Zum 25-jährigen Jubiläum von Ventura TRAVEL, dem Berliner Anbieter von Kleingruppenreisen hinter Viventura, gibt es vom 1. bis 25. Dezember 2026 jeden Tag eine Reisefrage. Wer die meisten …",
-"ort": null,
-"deadline": "2026-12-25",
-"method": null,
-"minAge": 18,
-"de": "ja",
-"kauf": "nein",
-"news": "unbekannt",
-"konto": "unbekannt",
-"captcha": "unbekannt",
-"checks": {
-"imprint": false,
-"privacy": true,
-"https": true,
-"terms": true
-},
-"ampel": null,
-"mehrfach": null,
-"freq": "einmalig",
-"freq_satz": "Jede E-Mail-Adresse darf nur einmal teilnehmen.",
-"formular": null,
-"form_read": true,
-"lokal": false,
-"link_hinweis": null,
-"belege": [
-"Frist: Teilnahme bis 25.12.2026, ab 18 Jahren, Deutschland, Österreich und Schweiz, kein Kauf nötig, mehr Lose gegen Daten."
-],
-"read": [
-"https://gewinnguide.de/gewinnspiele/viventura-weihnachtsgewinnspiel-2026/",
-"https://www.viventura.de/game",
-"https://www.viventura.de/teilnahmebedingungen-weihnachtsgewinnspiel"
-],
-"errors": [],
-"checked": "2026-12-14T00:56Z",
-"org_memory": {
-"gesehen": 2,
-"ok": 1,
-"raus": 1
 }
 },
 {
@@ -194528,7 +194789,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 25,
+"gesehen": 26,
 "ok": 2,
 "raus": 0
 }
@@ -195713,72 +195974,6 @@
 "gesehen": 1,
 "ok": 0,
 "raus": 1
-}
-},
-{
-"link": "https://gewinnguide.de/gewinnspiele/vedes-adventskalender-gewinnspiel/",
-"source": "gewinnguide Adventskalender",
-"first_seen": "2026-12-08T22:00:25Z",
-"title": "VEDES Adventskalender Gewinnspiel 2026: jeden Tag ein Preis hinter dem Türchen",
-"summary": "Die VEDES AG aus Nürnberg verlost in ihrem Online-Adventskalender vom 1. bis 25. Dezember 2026 jeden Tag einen eigenen Preis. Für jeden Kalendertag gibt es eine eigene Verlosung. …",
-"also": [
-"https://gewinnspiellotse.de/vedes-adventskalender-2026/"
-],
-"flags": [],
-"topic_drop": null,
-"verdict": "ok",
-"why": [],
-"warn": [],
-"schwach": false,
-"org": null,
-"org_url": "https://adventskalender.vedes.com/",
-"terms_url": "https://adventskalender.vedes.com/teilnahmebedingungen-datenschutz",
-"domain": "vedes.com",
-"page_title": "VEDES Adventskalender",
-"prize": "VEDES Adventskalender Gewinnspiel 2026: jeden Tag ein Preis hinter dem Türchen",
-"cat": "Familienerlebnisse",
-"value": null,
-"count": null,
-"about": "Die VEDES AG aus Nürnberg verlost in ihrem Online-Adventskalender vom 1. bis 25. Dezember 2026 jeden Tag einen eigenen Preis. Für jeden Kalendertag gibt es eine eigene Verlosung. …",
-"ort": null,
-"deadline": "2026-12-25",
-"method": "post",
-"minAge": 18,
-"de": "ja",
-"kauf": "nein",
-"news": "ja",
-"konto": "unbekannt",
-"captcha": "unbekannt",
-"checks": {
-"imprint": true,
-"privacy": true,
-"https": true,
-"terms": true
-},
-"ampel": null,
-"mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": null,
-"form_read": true,
-"lokal": false,
-"link_hinweis": null,
-"belege": [
-"news_req (Fundstelle): Newsletter-Anmeldung Pflicht .",
-"post (Bedingungen): Der Gewinn wird per Post zugeschickt.",
-"Frist: Die Teilnahmemöglichkeit beginnt am jeweiligen Tag um 0:00 Uhr und endet am 25.12.2026 um 24:00 Uhr."
-],
-"read": [
-"https://gewinnguide.de/gewinnspiele/vedes-adventskalender-gewinnspiel/",
-"https://adventskalender.vedes.com/",
-"https://adventskalender.vedes.com/teilnahmebedingungen-datenschutz"
-],
-"errors": [],
-"checked": "2026-12-14T00:57Z",
-"org_memory": {
-"gesehen": 2,
-"ok": 2,
-"raus": 0
 }
 },
 {

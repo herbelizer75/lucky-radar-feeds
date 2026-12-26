@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-25T18:42:17Z",
+ "updated": "2026-12-26T01:09:34Z",
  "orgs": {
+  "gq-magazin.de": {
+   "name": "GQ",
+   "seen": 3,
+   "ok": 1,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
+   "terms": 0,
+   "imprint": 3
+  },
+  "cittimarkt.de": {
+   "name": null,
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "marieclaire.de": {
+   "name": "Marie Claire Deutschland",
+   "seen": 26,
+   "ok": 2,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 26
+  },
+  "green-lifestyle-magazin.de": {
+   "name": "green Lifestyle (mit Plant-for-the-Planet)",
+   "seen": 16,
+   "ok": 2,
+   "raus": 8,
+   "gruende": {
+    "abgelaufen": 8
+   },
+   "terms": 0,
+   "imprint": 16
+  },
   "tvmovie.de": {
    "name": "TV Movie",
    "seen": 26,
@@ -94,10 +134,10 @@
   "hitchecker.de": {
    "name": "hitchecker",
    "seen": 96,
-   "ok": 65,
-   "raus": 31,
+   "ok": 62,
+   "raus": 34,
    "gruende": {
-    "abgelaufen": 31
+    "abgelaufen": 34
    },
    "terms": 0,
    "imprint": 96
@@ -156,9 +196,11 @@
   "queer.de": {
    "name": "queer.de",
    "seen": 3,
-   "ok": 3,
-   "raus": 0,
-   "gruende": {},
+   "ok": 2,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 0,
    "imprint": 3
   },
@@ -184,12 +226,12 @@
   },
   "entertainment-base.de": {
    "name": "Entertainment Base",
-   "seen": 2,
-   "ok": 2,
+   "seen": 1,
+   "ok": 1,
    "raus": 0,
    "gruende": {},
    "terms": 0,
-   "imprint": 2
+   "imprint": 1
   },
   "rvbang.de": {
    "name": "RVBANG",
@@ -591,17 +633,6 @@
    "terms": 0,
    "imprint": 1
   },
-  "green-lifestyle-magazin.de": {
-   "name": "green Lifestyle (mit Plant-for-the-Planet)",
-   "seen": 12,
-   "ok": 2,
-   "raus": 8,
-   "gruende": {
-    "abgelaufen": 8
-   },
-   "terms": 0,
-   "imprint": 12
-  },
   "zuhausewohnen.de": {
    "name": "zuhausewohnen.de (GeraNova Bruckmann)",
    "seen": 4,
@@ -653,15 +684,6 @@
    "terms": 30,
    "imprint": 30
   },
-  "marieclaire.de": {
-   "name": "Marie Claire Deutschland",
-   "seen": 25,
-   "ok": 2,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 25
-  },
   "braut.de": {
    "name": "braut.de",
    "seen": 13,
@@ -695,13 +717,13 @@
   },
   "gipfelfieber.com": {
    "name": "Gipfelfieber",
-   "seen": 5,
-   "ok": 4,
+   "seen": 4,
+   "ok": 3,
    "raus": 1,
    "gruende": {
     "abgelaufen": 1
    },
-   "terms": 5,
+   "terms": 4,
    "imprint": 4
   },
   "beyondpixels.de": {
@@ -1224,9 +1246,9 @@
    "name": "Wochenspiegel",
    "seen": 4,
    "ok": 0,
-   "raus": 1,
+   "raus": 2,
    "gruende": {
-    "abgelaufen": 1
+    "abgelaufen": 2
    },
    "terms": 4,
    "imprint": 4
@@ -1244,9 +1266,9 @@
    "name": "DealDoktor",
    "seen": 3,
    "ok": 0,
-   "raus": 2,
+   "raus": 3,
    "gruende": {
-    "abgelaufen": 2
+    "abgelaufen": 3
    },
    "terms": 1,
    "imprint": 3
@@ -1326,17 +1348,6 @@
    "gruende": {},
    "terms": 2,
    "imprint": 4
-  },
-  "daily-media.net": {
-   "name": "Daily-Media.net",
-   "seen": 2,
-   "ok": 1,
-   "raus": 1,
-   "gruende": {
-    "Social Media": 1
-   },
-   "terms": 1,
-   "imprint": 2
   },
   "blutspende-leben.de": {
    "name": "DRK-Blutspendedienst NSTOB",
@@ -3911,7 +3922,8 @@
    "ok": 0,
    "raus": 1,
    "gruende": {
-    "Konto nötig": 1
+    "Konto nötig": 1,
+    "abgelaufen": 1
    },
    "terms": 1,
    "imprint": 1
@@ -3919,9 +3931,11 @@
   "vedes.com": {
    "name": "VEDES",
    "seen": 2,
-   "ok": 2,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 2,
+   "gruende": {
+    "abgelaufen": 2
+   },
    "terms": 2,
    "imprint": 2
   },
@@ -4236,7 +4250,8 @@
    "ok": 0,
    "raus": 1,
    "gruende": {
-    "Konto nötig": 1
+    "Konto nötig": 1,
+    "abgelaufen": 1
    },
    "terms": 1,
    "imprint": 1
@@ -4504,7 +4519,8 @@
    "ok": 0,
    "raus": 1,
    "gruende": {
-    "Konto nötig": 1
+    "Konto nötig": 1,
+    "abgelaufen": 1
    },
    "terms": 1,
    "imprint": 1
@@ -4757,7 +4773,8 @@
    "raus": 1,
    "gruende": {
     "Konto nötig": 1,
-    "Social Media": 1
+    "Social Media": 1,
+    "abgelaufen": 1
    },
    "terms": 1,
    "imprint": 1
@@ -6556,10 +6573,10 @@
   "brigitte.de": {
    "name": "BRIGITTE",
    "seen": 3,
-   "ok": 2,
-   "raus": 1,
+   "ok": 1,
+   "raus": 2,
    "gruende": {
-    "abgelaufen": 1
+    "abgelaufen": 2
    },
    "terms": 0,
    "imprint": 3
@@ -7144,17 +7161,6 @@
    "terms": 1,
    "imprint": 1
   },
-  "gq-magazin.de": {
-   "name": "GQ",
-   "seen": 2,
-   "ok": 1,
-   "raus": 1,
-   "gruende": {
-    "abgelaufen": 1
-   },
-   "terms": 0,
-   "imprint": 2
-  },
   "nkd.com": {
    "name": "NKD",
    "seen": 1,
@@ -7650,13 +7656,25 @@
    "raus": 1,
    "gruende": {
     "Konto nötig": 1,
-    "Aufwand zu groß": 1
+    "Aufwand zu groß": 1,
+    "abgelaufen": 1
    },
    "terms": 1,
    "imprint": 1
   },
   "handyhase.de": {
    "name": "Handyhase (Trimexa GmbH)",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
+   "terms": 1,
+   "imprint": 1
+  },
+  "daily-media.net": {
+   "name": "Daily-Media.net",
    "seen": 1,
    "ok": 1,
    "raus": 0,
@@ -8186,13 +8204,14 @@
   },
   "viventura.de": {
    "name": "Viventura (Ventura TRAVEL)",
-   "seen": 2,
-   "ok": 1,
+   "seen": 1,
+   "ok": 0,
    "raus": 1,
    "gruende": {
-    "Konto nötig": 1
+    "Konto nötig": 1,
+    "abgelaufen": 1
    },
-   "terms": 2,
+   "terms": 1,
    "imprint": 0
   },
   "kuren.de": {
@@ -8201,7 +8220,8 @@
    "ok": 0,
    "raus": 1,
    "gruende": {
-    "Konto nötig": 1
+    "Konto nötig": 1,
+    "abgelaufen": 1
    },
    "terms": 1,
    "imprint": 1
@@ -11414,8 +11434,8 @@
    "ok": 0,
    "raus": 18,
    "gruende": {
-    "Aufwand zu groß": 2,
-    "abgelaufen": 17
+    "Aufwand zu groß": 18,
+    "abgelaufen": 18
    },
    "terms": 0,
    "imprint": 2
@@ -11603,10 +11623,10 @@
   "myheimat.de": {
    "name": "myheimat",
    "seen": 2,
-   "ok": 1,
-   "raus": 1,
+   "ok": 0,
+   "raus": 2,
    "gruende": {
-    "abgelaufen": 1
+    "abgelaufen": 2
    },
    "terms": 2,
    "imprint": 2
@@ -11615,17 +11635,21 @@
    "name": "Iss Happy (Inspiration box LLP)",
    "seen": 1,
    "ok": 0,
-   "raus": 0,
-   "gruende": {},
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 0,
    "imprint": 1
   },
   "hall9000.de": {
    "name": "H@LL9000",
    "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 0,
    "imprint": 1
   },
