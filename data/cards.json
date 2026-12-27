@@ -1,13 +1,300 @@
 {
 "schema": 1,
-"updated": "2026-12-27T11:58:53Z",
-"count": 2604,
+"updated": "2026-12-27T13:12:51Z",
+"count": 2608,
 "urteile": {
-"unklar": 304,
-"ok": 1008,
+"unklar": 305,
+"ok": 1011,
 "raus": 1292
 },
 "cards": [
+{
+"link": "https://www.kostenlos.de/dab-radio-gewinnen",
+"source": "kostenlos.de",
+"first_seen": "2026-12-27T13:12:51Z",
+"title": "DAB+ Radio gewinnen: 111 TechniSat Radios beim Advent-Gewinnspiel",
+"summary": "Bayern Digital Radio verlost beim Advent-Gewinnspiel 2026 gleich 111 DAB+ Radios von TechniSat . Ihr beantwortet eine einfache Frage, tragt eure Adresse ein und seid … weiterlesen>> Der Beitrag DAB+ Radio gewinnen: 111…",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Veranstalterseite nicht gelesen",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": null,
+"terms_url": null,
+"domain": null,
+"page_title": null,
+"prize": "DAB+ Radio gewinnen: 111 TechniSat Radios beim Advent-Gewinnspiel",
+"cat": "Familienerlebnisse",
+"value": null,
+"count": null,
+"about": "Bayern Digital Radio verlost beim Advent-Gewinnspiel 2026 gleich 111 DAB+ Radios von TechniSat . Ihr beantwortet eine einfache Frage, tragt eure Adresse ein und seid",
+"ort": null,
+"deadline": "2026-12-31",
+"method": null,
+"minAge": 18,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "ja",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": false,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmezeitraum: bis 31.12.2026."
+],
+"read": [
+"https://www.kostenlos.de/dab-radio-gewinnen"
+],
+"errors": [],
+"checked": "2026-12-27T13:15Z",
+"org_memory": null
+},
+{
+"link": "https://www.4kleeblatt.de/tv-movie-gewinnspiel-europa-park-aufenthalt-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-27T13:12:51Z",
+"title": "TV Movie Gewinnspiel: Familienaufenthalt im Europa-Park Erlebnis-Resort gewinnen",
+"summary": "Teilnahmeschluss 04.02.2027 · 1 × 2 Nächte für 4 Personen inkl. Park- und Rulantica-Eintritt (1.650 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.tvmovie.de/gewinnspiele/gewinne-aufenthalt-im-europa-park-erlebnis-resort",
+"terms_url": "https://www.tvmovie.de/gewinnspiele/gewinne-aufenthalt-im-europa-park-erlebnis-resort",
+"domain": "tvmovie.de",
+"page_title": "Gewinne Aufenthalt im Europa-Park Erlebnis-Resort",
+"prize": "Familienaufenthalt im Europa-Park Erlebnis-Resort – 1 × 2 Nächte für 4 Personen inkl. Park- und Rulantica-Eintritt (1.650 €)",
+"cat": "Technik & Elektronik",
+"value": 1650,
+"count": 1,
+"about": null,
+"ort": "Erlebnis-Resort",
+"deadline": "2027-02-04",
+"method": null,
+"minAge": null,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Endet am: 4. Februar 2027 um 23:59 Uhr."
+],
+"read": [
+"https://www.4kleeblatt.de/tv-movie-gewinnspiel-europa-park-aufenthalt-gewinnen/",
+"https://www.tvmovie.de/gewinnspiele/gewinne-aufenthalt-im-europa-park-erlebnis-resort"
+],
+"errors": [],
+"checked": "2026-12-27T13:15Z",
+"org_memory": {
+"gesehen": 31,
+"ok": 18,
+"raus": 0
+}
+},
+{
+"link": "https://www.4kleeblatt.de/tv-movie-gewinnspiel-kurzurlaub-in-klagenfurt-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-27T13:12:51Z",
+"title": "TV Movie Gewinnspiel: Städtetrip nach Klagenfurt mit zwei Übernachtungen gewinnen",
+"summary": "Teilnahmeschluss 27.01.2027 · 1 × 2 Nächte für 2 Personen mit Frühstück (413,20 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.tvmovie.de/gewinnspiele/klagenfurt-kann-winter",
+"terms_url": "https://www.tvmovie.de/gewinnspiele/klagenfurt-kann-winter",
+"domain": "tvmovie.de",
+"page_title": "Klagenfurt kann Winter",
+"prize": "Städtetrip nach Klagenfurt mit zwei Übernachtungen – 1 × 2 Nächte für 2 Personen mit Frühstück (413,20 €)",
+"cat": "Reisen, Urlaub & Hotel",
+"value": 413,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-01-27",
+"method": null,
+"minAge": null,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Endet am: 27. Januar 2027 um 23:59 Uhr."
+],
+"read": [
+"https://www.4kleeblatt.de/tv-movie-gewinnspiel-kurzurlaub-in-klagenfurt-gewinnen/",
+"https://www.tvmovie.de/gewinnspiele/klagenfurt-kann-winter"
+],
+"errors": [],
+"checked": "2026-12-27T13:15Z",
+"org_memory": {
+"gesehen": 31,
+"ok": 18,
+"raus": 0
+}
+},
+{
+"link": "https://www.4kleeblatt.de/tv-movie-gewinnspiel-wellnessurlaub-im-bayerwald-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-27T13:12:51Z",
+"title": "TV Movie Gewinnspiel: Wellness-Auszeit im Hotel Lindenwirt für zwei Personen gewinnen",
+"summary": "Teilnahmeschluss 30.01.2027 · 1 × 3 Nächte für 2 Personen mit 3/4-Pension (1.360 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.tvmovie.de/gewinnspiele/ein-ort-zum-durchatmen-und-krafttanken",
+"terms_url": "https://www.tvmovie.de/gewinnspiele/ein-ort-zum-durchatmen-und-krafttanken",
+"domain": "tvmovie.de",
+"page_title": "Ein Ort zum Durchatmen und Krafttanken",
+"prize": "Wellness-Auszeit im Hotel Lindenwirt für zwei Personen – 1 × 3 Nächte für 2 Personen mit 3/4-Pension (1.360 €)",
+"cat": "Reisen, Urlaub & Hotel",
+"value": 1360,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-01-30",
+"method": null,
+"minAge": null,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Endet am: 30. Januar 2027 um 23:59 Uhr."
+],
+"read": [
+"https://www.4kleeblatt.de/tv-movie-gewinnspiel-wellnessurlaub-im-bayerwald-gewinnen/",
+"https://www.tvmovie.de/gewinnspiele/ein-ort-zum-durchatmen-und-krafttanken"
+],
+"errors": [],
+"checked": "2026-12-27T13:15Z",
+"org_memory": {
+"gesehen": 31,
+"ok": 18,
+"raus": 0
+}
+},
 {
 "link": "https://www.4kleeblatt.de/muenchen-mit-kind-gewinnspiel-spieleland-uebernachtung-gewinnen/",
 "source": "4kleeblatt.de",
@@ -397,7 +684,7 @@
 "errors": [],
 "checked": "2026-12-27T12:00Z",
 "org_memory": {
-"gesehen": 28,
+"gesehen": 31,
 "ok": 18,
 "raus": 0
 }
@@ -549,7 +836,7 @@
 "errors": [],
 "checked": "2026-12-27T12:00Z",
 "org_memory": {
-"gesehen": 28,
+"gesehen": 31,
 "ok": 18,
 "raus": 0
 }
@@ -3652,7 +3939,7 @@
 "errors": [],
 "checked": "2026-12-25T18:43Z",
 "org_memory": {
-"gesehen": 28,
+"gesehen": 31,
 "ok": 18,
 "raus": 0
 }
@@ -3728,7 +4015,7 @@
 "errors": [],
 "checked": "2026-12-25T18:43Z",
 "org_memory": {
-"gesehen": 28,
+"gesehen": 31,
 "ok": 18,
 "raus": 0
 }
@@ -4150,7 +4437,7 @@
 "errors": [],
 "checked": "2026-12-25T18:43Z",
 "org_memory": {
-"gesehen": 28,
+"gesehen": 31,
 "ok": 18,
 "raus": 0
 }
@@ -10127,7 +10414,7 @@
 "errors": [],
 "checked": "2026-12-25T01:19Z",
 "org_memory": {
-"gesehen": 28,
+"gesehen": 31,
 "ok": 18,
 "raus": 0
 }
@@ -10203,7 +10490,7 @@
 "errors": [],
 "checked": "2026-12-25T01:19Z",
 "org_memory": {
-"gesehen": 28,
+"gesehen": 31,
 "ok": 18,
 "raus": 0
 }
@@ -10556,7 +10843,7 @@
 "errors": [],
 "checked": "2026-12-24T18:45Z",
 "org_memory": {
-"gesehen": 28,
+"gesehen": 31,
 "ok": 18,
 "raus": 0
 }
@@ -16729,7 +17016,7 @@
 "errors": [],
 "checked": "2026-12-24T10:35Z",
 "org_memory": {
-"gesehen": 28,
+"gesehen": 31,
 "ok": 18,
 "raus": 0
 }
@@ -19320,7 +19607,7 @@
 "errors": [],
 "checked": "2026-12-24T10:35Z",
 "org_memory": {
-"gesehen": 28,
+"gesehen": 31,
 "ok": 18,
 "raus": 0
 }
@@ -19731,7 +20018,7 @@
 "errors": [],
 "checked": "2026-12-24T10:35Z",
 "org_memory": {
-"gesehen": 28,
+"gesehen": 31,
 "ok": 18,
 "raus": 0
 }
@@ -22820,7 +23107,7 @@
 "errors": [],
 "checked": "2026-12-24T10:35Z",
 "org_memory": {
-"gesehen": 28,
+"gesehen": 31,
 "ok": 18,
 "raus": 0
 }
@@ -29861,7 +30148,7 @@
 "errors": [],
 "checked": "2026-12-24T10:36Z",
 "org_memory": {
-"gesehen": 28,
+"gesehen": 31,
 "ok": 18,
 "raus": 0
 }
@@ -30304,7 +30591,7 @@
 "errors": [],
 "checked": "2026-12-24T10:36Z",
 "org_memory": {
-"gesehen": 28,
+"gesehen": 31,
 "ok": 18,
 "raus": 0
 }
@@ -31308,7 +31595,7 @@
 "errors": [],
 "checked": "2026-12-24T10:36Z",
 "org_memory": {
-"gesehen": 28,
+"gesehen": 31,
 "ok": 18,
 "raus": 0
 }
@@ -32086,7 +32373,7 @@
 "errors": [],
 "checked": "2026-12-24T10:37Z",
 "org_memory": {
-"gesehen": 28,
+"gesehen": 31,
 "ok": 18,
 "raus": 0
 }
@@ -32777,7 +33064,7 @@
 "errors": [],
 "checked": "2026-12-24T10:37Z",
 "org_memory": {
-"gesehen": 28,
+"gesehen": 31,
 "ok": 18,
 "raus": 0
 }
@@ -33303,7 +33590,7 @@
 "errors": [],
 "checked": "2026-12-24T10:37Z",
 "org_memory": {
-"gesehen": 28,
+"gesehen": 31,
 "ok": 18,
 "raus": 0
 }
@@ -46041,7 +46328,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 28,
+"gesehen": 31,
 "ok": 18,
 "raus": 0
 }
@@ -46115,7 +46402,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 28,
+"gesehen": 31,
 "ok": 18,
 "raus": 0
 }
@@ -62719,7 +63006,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 28,
+"gesehen": 31,
 "ok": 18,
 "raus": 0
 }
@@ -62856,7 +63143,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 28,
+"gesehen": 31,
 "ok": 18,
 "raus": 0
 }
@@ -63094,7 +63381,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 28,
+"gesehen": 31,
 "ok": 18,
 "raus": 0
 }
@@ -63325,7 +63612,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 28,
+"gesehen": 31,
 "ok": 18,
 "raus": 0
 }
@@ -63400,7 +63687,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 28,
+"gesehen": 31,
 "ok": 18,
 "raus": 0
 }
@@ -63475,7 +63762,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 28,
+"gesehen": 31,
 "ok": 18,
 "raus": 0
 }
@@ -112735,7 +113022,9 @@
 "first_seen": "2026-12-17T09:45:20Z",
 "title": "Europa-Park-Übernachtung für 4 Personen",
 "summary": "",
-"also": [],
+"also": [
+"https://www.4kleeblatt.de/europa-park-gewinnspiel-europa-park-kurzurlaub-gewinnen/"
+],
 "flags": [],
 "topic_drop": null,
 "verdict": "ok",
@@ -123232,23 +123521,7 @@
 "mehrfach": null,
 "freq": "einmalig",
 "freq_satz": "Preis Umfulana Adventskalender 2026: Reisegutschein im Wert von 500 € Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Quiz Kauf Kein Kauf erwähnt Newsletter nötig ja Mehrfach teilnehmen ne…",
-"formular": {
-"felder": [
-"text",
-"vorname",
-"nachname",
-"email"
-],
-"pflicht": 0,
-"checkboxen": [],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"aufwand": "gering"
-},
+"formular": null,
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -124163,7 +124436,7 @@
 "page_title": "Traumreise nach Fuerteventura gewinnen 🎁 | Condor Holidays | Flug + Hotel | Condor Holidays",
 "prize": "Fuerteventura-Reise für 2 (Condor)",
 "cat": "Reisen, Urlaub & Hotel",
-"value": null,
+"value": 100,
 "count": null,
 "about": null,
 "ort": null,
@@ -124565,7 +124838,7 @@
 "page_title": "Nimm an unserem Adventskalender-Spiel teil - Viventura",
 "prize": "Viventura Weihnachtsgewinnspiel (Jubiläum): täglic",
 "cat": "Familienerlebnisse",
-"value": 30000,
+"value": null,
 "count": null,
 "about": null,
 "ort": null,
@@ -124627,7 +124900,7 @@
 "page_title": "Bergluft, Bauchkribbeln & Familienglück gewinnen | BRIGITTE.de",
 "prize": "Familienurlaub im Familux Resort Oberjoch",
 "cat": "Reisen, Urlaub & Hotel",
-"value": 1300,
+"value": null,
 "count": null,
 "about": null,
 "ort": null,
@@ -124770,7 +125043,7 @@
 "page_title": "Online Adventskalender Gewinnspiel 2026 | connect",
 "prize": "Kreuzfahrt Mein Schiff Flow für 2 + Tagespreise",
 "cat": "Reisen, Urlaub & Hotel",
-"value": 27250,
+"value": 22250,
 "count": null,
 "about": null,
 "ort": null,
@@ -124904,7 +125177,7 @@
 "page_title": "Online Adventskalender-Gewinnspiel 2026 – 26 Tage, 26 Gewinnchancen",
 "prize": "Tägliche Hotelgutscheine bei schauinsland-reisen",
 "cat": "Reisen, Urlaub & Hotel",
-"value": 50000,
+"value": null,
 "count": null,
 "about": null,
 "ort": null,
@@ -125056,7 +125329,7 @@
 "ampel": "Gelb",
 "mehrfach": null,
 "freq": "täglich",
-"freq_satz": "Preis HolidayCheck Adventskalender-Gewinnspiel 2026: Reise-Gewinnspiel, täglich Teilnahme aus Deutschland ja · Österreich ja · Schweiz ja So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig unklar Konto…",
+"freq_satz": "Jetzt jeden Tag mitmachen!.",
 "formular": null,
 "form_read": true,
 "lokal": false,
@@ -125895,8 +126168,7 @@
 "formular": {
 "felder": [
 "email",
-"text",
-"telefon"
+"text"
 ],
 "pflicht": 3,
 "checkboxen": [
@@ -126103,7 +126375,7 @@
 "freq_satz": "Preis 1000things Adventkalender 2026: täglich eine Auszeit in Österreich Teilnahme aus Deutschland ja · Österreich ja · Schweiz ja So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig unklar Konto nötig n…",
 "formular": {
 "felder": [
-"telefon",
+"text",
 "email"
 ],
 "pflicht": 2,
@@ -126458,8 +126730,8 @@
 "anrede",
 "vorname",
 "nachname",
-"email",
-"text"
+"text",
+"email"
 ],
 "pflicht": 5,
 "checkboxen": [
@@ -126707,7 +126979,7 @@
 "embed": null,
 "embed_url": null,
 "mailto": null,
-"action": "https://www.beitune.de/beitune-gewinnspiel-500.html?utm_source=gewinnspiel.de#wpcf7-f94686-p94684-o1",
+"action": "https://www.beitune.de/beitune-gewinnspiel-500.html#wpcf7-f94686-p94684-o1",
 "aufwand": "hoch"
 },
 "form_read": true,
@@ -127915,7 +128187,7 @@
 "email",
 "antwort"
 ],
-"pflicht": 10,
+"pflicht": 12,
 "checkboxen": [
 {
 "text": "Eine letzte Bestätigung",
@@ -127929,12 +128201,13 @@
 }
 ],
 "upload": false,
-"frage": "Weshalb hast du den Kurs oder Studiengang gewählt?",
+"frage": "Weshalb hast du den Kurs oder Studiengang gewählt? *",
 "optionen": [
-"Bitte auswählen (optional)",
+"Bitte auswählen",
 "Ja",
 "Nein",
-"Nehme noch teil"
+"Nehme noch teil",
+"Abgebrochen"
 ],
 "embed": null,
 "embed_url": null,
@@ -128634,7 +128907,7 @@
 "page_title": "Gewinnspiel - Hafenliebe",
 "prize": "Traumreise beim Hafenliebe-Reisegewinnspiel",
 "cat": "Reisen, Urlaub & Hotel",
-"value": 2170,
+"value": null,
 "count": null,
 "about": null,
 "ort": null,
@@ -128656,7 +128929,29 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": null,
+"formular": {
+"felder": [
+"email",
+"vorname",
+"nachname"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Anmelden",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://tc6d442bc.emailsys1a.net/168/2461/cb8cd52551/subscribe/form.html?_g=1742209314",
+"aufwand": "gering"
+},
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -128778,7 +129073,7 @@
 "page_title": "Gewinnspiel: Auszeit in der Südsteiermark | Jonelia",
 "prize": "Jonelia: Auszeit Südsteiermark",
 "cat": "Sonstiges",
-"value": 3150,
+"value": 650,
 "count": null,
 "about": null,
 "ort": null,
@@ -128887,7 +129182,7 @@
 "embed": null,
 "embed_url": null,
 "mailto": null,
-"action": "https://www.schmallenberger-sauerland.de/besonderes/magazin-gewinnspiel-2026?tx_powermail_pi1%5Baction%5D=create&tx_powermail_pi1%5Bcontroller%5D=Form&cHash=a247b27037cc31f8f2298fe50ff3692a#c58905",
+"action": "https://www.schmallenberger-sauerland.de/besonderes/magazin-gewinnspiel?tx_powermail_pi1%5Baction%5D=create&tx_powermail_pi1%5Bcontroller%5D=Form&cHash=a247b27037cc31f8f2298fe50ff3692a#c58905",
 "aufwand": "mittel"
 },
 "form_read": true,
@@ -184145,7 +184440,7 @@
 "errors": [],
 "checked": "2026-12-24T10:40Z",
 "org_memory": {
-"gesehen": 28,
+"gesehen": 31,
 "ok": 18,
 "raus": 0
 }
@@ -184283,7 +184578,7 @@
 "errors": [],
 "checked": "2026-12-24T10:40Z",
 "org_memory": {
-"gesehen": 28,
+"gesehen": 31,
 "ok": 18,
 "raus": 0
 }

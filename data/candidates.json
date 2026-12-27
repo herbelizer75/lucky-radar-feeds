@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-27T11:58:53Z",
- "count": 2604,
+ "updated": "2026-12-27T13:12:51Z",
+ "count": 2608,
  "items": [
+  {
+   "title": "DAB+ Radio gewinnen: 111 TechniSat Radios beim Advent-Gewinnspiel",
+   "link": "https://www.kostenlos.de/dab-radio-gewinnen",
+   "published": "2026-12-27T13:00:54Z",
+   "summary": "Bayern Digital Radio verlost beim Advent-Gewinnspiel 2026 gleich 111 DAB+ Radios von TechniSat . Ihr beantwortet eine einfache Frage, tragt eure Adresse ein und seid … weiterlesen>> Der Beitrag DAB+ Radio gewinnen: 111…",
+   "source": "kostenlos.de",
+   "first_seen": "2026-12-27T13:12:51Z",
+   "deadline": null,
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "TV Movie Gewinnspiel: Familienaufenthalt im Europa-Park Erlebnis-Resort gewinnen",
+   "link": "https://www.4kleeblatt.de/tv-movie-gewinnspiel-europa-park-aufenthalt-gewinnen/",
+   "published": "2026-12-27T12:23:59Z",
+   "summary": "Teilnahmeschluss 04.02.2027 · 1 × 2 Nächte für 4 Personen inkl. Park- und Rulantica-Eintritt (1.650 €).",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-27T13:12:51Z",
+   "deadline": "2027-02-04",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "TV Movie Gewinnspiel: Städtetrip nach Klagenfurt mit zwei Übernachtungen gewinnen",
+   "link": "https://www.4kleeblatt.de/tv-movie-gewinnspiel-kurzurlaub-in-klagenfurt-gewinnen/",
+   "published": "2026-12-27T12:23:59Z",
+   "summary": "Teilnahmeschluss 27.01.2027 · 1 × 2 Nächte für 2 Personen mit Frühstück (413,20 €).",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-27T13:12:51Z",
+   "deadline": "2027-01-27",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "TV Movie Gewinnspiel: Wellness-Auszeit im Hotel Lindenwirt für zwei Personen gewinnen",
+   "link": "https://www.4kleeblatt.de/tv-movie-gewinnspiel-wellnessurlaub-im-bayerwald-gewinnen/",
+   "published": "2026-12-27T12:23:59Z",
+   "summary": "Teilnahmeschluss 30.01.2027 · 1 × 3 Nächte für 2 Personen mit 3/4-Pension (1.360 €).",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-27T13:12:51Z",
+   "deadline": "2027-01-30",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
   {
    "title": "München mit Kind Gewinnspiel: Familienübernachtung im Ravensburger Spieleland gewinnen",
    "link": "https://www.4kleeblatt.de/muenchen-mit-kind-gewinnspiel-spieleland-uebernachtung-gewinnen/",
@@ -18644,10 +18692,16 @@
    "summary": "",
    "source": "gewinnspielchecker.de Listen",
    "first_seen": "2026-12-17T09:45:20Z",
-   "deadline": null,
+   "deadline": "2027-02-28",
    "excluded": null,
    "dup_of": null,
-   "flags": []
+   "flags": [],
+   "also": [
+    {
+     "source": "4kleeblatt.de",
+     "link": "https://www.4kleeblatt.de/europa-park-gewinnspiel-europa-park-kurzurlaub-gewinnen/"
+    }
+   ]
   },
   {
    "title": "Barcelona-Reise beim Philips-TV-Kauf",

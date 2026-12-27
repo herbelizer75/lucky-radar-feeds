@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-27T11:58:53Z",
+ "updated": "2026-12-27T13:12:51Z",
  "orgs": {
+  "tvmovie.de": {
+   "name": "TV Movie",
+   "seen": 31,
+   "ok": 18,
+   "raus": 0,
+   "gruende": {},
+   "terms": 31,
+   "imprint": 31
+  },
   "funke.fun": {
    "name": "FUNKE FUN",
    "seen": 131,
@@ -13,15 +22,6 @@
    },
    "terms": 0,
    "imprint": 131
-  },
-  "tvmovie.de": {
-   "name": "TV Movie",
-   "seen": 28,
-   "ok": 18,
-   "raus": 0,
-   "gruende": {},
-   "terms": 28,
-   "imprint": 28
   },
   "lecker.de": {
    "name": "LECKER",
