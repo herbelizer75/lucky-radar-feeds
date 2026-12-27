@@ -1,18 +1,64 @@
 {
- "updated": "2026-12-27T13:12:51Z",
+ "updated": "2026-12-27T19:44:50Z",
  "orgs": {
-  "tvmovie.de": {
-   "name": "TV Movie",
+  "kinder.com": {
+   "name": "Ferrero",
+   "seen": 4,
+   "ok": 0,
+   "raus": 4,
+   "gruende": {
+    "Kauf nötig": 4
+   },
+   "terms": 4,
+   "imprint": 3
+  },
+  "game7days.de": {
+   "name": null,
    "seen": 31,
-   "ok": 18,
-   "raus": 0,
-   "gruende": {},
+   "ok": 27,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 31,
    "imprint": 31
   },
+  "urlaub-tipps.reise": {
+   "name": "urlaub-tipps.reise",
+   "seen": 6,
+   "ok": 0,
+   "raus": 6,
+   "gruende": {
+    "Aufwand zu groß": 6,
+    "beendet": 6
+   },
+   "terms": 6,
+   "imprint": 6
+  },
+  "wochenblatt-reporter.de": {
+   "name": "OIE",
+   "seen": 15,
+   "ok": 3,
+   "raus": 5,
+   "gruende": {
+    "Social Media": 4,
+    "Kauf nötig": 1
+   },
+   "terms": 0,
+   "imprint": 15
+  },
+  "beyondpixels.de": {
+   "name": null,
+   "seen": 6,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 6
+  },
   "funke.fun": {
    "name": "FUNKE FUN",
-   "seen": 131,
+   "seen": 138,
    "ok": 58,
    "raus": 4,
    "gruende": {
@@ -21,7 +67,47 @@
     "Konto nötig": 1
    },
    "terms": 0,
-   "imprint": 131
+   "imprint": 138
+  },
+  "hamburg-magazin.de": {
+   "name": "hamburg-magazin.de",
+   "seen": 14,
+   "ok": 0,
+   "raus": 14,
+   "gruende": {
+    "Aufwand zu groß": 14
+   },
+   "terms": 14,
+   "imprint": 14
+  },
+  "wir-leben-outdoor.de": {
+   "name": "MSV Medien (Bike&Travel) × BZEN",
+   "seen": 10,
+   "ok": 5,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 10
+  },
+  "mtb-sport.de": {
+   "name": null,
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "Aufwand zu groß": 1
+   },
+   "terms": 1,
+   "imprint": 0
+  },
+  "tvmovie.de": {
+   "name": "TV Movie",
+   "seen": 31,
+   "ok": 18,
+   "raus": 0,
+   "gruende": {},
+   "terms": 31,
+   "imprint": 31
   },
   "lecker.de": {
    "name": "LECKER",
@@ -173,17 +259,6 @@
    },
    "terms": 0,
    "imprint": 11
-  },
-  "hamburg-magazin.de": {
-   "name": "hamburg-magazin.de",
-   "seen": 13,
-   "ok": 0,
-   "raus": 13,
-   "gruende": {
-    "Aufwand zu groß": 13
-   },
-   "terms": 13,
-   "imprint": 13
   },
   "kluth-shop.de": {
    "name": "Kluth",
@@ -789,26 +864,6 @@
    "terms": 2,
    "imprint": 2
   },
-  "wir-leben-outdoor.de": {
-   "name": "MSV Medien (Bike&Travel) × BZEN",
-   "seen": 9,
-   "ok": 5,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 9
-  },
-  "game7days.de": {
-   "name": null,
-   "seen": 30,
-   "ok": 26,
-   "raus": 1,
-   "gruende": {
-    "abgelaufen": 1
-   },
-   "terms": 30,
-   "imprint": 30
-  },
   "braut.de": {
    "name": "braut.de",
    "seen": 13,
@@ -852,15 +907,6 @@
    },
    "terms": 3,
    "imprint": 3
-  },
-  "beyondpixels.de": {
-   "name": null,
-   "seen": 5,
-   "ok": 0,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 5
   },
   "playboy.de": {
    "name": "PLAYBOY",
@@ -970,18 +1016,6 @@
    "gruende": {},
    "terms": 0,
    "imprint": 6
-  },
-  "wochenblatt-reporter.de": {
-   "name": "OIE",
-   "seen": 12,
-   "ok": 3,
-   "raus": 3,
-   "gruende": {
-    "Social Media": 2,
-    "Kauf nötig": 1
-   },
-   "terms": 0,
-   "imprint": 12
   },
   "kaufland.de": {
    "name": "Kaufland",
@@ -2243,9 +2277,9 @@
    "name": "BLICK",
    "seen": 24,
    "ok": 4,
-   "raus": 9,
+   "raus": 10,
    "gruende": {
-    "abgelaufen": 9
+    "abgelaufen": 10
    },
    "terms": 16,
    "imprint": 24
@@ -3233,17 +3267,6 @@
    "gruende": {},
    "terms": 1,
    "imprint": 1
-  },
-  "kinder.com": {
-   "name": "Ferrero",
-   "seen": 3,
-   "ok": 0,
-   "raus": 3,
-   "gruende": {
-    "Kauf nötig": 3
-   },
-   "terms": 3,
-   "imprint": 2
   },
   "robby-bubble.de": {
    "name": "Robby Bubble",
@@ -7087,18 +7110,6 @@
    },
    "terms": 0,
    "imprint": 1
-  },
-  "urlaub-tipps.reise": {
-   "name": "urlaub-tipps.reise",
-   "seen": 4,
-   "ok": 0,
-   "raus": 4,
-   "gruende": {
-    "Aufwand zu groß": 4,
-    "beendet": 4
-   },
-   "terms": 4,
-   "imprint": 4
   },
   "manner.com": {
    "name": "Manner",
