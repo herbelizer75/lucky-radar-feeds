@@ -60667,8 +60667,19 @@
 "form": false,
 "phone_field": false,
 "title_org": "LieblingsLaden Adventskalender 2026",
-"formular": null,
-"bf": 7,
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "nastasja.mrotz@sk-one.de",
+"aufwand": "gering"
+},
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/sachgewinne-im-casamoda-adventskalender-4184/": {
@@ -60732,7 +60743,7 @@
 "form_id": "newsletter-form",
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/taeglich-01-24-12-1x-ellwanger-4369/": {
@@ -60771,7 +60782,7 @@
 "phone_field": false,
 "title_org": "Advents-Gewinnspiel 2026 – Ellwangens beste Seiten",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/6-10-gutscheine-im-vigo-adventskalender-4641/": {
@@ -60842,7 +60853,7 @@
 "mailto": "service@vigo-krankenversicherung.de",
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/kasuwa-adventskalender-2026-taeglich-geschenk-5122/": {
@@ -60906,7 +60917,7 @@
 "form_id": "kwRevocationForm",
 "aufwand": "mittel"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/ntz-adventskalender-einkaufsgutscheine-5273/": {
@@ -60953,7 +60964,7 @@
 "phone_field": false,
 "title_org": "Digitaler Adventskalender",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": 100
 },
 "https://gewinnspielchecker.de/gewinnspiel/radio-erft-taeglich-150-gutschein-5485/": {
@@ -61005,7 +61016,7 @@
 "phone_field": false,
 "title_org": "Der große Radio Erft Adventskalender - Radio Erft",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": 150
 },
 "https://gewinnspielchecker.de/gewinnspiel/24-schmuckstuecke-im-guldviva-kalender-5503/": {
@@ -61053,7 +61064,7 @@
 "phone_field": false,
 "title_org": "Schmuck-Adventskalender 2026 – Guldviva",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/50-gutscheine-bei-den-calenberger-news-5540/": {
@@ -61120,7 +61131,7 @@
 "form_id": "form_kesearch_pi1",
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": 150
 },
 "https://gewinnspielchecker.de/gewinnspiel/radio-saw-adventskalender-5672/": {
@@ -61181,7 +61192,7 @@
 "mailto": null,
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/landeszeitung-lueneburg-adventskalender-5693/": {
@@ -61228,7 +61239,7 @@
 "phone_field": false,
 "title_org": "Adventskalender 2026",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/radio-frankfurt-adventskalender-5705/": {
@@ -61305,7 +61316,7 @@
 "form_id": "bewerbungsformular101",
 "aufwand": "hoch"
 },
-"bf": 7,
+"bf": 9,
 "value_page": 200
 },
 "https://gewinnspielchecker.de/gewinnspiel/liebevoll-instagram-adventskalender-5711/": {
@@ -61363,14 +61374,13 @@
 "title_org": "Gewinnspiel Adventskalender – Teilnahmebedingungen | liebevoll in der Auermühle",
 "formular": {
 "felder": [
-"vorname",
-"nachname",
+"text",
 "email"
 ],
-"pflicht": 4,
+"pflicht": 2,
 "checkboxen": [
 {
-"text": "Newsletter abonnieren",
+"text": "Ich habe die Datenschutzhinweise gelesen und möchte den Liebevoll!-Newsletter per E‑Mail erhalten. Zuerst kommt eine Mail mit Bestätigungsli",
 "pflicht": true,
 "werbung": true
 }
@@ -61381,9 +61391,10 @@
 "embed": null,
 "embed_url": null,
 "mailto": null,
-"aufwand": "mittel"
+"action": "https://liebevoll.de/wp-admin/admin-ajax.php",
+"aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/yow-instagram-adventskalender-5722/": {
@@ -61464,7 +61475,7 @@
 "action": "https://www.y-o-w.com/de/form/newsletter",
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/pyrofighter-adventskalender-5726/": {
@@ -61547,7 +61558,7 @@
 "form_id": "entryForm",
 "aufwand": "mittel"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/antenne-1-adventskalender-jackpot-5793/": {
@@ -61595,7 +61606,7 @@
 "phone_field": false,
 "title_org": "Der Hitradio antenne 1 Adventskalender-Jackpot - Hitradio antenne 1",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/rsg-adventskalender-5813/": {
@@ -61638,7 +61649,7 @@
 "phone_field": false,
 "title_org": "Adventskalender - Radio RSG",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/radio-hamburg-wellness-gutscheine-6162/": {
@@ -61687,7 +61698,7 @@
 "phone_field": false,
 "title_org": "Der Radio Hamburg Adventskalender | Radio Hamburg",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/500-euro-gutschein-luxusbetten24-6246/": {
@@ -61745,7 +61756,7 @@
 "phone_field": false,
 "title_org": "Einen Gutschein im Wert von 500 € von Luxusbetten24 zu gewinnen - SCHÖNER WOHNEN",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": 500
 },
 "https://gewinnspielchecker.de/gewinnspiel/bgu-fotogewinnspiel-gutscheine-6313/": {
@@ -61815,7 +61826,7 @@
 "action": "https://baumarkt-bgu.de/search",
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/playboy-500-luxusbetten24-6328/": {
@@ -61875,37 +61886,9 @@
 "form": true,
 "phone_field": false,
 "title_org": "Jetzt mitmachen und 500-Euro-Gutschein von Luxusbetten24 gewinnen! | Playboy",
-"formular": {
-"felder": [
-"anrede",
-"vorname",
-"nachname",
-"strasse",
-"plz",
-"ort",
-"land",
-"email"
-],
-"pflicht": 9,
-"checkboxen": [
-{
-"text": "Ihre Einwilligung ist jederzeit mit Wirkung für die Zukunft widerruflich per E-Mail an",
-"pflicht": true,
-"werbung": true
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://www.playboy.de/antibot",
-"form_id": "webform-submission-2612-weihnachten-lb24-paragraph-1308814-add-form",
-"aufwand": "hoch"
-},
-"bf": 7,
-"value_page": 40000
+"formular": null,
+"bf": 9,
+"value_page": 500
 },
 "https://gewinnspielchecker.de/gewinnspiel/weiden-taeglich-gutscheine-gewinnen-6497/": {
 "checked": "2026-12-16T19:29Z",
@@ -61954,7 +61937,7 @@
 "phone_field": false,
 "title_org": "Digitaler Adventskalender | Stadtmarketing Weiden",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/junghans-wolle-advent-gutscheine-200-6514/": {
@@ -62038,7 +62021,7 @@
 "phone_field": false,
 "title_org": "Der Berliner Rundfunk 91.4 Adventskalender | Berliner Rundfunk",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": 100
 },
 "https://gewinnspielchecker.de/gewinnspiel/taeglich-gutscheine-rund-um-saarbruecken-6524/": {
@@ -62105,7 +62088,7 @@
 "action": "https://www.sr.de/sr/suche.jsp",
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": 120
 },
 "https://gewinnspielchecker.de/gewinnspiel/bildspielt-adventskalender-2026-10-000-3066/": {
@@ -62165,7 +62148,7 @@
 "phone_field": false,
 "title_org": "Online Adventskalender Gewinnspiel 2026 | BILDspielt",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": 22500
 },
 "https://gewinnspielchecker.de/gewinnspiel/5x-1-000-edeka-einkaufsgutschein-lindt-kauf-1163/": {
@@ -62233,7 +62216,7 @@
 "mailto": null,
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": 1000
 },
 "https://gewinnspielchecker.de/gewinnspiel/800-geschenkkarten-beim-milka-roten-ticket-1962/": {
@@ -62338,7 +62321,7 @@
 "action": "https://www.gewinnspiel.milka.de/",
 "aufwand": "hoch"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/europa-park-gutschein-2708/": {
@@ -62386,7 +62369,7 @@
 "phone_field": false,
 "title_org": "Gewinnen Sie ein Europa-Park Gutschein - AUTO BILD CLUB",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/tankgutschein-von-aral-20x-100-euro-2713/": {
@@ -62439,7 +62422,7 @@
 "phone_field": false,
 "title_org": "Gewinnen Sie einen Tankgutschein von Aral - AUTO BILD CLUB",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": 100
 },
 "https://gewinnspielchecker.de/gewinnspiel/rewe-ferrero-6-500-preise-5440/": {
@@ -62524,7 +62507,7 @@
 "form_id": "participate-form",
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": 150000
 },
 "https://gewinnspielchecker.de/gewinnspiel/kreidefarbe-adventskalender-5663/": {
@@ -62615,7 +62598,7 @@
 "mailto": null,
 "aufwand": "mittel"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/1x-tchibo-gutschein-ueber-100-fuer-festtage-5577/": {
@@ -62678,7 +62661,7 @@
 "action": "https://www.funke.fun/gewinnspiele/newsletter-register",
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": 100
 },
 "https://gewinnspielchecker.de/gewinnspiel/7-777-aktion-mensch-lose-als-sofortgewinn-1233/": {
@@ -62742,7 +62725,7 @@
 "action": "https://aktion-mensch.coppenrath-gewinnspiel.de/register/code/validate",
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/wunschgutschein-kaufen-und-seat-ibiza-2058/": {
@@ -62844,7 +62827,7 @@
 "action": "https://filiale.kaufland.de/highlights/gewinnspiele/wunschgutschein.lottery.json",
 "aufwand": "hoch"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/1-von-10-design-paketen-im-wert-von-bis-zu-750-2540/": {
@@ -62926,7 +62909,7 @@
 "form_id": "eop-raffle-52267",
 "aufwand": "mittel"
 },
-"bf": 7,
+"bf": 9,
 "value_page": 750
 },
 "https://gewinnspielchecker.de/gewinnspiel/77-diamonds-verlosung-2813/": {
@@ -62987,7 +62970,7 @@
 "mailto": null,
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/taxfix-extra-refund-1000-3305/": {
@@ -63039,7 +63022,7 @@
 "phone_field": false,
 "title_org": "Teilnahmebedingungen für das Gewinnspiel „Extra Refund“",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "link_hinweis": "nur_bedingungen",
 "value_page": null
 },
@@ -63099,7 +63082,7 @@
 "phone_field": false,
 "title_org": "Teilnahmebedingungen — Crabstone Ltd.",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "link_hinweis": "nur_bedingungen",
 "value_page": 1700
 },
@@ -63189,7 +63172,7 @@
 "form_id": "participation-form",
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/frinton-adventskalender-24-gewinne-5401/": {
@@ -63249,8 +63232,8 @@
 "phone_field": false,
 "title_org": "Adventskalender - Frinton.de",
 "formular": null,
-"bf": 7,
-"value_page": 598
+"bf": 9,
+"value_page": 3349
 },
 "https://gewinnspielchecker.de/gewinnspiel/24-amazon-gutscheine-bei-finanzfluss-5602/": {
 "checked": "2026-12-16T19:30Z",
@@ -63301,7 +63284,7 @@
 "phone_field": false,
 "title_org": "Finanzfluss Adventskalender Gewinnspiel 2026",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/15-x-10-000-deutschland-macht-rente-6176/": {
@@ -63367,7 +63350,7 @@
 "mailto": null,
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/10-000-fondsanteile-oder-teufel-kopfhoerer-6201/": {
@@ -63461,7 +63444,7 @@
 "mailto": null,
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/200-gutschein-tado-bau-welt-6254/": {
@@ -63520,6 +63503,7 @@
 "title_org": "Gewinnspiel tado: 200 Euro Gutschein gewinnen für smarte Thermostate",
 "formular": {
 "felder": [
+"text",
 "vorname",
 "name",
 "strasse",
@@ -63527,8 +63511,7 @@
 "ort",
 "land",
 "email",
-"telefon",
-"text"
+"telefon"
 ],
 "pflicht": 9,
 "checkboxen": [
@@ -63553,7 +63536,7 @@
 "form_id": "gewinnspielBasicn8n-66231",
 "aufwand": "hoch"
 },
-"bf": 7,
+"bf": 9,
 "value_page": 200
 },
 "https://gewinnspielchecker.de/gewinnspiel/mlp-500-amazon-fuer-medizinstudierende-6325/": {
@@ -63597,7 +63580,7 @@
 "phone_field": false,
 "title_org": "Medi-ChanceGewinnspiel",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/neuland-gutscheine-100-75-45-6385/": {
@@ -63669,7 +63652,7 @@
 "action": "https://www.iamstudent.de/company/1701/follow/guest",
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": 100
 },
 "https://gewinnspielchecker.de/gewinnspiel/10x-50-limbecker-platz-6419/": {
@@ -63726,7 +63709,7 @@
 "phone_field": false,
 "title_org": "Gewinnspiel Altersvorsorge-Depot",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/drwho-de-adventskalender-gewinnspiel-2026-6481/": {
@@ -63778,7 +63761,7 @@
 "phone_field": false,
 "title_org": "Adventskalender Gewinnspiel 2026 - News - Doctor Who | DrWho.de",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/vivat-500-spende-fuer-deinen-verein-6540/": {
@@ -63847,7 +63830,7 @@
 "action": "https://www.nikolausfreu.de/?tx_powermail_pi1%5Baction%5D=create&tx_powermail_pi1%5Bcontroller%5D=Form&cHash=d7e11ae8631a6ffde3fdc0696ebeb916#c4263",
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": 500
 },
 "https://gewinnspielchecker.de/gewinnspiel/5x-140-felix-gutschein-zooplus-6618/": {
@@ -63890,7 +63873,7 @@
 "phone_field": false,
 "title_org": "zooplus Premium",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": 140
 },
 "https://gewinnspielchecker.de/gewinnspiel/verlosung-zum-altersvorsorgedepot-4877/": {
@@ -63957,7 +63940,7 @@
 "action": "https://www.flatex.de/suche/",
 "aufwand": "mittel"
 },
-"bf": 7,
+"bf": 9,
 "value_page": 445312
 },
 "https://gewinnspielchecker.de/gewinnspiel/comedy-adventskalender-75-000-5479/": {
@@ -64014,7 +63997,7 @@
 "phone_field": false,
 "title_org": "Comedy Adventskalender",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/perwoll-paket-250-mydays-6186/": {
@@ -64039,7 +64022,7 @@
 "zitat": "Die Gewinner sind damit einverstanden, dass die Heinrich Bauer Verlag KG ihre persönlichen Daten an den Kooperationspartner übermittelt"
 },
 "link_hinweis": null,
-"value_page": 250,
+"value_page": 261,
 "org_url": "https://www.cosmopolitan.de/gewinnspiele/perwoll-renew-7-und-mydays-gutschein-gewinnen",
 "terms_url": "https://www.cosmopolitan.de/gewinnspiele/perwoll-renew-7-und-mydays-gutschein-gewinnen",
 "ev": {
@@ -64062,7 +64045,7 @@
 "phone_field": false,
 "title_org": "Perwoll Renew 7 und mydays-Gutschein gewinnen | COSMOPOLITAN",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/3x-100-visit-wales-umfrage-6556/": {
 "checked": "2026-12-16T19:31Z",
@@ -64106,7 +64089,7 @@
 "phone_field": false,
 "title_org": "Umfrage 2026 | visit wales",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/100-tchibo-gutschein-funke-fun-6335/": {
@@ -64170,7 +64153,7 @@
 "action": "https://www.funke.fun/gewinnspiele/newsletter-register",
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": 100
 },
 "https://gewinnspielchecker.de/gewinnspiel/froli-gutschein-300-euro-6145/": {
@@ -64218,7 +64201,7 @@
 "phone_field": false,
 "title_org": "Ein Gutschein von Froli im Wert von 300 € zu gewinnen - SCHÖNER WOHNEN",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": 300
 },
 "https://gewinnspielchecker.de/gewinnspiel/perwoll-paket-mit-mydays-gutschein-6240/": {
@@ -64265,7 +64248,7 @@
 "phone_field": false,
 "title_org": "Perwoll Renew 7 und mydays-Gutschein gewinnen",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": 300
 },
 "https://gewinnspielchecker.de/gewinnspiel/primark-100-geschenkkarte-6538/": {
@@ -64343,7 +64326,7 @@
 "form_id": "Competition-form",
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": 100
 },
 "https://gewinnspielchecker.de/gewinnspiel/50-gutschein-im-vhs-baar-kalender-4195/": {
@@ -64399,7 +64382,7 @@
 "phone_field": false,
 "title_org": "„Sternbuchstaben“ Advents-Gewinnspiel auf Facebook & Instagram",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/gutscheine-fuer-app-anmeldung-bei-coop-5623/": {
@@ -64474,7 +64457,7 @@
 "form_id": "searchbar",
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": 2500
 },
 "https://gewinnspielchecker.de/gewinnspiel/50-wolt-guthaben-frischeparadies-6633/": {
@@ -64549,7 +64532,7 @@
 "form_id": "loginForm",
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/1x-1-mio-usd-ca-860-000-2x-mercedes-budget-4503/": {
@@ -64598,7 +64581,7 @@
 "phone_field": false,
 "title_org": "Microsoft Rewards Total Prize Drop im Wert von 1.720.000 EUR | Hauptpreis: 860.000 EUR • Mercedes‑Benz Fahrzeuge • Tause",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/wisotel-aral-tankgutscheine-1-500-5291/": {
@@ -64647,7 +64630,7 @@
 "phone_field": false,
 "title_org": "Wintergewinnspiel",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": 1500
 },
 "https://gewinnspielchecker.de/gewinnspiel/vrm-gutscheine-bis-500-euro-5393/": {
@@ -64732,7 +64715,7 @@
 "action": "https://www.meine-vrm.de/gewinnspiele/mv/gutscheine_26581441#form",
 "aufwand": "hoch"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/1-500-aral-tankgutscheine-6190/": {
@@ -64778,7 +64761,7 @@
 "phone_field": false,
 "title_org": "Wintergewinnspiel",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": 1500
 },
 "https://gewinnspielchecker.de/gewinnspiel/neues-garagentor-gewinnen-teckentrup-6220/": {
@@ -64854,7 +64837,7 @@
 "action": "https://www.teckentrup.biz/suchergebnis",
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": 500
 },
 "https://gewinnspielchecker.de/gewinnspiel/100x-50-gutschein-checkforpet-selfie-6430/": {
@@ -64914,7 +64897,7 @@
 "phone_field": false,
 "title_org": "Teilnahmebedingungen Santa Dog & Santa Cat Gewinnspiel 2026 · CheckForPet",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": 5000
 },
 "https://gewinnspielchecker.de/gewinnspiel/roeder-feuerwerk-gutscheine-bis-1-000-6719/": {
@@ -64953,8 +64936,8 @@
 "phone_field": false,
 "title_org": "Gewinnspiel",
 "formular": null,
-"bf": 7,
-"value_page": 4500
+"bf": 9,
+"value_page": 190
 },
 "https://gewinnspielchecker.de/gewinnspiel/10-amazon-gutscheine-in-10-wochen-4800/": {
 "checked": "2026-12-16T19:32Z",
@@ -65035,7 +65018,7 @@
 "form_id": "gs-formular",
 "aufwand": "hoch"
 },
-"bf": 7,
+"bf": 9,
 "value_page": 100
 },
 "https://gewinnspielchecker.de/gewinnspiel/10-einkaufsgutscheine-zu-je-100-euro-2064/": {
@@ -65086,7 +65069,7 @@
 "phone_field": false,
 "title_org": "Stuttgart Gewinnspiel – COEUR DE LION",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": 100
 },
 "https://gewinnspielchecker.de/gewinnspiel/500-gutschein-billabong-adventure-division-4259/": {
@@ -65140,7 +65123,7 @@
 "mailto": null,
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/1x-gutschein-1-000-element-kollektion-4530/": {
@@ -65194,7 +65177,7 @@
 "mailto": null,
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/1-000-euro-kalender-2234/": {
@@ -65291,7 +65274,7 @@
 "action": "https://harenberg-kalender.de/gewinnspiel/#wpcf7-f529-p530-o1",
 "aufwand": "hoch"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/40x-30-haba-gutschein-monatlich-tempo-6616/": {
@@ -65434,7 +65417,7 @@
 "form_id": "promotion-form",
 "aufwand": "hoch"
 },
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/20x-25-rewe-gutschein-monatlich-constructa-6615/": {
@@ -65546,7 +65529,7 @@
 "mailto": "newsletter@keessmit.de",
 "aufwand": "gering"
 },
-"bf": 7,
+"bf": 9,
 "value_page": 2000
 },
 "https://gewinnspielchecker.de/gewinnspiel/gold-im-wert-von-1-000-10x-2820/": {
@@ -65638,7 +65621,7 @@
 "action": "https://teutoburger-oelmuehle.de/gold/#gold-meldung",
 "aufwand": "hoch"
 },
-"bf": 7,
+"bf": 9,
 "value_page": 1000
 },
 "https://gewinnspielchecker.de/gewinnspiel/jever-100-euro-gutschein-3237/": {
@@ -65750,7 +65733,7 @@
 "phone_field": false,
 "title_org": "Bus Berlin | Exchange AG",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/250-euro-shopping-gutschein-498/": {
@@ -65803,7 +65786,7 @@
 "phone_field": false,
 "title_org": "Shopping-Gutschein Gewinnspiel",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": 1120
 },
 "https://gewinnspielchecker.de/gewinnspiel/biomaris-gutschein-100-euro-5x-2117/": {
@@ -65873,7 +65856,7 @@
 "action": "https://www.biomaris.com/swag/cms-extensions/form",
 "aufwand": "hoch"
 },
-"bf": 7,
+"bf": 9,
 "value_page": 100
 },
 "https://gewinnspielchecker.de/gewinnspiel/user-deals-challenge-2026-runde-november-2170/": {
@@ -65916,7 +65899,7 @@
 "phone_field": false,
 "title_org": "Gewinner stehen fest! 💥 User-Deals-Challenge 2026: Sichert euch BestChoice-Gutscheine!",
 "formular": null,
-"bf": 7,
+"bf": 9,
 "value_page": null
 },
 "https://gewinnspielchecker.de/gewinnspiel/gewinnspiel-black-week-2312/": {
@@ -180174,6 +180157,819 @@
 "action": "https://www.kluth-shop.de/moorl-fb-form/submit",
 "aufwand": "hoch"
 },
+"bf": 9
+},
+"https://www.gewinnspielwelt.de/gewinnspiel/eurowings-gewinnspiel-10-fluggutscheine-im-wert-von-je-100-euro-gewinnen/": {
+"checked": "2026-12-27T05:43Z",
+"read": [
+"https://www.gewinnspielwelt.de/gewinnspiel/eurowings-gewinnspiel-10-fluggutscheine-im-wert-von-je-100-euro-gewinnen/"
+],
+"errors": [
+"Aktion: HTTP 403"
+],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": null,
+"terms_url": null,
+"ev": {},
+"deadline": "2027-01-31",
+"deadline_satz": "Dezember 2026 | von: Gewinnspielwelt-Team | läuft bis 31.01.2027 | verfügbar.",
+"org_name": null,
+"imprint": false,
+"privacy": false,
+"https": false,
+"form": false,
+"phone_field": false,
+"title_org": null,
+"formular": null,
+"bf": 9
+},
+"https://www.gewinnspielwelt.de/gewinnspiel/myself-gewinnspiel-nintendo-switch-2-mit-zelda-im-wert-von-55998-euro-gewinnen/": {
+"checked": "2026-12-27T05:43Z",
+"read": [
+"https://www.gewinnspielwelt.de/gewinnspiel/myself-gewinnspiel-nintendo-switch-2-mit-zelda-im-wert-von-55998-euro-gewinnen/",
+"https://www.funke.fun/gewinnspiele/myself/detail-122"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": 559,
+"org_url": "https://www.funke.fun/gewinnspiele/myself/detail-122",
+"terms_url": null,
+"ev": {
+"age": {
+"satz": "Die Teilnahme ist nur aus Deutschland und für Teilnehmer ab 18 Jahren möglich.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-01-27",
+"deadline_satz": "Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 27.01.2027, 23:59 Uhr .",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Gewinne eine Nintendo Switch 2 mit The Legend of Zelda: Ocarina of Time | myself",
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://www.gewinnspielwelt.de/gewinnspiel/interliving-gewinnspiel/": {
+"checked": "2026-12-27T05:43Z",
+"read": [
+"https://www.gewinnspielwelt.de/gewinnspiel/interliving-gewinnspiel/",
+"https://www.interliving.com/gewinnspiel/",
+"https://www.interliving.com/gewinnspiel-teilnahmebedingungen"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": 10000,
+"org_url": "https://www.interliving.com/gewinnspiel/",
+"terms_url": "https://www.interliving.com/gewinnspiel-teilnahmebedingungen",
+"ev": {
+"social": {
+"satz": "Die Teilnahme an einer Runde erfolgt, indem der Teilnehmer innerhalb des im jeweiligen Aktionsbeitrag genannten Zeitraums den Aktionsbeitrag mit „Gefällt mir“ markiert, ihn kommentiert und dem jeweiligen Interliving-Kan…",
+"aus": "Bedingungen"
+},
+"social_alt": {
+"satz": "Die Teilnahme erfolgt, indem die Teilnahmeberechtigten ihre Teilnahmedaten (Vor- und Nachname, Geburtsdatum, Postadresse, E-Mail-Adresse sowie optional Telefonnummer) elektronisch über das Registrierungsformular auf int…",
+"aus": "Bedingungen"
+},
+"free": {
+"satz": "Kostenlose Teilnahme am Gewinnspiel.",
+"aus": "Bedingungen"
+},
+"de": {
+"satz": "Teilnahmeberechtigt sind alle mindestens 18-jährigen natürlichen Personen mit ständigem Wohnsitz in Deutschland, Österreich oder der Schweiz.",
+"aus": "Bedingungen"
+},
+"age": {
+"satz": "Teilnahmeberechtigt sind natürliche Personen ab 18 Jahren mit ständigem Wohnsitz in Deutschland, Österreich oder der Schweiz.",
+"aus": "Aktionsseite"
+},
+"freq_once": {
+"satz": "Jeder Teilnehmer nimmt je Runde insgesamt nur einmal an der Verlosung teil, unabhängig davon, ob er auf Facebook, Instagram oder auf beiden Plattformen teilnimmt.",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2027-05-28",
+"deadline_satz": "Das Gewinnspiel läuft im Zeitraum vom 24.09.2026, 8:00 Uhr, bis zum 28.05.2027, 23:59 Uhr (Teilnahmeschluss).",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Gewinnspiel",
+"formular": null,
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/festtagspaket-metternich-bei-funke-fun-1911/": {
+"checked": "2026-12-27T05:43Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/festtagspaket-metternich-bei-funke-fun-1911/",
+"https://www.funke.fun/gewinnspiele/detail-17"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2026-12-27",
+"org": "FUNKE FUN",
+"prize": "Festtagspaket Metternich bei FUNKE FUN",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Kein Kauf erwähnt",
+"news": "unklar",
+"konto": "nein",
+"ampel": "Gelb",
+"zitat": "Ihre Daten werden gegebenenfalls an unsere Gewinnspiel-Dienstleister und Sponsoren weitergegeben und gelöscht, sofern diese nicht mehr erforderlich sind."
+},
+"link_hinweis": null,
+"value_page": 250,
+"org_url": "https://www.funke.fun/gewinnspiele/detail-17",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Preis Festtagspaket Fürst von Metternich & ZWIESEL GLAS (250 €) Wert 250 € Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Kein Kauf erwähnt Newsletter nötig unklar Konto nöt…",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Nur Wohnsitz Deutschland, ab 18.",
+"aus": "Fundstelle"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Die Teilnahme ist nur aus Deutschland und für Teilnehmer ab 18 Jahren möglich.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2026-12-27",
+"deadline_satz": "Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 27.12.2026, 23:59 Uhr .",
+"org_name": "FUNKE FUN",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Gewinne festliche Genussmomente mit Fürst von Metternich Sekt | FUNKE FUN",
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/staffel-1-von-dexter-wiedererwachen-auf-dvd-2401/": {
+"checked": "2026-12-27T05:43Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/staffel-1-von-dexter-wiedererwachen-auf-dvd-2401/",
+"https://www.hitchecker.de/tv-film/neuigkeiten/serien-der-woche-zum-streamen-ab-26-oktober-2026.html"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2026-12-27",
+"org": "hitchecker",
+"prize": "Staffel 1 von „Dexter: Wiedererwachen“ auf DVD",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Kein Kauf erwähnt",
+"news": "unklar",
+"ampel": "Gelb",
+"zitat": "Die Daten werden ausschließlich für die Gewinnspielabwicklung genutzt. […] hitchecker.de ist berechtigt, die Daten des Gewinners an Kooperationspartner / Preissponsoren zu übermitteln, um so die Auslieferung des Gewinns…"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.hitchecker.de/tv-film/neuigkeiten/serien-der-woche-zum-streamen-ab-26-oktober-2026.html",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Preis hitchecker.de Verlosung: Staffel 1 von „Dexter: Wiedererwachen“ auf DVD Wert Geschätzter Wert: 18 € Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Kein Kauf erwähnt Ne…",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2026-12-27",
+"deadline_satz": "Teilnahmeschluss: 27.12.2026.",
+"org_name": "hitchecker",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Serien der Woche zum Streamen: „Haustausch“, „Nocturne“, „Dexter: Wiedererwachen“, „Obsess“ und mehr",
+"formular": {
+"felder": [
+"email",
+"text",
+"vorname"
+],
+"pflicht": 3,
+"checkboxen": [
+{
+"text": "Abschicken",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cf13",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/sie-dxo-lizenzen-2705/": {
+"checked": "2026-12-27T05:43Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/sie-dxo-lizenzen-2705/",
+"https://vip-club.computerbild.de/gewinnspiele-aktionen/Gewinnen-Sie-DxO-Lizenzen"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2026-12-27",
+"org": "COMPUTER BILD VIP-Club",
+"prize": "Sie DxO Lizenzen",
+"free": true,
+"de": "ja",
+"weg": "Quiz",
+"kauf": "Ohne Kauf bestätigt",
+"news": "unklar",
+"ampel": "Gelb",
+"zitat": "Die vom Teilnehmer übermittelten Daten werden ausschließlich für die Durchführung sowie Abwicklung des Gewinnspiels erhoben und verarbeitet sowie an Dritte (z.B. Post, Spedition) zum Versand übermittelt."
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://vip-club.computerbild.de/gewinnspiele-aktionen/Gewinnen-Sie-DxO-Lizenzen",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Die Teilnahme ist kostenlos und nur ein Mal pro Person möglich.",
+"aus": "Aktionsseite"
+},
+"de": {
+"satz": "Nur Wohnsitz Deutschland, ab 18.",
+"aus": "Fundstelle"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Die Teilnahme ist nur aus Deutschland möglich und ab 18 Jahren erlaubt.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2026-12-27",
+"deadline_satz": "Gewinnspiel endet am: 27.12.2026.",
+"org_name": "COMPUTER BILD VIP-Club",
+"imprint": false,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Gewinnen Sie DxO Lizenzen - COMPUTER BILD VIP-CLUB",
+"formular": null,
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/ctek-ladegeraet-2707/": {
+"checked": "2026-12-27T05:43Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/ctek-ladegeraet-2707/",
+"https://club.autobild.de/gewinnspiele-aktionen/Gewinnen-Sie-ein-CTEK-Ladegerat",
+"https://club.autobild.de/datenschutz"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2026-12-27",
+"org": "AUTO BILD",
+"prize": "CTEK Ladegerät",
+"free": true,
+"de": "ja",
+"weg": "Quiz",
+"kauf": "Kein Kauf erwähnt",
+"news": "unklar",
+"ampel": "Gelb",
+"zitat": "Die Weitergabe von Teilnehmerdaten an Dritte erfolgt ausschließlich zum Zweck der ordnungsgemäßen Gewinnübergabe."
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://club.autobild.de/gewinnspiele-aktionen/Gewinnen-Sie-ein-CTEK-Ladegerat",
+"terms_url": "https://club.autobild.de/datenschutz",
+"ev": {
+"login": {
+"satz": "Für das Benutzerkonto ist eine entsprechende Registrierung notwendig.",
+"aus": "Bedingungen"
+},
+"free": {
+"satz": "Preis Gewinnen Sie ein CTEK Ladegerät Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Quiz Kauf Kein Kauf erwähnt Newsletter nötig unklar Mehrfach teilnehmen nein, nur einmal .",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Nur Wohnsitz Deutschland, ab 18.",
+"aus": "Fundstelle"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Teilnahme ist nur ab 18 Jahren möglich.",
+"aus": "Aktionsseite"
+},
+"freq_once": {
+"satz": "Preis Gewinnen Sie ein CTEK Ladegerät Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Quiz Kauf Kein Kauf erwähnt Newsletter nötig unklar Mehrfach teilnehmen nein, nur einmal .",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2026-12-27",
+"deadline_satz": "Gewinnspiel endet am: 27.12.2026.",
+"org_name": "AUTO BILD",
+"imprint": false,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Gewinnen Sie ein CTEK Ladegerät - AUTO BILD CLUB",
+"formular": null,
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/14x2-freikarten-fuer-shows-bei-aok-plus-4374/": {
+"checked": "2026-12-27T05:43Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/14x2-freikarten-fuer-shows-bei-aok-plus-4374/",
+"https://www.aok.de/mk/plus/gewinnspiel-gesundheitsmagazin/"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2026-12-27",
+"org": "AOK PLUS",
+"prize": "14x2 Freikarten für Shows bei AOK PLUS",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Kein Kauf erwähnt",
+"news": "ja",
+"ampel": "Gelb",
+"zitat": "Empfänger Ihrer Daten können von uns beauftragte Dienstleister (z. B. IT-Dienstleister) sein."
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.aok.de/mk/plus/gewinnspiel-gesundheitsmagazin/",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Preis 14x2 Freikarten für Shows bei AOK PLUS Wert Geschätzter Wert: 120 € Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Kein Kauf erwähnt Newsletter nötig ja .",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Nur Wohnsitz Deutschland, ab 18.",
+"aus": "Fundstelle"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2026-12-27",
+"deadline_satz": null,
+"org_name": "AOK PLUS",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Gewinnspiel Gesundheitsmagazin | AOK PLUS - Sachsen & Thüringen",
+"formular": null,
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/the-reflexx-3-2-gaesteliste-5371/": {
+"checked": "2026-12-27T05:43Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/the-reflexx-3-2-gaesteliste-5371/",
+"https://www.wochenspiegelonline.de/gewinnspiele/the-reflexx-zurueck-in-die-zukunft-der-80er",
+"https://www.wochenspiegelonline.de/gewinnspiele/the-reflexx-zurueck-in-die-zukunft-der-80er#teilnahmebedingungen"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2026-12-27",
+"org": "Wochenspiegel Saarland",
+"prize": "The REFLEXX: 3×2 Gästeliste",
+"free": true,
+"de": "ja",
+"weg": "Quiz",
+"kauf": "Ohne Kauf bestätigt",
+"news": "unklar",
+"ampel": "Gelb",
+"zitat": "Die Daten werden nicht an Dritte weitergegeben, es sei denn, dies ist für die Durchführung des Gewinnspiels notwendig."
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.wochenspiegelonline.de/gewinnspiele/the-reflexx-zurueck-in-die-zukunft-der-80er",
+"terms_url": "https://www.wochenspiegelonline.de/gewinnspiele/the-reflexx-zurueck-in-die-zukunft-der-80er#teilnahmebedingungen",
+"ev": {
+"free": {
+"satz": "Preis 3×2 Gästelistenplätze für The REFLEXX am 26.02.2027 Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Quiz Kauf Ohne Kauf bestätigt Newsletter nötig unklar .",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Teilnahmeberechtigt sind Personen, die ihren Wohnsitz innerhalb von Deutschland haben und mindestens 18 Jahre alt sind.",
+"aus": "Bedingungen"
+},
+"phone_req": {
+"satz": "Die Angabe einer gültigen Emailadresse und/oder Telefonnummer ist für die Teilnahme erforderlich und kann ohne sie nicht erfolgen. d) Rechtsgrundlage der Verarbeitung.",
+"aus": "Bedingungen"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+},
+"phone_call": {
+"satz": "Teilnahme online oder Gewinn-Hotline anrufen, Ihre Telefonnummer und Antwort, Ihren Namen mit Adresse nennen. *0,50 €/Anruf a. d. dt.",
+"aus": "Bedingungen"
+},
+"age": {
+"satz": "Teilnahmeberechtigt sind Personen, die ihren Wohnsitz innerhalb von Deutschland haben und mindestens 18 Jahre alt sind.",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2026-12-27",
+"deadline_satz": "Preis 3×2 Gästelistenplätze für The REFLEXX am 26.02.2027 Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Quiz Kauf Ohne Kauf bestätigt Newsletter nötig unklar .",
+"org_name": "Wochenspiegel Saarland",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Gewinnspiele",
+"formular": {
+"felder": [
+"nachricht",
+"vorname",
+"nachname",
+"strasse",
+"plz",
+"ort",
+"email",
+"text"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "tx_swvgewinnspiel_swvgewinnspielefe[newTeilnehmer][teilnahmebedingungen]",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "tx_swvgewinnspiel_swvgewinnspielefe[newTeilnehmer][datenschutz]",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.wochenspiegelonline.de/gewinnspiele?tx_swvgewinnspiel_swvgewinnspielefe%5Baction%5D=create&tx_swvgewinnspiel_swvgewinnspielefe%5Bcontroller%5D=Teilnehmer&cHash=1b32438543ee847068d768b2142d456e",
+"aufwand": "mittel"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/helene-fischer-meet-greet-festival-vip-6172/": {
+"checked": "2026-12-27T05:43Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/helene-fischer-meet-greet-festival-vip-6172/",
+"https://www.mediamarkt.de/de/specials/moments",
+"https://www.mediamarkt.de/de/legal/teilnahmebedingungen-my-mediamarkt+"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2026-12-27",
+"org": "MediaMarkt",
+"prize": "Helene Fischer Meet & Greet + Festival-VIP",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.mediamarkt.de/de/specials/moments",
+"terms_url": "https://www.mediamarkt.de/de/legal/teilnahmebedingungen-my-mediamarkt+",
+"ev": {
+"login": {
+"satz": "Registrierung beim Ausrichter der Aktion erforderlich.",
+"aus": "Bedingungen"
+},
+"free": {
+"satz": "Preis VIP-Tickets Glücksgefühle Festival 2027 mit Meet & Greet mit Helene Fischer und 2 Übernachtungen (MediaMarkt) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf…",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Lebensjahr vollendet und einen Wohnsitz in Deutschland haben.",
+"aus": "Bedingungen"
+},
+"news_req": {
+"satz": "Preis VIP-Tickets Glücksgefühle Festival 2027 mit Meet & Greet mit Helene Fischer und 2 Übernachtungen (MediaMarkt) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf…",
+"aus": "Fundstelle"
+},
+"post": {
+"satz": "Rückgabe ohne Angabe von Gründen möglich, per Post an MediaMarktSaturn Logistik Erfurt GmbH, Bei den Froschäckern 300, 99098 Erfurt, oder in jedem deutschen MediaMarkt oder Saturn-Markt; zur Fristwahrung genügt die rech…",
+"aus": "Bedingungen"
+},
+"age": {
+"satz": "Gültig für volljährige Verbraucher mit Wohnsitz in Deutschland, gültigem Personalausweis oder Reisepass (Nicht-EU-Bürger i.",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2026-12-27",
+"deadline_satz": "Teilnahmebedingungen myMediaMarkt+ Deutschland geltend für bis zum 18.09.2024 abgeschlossenen Verträge.",
+"org_name": "MediaMarkt",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "MediaMarkt & SATURN Moments | MediaMarkt",
+"formular": null,
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/ultraviolet-carnival-untermuenkheim-6645/": {
+"checked": "2026-12-27T05:43Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/ultraviolet-carnival-untermuenkheim-6645/",
+"https://www2.moritz.de/verlosungen/?participateLottery=2369",
+"https://www2.moritz.de/teilnahmebedingungen/"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-18",
+"org": "MORITZ Stadtmagazin",
+"prize": "Ultraviolet Carnival Untermünkheim",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www2.moritz.de/verlosungen/?participateLottery=2369",
+"terms_url": "https://www2.moritz.de/teilnahmebedingungen/",
+"ev": {
+"free": {
+"satz": "Preis 3x2 Tickets Ultraviolet Carnival, 23.1.2027, Untermünkheim (MORITZ) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig nein Konto nöti…",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Teilnahmeberechtigt sind alle Personen ab 18 Jahren, die ihren Wohnsitz in Deutschland haben.",
+"aus": "Bedingungen"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Teilnahmeberechtigt sind alle Personen ab 18 Jahren, die ihren Wohnsitz in Deutschland haben.",
+"aus": "Bedingungen"
+},
+"freq_once": {
+"satz": "Preis 3x2 Tickets Ultraviolet Carnival, 23.1.2027, Untermünkheim (MORITZ) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig nein Konto nöti…",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-01-18",
+"deadline_satz": "Teilnahmeschluss 18.01.2027 12:22 Uhr.",
+"org_name": "MORITZ Stadtmagazin",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": true,
+"title_org": "moritz.de | Verlosungen",
+"formular": {
+"felder": [
+"text",
+"anrede",
+"vorname",
+"nachname",
+"strasse",
+"plz",
+"ort",
+"telefon",
+"email",
+"land"
+],
+"pflicht": 10,
+"checkboxen": [
+{
+"text": "Ich akzeptiere die Teilnahmebedingungen und habe die Datenschutzhinweise gelesen.",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www2.moritz.de/wp-admin/admin-post.php",
+"aufwand": "hoch"
+},
+"bf": 9
+},
+"https://www.berge-meer.de/gewinnspiel/advent": {
+"checked": "2026-12-27T05:43Z",
+"read": [
+"https://www.berge-meer.de/gewinnspiel/advent"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.berge-meer.de/gewinnspiel/advent",
+"terms_url": null,
+"ev": {},
+"deadline": null,
+"deadline_satz": null,
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Berge & Meer Adventsgewinnspiel 2026 | Berge & Meer",
+"formular": null,
+"bf": 9
+},
+"https://www.einfach-sparsam.de/gewinnspiele/der-hund-gewinne-einen-kabellosen-sebo-balance-a1-grey-staubsauger": {
+"checked": "2026-12-27T05:43Z",
+"read": [
+"https://www.einfach-sparsam.de/gewinnspiele/der-hund-gewinne-einen-kabellosen-sebo-balance-a1-grey-staubsauger"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.einfach-sparsam.de/gewinnspiele/der-hund-gewinne-einen-kabellosen-sebo-balance-a1-grey-staubsauger",
+"terms_url": null,
+"ev": {
+"news_req": {
+"satz": "Bitte beachten: Newsletteranmeldung erforderlich. eingetragen von Rewidu .",
+"aus": "Aktionsseite"
+},
+"freq_daily": {
+"satz": "Alle Gewinnspiele . 🎄 Adventskalender 2026 Tägliche Teilnahme Wöchentliche Teilnahme Monatliche Teilnahme 🐷 Einfach-Sparsam Gewinnspiele 💰 Bezahlte Umfragen Anleitung zum Prämienshop 🛒 Produktkauf-Gewinnspiele.",
+"aus": "Aktionsseite"
+},
+"freq_weekly": {
+"satz": "Alle Gewinnspiele . 🎄 Adventskalender 2026 Tägliche Teilnahme Wöchentliche Teilnahme Monatliche Teilnahme 🐷 Einfach-Sparsam Gewinnspiele 💰 Bezahlte Umfragen Anleitung zum Prämienshop 🛒 Produktkauf-Gewinnspiele.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-01-06",
+"deadline_satz": "Teilnahmeschluss: 06.01.2027 .",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "DER HUND - Gewinne einen kabellosen SEBO BALANCE A1 GREY Staubsauger",
+"formular": {
+"felder": [
+"email",
+"text"
+],
+"pflicht": 2,
+"checkboxen": [
+{
+"text": "Anmelden",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.einfach-sparsam.de/community/login",
+"form_id": "community-login-form",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/zelda-ocarina-of-time-switch-2-6450/": {
+"checked": "2026-12-27T05:43Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/zelda-ocarina-of-time-switch-2-6450/"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2026-12-23",
+"org": "AI_GAMEZ by Fueschp",
+"prize": "Zelda Ocarina of Time (Switch 2)",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Gelb",
+"zitat": "Eine Weitergabe an Dritte findet nicht statt (außer ggf. an einen Versanddienstleister zur Zustellung des Gewinns).",
+"ended": true
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": null,
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Preis „The Legend of Zelda: Ocarina of Time“ für Switch 2 (Fueschp-Mas-Gewinnspiel) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig nein…",
+"aus": "Fundstelle"
+},
+"freq_once": {
+"satz": "Preis „The Legend of Zelda: Ocarina of Time“ für Switch 2 (Fueschp-Mas-Gewinnspiel) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig nein…",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2026-12-23",
+"deadline_satz": "Hardware-Helden · Technik . bis 27.12.",
+"org_name": "AI_GAMEZ by Fueschp",
+"imprint": false,
+"privacy": false,
+"https": false,
+"form": false,
+"phone_field": false,
+"title_org": null,
+"formular": null,
 "bf": 9
 }
 }
