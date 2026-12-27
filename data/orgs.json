@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-27T05:41:42Z",
+ "updated": "2026-12-27T11:58:53Z",
  "orgs": {
   "funke.fun": {
    "name": "FUNKE FUN",
-   "seen": 128,
+   "seen": 131,
    "ok": 58,
    "raus": 4,
    "gruende": {
@@ -12,7 +12,36 @@
     "Konto nötig": 1
    },
    "terms": 0,
-   "imprint": 128
+   "imprint": 131
+  },
+  "tvmovie.de": {
+   "name": "TV Movie",
+   "seen": 28,
+   "ok": 18,
+   "raus": 0,
+   "gruende": {},
+   "terms": 28,
+   "imprint": 28
+  },
+  "lecker.de": {
+   "name": "LECKER",
+   "seen": 36,
+   "ok": 15,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
+   "terms": 36,
+   "imprint": 36
+  },
+  "marieclaire.de": {
+   "name": "Marie Claire Deutschland",
+   "seen": 28,
+   "ok": 2,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 28
   },
   "interliving.com": {
    "name": "Interliving",
@@ -180,15 +209,6 @@
    "terms": 4,
    "imprint": 5
   },
-  "marieclaire.de": {
-   "name": "Marie Claire Deutschland",
-   "seen": 27,
-   "ok": 2,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 27
-  },
   "moviebreak.de": {
    "name": "Moviebreak",
    "seen": 28,
@@ -252,15 +272,6 @@
    "terms": 0,
    "imprint": 15
   },
-  "tvmovie.de": {
-   "name": "TV Movie",
-   "seen": 26,
-   "ok": 18,
-   "raus": 0,
-   "gruende": {},
-   "terms": 26,
-   "imprint": 26
-  },
   "wuestenrot.de": {
    "name": "Wüstenrot Bausparkasse",
    "seen": 2,
@@ -296,17 +307,6 @@
    "gruende": {},
    "terms": 2,
    "imprint": 2
-  },
-  "lecker.de": {
-   "name": "LECKER",
-   "seen": 35,
-   "ok": 15,
-   "raus": 1,
-   "gruende": {
-    "abgelaufen": 1
-   },
-   "terms": 35,
-   "imprint": 35
   },
   "liqui-moly.com": {
    "name": null,
@@ -2243,9 +2243,9 @@
    "name": "BLICK",
    "seen": 24,
    "ok": 4,
-   "raus": 6,
+   "raus": 9,
    "gruende": {
-    "abgelaufen": 6
+    "abgelaufen": 9
    },
    "terms": 16,
    "imprint": 24
