@@ -1,13 +1,347 @@
 {
 "schema": 1,
-"updated": "2026-12-28T11:25:37Z",
-"count": 2623,
+"updated": "2026-12-28T14:44:26Z",
+"count": 2628,
 "urteile": {
-"unklar": 305,
-"ok": 987,
+"unklar": 309,
+"ok": 988,
 "raus": 1331
 },
 "cards": [
+{
+"link": "https://www.4kleeblatt.de/bergwelten-gewinnspiel-salewa-hybridjacke-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-28T14:44:26Z",
+"title": "Bergwelten Gewinnspiel: Salewa Hybridjacke Fanes Sarner Light gewinnen",
+"summary": "Teilnahmeschluss 10.01.2027 · 1 × Salewa Hybridjacke (260 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Teilnahme aus Deutschland nicht belegt",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://www.bergwelten.com/a/gewinnspiel-sarner-salewa",
+"terms_url": null,
+"domain": "bergwelten.com",
+"page_title": "Gewinne eine Fanes Sarner Light Hybrid Jacke von Salewa - Bergwelten",
+"prize": "Salewa Hybridjacke Fanes Sarner Light – 1 × Salewa Hybridjacke (260 €)",
+"cat": "Familienerlebnisse",
+"value": 260,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-01-10",
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss ist der 10.01.2027."
+],
+"read": [
+"https://www.4kleeblatt.de/bergwelten-gewinnspiel-salewa-hybridjacke-gewinnen/",
+"https://www.bergwelten.com/a/gewinnspiel-sarner-salewa"
+],
+"errors": [],
+"checked": "2026-12-28T14:46Z",
+"org_memory": {
+"gesehen": 3,
+"ok": 0,
+"raus": 1
+}
+},
+{
+"link": "https://www.gewinnspielwelt.de/gewinnspiel/reise-gewinnen-traumurlaub-nach-wahl-im-wert-von-10-000-euro/",
+"source": "gewinnspielwelt.de",
+"first_seen": "2026-12-28T14:44:26Z",
+"title": "Reise gewinnen: Traumurlaub nach Wahl im Wert von 10.000 Euro",
+"summary": "Erfülle dir deinen persönlichen Urlaubstraum und gewinne eine Reise im Wert von 10.000 Euro. Ob traumhafte Sandstrände, exotische Reiseziele oder faszinierende Metropolen – du entscheidest, wohin es geht. Nutze jetzt de…",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Veranstalterseite nicht gelesen",
+"Teilnahme aus Deutschland nicht belegt"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": null,
+"terms_url": null,
+"domain": null,
+"page_title": null,
+"prize": "Reise gewinnen: Traumurlaub nach Wahl im Wert von 10.000 Euro",
+"cat": "Reisen, Urlaub & Hotel",
+"value": 10000,
+"count": null,
+"about": "Erfülle dir deinen persönlichen Urlaubstraum und gewinne eine Reise im Wert von 10.000 Euro. Ob traumhafte Sandstrände, exotische Reiseziele oder faszinierende Metropolen – du entscheidest, wohin es geht. Nutze jetzt de…",
+"ort": null,
+"deadline": null,
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "nein",
+"news": "ja",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": false,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"news_req (Fundstelle): Die Teilnahme ist kostenlos, allerdings ist eine Werbeeinwilligung erforderlich."
+],
+"read": [
+"https://www.gewinnspielwelt.de/gewinnspiel/reise-gewinnen-traumurlaub-nach-wahl-im-wert-von-10-000-euro/"
+],
+"errors": [],
+"checked": "2026-12-28T14:46Z",
+"org_memory": null
+},
+{
+"link": "https://www.gewinnspielwelt.de/gewinnspiel/gewinnspiel-um-ein-e-fahrrad/",
+"source": "gewinnspielwelt.de",
+"first_seen": "2026-12-28T14:44:26Z",
+"title": "Gewinnspiel um ein E-Fahrrad von Riese & Müller im Wert von je 4.000,- Euro",
+"summary": "Der Bike Hersteller Riese & Müller steht für höchste Innovation und Qualtität. Bei diesem Gewinnspiel hast du die Möglichkeit eines diese E-Bikes zu gewinnen. Wähle dazu aus, ob du ein Damen und Herrenrad gewinnen wills…",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Veranstalterseite nicht gelesen",
+"Teilnahme aus Deutschland nicht belegt",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": null,
+"terms_url": null,
+"domain": null,
+"page_title": null,
+"prize": "Gewinnspiel um ein E-Fahrrad von Riese & Müller im Wert von je 4.000,- Euro",
+"cat": "Auto & Mobilität",
+"value": null,
+"count": null,
+"about": "Der Bike Hersteller Riese & Müller steht für höchste Innovation und Qualtität. Bei diesem Gewinnspiel hast du die Möglichkeit eines diese E-Bikes zu gewinnen. Wähle dazu aus, ob du ein Damen und Herrenrad gewinnen wills…",
+"ort": null,
+"deadline": null,
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": false,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "einmalig",
+"freq_satz": "Jeder Teilnehmer darf nur einmal teilnehmen.",
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [],
+"read": [
+"https://www.gewinnspielwelt.de/gewinnspiel/gewinnspiel-um-ein-e-fahrrad/"
+],
+"errors": [],
+"checked": "2026-12-28T14:46Z",
+"org_memory": null
+},
+{
+"link": "https://www.kostenlos.de/appenzeller-gewinnspiel",
+"source": "kostenlos.de",
+"first_seen": "2026-12-28T14:44:26Z",
+"title": "Appenzeller Gewinnspiel: 10 KitchenAid Küchenmaschinen gewinnen",
+"summary": "Der Teig knetet sich, ihr nascht schon mal vom Käse: Appenzeller verlost 10 KitchenAid Artisan im Gesamtwert von rund 7.000€ . Kaufen müsst ihr dafür … weiterlesen>> Der Beitrag Appenzeller Gewinnspiel: 10 KitchenAid Kü…",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Veranstalterseite nicht gelesen",
+"Teilnahme aus Deutschland nicht belegt",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": null,
+"terms_url": null,
+"domain": null,
+"page_title": null,
+"prize": "10 KitchenAid Küchenmaschinen",
+"cat": "Kulinarik & Restaurants",
+"value": null,
+"count": null,
+"about": "Der Teig knetet sich, ihr nascht schon mal vom Käse: Appenzeller verlost 10 KitchenAid Artisan im Gesamtwert von rund 7.000€ . Kaufen müsst ihr dafür",
+"ort": null,
+"deadline": "2027-01-15",
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": false,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "wöchentlich",
+"freq_satz": "So werde ich mindestens einmal pro Woche gefragt: \"Claudi, wo gibt's das kostenlos?!\".",
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmezeitraum: bis 15.01.2027."
+],
+"read": [
+"https://www.kostenlos.de/appenzeller-gewinnspiel"
+],
+"errors": [],
+"checked": "2026-12-28T14:46Z",
+"org_memory": null
+},
+{
+"link": "https://www.mucke-und-mehr.de/film/film-stories/werwulf-gewinnspiel/",
+"source": "Veranstalter-Beobachtung",
+"first_seen": "2026-12-28T14:44:26Z",
+"title": "„Werwulf“ – Freikarten-Verlosung zum am 7. Januar im Kino startenden Horrorfilm von Robert Eggers",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": "Kino & Filmevents",
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.mucke-und-mehr.de/film/film-stories/werwulf-gewinnspiel/",
+"terms_url": "https://www.mucke-und-mehr.de/verlosungen-teilnahmebedingungen/",
+"domain": "mucke-und-mehr.de",
+"page_title": "\"Werwulf\" - Freikarten-Verlosung zum am 7. Januar im Kino startenden Horrorfilm von Robert Eggers",
+"prize": "„Werwulf“ – Freikarten-Verlosung zum am 7. Januar im Kino startenden Horrorfilm von Robert Eggers",
+"cat": "Kultur & Events",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": null,
+"method": "webformular",
+"minAge": 14,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"strasse",
+"plz",
+"ort",
+"email"
+],
+"pflicht": 7,
+"checkboxen": [
+{
+"text": "Hiermit bestätige ich, dass ich mindestens 16 Jahre alt bin.",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Hiermit bestätige ich, dass ich die",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.mucke-und-mehr.de/film/film-stories/werwulf-gewinnspiel/#wpcf7-f18090-p46571-o1",
+"aufwand": "hoch"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"post (Bedingungen): Der Gewinn wird dem Gewinner per Post zugeschickt, es sei denn, eine Mitteilung per E-Mail (z.B. bei Gästelisten für Konzerte oder bei Zusendung digitaler Freikarten) reicht aus, dann wird der Gewinner elektronisch bena…"
+],
+"read": [
+"https://www.mucke-und-mehr.de/film/film-stories/werwulf-gewinnspiel/",
+"https://www.mucke-und-mehr.de/verlosungen-teilnahmebedingungen/"
+],
+"errors": [],
+"checked": "2026-12-28T14:46Z",
+"org_memory": {
+"gesehen": 11,
+"ok": 6,
+"raus": 0
+}
+},
 {
 "link": "https://www.4kleeblatt.de/hoerzu-gewinnspiel-50-euro-dm-gutschein-gewinnen/",
 "source": "4kleeblatt.de",
@@ -1063,7 +1397,7 @@
 "errors": [],
 "checked": "2026-12-28T01:05Z",
 "org_memory": {
-"gesehen": 10,
+"gesehen": 11,
 "ok": 6,
 "raus": 0
 }
@@ -39919,7 +40253,7 @@
 "errors": [],
 "checked": "2026-12-20T11:07Z",
 "org_memory": {
-"gesehen": 10,
+"gesehen": 11,
 "ok": 6,
 "raus": 0
 }
@@ -50004,7 +50338,7 @@
 "errors": [],
 "checked": "2026-12-19T00:29Z",
 "org_memory": {
-"gesehen": 10,
+"gesehen": 11,
 "ok": 6,
 "raus": 0
 }
@@ -52664,7 +52998,7 @@
 "errors": [],
 "checked": "2026-12-18T19:47Z",
 "org_memory": {
-"gesehen": 10,
+"gesehen": 11,
 "ok": 6,
 "raus": 0
 }
@@ -64934,7 +65268,7 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 10,
+"gesehen": 11,
 "ok": 6,
 "raus": 0
 }
@@ -102124,7 +102458,7 @@
 "page_title": "Großes Pyroland-Gewinnspiel – Preise im Wert von über 10.000 € gewinnen",
 "prize": "Pyroland: TV, PS5, GTA VI, Gutscheine",
 "cat": "Technik & Elektronik",
-"value": 10000,
+"value": null,
 "count": null,
 "about": null,
 "ort": null,
@@ -102781,7 +103115,7 @@
 "page_title": "Wüstenrot Bausparkasse",
 "prize": "4 Smartphones (iPhone 17 Pro, Galaxy S25)",
 "cat": "Technik & Elektronik",
-"value": 5000,
+"value": null,
 "count": null,
 "about": null,
 "ort": null,
@@ -103714,33 +104048,7 @@
 "mehrfach": null,
 "freq": "einmalig",
 "freq_satz": "Preis 2× beyerdynamic AMIRON 200 Sport-Ohrhörer (Sports Illustrated) Teilnahme aus Deutschland ja · Österreich ja · Schweiz ja So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig ja Konto nötig nein Mehr…",
-"formular": {
-"felder": [
-"anrede",
-"vorname",
-"nachname",
-"ort",
-"land",
-"email"
-],
-"pflicht": 6,
-"checkboxen": [
-{
-"text": "Ihre Einwilligung ist jederzeit mit Wirkung für die Zukunft widerruflich per E-Mail an",
-"pflicht": true,
-"werbung": true
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://www.sportsillustrated.de/antibot",
-"form_id": "webform-submission-2612-weihnachten-gewinnspiel-bey-node-38288-add-form",
-"aufwand": "mittel"
-},
+"formular": null,
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -103959,7 +104267,7 @@
 "link_hinweis": null,
 "belege": [
 "post (Aktionsseite): Die Gewinnerinnen und Gewinner werden schriftlich per Post benachrichtigt!.",
-"local_only (Aktionsseite): Teilnahmeberechtigt sind alle Bürgerinnen und Bürger aus der Stadt und dem Landkreis Hof."
+"local_only (Bedingungen): Teilnahmeberechtigt sind alle Bürgerinnen und Bürger aus der Stadt und dem Landkreis Hof."
 ],
 "read": [
 "https://gewinnspielchecker.de/gewinnspiel/azv-hof-online-adventskalender-5733/",
@@ -105361,25 +105669,20 @@
 "formular": {
 "felder": [
 "email",
+"antwort",
 "text"
 ],
-"pflicht": 3,
-"checkboxen": [
-{
-"text": "Absenden",
-"pflicht": true,
-"werbung": false
-}
-],
+"pflicht": 2,
+"checkboxen": [],
 "upload": false,
-"frage": null,
+"frage": "Welche Zeichen sind in dem Bild zu sehen?",
 "optionen": [],
 "embed": null,
 "embed_url": null,
 "mailto": null,
 "action": "https://www.arbeit-und-arbeitsrecht.de/adventsgewinnspiel2026",
-"form_id": "webform-submission-adventsgewinnspiel-node-13576-add-form",
-"aufwand": "gering"
+"form_id": "webform-submission-newsletter-short-node-13576-add-form--3",
+"aufwand": "mittel"
 },
 "form_read": true,
 "lokal": false,
@@ -106429,7 +106732,7 @@
 "errors": [],
 "checked": "2026-12-17T18:01Z",
 "org_memory": {
-"gesehen": 2,
+"gesehen": 3,
 "ok": 0,
 "raus": 1
 }
@@ -106456,7 +106759,7 @@
 "page_title": "Sparkassen-Adventskalender | Berliner Sparkasse",
 "prize": "Tagespreise bei der Berliner Sparkasse",
 "cat": "Reisen, Urlaub & Hotel",
-"value": 100000,
+"value": null,
 "count": null,
 "about": null,
 "ort": null,
@@ -106839,7 +107142,7 @@
 "page_title": "Adventskalender",
 "prize": "Tagespreise im Bioturm Adventskalender",
 "cat": "Reisen, Urlaub & Hotel",
-"value": 800,
+"value": null,
 "count": null,
 "about": null,
 "ort": null,
@@ -107096,21 +107399,7 @@
 "mehrfach": null,
 "freq": "einmalig",
 "freq_satz": "Preis bleibwacker Adventskalender 2026: 3× 100-€-Gutschein unter allen Angemeldeten (24 Türchen mit Rabatten) Wert 100 € Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne…",
-"formular": {
-"felder": [
-"email",
-"text"
-],
-"pflicht": 1,
-"checkboxen": [],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"aufwand": "gering"
-},
+"formular": null,
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -107349,7 +107638,7 @@
 "page_title": "Das Adventshaus | Bookbot - bookbot.de",
 "prize": "Bookbot Adventshaus: Bücherguthaben",
 "cat": "Bücher & Medien",
-"value": 1440,
+"value": 200,
 "count": null,
 "about": null,
 "ort": null,
@@ -110916,7 +111205,7 @@
 "errors": [],
 "checked": "2026-12-17T18:05Z",
 "org_memory": {
-"gesehen": 10,
+"gesehen": 11,
 "ok": 6,
 "raus": 0
 }
@@ -122351,7 +122640,7 @@
 "errors": [],
 "checked": "2026-12-17T09:54Z",
 "org_memory": {
-"gesehen": 10,
+"gesehen": 11,
 "ok": 6,
 "raus": 0
 }
@@ -194016,7 +194305,7 @@
 "errors": [],
 "checked": "2026-12-13T11:06Z",
 "org_memory": {
-"gesehen": 10,
+"gesehen": 11,
 "ok": 6,
 "raus": 0
 }
@@ -194337,7 +194626,7 @@
 "errors": [],
 "checked": "2026-12-13T11:06Z",
 "org_memory": {
-"gesehen": 10,
+"gesehen": 11,
 "ok": 6,
 "raus": 0
 }
@@ -194399,7 +194688,7 @@
 "errors": [],
 "checked": "2026-12-13T11:06Z",
 "org_memory": {
-"gesehen": 10,
+"gesehen": 11,
 "ok": 6,
 "raus": 0
 }
@@ -197919,7 +198208,7 @@
 "errors": [],
 "checked": "2026-12-14T00:57Z",
 "org_memory": {
-"gesehen": 2,
+"gesehen": 3,
 "ok": 0,
 "raus": 1
 }

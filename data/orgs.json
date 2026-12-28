@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-28T11:25:37Z",
+ "updated": "2026-12-28T14:44:26Z",
  "orgs": {
+  "bergwelten.com": {
+   "name": "Bergwelten",
+   "seen": 3,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
+   "terms": 0,
+   "imprint": 0
+  },
+  "mucke-und-mehr.de": {
+   "name": "Mucke und mehr",
+   "seen": 11,
+   "ok": 6,
+   "raus": 0,
+   "gruende": {},
+   "terms": 8,
+   "imprint": 8
+  },
   "funke.fun": {
    "name": "FUNKE FUN",
    "seen": 137,
@@ -53,15 +73,6 @@
    "gruende": {},
    "terms": 0,
    "imprint": 0
-  },
-  "mucke-und-mehr.de": {
-   "name": "Mucke und mehr",
-   "seen": 10,
-   "ok": 6,
-   "raus": 0,
-   "gruende": {},
-   "terms": 7,
-   "imprint": 7
   },
   "kinder.com": {
    "name": "Ferrero",
@@ -6398,17 +6409,6 @@
    },
    "terms": 0,
    "imprint": 2
-  },
-  "bergwelten.com": {
-   "name": "Bergwelten",
-   "seen": 2,
-   "ok": 0,
-   "raus": 1,
-   "gruende": {
-    "abgelaufen": 1
-   },
-   "terms": 0,
-   "imprint": 0
   },
   "berliner-sparkasse.de": {
    "name": "Berliner Sparkasse",
