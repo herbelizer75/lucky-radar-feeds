@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-27T19:44:50Z",
+ "updated": "2026-12-28T01:03:36Z",
  "orgs": {
+  "aida.de": {
+   "name": "AIDA Cruises",
+   "seen": 3,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 0
+  },
+  "mucke-und-mehr.de": {
+   "name": "Mucke und mehr",
+   "seen": 10,
+   "ok": 6,
+   "raus": 0,
+   "gruende": {},
+   "terms": 7,
+   "imprint": 7
+  },
   "kinder.com": {
    "name": "Ferrero",
    "seen": 4,
@@ -37,15 +55,15 @@
   },
   "wochenblatt-reporter.de": {
    "name": "OIE",
-   "seen": 15,
-   "ok": 3,
+   "seen": 14,
+   "ok": 2,
    "raus": 5,
    "gruende": {
     "Social Media": 4,
     "Kauf nötig": 1
    },
    "terms": 0,
-   "imprint": 15
+   "imprint": 14
   },
   "beyondpixels.de": {
    "name": null,
@@ -58,16 +76,16 @@
   },
   "funke.fun": {
    "name": "FUNKE FUN",
-   "seen": 138,
-   "ok": 58,
-   "raus": 4,
+   "seen": 136,
+   "ok": 54,
+   "raus": 6,
    "gruende": {
-    "abgelaufen": 4,
+    "abgelaufen": 6,
     "beendet": 1,
     "Konto nötig": 1
    },
    "terms": 0,
-   "imprint": 138
+   "imprint": 136
   },
   "hamburg-magazin.de": {
    "name": "hamburg-magazin.de",
@@ -141,10 +159,10 @@
   "hitchecker.de": {
    "name": "hitchecker",
    "seen": 100,
-   "ok": 63,
-   "raus": 37,
+   "ok": 59,
+   "raus": 41,
    "gruende": {
-    "abgelaufen": 37
+    "abgelaufen": 41
    },
    "terms": 0,
    "imprint": 100
@@ -152,9 +170,10 @@
   "computerbild.de": {
    "name": "COMPUTER BILD VIP-Club",
    "seen": 11,
-   "ok": 6,
-   "raus": 5,
+   "ok": 5,
+   "raus": 6,
    "gruende": {
+    "abgelaufen": 1,
     "Konto nötig": 5
    },
    "terms": 0,
@@ -163,11 +182,11 @@
   "autobild.de": {
    "name": "AUTO BILD",
    "seen": 11,
-   "ok": 7,
-   "raus": 4,
+   "ok": 6,
+   "raus": 5,
    "gruende": {
     "Konto nötig": 3,
-    "abgelaufen": 1
+    "abgelaufen": 4
    },
    "terms": 4,
    "imprint": 1
@@ -175,9 +194,11 @@
   "aok.de": {
    "name": "AOK PLUS",
    "seen": 2,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 2,
+   "gruende": {
+    "abgelaufen": 2
+   },
    "terms": 0,
    "imprint": 2
   },
@@ -185,24 +206,24 @@
    "name": "Wochenspiegel Saarland",
    "seen": 5,
    "ok": 0,
-   "raus": 2,
+   "raus": 3,
    "gruende": {
-    "abgelaufen": 2
+    "abgelaufen": 3
    },
    "terms": 5,
    "imprint": 5
   },
   "mediamarkt.de": {
    "name": "MediaMarkt",
-   "seen": 4,
+   "seen": 3,
    "ok": 0,
-   "raus": 4,
+   "raus": 3,
    "gruende": {
-    "Konto nötig": 4,
+    "Konto nötig": 3,
     "abgelaufen": 3
    },
-   "terms": 4,
-   "imprint": 4
+   "terms": 3,
+   "imprint": 3
   },
   "moritz.de": {
    "name": "MORITZ Stadtmagazin",
@@ -230,9 +251,9 @@
    "name": null,
    "seen": 24,
    "ok": 11,
-   "raus": 1,
+   "raus": 3,
    "gruende": {
-    "abgelaufen": 1
+    "abgelaufen": 3
    },
    "terms": 14,
    "imprint": 24
@@ -251,14 +272,14 @@
   },
   "genussmaenner.de": {
    "name": "Genussmänner",
-   "seen": 11,
-   "ok": 6,
+   "seen": 9,
+   "ok": 5,
    "raus": 1,
    "gruende": {
     "Aufwand zu groß": 1
    },
    "terms": 0,
-   "imprint": 11
+   "imprint": 9
   },
   "kluth-shop.de": {
    "name": "Kluth",
@@ -338,14 +359,14 @@
   },
   "green-lifestyle-magazin.de": {
    "name": "green Lifestyle (mit Plant-for-the-Planet)",
-   "seen": 15,
+   "seen": 14,
    "ok": 2,
    "raus": 8,
    "gruende": {
     "abgelaufen": 8
    },
    "terms": 0,
-   "imprint": 15
+   "imprint": 14
   },
   "wuestenrot.de": {
    "name": "Wüstenrot Bausparkasse",
@@ -433,15 +454,6 @@
    },
    "terms": 2,
    "imprint": 2
-  },
-  "hardware-helden.de": {
-   "name": "Hardware-Helden",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 1,
-   "imprint": 1
   },
   "badische-zeitung.de": {
    "name": "Badische Zeitung",
@@ -673,10 +685,10 @@
    "name": "dm",
    "seen": 13,
    "ok": 1,
-   "raus": 10,
+   "raus": 11,
    "gruende": {
     "Konto nötig": 9,
-    "abgelaufen": 2
+    "abgelaufen": 5
    },
    "terms": 0,
    "imprint": 0
@@ -886,27 +898,16 @@
    "terms": 0,
    "imprint": 1
   },
-  "time-for-metal.eu": {
-   "name": "Time For Metal",
-   "seen": 2,
-   "ok": 0,
-   "raus": 1,
-   "gruende": {
-    "abgelaufen": 1
-   },
-   "terms": 0,
-   "imprint": 2
-  },
   "gipfelfieber.com": {
    "name": "Gipfelfieber",
-   "seen": 3,
-   "ok": 2,
+   "seen": 2,
+   "ok": 1,
    "raus": 1,
    "gruende": {
     "abgelaufen": 1
    },
-   "terms": 3,
-   "imprint": 3
+   "terms": 2,
+   "imprint": 2
   },
   "playboy.de": {
    "name": "PLAYBOY",
@@ -930,25 +931,13 @@
    "terms": 23,
    "imprint": 23
   },
-  "abendzeitung-muenchen.de": {
-   "name": "Abendzeitung München",
-   "seen": 14,
-   "ok": 1,
-   "raus": 13,
-   "gruende": {
-    "abgelaufen": 13,
-    "Konto nötig": 1
-   },
-   "terms": 1,
-   "imprint": 14
-  },
   "hallo-muenchen.de": {
    "name": "Hallo München",
    "seen": 16,
-   "ok": 2,
-   "raus": 4,
+   "ok": 1,
+   "raus": 5,
    "gruende": {
-    "abgelaufen": 4
+    "abgelaufen": 5
    },
    "terms": 0,
    "imprint": 16
@@ -1142,17 +1131,6 @@
     "abgelaufen": 2
    },
    "terms": 2,
-   "imprint": 2
-  },
-  "hardwareinside.de": {
-   "name": "Hardware-Inside",
-   "seen": 2,
-   "ok": 1,
-   "raus": 1,
-   "gruende": {
-    "abgelaufen": 1
-   },
-   "terms": 0,
    "imprint": 2
   },
   "oui.com": {
@@ -1405,29 +1383,6 @@
    "gruende": {},
    "terms": 2,
    "imprint": 4
-  },
-  "queer.de": {
-   "name": "queer.de",
-   "seen": 2,
-   "ok": 1,
-   "raus": 1,
-   "gruende": {
-    "abgelaufen": 1
-   },
-   "terms": 0,
-   "imprint": 2
-  },
-  "bild.de": {
-   "name": "BILD",
-   "seen": 3,
-   "ok": 1,
-   "raus": 2,
-   "gruende": {
-    "Konto nötig": 2,
-    "abgelaufen": 1
-   },
-   "terms": 0,
-   "imprint": 3
   },
   "moroder-scheideanstalt.de": {
    "name": "Moroder Scheideanstalt",
@@ -1710,28 +1665,6 @@
    "terms": 0,
    "imprint": 3
   },
-  "geniesserinnen.de": {
-   "name": "geniesserinnen.de",
-   "seen": 4,
-   "ok": 2,
-   "raus": 2,
-   "gruende": {
-    "abgelaufen": 2
-   },
-   "terms": 0,
-   "imprint": 4
-  },
-  "grossvater.de": {
-   "name": "grossvater.de",
-   "seen": 1,
-   "ok": 0,
-   "raus": 1,
-   "gruende": {
-    "beendet": 1
-   },
-   "terms": 1,
-   "imprint": 1
-  },
   "sitzsack.de": {
    "name": "sitzsack.de",
    "seen": 1,
@@ -1776,15 +1709,6 @@
    "gruende": {},
    "terms": 0,
    "imprint": 1
-  },
-  "mucke-und-mehr.de": {
-   "name": "Mucke und mehr",
-   "seen": 9,
-   "ok": 6,
-   "raus": 0,
-   "gruende": {},
-   "terms": 6,
-   "imprint": 6
   },
   "eatsmarter.de": {
    "name": "EAT SMARTER",
@@ -1843,8 +1767,10 @@
    "name": "E. Breuninger GmbH & Co.",
    "seen": 1,
    "ok": 0,
-   "raus": 0,
-   "gruende": {},
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 1,
    "imprint": 1
   },
@@ -2074,6 +2000,17 @@
     "abgelaufen": 1
    },
    "terms": 1,
+   "imprint": 1
+  },
+  "queer.de": {
+   "name": "queer.de",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
+   "terms": 0,
    "imprint": 1
   },
   "perfect-eagle.com": {
@@ -2600,7 +2537,8 @@
    "raus": 1,
    "gruende": {
     "Konto nötig": 1,
-    "Nur für Kunden": 1
+    "Nur für Kunden": 1,
+    "abgelaufen": 1
    },
    "terms": 1,
    "imprint": 1
@@ -2819,7 +2757,8 @@
    "ok": 0,
    "raus": 5,
    "gruende": {
-    "Konto nötig": 5
+    "Konto nötig": 5,
+    "abgelaufen": 1
    },
    "terms": 5,
    "imprint": 0
@@ -3042,6 +2981,17 @@
    "gruende": {},
    "terms": 0,
    "imprint": 1
+  },
+  "geniesserinnen.de": {
+   "name": "geniesserinnen.de",
+   "seen": 3,
+   "ok": 1,
+   "raus": 2,
+   "gruende": {
+    "abgelaufen": 2
+   },
+   "terms": 0,
+   "imprint": 3
   },
   "semperopernball.de": {
    "name": "SemperOpernball e.V.",
@@ -3421,9 +3371,11 @@
   "omni-biotic.com": {
    "name": "Institut Allergosan",
    "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 1,
    "imprint": 1
   },
@@ -3779,9 +3731,11 @@
   "tantefanny.com": {
    "name": "Tante Fanny",
    "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 0,
    "imprint": 1
   },
@@ -3864,6 +3818,17 @@
     "abgelaufen": 1
    },
    "terms": 1,
+   "imprint": 1
+  },
+  "time-for-metal.eu": {
+   "name": "Time For Metal",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
+   "terms": 0,
    "imprint": 1
   },
   "rhein-ruhr-bahn.de": {
@@ -4276,9 +4241,11 @@
   "bahn.de": {
    "name": "DB Fernverkehr",
    "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 1,
    "imprint": 1
   },
@@ -4516,6 +4483,18 @@
    "gruende": {},
    "terms": 0,
    "imprint": 1
+  },
+  "bild.de": {
+   "name": "kr3m. media GmbH / Bild GmbH (Axel Springer)",
+   "seen": 2,
+   "ok": 0,
+   "raus": 2,
+   "gruende": {
+    "Konto nötig": 2,
+    "abgelaufen": 1
+   },
+   "terms": 0,
+   "imprint": 2
   },
   "duplo-frank.de": {
    "name": "Ferrero",
@@ -5412,7 +5391,8 @@
    "ok": 0,
    "raus": 1,
    "gruende": {
-    "Konto nötig": 1
+    "Konto nötig": 1,
+    "abgelaufen": 1
    },
    "terms": 0,
    "imprint": 1
@@ -6009,7 +5989,8 @@
    "gruende": {
     "Aufwand zu groß": 3,
     "Kauf nötig": 2,
-    "Konto nötig": 1
+    "Konto nötig": 1,
+    "abgelaufen": 1
    },
    "terms": 4,
    "imprint": 4
@@ -6108,7 +6089,8 @@
    "gruende": {
     "Konto nötig": 1,
     "Aufwand zu groß": 1,
-    "Social Media": 1
+    "Social Media": 1,
+    "abgelaufen": 1
    },
    "terms": 1,
    "imprint": 1
@@ -6937,7 +6919,7 @@
    "raus": 3,
    "gruende": {
     "Kauf nötig": 2,
-    "abgelaufen": 1
+    "abgelaufen": 3
    },
    "terms": 0,
    "imprint": 3
@@ -6990,7 +6972,8 @@
    "ok": 0,
    "raus": 2,
    "gruende": {
-    "Aufwand zu groß": 2
+    "Aufwand zu groß": 2,
+    "abgelaufen": 1
    },
    "terms": 0,
    "imprint": 2
@@ -7637,6 +7620,17 @@
    "terms": 0,
    "imprint": 1
   },
+  "hardwareinside.de": {
+   "name": "Hardware-Inside",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
+   "terms": 0,
+   "imprint": 1
+  },
   "resq-repair.com": {
    "name": "RESQ Repair",
    "seen": 1,
@@ -7686,9 +7680,11 @@
   "calumet.de": {
    "name": "Calumet Photo Video",
    "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 0,
    "imprint": 1
   },
@@ -7699,7 +7695,8 @@
    "raus": 1,
    "gruende": {
     "Konto nötig": 1,
-    "Social Media": 1
+    "Social Media": 1,
+    "abgelaufen": 1
    },
    "terms": 1,
    "imprint": 1
@@ -7925,6 +7922,18 @@
    },
    "terms": 0,
    "imprint": 0
+  },
+  "abendzeitung-muenchen.de": {
+   "name": "Abendzeitung München",
+   "seen": 13,
+   "ok": 0,
+   "raus": 13,
+   "gruende": {
+    "abgelaufen": 13,
+    "Konto nötig": 1
+   },
+   "terms": 1,
+   "imprint": 13
   },
   "caracalla.de": {
    "name": "Caracalla Therme (CARASANA)",
@@ -8282,7 +8291,7 @@
    "gruende": {
     "Konto nötig": 2,
     "Kauf nötig": 2,
-    "abgelaufen": 1
+    "abgelaufen": 2
    },
    "terms": 2,
    "imprint": 2
@@ -8290,18 +8299,22 @@
   "urlaubspiraten.de": {
    "name": "HolidayPirates GmbH",
    "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 1,
    "imprint": 1
   },
   "magiclife.com": {
    "name": "TUI MAGIC LIFE",
    "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 0,
    "imprint": 1
   },
@@ -8311,19 +8324,11 @@
    "ok": 0,
    "raus": 1,
    "gruende": {
-    "Konto nötig": 1
+    "Konto nötig": 1,
+    "abgelaufen": 1
    },
    "terms": 1,
    "imprint": 1
-  },
-  "aida.de": {
-   "name": "AIDA Cruises",
-   "seen": 2,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 0
   },
   "leboat.com": {
    "name": "Le Boat",
@@ -9115,29 +9120,33 @@
    "name": "Mondelez (Milka)",
    "seen": 2,
    "ok": 0,
-   "raus": 1,
+   "raus": 2,
    "gruende": {
-    "Kauf nötig": 1,
-    "abgelaufen": 1
+    "abgelaufen": 2,
+    "Kauf nötig": 1
    },
    "terms": 2,
    "imprint": 2
   },
   "doppelte-freude-rewe.de": {
    "name": "Ferrero",
-   "seen": 2,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 2,
-   "imprint": 2
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
+   "terms": 1,
+   "imprint": 1
   },
   "diekreidefarbe.de": {
    "name": "die Kreidefarbe (Yellowchair)",
    "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 1,
    "imprint": 1
   },
@@ -10646,7 +10655,8 @@
    "ok": 0,
    "raus": 1,
    "gruende": {
-    "Aufwand zu groß": 1
+    "Aufwand zu groß": 1,
+    "abgelaufen": 1
    },
    "terms": 0,
    "imprint": 1
@@ -11752,9 +11762,11 @@
   "globus.de": {
    "name": "GLOBUS Markthallen",
    "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 1,
    "imprint": 0
   },
@@ -11762,8 +11774,10 @@
    "name": "NoWayOut",
    "seen": 1,
    "ok": 0,
-   "raus": 0,
-   "gruende": {},
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 1,
    "imprint": 0
   },
@@ -12938,17 +12952,6 @@
    "terms": 1,
    "imprint": 1
   },
-  "samsung.com": {
-   "name": "Samsung Community",
-   "seen": 1,
-   "ok": 0,
-   "raus": 1,
-   "gruende": {
-    "Konto nötig": 1
-   },
-   "terms": 0,
-   "imprint": 0
-  },
   "chip.de": {
    "name": null,
    "seen": 1,
@@ -13127,18 +13130,6 @@
    "ok": 0,
    "raus": 1,
    "gruende": {
-    "Social Media": 1
-   },
-   "terms": 1,
-   "imprint": 1
-  },
-  "kanow-muehle.de": {
-   "name": "Kanow-Mühle Spreewald",
-   "seen": 1,
-   "ok": 0,
-   "raus": 1,
-   "gruende": {
-    "Konto nötig": 1,
     "Social Media": 1
    },
    "terms": 1,
