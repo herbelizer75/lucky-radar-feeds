@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-28T01:03:36Z",
+ "updated": "2026-12-28T11:25:37Z",
  "orgs": {
+  "funke.fun": {
+   "name": "FUNKE FUN",
+   "seen": 137,
+   "ok": 54,
+   "raus": 6,
+   "gruende": {
+    "abgelaufen": 6,
+    "beendet": 1,
+    "Konto nötig": 1
+   },
+   "terms": 0,
+   "imprint": 137
+  },
+  "hitchecker.de": {
+   "name": "hitchecker",
+   "seen": 104,
+   "ok": 63,
+   "raus": 41,
+   "gruende": {
+    "abgelaufen": 41
+   },
+   "terms": 0,
+   "imprint": 104
+  },
+  "armbanduhren-online.de": {
+   "name": "ARMBANDUHREN",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "urlaubspiraten.de": {
+   "name": "HolidayPirates GmbH",
+   "seen": 2,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
+   "terms": 2,
+   "imprint": 2
+  },
   "aida.de": {
    "name": "AIDA Cruises",
    "seen": 3,
@@ -74,19 +118,6 @@
    "terms": 0,
    "imprint": 6
   },
-  "funke.fun": {
-   "name": "FUNKE FUN",
-   "seen": 136,
-   "ok": 54,
-   "raus": 6,
-   "gruende": {
-    "abgelaufen": 6,
-    "beendet": 1,
-    "Konto nötig": 1
-   },
-   "terms": 0,
-   "imprint": 136
-  },
   "hamburg-magazin.de": {
    "name": "hamburg-magazin.de",
    "seen": 14,
@@ -155,17 +186,6 @@
    "gruende": {},
    "terms": 2,
    "imprint": 2
-  },
-  "hitchecker.de": {
-   "name": "hitchecker",
-   "seen": 100,
-   "ok": 59,
-   "raus": 41,
-   "gruende": {
-    "abgelaufen": 41
-   },
-   "terms": 0,
-   "imprint": 100
   },
   "computerbild.de": {
    "name": "COMPUTER BILD VIP-Club",
@@ -2214,9 +2234,9 @@
    "name": "BLICK",
    "seen": 24,
    "ok": 4,
-   "raus": 10,
+   "raus": 12,
    "gruende": {
-    "abgelaufen": 10
+    "abgelaufen": 12
    },
    "terms": 16,
    "imprint": 24
@@ -8295,17 +8315,6 @@
    },
    "terms": 2,
    "imprint": 2
-  },
-  "urlaubspiraten.de": {
-   "name": "HolidayPirates GmbH",
-   "seen": 1,
-   "ok": 0,
-   "raus": 1,
-   "gruende": {
-    "abgelaufen": 1
-   },
-   "terms": 1,
-   "imprint": 1
   },
   "magiclife.com": {
    "name": "TUI MAGIC LIFE",
