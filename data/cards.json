@@ -1,13 +1,637 @@
 {
 "schema": 1,
-"updated": "2026-12-28T14:44:26Z",
-"count": 2628,
+"updated": "2026-12-28T22:25:04Z",
+"count": 2637,
 "urteile": {
-"unklar": 309,
-"ok": 988,
-"raus": 1331
+"raus": 1335,
+"ok": 990,
+"unklar": 312
 },
 "cards": [
+{
+"link": "https://www.4kleeblatt.de/urlaub-tipps-reise-gewinnspiel-familien-hotelurlaub-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-28T22:25:04Z",
+"title": "urlaub-tipps.reise Gewinnspiel: Familienauszeit mit Wellness im Göbel's Hotel Rodenberg gewinnen",
+"summary": "Teilnahmeschluss 29.03.2027 · 1 × 2 Nächte für 2 Erwachsene und bis zu 3 Kinder.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "raus",
+"why": [
+"Aufwand zu groß",
+"beendet"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://www.urlaub-tipps.reise/gewinnspiele/goebel-hotels-rodenberg-12-26/",
+"terms_url": "https://www.urlaub-tipps.reise/gewinnspiele/teilnahmebedingungen/",
+"domain": "urlaub-tipps.reise",
+"page_title": "Urlaubspaket für das Hotel Rodenberg gewinnen - Dein Familienurlaub wartet! - urlaub-tipps.reise",
+"prize": "Familienauszeit mit Wellness im Göbel's Hotel Rodenberg – 1 × 2 Nächte für 2 Erwachsene und bis zu 3 Kinder",
+"cat": "Reisen, Urlaub & Hotel",
+"value": null,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-03-29",
+"method": "email",
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"ended (Aktionsseite): Dieses Gewinnspiel ist leider bereits abgelaufen.",
+"email (Bedingungen): 5, 22767 Hamburg oder durch eine E-Mail an info@gallun.de widersprechen und ggf. erteilte Werbeeinwilligungen widerrufen.",
+"Frist: Teilnahmeschluss 29.03.2027 · 1 × 2 Nächte für 2 Erwachsene und bis zu 3 Kinder."
+],
+"read": [
+"https://www.4kleeblatt.de/urlaub-tipps-reise-gewinnspiel-familien-hotelurlaub-gewinnen/",
+"https://www.urlaub-tipps.reise/gewinnspiele/goebel-hotels-rodenberg-12-26/",
+"https://www.urlaub-tipps.reise/gewinnspiele/teilnahmebedingungen/"
+],
+"errors": [],
+"checked": "2026-12-28T22:26Z",
+"org_memory": {
+"gesehen": 7,
+"ok": 0,
+"raus": 7
+}
+},
+{
+"link": "https://www.4kleeblatt.de/hallo-muenchen-gewinnspiel-ehc-muenchen-tickets-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-28T22:25:04Z",
+"title": "Hallo München Gewinnspiel: Eishockey-Tickets für den EHC Red Bull München gewinnen",
+"summary": "Teilnahmeschluss 30.12.2026 · 2 × 2 Tickets pro Spiel.",
+"also": [],
+"flags": [
+"thema_konflikt"
+],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.hallo-muenchen.de/gewinnspiele/neujahrs-heimspiel-doppelpack-des-ehc-red-bull-muenchen-wir-verlosen-tickets-gegen-straubing-und-mannheim-94650589.html",
+"terms_url": null,
+"domain": "hallo-muenchen.de",
+"page_title": "Neujahrs-Heimspiel-Doppelpack des EHC Red Bull München: Wir verlosen Tickets gegen Straubing und Mannheim",
+"prize": "Eishockey-Tickets für den EHC Red Bull München – 2 × 2 Tickets pro Spiel",
+"cat": "Kultur & Events",
+"value": null,
+"count": 2,
+"about": null,
+"ort": null,
+"deadline": "2026-12-30",
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [],
+"read": [
+"https://www.4kleeblatt.de/hallo-muenchen-gewinnspiel-ehc-muenchen-tickets-gewinnen/",
+"https://www.hallo-muenchen.de/gewinnspiele/neujahrs-heimspiel-doppelpack-des-ehc-red-bull-muenchen-wir-verlosen-tickets-gegen-straubing-und-mannheim-94650589.html"
+],
+"errors": [],
+"checked": "2026-12-28T22:26Z",
+"org_memory": {
+"gesehen": 17,
+"ok": 1,
+"raus": 5
+}
+},
+{
+"link": "https://www.4kleeblatt.de/tv-movie-gewinnspiel-donkey-kong-und-controller-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-28T22:25:04Z",
+"title": "TV Movie Gewinnspiel: Donkey Kong Bananza mit Switch-2-Pro-Controller gewinnen",
+"summary": "Teilnahmeschluss 25.01.2027 · 2 × Spiel und Controller (159,98 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.tvmovie.de/gewinnspiele/donkey-kong-bananza-plus-pro-controller-gewinnen",
+"terms_url": "https://www.tvmovie.de/gewinnspiele/donkey-kong-bananza-plus-pro-controller-gewinnen",
+"domain": "tvmovie.de",
+"page_title": "Donkey Kong Bananza plus Pro Controller gewinnen",
+"prize": "Donkey Kong Bananza mit Switch-2-Pro-Controller – 2 × Spiel und Controller (159,98 €)",
+"cat": "Auto & Mobilität",
+"value": 159,
+"count": 2,
+"about": null,
+"ort": null,
+"deadline": "2027-01-25",
+"method": null,
+"minAge": null,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Endet am: 25. Januar 2027 um 23:59 Uhr."
+],
+"read": [
+"https://www.4kleeblatt.de/tv-movie-gewinnspiel-donkey-kong-und-controller-gewinnen/",
+"https://www.tvmovie.de/gewinnspiele/donkey-kong-bananza-plus-pro-controller-gewinnen"
+],
+"errors": [],
+"checked": "2026-12-28T22:26Z",
+"org_memory": {
+"gesehen": 32,
+"ok": 18,
+"raus": 0
+}
+},
+{
+"link": "https://www.4kleeblatt.de/mixx-gewinnspiel-thomas-geschirrset-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-28T22:25:04Z",
+"title": "MIXX Gewinnspiel: Eines von vier Thomas-Geschirrsets im Wert von 230 Euro gewinnen",
+"summary": "Teilnahmeschluss 04.03.2027 · 4 × Geschirrset (je 230 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.mixx-online.de/gewinnspiele/gewinne-1-von-4-geschirrsets-von-thomas",
+"terms_url": null,
+"domain": "mixx-online.de",
+"page_title": "Gewinne 1 von 4 Geschirrsets von Thomas! | gewinnspiele | MIXX-Online",
+"prize": "Eines von vier Thomas-Geschirrsets im Wert von 230 Euro – 4 × Geschirrset (je 230 €)",
+"cat": "Familienerlebnisse",
+"value": 230,
+"count": 4,
+"about": null,
+"ort": null,
+"deadline": "2027-03-04",
+"method": "webformular",
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.mixx-online.de/search",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [],
+"read": [
+"https://www.4kleeblatt.de/mixx-gewinnspiel-thomas-geschirrset-gewinnen/",
+"https://www.mixx-online.de/gewinnspiele/gewinne-1-von-4-geschirrsets-von-thomas"
+],
+"errors": [],
+"checked": "2026-12-28T22:26Z",
+"org_memory": {
+"gesehen": 3,
+"ok": 2,
+"raus": 0
+}
+},
+{
+"link": "https://www.4kleeblatt.de/funke-fun-gewinnspiel-villeroy-boch-set-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-28T22:25:04Z",
+"title": "FUNKE FUN Gewinnspiel: Villeroy-&-Boch-Geschirrset mit Ferrero-Spezialitäten gewinnen",
+"summary": "Teilnahmeschluss 27.01.2027 · 1 × Geschirrset mit Gläsern und Ferrero-Produkten (560 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Teilnahme aus Deutschland nicht belegt",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [
+"Fundstelle nennt evtl. Kauf"
+],
+"schwach": false,
+"org": null,
+"org_url": "https://www.funke.fun/gewinnspiele/spiel-105",
+"terms_url": null,
+"domain": "funke.fun",
+"page_title": "Ferrero bringt festliche Freude auf den Tisch | FUNKE FUN",
+"prize": "Villeroy-&-Boch-Geschirrset mit Ferrero-Spezialitäten – 1 × Geschirrset mit Gläsern und Ferrero-Produkten (560 €)",
+"cat": "Familienerlebnisse",
+"value": 560,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-01-27",
+"method": "webformular",
+"minAge": 18,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"purchase (Fundstelle): Teilnahme bis 31.12.2026 mit Kaufbeleg. kinder Überraschung Gewinnspiel: Einen von 555 Ü-Ei-Trolleys gewinnen . kinder Überraschung Gewinnspiel: Eine von 1.110 personalisierten Mepal-Trinkflaschen gewinnen . kinder Scho…",
+"Frist: Teilnahmebedingungen Teilnahmeschluss: 27.01.2027, 23:59 Uhr ."
+],
+"read": [
+"https://www.4kleeblatt.de/funke-fun-gewinnspiel-villeroy-boch-set-gewinnen/",
+"https://www.funke.fun/gewinnspiele/spiel-105"
+],
+"errors": [],
+"checked": "2026-12-28T22:26Z",
+"org_memory": {
+"gesehen": 138,
+"ok": 54,
+"raus": 6
+}
+},
+{
+"link": "https://www.4kleeblatt.de/wochenblatt-gewinnspiel-phantom-der-oper-tickets-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-28T22:25:04Z",
+"title": "Wochenblatt Gewinnspiel: Tickets für das Phantom der Oper in Mannheim gewinnen",
+"summary": "Teilnahmeschluss 31.12.2026 · 2 × 2 Tickets.",
+"also": [],
+"flags": [],
+"topic_drop": "Theater, Musical & Revue",
+"verdict": "raus",
+"why": [
+"Social Media"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://www.wochenblatt-reporter.de/c-lokales/wochenblatt-adventskalender-tuerchen-2-musicaltickets-gewinnen_a941747",
+"terms_url": null,
+"domain": "wochenblatt-reporter.de",
+"page_title": "Wochenblatt Adventskalender Türchen 2: Musicaltickets gewinnen",
+"prize": "Tickets für das Phantom der Oper in Mannheim – 2 × 2 Tickets",
+"cat": "Kultur & Events",
+"value": null,
+"count": 2,
+"about": null,
+"ort": "Mannheim",
+"deadline": "2026-12-31",
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"social (Aktionsseite): Folgen Sie diesem Profil als Erste/r.",
+"Frist: Teilnahmeschluss 31.12.2026 · 2 × 2 Tickets."
+],
+"read": [
+"https://www.4kleeblatt.de/wochenblatt-gewinnspiel-phantom-der-oper-tickets-gewinnen/",
+"https://www.wochenblatt-reporter.de/c-lokales/wochenblatt-adventskalender-tuerchen-2-musicaltickets-gewinnen_a941747"
+],
+"errors": [],
+"checked": "2026-12-28T22:26Z",
+"org_memory": {
+"gesehen": 16,
+"ok": 2,
+"raus": 7
+}
+},
+{
+"link": "https://www.4kleeblatt.de/wochenblatt-gewinnspiel-vip-kinobesuch-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-28T22:25:04Z",
+"title": "Wochenblatt Gewinnspiel: VIP-Kinobesuch mit Maxi-Menü in Mannheim gewinnen",
+"summary": "Teilnahmeschluss 31.12.2026 · 2 × VIP-Eintritt und Maxi-Menü.",
+"also": [],
+"flags": [
+"thema_konflikt"
+],
+"topic_drop": null,
+"verdict": "raus",
+"why": [
+"Social Media"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://www.wochenblatt-reporter.de/c-lokales/wochenblatt-adventskalender-tuerchen-1-vip-kino-eintritt-gewinnen_a951041",
+"terms_url": null,
+"domain": "wochenblatt-reporter.de",
+"page_title": "Wochenblatt Adventskalender Türchen 1: VIP Kino-Eintritt gewinnen",
+"prize": "VIP-Kinobesuch mit Maxi-Menü in Mannheim – 2 × VIP-Eintritt und Maxi-Menü",
+"cat": "Kultur & Events",
+"value": null,
+"count": 2,
+"about": null,
+"ort": "Mannheim",
+"deadline": "2026-12-31",
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"social (Aktionsseite): Folgen Sie diesem Profil als Erste/r.",
+"Frist: Teilnahmeschluss 31.12.2026 · 2 × VIP-Eintritt und Maxi-Menü."
+],
+"read": [
+"https://www.4kleeblatt.de/wochenblatt-gewinnspiel-vip-kinobesuch-gewinnen/",
+"https://www.wochenblatt-reporter.de/c-lokales/wochenblatt-adventskalender-tuerchen-1-vip-kino-eintritt-gewinnen_a951041"
+],
+"errors": [],
+"checked": "2026-12-28T22:26Z",
+"org_memory": {
+"gesehen": 16,
+"ok": 2,
+"raus": 7
+}
+},
+{
+"link": "https://www.kostenlos.de/emmis-klossteig-gewinnspiel",
+"source": "kostenlos.de",
+"first_seen": "2026-12-28T22:25:04Z",
+"title": "Kloßteig-Paket von Emmi’s gewinnen",
+"summary": "Klöße auf dem Teller, Überraschung im Briefkasten? Emmi’s Feinkost verlost 25 Fanpakete von Dr. Emkus . Was drinsteckt, bleibt vorerst geheim. Mitmachen könnt ihr ab … weiterlesen>> Der Beitrag Kloßteig-Paket von Emmi’s…",
+"also": [],
+"flags": [
+"thema_konflikt"
+],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Veranstalterseite nicht gelesen",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": null,
+"terms_url": null,
+"domain": null,
+"page_title": null,
+"prize": "Kloßteig-Paket von Emmi’s",
+"cat": "Sonstiges",
+"value": null,
+"count": null,
+"about": "Klöße auf dem Teller, Überraschung im Briefkasten? Emmi’s Feinkost verlost 25 Fanpakete von Dr. Emkus . Was drinsteckt, bleibt vorerst geheim. Mitmachen könnt ihr ab",
+"ort": null,
+"deadline": "2027-02-28",
+"method": null,
+"minAge": 18,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": false,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "wöchentlich",
+"freq_satz": "So werde ich mindestens einmal pro Woche gefragt: \"Claudi, wo gibt's das kostenlos?!\".",
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmezeitraum: bis 28.02.2027."
+],
+"read": [
+"https://www.kostenlos.de/emmis-klossteig-gewinnspiel"
+],
+"errors": [],
+"checked": "2026-12-28T22:26Z",
+"org_memory": null
+},
+{
+"link": "https://www.kostenlos.de/traumhausverlosung",
+"source": "kostenlos.de",
+"first_seen": "2026-12-28T22:25:04Z",
+"title": "Traumhaus am Tegernsee gewinnen: 16 Lose für 5€ statt 10€",
+"summary": "Morgens vom Balkon in die Berge schauen : Bei der Traumhausverlosung geht es um ein Haus am Tegernsee im Wert von 2,8 Mio. € und … weiterlesen>> Der Beitrag Traumhaus am Tegernsee gewinnen: 16 Lose für 5€ statt 10€ ersc…",
+"also": [],
+"flags": [
+"thema_konflikt"
+],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Veranstalterseite nicht gelesen",
+"Teilnahme aus Deutschland nicht belegt",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [
+"Fundstelle nennt evtl. Kauf"
+],
+"schwach": false,
+"org": null,
+"org_url": null,
+"terms_url": null,
+"domain": null,
+"page_title": null,
+"prize": "Traumhaus am Tegernsee gewinnen: 16 Lose für 5€ statt 10€",
+"cat": "Outdoor & Wandern",
+"value": 10,
+"count": null,
+"about": "Morgens vom Balkon in die Berge schauen : Bei der Traumhausverlosung geht es um ein Haus am Tegernsee im Wert von 2,8 Mio. € und",
+"ort": null,
+"deadline": "2027-01-03",
+"method": null,
+"minAge": 16,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": false,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"purchase (Fundstelle): Kassenbon-Gewinnspiele .",
+"Frist: Teilnahmezeitraum: bis 03.01.2027."
+],
+"read": [
+"https://www.kostenlos.de/traumhausverlosung"
+],
+"errors": [],
+"checked": "2026-12-28T22:26Z",
+"org_memory": null
+},
 {
 "link": "https://www.4kleeblatt.de/bergwelten-gewinnspiel-salewa-hybridjacke-gewinnen/",
 "source": "4kleeblatt.de",
@@ -423,7 +1047,7 @@
 "errors": [],
 "checked": "2026-12-28T11:27Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -1635,9 +2259,9 @@
 "errors": [],
 "checked": "2026-12-27T19:47Z",
 "org_memory": {
-"gesehen": 6,
+"gesehen": 7,
 "ok": 0,
-"raus": 6
+"raus": 7
 }
 },
 {
@@ -1701,9 +2325,9 @@
 "errors": [],
 "checked": "2026-12-27T19:47Z",
 "org_memory": {
-"gesehen": 6,
+"gesehen": 7,
 "ok": 0,
-"raus": 6
+"raus": 7
 }
 },
 {
@@ -1765,9 +2389,9 @@
 "errors": [],
 "checked": "2026-12-27T19:46Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 16,
 "ok": 2,
-"raus": 5
+"raus": 7
 }
 },
 {
@@ -1828,9 +2452,9 @@
 "errors": [],
 "checked": "2026-12-27T19:46Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 16,
 "ok": 2,
-"raus": 5
+"raus": 7
 }
 },
 {
@@ -1892,9 +2516,9 @@
 "errors": [],
 "checked": "2026-12-27T19:46Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 16,
 "ok": 2,
-"raus": 5
+"raus": 7
 }
 },
 {
@@ -2127,7 +2751,7 @@
 "errors": [],
 "checked": "2026-12-27T19:47Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -2538,7 +3162,7 @@
 "errors": [],
 "checked": "2026-12-27T19:46Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -2622,7 +3246,7 @@
 "errors": [],
 "checked": "2026-12-27T19:46Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -2705,7 +3329,7 @@
 "errors": [],
 "checked": "2026-12-27T19:46Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -2788,7 +3412,7 @@
 "errors": [],
 "checked": "2026-12-27T19:46Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -2874,7 +3498,7 @@
 "errors": [],
 "checked": "2026-12-27T19:47Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -2958,7 +3582,7 @@
 "errors": [],
 "checked": "2026-12-27T19:46Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -3157,7 +3781,7 @@
 "errors": [],
 "checked": "2026-12-27T13:15Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 18,
 "raus": 0
 }
@@ -3233,7 +3857,7 @@
 "errors": [],
 "checked": "2026-12-27T13:15Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 18,
 "raus": 0
 }
@@ -3309,7 +3933,7 @@
 "errors": [],
 "checked": "2026-12-27T13:15Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 18,
 "raus": 0
 }
@@ -3459,7 +4083,7 @@
 "errors": [],
 "checked": "2026-12-27T12:00Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -3543,7 +4167,7 @@
 "errors": [],
 "checked": "2026-12-27T12:00Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -3627,7 +4251,7 @@
 "errors": [],
 "checked": "2026-12-27T12:00Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -3703,7 +4327,7 @@
 "errors": [],
 "checked": "2026-12-27T12:00Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 18,
 "raus": 0
 }
@@ -3855,7 +4479,7 @@
 "errors": [],
 "checked": "2026-12-27T12:00Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 18,
 "raus": 0
 }
@@ -4093,7 +4717,7 @@
 "errors": [],
 "checked": "2026-12-27T05:43Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -4242,7 +4866,7 @@
 "errors": [],
 "checked": "2026-12-27T05:43Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -5028,7 +5652,7 @@
 "errors": [],
 "checked": "2026-12-26T21:48Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -5548,7 +6172,7 @@
 "errors": [],
 "checked": "2026-12-26T17:41Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -6840,7 +7464,7 @@
 "errors": [],
 "checked": "2026-12-25T18:43Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 18,
 "raus": 0
 }
@@ -6916,7 +7540,7 @@
 "errors": [],
 "checked": "2026-12-25T18:43Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 18,
 "raus": 0
 }
@@ -7259,7 +7883,7 @@
 "errors": [],
 "checked": "2026-12-25T18:43Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -7338,7 +7962,7 @@
 "errors": [],
 "checked": "2026-12-25T18:43Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 18,
 "raus": 0
 }
@@ -7554,7 +8178,7 @@
 "errors": [],
 "checked": "2026-12-25T12:33Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -8291,7 +8915,7 @@
 "errors": [],
 "checked": "2026-12-25T10:28Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -13113,7 +13737,7 @@
 "errors": [],
 "checked": "2026-12-25T01:19Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -13189,7 +13813,7 @@
 "errors": [],
 "checked": "2026-12-25T01:19Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 18,
 "raus": 0
 }
@@ -13265,7 +13889,7 @@
 "errors": [],
 "checked": "2026-12-25T01:19Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 18,
 "raus": 0
 }
@@ -13618,7 +14242,7 @@
 "errors": [],
 "checked": "2026-12-24T18:45Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 18,
 "raus": 0
 }
@@ -14803,7 +15427,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -14886,7 +15510,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -14969,7 +15593,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -15052,7 +15676,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -15136,7 +15760,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -15219,7 +15843,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -15302,7 +15926,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -15385,7 +16009,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -15468,7 +16092,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -15551,7 +16175,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -15634,7 +16258,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -15717,7 +16341,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -15800,7 +16424,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -15883,7 +16507,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -15966,7 +16590,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -16049,7 +16673,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -17664,7 +18288,7 @@
 "errors": [],
 "checked": "2026-12-24T09:58Z",
 "org_memory": {
-"gesehen": 16,
+"gesehen": 17,
 "ok": 1,
 "raus": 5
 }
@@ -19036,9 +19660,9 @@
 "errors": [],
 "checked": "2026-12-24T09:59Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 16,
 "ok": 2,
-"raus": 5
+"raus": 7
 }
 },
 {
@@ -19555,7 +20179,7 @@
 "errors": [],
 "checked": "2026-12-24T10:35Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 18,
 "raus": 0
 }
@@ -21180,7 +21804,7 @@
 "errors": [],
 "checked": "2026-12-23T20:41Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -21244,9 +21868,9 @@
 "errors": [],
 "checked": "2026-12-23T20:41Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 16,
 "ok": 2,
-"raus": 5
+"raus": 7
 }
 },
 {
@@ -21309,9 +21933,9 @@
 "errors": [],
 "checked": "2026-12-23T20:41Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 16,
 "ok": 2,
-"raus": 5
+"raus": 7
 }
 },
 {
@@ -21372,9 +21996,9 @@
 "errors": [],
 "checked": "2026-12-23T20:41Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 16,
 "ok": 2,
-"raus": 5
+"raus": 7
 }
 },
 {
@@ -21517,7 +22141,7 @@
 "errors": [],
 "checked": "2026-12-23T20:41Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -21600,7 +22224,7 @@
 "errors": [],
 "checked": "2026-12-23T20:41Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -21683,7 +22307,7 @@
 "errors": [],
 "checked": "2026-12-23T20:41Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -21767,7 +22391,7 @@
 "errors": [],
 "checked": "2026-12-23T20:41Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -21850,7 +22474,7 @@
 "errors": [],
 "checked": "2026-12-23T20:41Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -21934,7 +22558,7 @@
 "errors": [],
 "checked": "2026-12-23T20:41Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -22146,7 +22770,7 @@
 "errors": [],
 "checked": "2026-12-24T10:35Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 18,
 "raus": 0
 }
@@ -22557,7 +23181,7 @@
 "errors": [],
 "checked": "2026-12-24T10:35Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 18,
 "raus": 0
 }
@@ -22802,7 +23426,7 @@
 "errors": [],
 "checked": "2026-12-23T05:59Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -23364,7 +23988,7 @@
 "errors": [],
 "checked": "2026-12-23T06:00Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -23451,7 +24075,7 @@
 "errors": [],
 "checked": "2026-12-23T06:00Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -23534,7 +24158,7 @@
 "errors": [],
 "checked": "2026-12-23T06:00Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -23695,7 +24319,7 @@
 "errors": [],
 "checked": "2026-12-23T06:00Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -24370,7 +24994,7 @@
 "errors": [],
 "checked": "2026-12-23T06:00Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -24698,7 +25322,7 @@
 "errors": [],
 "checked": "2026-12-23T06:00Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -25503,7 +26127,7 @@
 "errors": [],
 "checked": "2026-12-24T10:35Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 18,
 "raus": 0
 }
@@ -26777,7 +27401,7 @@
 "errors": [],
 "checked": "2026-12-22T23:04Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -27200,7 +27824,7 @@
 "errors": [],
 "checked": "2026-12-22T12:56Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -27521,7 +28145,7 @@
 "errors": [],
 "checked": "2026-12-22T12:56Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -27586,9 +28210,9 @@
 "errors": [],
 "checked": "2026-12-22T12:56Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 16,
 "ok": 2,
-"raus": 5
+"raus": 7
 }
 },
 {
@@ -27650,9 +28274,9 @@
 "errors": [],
 "checked": "2026-12-22T12:56Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 16,
 "ok": 2,
-"raus": 5
+"raus": 7
 }
 },
 {
@@ -27714,9 +28338,9 @@
 "errors": [],
 "checked": "2026-12-22T12:56Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 16,
 "ok": 2,
-"raus": 5
+"raus": 7
 }
 },
 {
@@ -28452,7 +29076,7 @@
 "errors": [],
 "checked": "2026-12-21T15:14Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -28580,9 +29204,9 @@
 "errors": [],
 "checked": "2026-12-21T13:28Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 16,
 "ok": 2,
-"raus": 5
+"raus": 7
 }
 },
 {
@@ -29565,7 +30189,7 @@
 "errors": [],
 "checked": "2026-12-21T05:38Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -30345,7 +30969,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -30750,7 +31374,7 @@
 "errors": [],
 "checked": "2026-12-22T06:43Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -30832,7 +31456,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -30914,7 +31538,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -30996,7 +31620,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -31078,7 +31702,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -31162,7 +31786,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -31246,7 +31870,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -31328,7 +31952,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -31410,7 +32034,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -31492,7 +32116,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -31574,7 +32198,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -31658,7 +32282,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -31743,7 +32367,7 @@
 "errors": [],
 "checked": "2026-12-21T05:40Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -31825,7 +32449,7 @@
 "errors": [],
 "checked": "2026-12-21T05:40Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -31907,7 +32531,7 @@
 "errors": [],
 "checked": "2026-12-21T05:40Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -32248,7 +32872,7 @@
 "errors": [],
 "checked": "2026-12-24T10:36Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 18,
 "raus": 0
 }
@@ -32691,7 +33315,7 @@
 "errors": [],
 "checked": "2026-12-24T10:36Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 18,
 "raus": 0
 }
@@ -33695,7 +34319,7 @@
 "errors": [],
 "checked": "2026-12-24T10:36Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 18,
 "raus": 0
 }
@@ -34473,7 +35097,7 @@
 "errors": [],
 "checked": "2026-12-24T10:37Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 18,
 "raus": 0
 }
@@ -35164,7 +35788,7 @@
 "errors": [],
 "checked": "2026-12-24T10:37Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 18,
 "raus": 0
 }
@@ -35690,7 +36314,7 @@
 "errors": [],
 "checked": "2026-12-24T10:37Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 18,
 "raus": 0
 }
@@ -35926,7 +36550,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -36010,7 +36634,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -36094,7 +36718,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -36178,7 +36802,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -36262,7 +36886,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -36346,7 +36970,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -36430,7 +37054,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -36514,7 +37138,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -36598,7 +37222,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -36682,7 +37306,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -36766,7 +37390,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -36852,7 +37476,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -36936,7 +37560,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -37020,7 +37644,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -38135,7 +38759,7 @@
 "errors": [],
 "checked": "2026-12-20T21:35Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -38626,7 +39250,7 @@
 "errors": [],
 "checked": "2026-12-20T17:21Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -43022,7 +43646,7 @@
 "errors": [],
 "checked": "2026-12-19T19:07Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -44156,7 +44780,7 @@
 "errors": [],
 "checked": "2026-12-19T09:13Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -47583,7 +48207,7 @@
 "org_memory": {
 "gesehen": 24,
 "ok": 4,
-"raus": 12
+"raus": 13
 }
 },
 {
@@ -48286,7 +48910,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 18,
 "raus": 0
 }
@@ -48360,7 +48984,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 18,
 "raus": 0
 }
@@ -52327,7 +52951,7 @@
 "org_memory": {
 "gesehen": 24,
 "ok": 4,
-"raus": 12
+"raus": 13
 }
 },
 {
@@ -59205,7 +59829,7 @@
 "errors": [],
 "checked": "2026-12-18T19:52Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -59288,7 +59912,7 @@
 "errors": [],
 "checked": "2026-12-18T19:52Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -63822,7 +64446,7 @@
 "org_memory": {
 "gesehen": 24,
 "ok": 4,
-"raus": 12
+"raus": 13
 }
 },
 {
@@ -64477,7 +65101,7 @@
 "errors": [],
 "checked": "2026-12-18T12:43Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -64893,7 +65517,7 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -64968,7 +65592,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 18,
 "raus": 0
 }
@@ -65105,7 +65729,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 18,
 "raus": 0
 }
@@ -65343,7 +65967,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 18,
 "raus": 0
 }
@@ -65574,7 +66198,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 18,
 "raus": 0
 }
@@ -65649,7 +66273,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 18,
 "raus": 0
 }
@@ -65724,7 +66348,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 18,
 "raus": 0
 }
@@ -66357,7 +66981,7 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -74853,7 +75477,7 @@
 "errors": [],
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -84609,7 +85233,7 @@
 "errors": [],
 "checked": "2026-12-18T05:25Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -86053,7 +86677,7 @@
 "errors": [],
 "checked": "2026-12-18T05:26Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -86647,7 +87271,7 @@
 "errors": [],
 "checked": "2026-12-18T05:26Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -87347,7 +87971,7 @@
 "errors": [],
 "checked": "2026-12-18T05:26Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -87429,7 +88053,7 @@
 "errors": [],
 "checked": "2026-12-18T05:26Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -88128,7 +88752,7 @@
 "errors": [],
 "checked": "2026-12-18T05:27Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -88191,7 +88815,7 @@
 "org_memory": {
 "gesehen": 24,
 "ok": 4,
-"raus": 12
+"raus": 13
 }
 },
 {
@@ -88810,7 +89434,7 @@
 "errors": [],
 "checked": "2026-12-17T22:06Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -89274,39 +89898,7 @@
 "mehrfach": null,
 "freq": "täglich",
 "freq_satz": "Preis Ein Herz für Tiere Adventskalender 2026: täglich ein Gewinnspiel Teilnahme aus Deutschland ja · Österreich ja · Schweiz ja So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig ja Mehrfach teilnehmen…",
-"formular": {
-"felder": [
-"anrede",
-"vorname",
-"nachname",
-"email",
-"strasse",
-"plz",
-"ort",
-"land"
-],
-"pflicht": 10,
-"checkboxen": [
-{
-"text": "Ja, ich möchte an diesem Gewinnspiel der GeraNova Bruckmann Verlagshaus GmbH teilnehmen. Meine Daten werden nur verwendet, um das Gewinnspie",
-"pflicht": true,
-"werbung": false
-},
-{
-"text": "Jetzt mitmachen",
-"pflicht": false,
-"werbung": false
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"form_id": "fluentform_135",
-"aufwand": "hoch"
-},
+"formular": null,
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -91239,7 +91831,7 @@
 "errors": [],
 "checked": "2026-12-17T22:07Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -100233,9 +100825,9 @@
 "errors": [],
 "checked": "2026-12-17T17:56Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 16,
 "ok": 2,
-"raus": 5
+"raus": 7
 }
 },
 {
@@ -102108,7 +102700,7 @@
 "errors": [],
 "checked": "2026-12-17T17:57Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -107477,7 +108069,7 @@
 "org_memory": {
 "gesehen": 24,
 "ok": 4,
-"raus": 12
+"raus": 13
 }
 },
 {
@@ -108654,7 +109246,7 @@
 "embed": null,
 "embed_url": null,
 "mailto": null,
-"action": "https://www.campdavid-soccx.de/index.php?force_sid=714e6c9fa6ba07f9c904dd1d240aa5ca&",
+"action": "https://www.campdavid-soccx.de/index.php?force_sid=05168b41b365d7909a921c4fa635a60c&",
 "form_id": "login_sidebar",
 "aufwand": "gering"
 },
@@ -109202,25 +109794,7 @@
 "mehrfach": null,
 "freq": "täglich",
 "freq_satz": "Preis CORRECTIV Adventskalender 2026: Künstler-Notizbücher, Bücher, Tickets Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Kein Kauf erwähnt Newsletter nötig unklar Mehrfach…",
-"formular": {
-"felder": [
-"text",
-"vorname",
-"name",
-"email"
-],
-"pflicht": 3,
-"checkboxen": [],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://correctiv.org/mitmachen/adventskalender/",
-"form_id": "gform_51",
-"aufwand": "gering"
-},
+"formular": null,
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -109604,7 +110178,7 @@
 "page_title": "Adventskalender | BIKE",
 "prize": "Radpreise im Delius-Klasing-Adventskalender",
 "cat": "Reisen, Urlaub & Hotel",
-"value": 15000,
+"value": 1699,
 "count": null,
 "about": null,
 "ort": null,
@@ -109732,7 +110306,7 @@
 "page_title": "Gartencoach Adventskalender 2026: Gartengeräte Gewinnspiel mit Worx – Der Gartencoach",
 "prize": "Gartengeräte im Gartencoach Adventskalender",
 "cat": "Haus & Garten",
-"value": 5148,
+"value": 999,
 "count": null,
 "about": null,
 "ort": null,
@@ -109822,58 +110396,19 @@
 "freq_satz": "Preis Denkmalschutz Adventskalender 2026: tägliches Bilderrätsel mit Preisen Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Quiz Kauf Kein Kauf erwähnt Newsletter nötig unklar Mehrfach te…",
 "formular": {
 "felder": [
-"anrede",
-"text",
-"vorname",
-"nachname",
-"strasse",
-"plz",
-"ort",
-"land",
-"geburtsdatum",
-"email"
+"text"
 ],
-"pflicht": 9,
-"checkboxen": [
-{
-"text": "Ich bestätige, dass ich volljährig bin *",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Ich erkläre hiermit meine Einwilligung gemäß Art. 6 Abs. 1 S. 1 lit. a) DSGVO zur Datenverarbeitung im Rahmen der Gewinnspielteilnahme durch",
-"pflicht": false,
-"werbung": true
-},
-{
-"text": "Die Teilnahmebedingungen habe ich zur Kenntnis genommen und stimme diesen zu. *",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Die Widerrufsbelehrungen habe ich zur Kenntnis genommen. *",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Ja, ich möchte über die Arbeit der Deutschen Stiftung Denkmalschutz per E-Mail informiert werden. Diese Einwilligung kann ich jederzeit wide",
-"pflicht": false,
-"werbung": true
-},
-{
-"text": "* Pflichtfelder",
-"pflicht": false,
-"werbung": false
-}
-],
+"pflicht": 0,
+"checkboxen": [],
 "upload": false,
 "frage": null,
 "optionen": [],
 "embed": null,
 "embed_url": null,
 "mailto": null,
-"action": "https://www.denkmalschutz.de/aktuelles/adventskalender-2026/create.html",
-"aufwand": "hoch"
+"action": "https://www.denkmalschutz.de/suchergebnisse.html",
+"form_id": "form_kesearch_pi1",
+"aufwand": "gering"
 },
 "form_read": true,
 "lokal": false,
@@ -110406,30 +110941,17 @@
 "freq_satz": "Preis DIY Academy Adventskalender 2026: täglich ein Türchen mit Gewinnen Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Kein Kauf erwähnt Newsletter nötig unklar Mehrfach te…",
 "formular": {
 "felder": [
-"vorname",
-"nachname",
-"email"
+"text"
 ],
-"pflicht": 1,
-"checkboxen": [
-{
-"text": "Ich habe die Datenschutzerklärung und Teilnahmebedingungen gelesen und und bin damit einverstanden.*",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Türchen 17:",
-"pflicht": false,
-"werbung": false
-}
-],
+"pflicht": 0,
+"checkboxen": [],
 "upload": false,
 "frage": null,
 "optionen": [],
 "embed": null,
 "embed_url": null,
 "mailto": null,
-"action": "https://www.diy-academy.eu/adventskalender?tx_kalender_kalender%5Bcontroller%5D=Feld&type=7891&cHash=5169a84c0fc3e8dddc8a2d6e04be78e0",
+"action": "https://www.diy-academy.eu/suche/",
 "aufwand": "gering"
 },
 "form_read": true,
@@ -110927,12 +111449,12 @@
 "also": [],
 "flags": [],
 "topic_drop": "Kino & Filmevents",
-"verdict": "ok",
+"verdict": "raus",
 "why": [
-"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+"abgelaufen"
 ],
 "warn": [],
-"schwach": true,
+"schwach": false,
 "org": null,
 "org_url": "https://www.blick.de/gewinnspiele/gewinne-zwei-freikarten-fuer-nur-getraeumt-artikel14493037",
 "terms_url": "https://www.blick.de/service/teilnahmebedingungen-gewinnspiele-artikel9868734",
@@ -110944,7 +111466,7 @@
 "count": null,
 "about": null,
 "ort": null,
-"deadline": null,
+"deadline": "2017-03-28",
 "method": null,
 "minAge": 18,
 "de": "ja",
@@ -110966,7 +111488,9 @@
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
-"belege": [],
+"belege": [
+"Frist: Teilnahmebedingungen Gewinnspiele 28.03.2017, 00:01 Uhr. preferred-source#open\" data-ct=\"ARTIKEL/9868734/GOOGLE/PREFERRED-SOURCE\" href=\"https://www.google.com/preferences/favorites?q=blick.de\" > BLICK.de als Favorit bei…"
+],
 "read": [
 "https://www.blick.de/gewinnspiele/gewinne-zwei-freikarten-fuer-nur-getraeumt-artikel14493037",
 "https://www.blick.de/service/teilnahmebedingungen-gewinnspiele-artikel9868734"
@@ -110976,7 +111500,7 @@
 "org_memory": {
 "gesehen": 24,
 "ok": 4,
-"raus": 12
+"raus": 13
 }
 },
 {
@@ -111036,7 +111560,7 @@
 "org_memory": {
 "gesehen": 24,
 "ok": 4,
-"raus": 12
+"raus": 13
 }
 },
 {
@@ -111255,26 +111779,7 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": {
-"felder": [
-"email"
-],
-"pflicht": 0,
-"checkboxen": [
-{
-"text": "Ja, ich möchte den Newsletter der EDEKA ZENTRALE Stiftung & Co. KG zu Produkt- und Serviceangeboten, Rezept- und Ernährungstipps, Gutschein-",
-"pflicht": false,
-"werbung": true
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"aufwand": "gering"
-},
+"formular": null,
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -111599,18 +112104,7 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": {
-"felder": [],
-"pflicht": 0,
-"checkboxen": [],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": "gewinnspiele@lidl.de",
-"aufwand": "gering"
-},
+"formular": null,
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -113150,7 +113644,7 @@
 "errors": [],
 "checked": "2026-12-18T05:27Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -115306,9 +115800,9 @@
 "errors": [],
 "checked": "2026-12-17T09:48Z",
 "org_memory": {
-"gesehen": 6,
+"gesehen": 7,
 "ok": 0,
-"raus": 6
+"raus": 7
 }
 },
 {
@@ -115374,9 +115868,9 @@
 "errors": [],
 "checked": "2026-12-17T09:48Z",
 "org_memory": {
-"gesehen": 6,
+"gesehen": 7,
 "ok": 0,
-"raus": 6
+"raus": 7
 }
 },
 {
@@ -115442,9 +115936,9 @@
 "errors": [],
 "checked": "2026-12-17T09:48Z",
 "org_memory": {
-"gesehen": 6,
+"gesehen": 7,
 "ok": 0,
-"raus": 6
+"raus": 7
 }
 },
 {
@@ -122705,7 +123199,7 @@
 "org_memory": {
 "gesehen": 24,
 "ok": 4,
-"raus": 12
+"raus": 13
 }
 },
 {
@@ -122768,7 +123262,7 @@
 "org_memory": {
 "gesehen": 24,
 "ok": 4,
-"raus": 12
+"raus": 13
 }
 },
 {
@@ -122831,7 +123325,7 @@
 "org_memory": {
 "gesehen": 24,
 "ok": 4,
-"raus": 12
+"raus": 13
 }
 },
 {
@@ -122894,7 +123388,7 @@
 "org_memory": {
 "gesehen": 24,
 "ok": 4,
-"raus": 12
+"raus": 13
 }
 },
 {
@@ -123196,7 +123690,7 @@
 "errors": [],
 "checked": "2026-12-17T09:54Z",
 "org_memory": {
-"gesehen": 16,
+"gesehen": 17,
 "ok": 1,
 "raus": 5
 }
@@ -123258,7 +123752,7 @@
 "errors": [],
 "checked": "2026-12-17T09:54Z",
 "org_memory": {
-"gesehen": 16,
+"gesehen": 17,
 "ok": 1,
 "raus": 5
 }
@@ -123320,7 +123814,7 @@
 "errors": [],
 "checked": "2026-12-17T09:54Z",
 "org_memory": {
-"gesehen": 16,
+"gesehen": 17,
 "ok": 1,
 "raus": 5
 }
@@ -123382,7 +123876,7 @@
 "errors": [],
 "checked": "2026-12-17T09:54Z",
 "org_memory": {
-"gesehen": 16,
+"gesehen": 17,
 "ok": 1,
 "raus": 5
 }
@@ -130223,9 +130717,9 @@
 "errors": [],
 "checked": "2026-12-17T01:53Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 16,
 "ok": 2,
-"raus": 5
+"raus": 7
 }
 },
 {
@@ -133481,9 +133975,9 @@
 "errors": [],
 "checked": "2026-12-17T01:56Z",
 "org_memory": {
-"gesehen": 6,
+"gesehen": 7,
 "ok": 0,
-"raus": 6
+"raus": 7
 }
 },
 {
@@ -135048,7 +135542,7 @@
 "errors": [],
 "checked": "2026-12-17T01:57Z",
 "org_memory": {
-"gesehen": 16,
+"gesehen": 17,
 "ok": 1,
 "raus": 5
 }
@@ -135108,7 +135602,7 @@
 "errors": [],
 "checked": "2026-12-17T01:57Z",
 "org_memory": {
-"gesehen": 16,
+"gesehen": 17,
 "ok": 1,
 "raus": 5
 }
@@ -135170,7 +135664,7 @@
 "errors": [],
 "checked": "2026-12-17T01:57Z",
 "org_memory": {
-"gesehen": 16,
+"gesehen": 17,
 "ok": 1,
 "raus": 5
 }
@@ -135230,7 +135724,7 @@
 "errors": [],
 "checked": "2026-12-17T01:57Z",
 "org_memory": {
-"gesehen": 16,
+"gesehen": 17,
 "ok": 1,
 "raus": 5
 }
@@ -135292,7 +135786,7 @@
 "org_memory": {
 "gesehen": 24,
 "ok": 4,
-"raus": 12
+"raus": 13
 }
 },
 {
@@ -135352,7 +135846,7 @@
 "org_memory": {
 "gesehen": 24,
 "ok": 4,
-"raus": 12
+"raus": 13
 }
 },
 {
@@ -135415,7 +135909,7 @@
 "org_memory": {
 "gesehen": 24,
 "ok": 4,
-"raus": 12
+"raus": 13
 }
 },
 {
@@ -138660,7 +139154,7 @@
 "errors": [],
 "checked": "2026-12-16T19:30Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -140416,7 +140910,7 @@
 "errors": [],
 "checked": "2026-12-16T19:31Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -146986,7 +147480,7 @@
 "org_memory": {
 "gesehen": 24,
 "ok": 4,
-"raus": 12
+"raus": 13
 }
 },
 {
@@ -147049,7 +147543,7 @@
 "org_memory": {
 "gesehen": 24,
 "ok": 4,
-"raus": 12
+"raus": 13
 }
 },
 {
@@ -147112,7 +147606,7 @@
 "org_memory": {
 "gesehen": 24,
 "ok": 4,
-"raus": 12
+"raus": 13
 }
 },
 {
@@ -154061,7 +154555,7 @@
 "errors": [],
 "checked": "2026-12-16T11:07Z",
 "org_memory": {
-"gesehen": 2,
+"gesehen": 3,
 "ok": 2,
 "raus": 0
 }
@@ -156504,7 +156998,7 @@
 "errors": [],
 "checked": "2026-12-16T11:09Z",
 "org_memory": {
-"gesehen": 2,
+"gesehen": 3,
 "ok": 2,
 "raus": 0
 }
@@ -158926,7 +159420,7 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -159482,7 +159976,7 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -159693,7 +160187,7 @@
 "org_memory": {
 "gesehen": 24,
 "ok": 4,
-"raus": 12
+"raus": 13
 }
 },
 {
@@ -159753,7 +160247,7 @@
 "org_memory": {
 "gesehen": 24,
 "ok": 4,
-"raus": 12
+"raus": 13
 }
 },
 {
@@ -159816,7 +160310,7 @@
 "org_memory": {
 "gesehen": 24,
 "ok": 4,
-"raus": 12
+"raus": 13
 }
 },
 {
@@ -159876,7 +160370,7 @@
 "org_memory": {
 "gesehen": 24,
 "ok": 4,
-"raus": 12
+"raus": 13
 }
 },
 {
@@ -160174,7 +160668,7 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 16,
+"gesehen": 17,
 "ok": 1,
 "raus": 5
 }
@@ -160234,7 +160728,7 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 16,
+"gesehen": 17,
 "ok": 1,
 "raus": 5
 }
@@ -160296,7 +160790,7 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 16,
+"gesehen": 17,
 "ok": 1,
 "raus": 5
 }
@@ -160358,7 +160852,7 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 16,
+"gesehen": 17,
 "ok": 1,
 "raus": 5
 }
@@ -160932,7 +161426,7 @@
 "errors": [],
 "checked": "2026-12-16T10:41Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -169048,7 +169542,7 @@
 "org_memory": {
 "gesehen": 24,
 "ok": 4,
-"raus": 12
+"raus": 13
 }
 },
 {
@@ -169113,7 +169607,7 @@
 "org_memory": {
 "gesehen": 24,
 "ok": 4,
-"raus": 12
+"raus": 13
 }
 },
 {
@@ -169178,7 +169672,7 @@
 "org_memory": {
 "gesehen": 24,
 "ok": 4,
-"raus": 12
+"raus": 13
 }
 },
 {
@@ -172263,7 +172757,7 @@
 "errors": [],
 "checked": "2026-12-16T10:04Z",
 "org_memory": {
-"gesehen": 16,
+"gesehen": 17,
 "ok": 1,
 "raus": 5
 }
@@ -177136,7 +177630,7 @@
 "errors": [],
 "checked": "2026-12-16T10:08Z",
 "org_memory": {
-"gesehen": 16,
+"gesehen": 17,
 "ok": 1,
 "raus": 5
 }
@@ -180517,7 +181011,7 @@
 "errors": [],
 "checked": "2026-12-16T10:10Z",
 "org_memory": {
-"gesehen": 16,
+"gesehen": 17,
 "ok": 1,
 "raus": 5
 }
@@ -183377,7 +183871,7 @@
 "errors": [],
 "checked": "2026-12-16T08:32Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -183461,7 +183955,7 @@
 "errors": [],
 "checked": "2026-12-16T08:32Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -183547,7 +184041,7 @@
 "errors": [],
 "checked": "2026-12-16T08:32Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -185414,7 +185908,7 @@
 "errors": [],
 "checked": "2026-12-15T15:26Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -186261,7 +186755,7 @@
 "errors": [],
 "checked": "2026-12-24T10:40Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 18,
 "raus": 0
 }
@@ -186399,7 +186893,7 @@
 "errors": [],
 "checked": "2026-12-24T10:40Z",
 "org_memory": {
-"gesehen": 31,
+"gesehen": 32,
 "ok": 18,
 "raus": 0
 }
@@ -186968,7 +187462,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -187052,7 +187546,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -187136,7 +187630,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -187220,7 +187714,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -187304,7 +187798,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -187388,7 +187882,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -188085,7 +188579,7 @@
 "errors": [],
 "checked": "2026-12-14T19:09Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -188756,7 +189250,7 @@
 "errors": [],
 "checked": "2026-12-14T00:53Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -189495,7 +189989,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -189579,7 +190073,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -189663,7 +190157,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -189747,7 +190241,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -191545,7 +192039,7 @@
 "errors": [],
 "checked": "2026-12-13T11:00Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -192344,9 +192838,9 @@
 "errors": [],
 "checked": "2026-12-13T11:01Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 16,
 "ok": 2,
-"raus": 5
+"raus": 7
 }
 },
 {
@@ -193294,7 +193788,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -193377,7 +193871,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -193460,7 +193954,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -193543,7 +194037,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -193915,7 +194409,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -195842,7 +196336,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -195925,7 +196419,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -196008,7 +196502,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -196091,7 +196585,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -196174,7 +196668,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }
@@ -196257,7 +196751,7 @@
 "errors": [],
 "checked": "2026-12-14T00:56Z",
 "org_memory": {
-"gesehen": 137,
+"gesehen": 138,
 "ok": 54,
 "raus": 6
 }

@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-28T14:44:26Z",
+ "updated": "2026-12-28T22:25:04Z",
  "orgs": {
+  "urlaub-tipps.reise": {
+   "name": "urlaub-tipps.reise",
+   "seen": 7,
+   "ok": 0,
+   "raus": 7,
+   "gruende": {
+    "Aufwand zu groß": 7,
+    "beendet": 7
+   },
+   "terms": 7,
+   "imprint": 7
+  },
+  "hallo-muenchen.de": {
+   "name": "Hallo München",
+   "seen": 17,
+   "ok": 1,
+   "raus": 5,
+   "gruende": {
+    "abgelaufen": 5
+   },
+   "terms": 0,
+   "imprint": 17
+  },
+  "tvmovie.de": {
+   "name": "TV Movie",
+   "seen": 32,
+   "ok": 18,
+   "raus": 0,
+   "gruende": {},
+   "terms": 32,
+   "imprint": 32
+  },
+  "mixx-online.de": {
+   "name": "falkemedia GmbH & Co. KG",
+   "seen": 3,
+   "ok": 2,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 3
+  },
+  "funke.fun": {
+   "name": "FUNKE FUN",
+   "seen": 138,
+   "ok": 54,
+   "raus": 6,
+   "gruende": {
+    "abgelaufen": 6,
+    "beendet": 1,
+    "Konto nötig": 1
+   },
+   "terms": 0,
+   "imprint": 138
+  },
+  "wochenblatt-reporter.de": {
+   "name": "OIE",
+   "seen": 16,
+   "ok": 2,
+   "raus": 7,
+   "gruende": {
+    "Social Media": 6,
+    "Kauf nötig": 1
+   },
+   "terms": 0,
+   "imprint": 16
+  },
   "bergwelten.com": {
    "name": "Bergwelten",
    "seen": 3,
@@ -20,19 +86,6 @@
    "gruende": {},
    "terms": 8,
    "imprint": 8
-  },
-  "funke.fun": {
-   "name": "FUNKE FUN",
-   "seen": 137,
-   "ok": 54,
-   "raus": 6,
-   "gruende": {
-    "abgelaufen": 6,
-    "beendet": 1,
-    "Konto nötig": 1
-   },
-   "terms": 0,
-   "imprint": 137
   },
   "hitchecker.de": {
    "name": "hitchecker",
@@ -96,30 +149,6 @@
    "terms": 31,
    "imprint": 31
   },
-  "urlaub-tipps.reise": {
-   "name": "urlaub-tipps.reise",
-   "seen": 6,
-   "ok": 0,
-   "raus": 6,
-   "gruende": {
-    "Aufwand zu groß": 6,
-    "beendet": 6
-   },
-   "terms": 6,
-   "imprint": 6
-  },
-  "wochenblatt-reporter.de": {
-   "name": "OIE",
-   "seen": 14,
-   "ok": 2,
-   "raus": 5,
-   "gruende": {
-    "Social Media": 4,
-    "Kauf nötig": 1
-   },
-   "terms": 0,
-   "imprint": 14
-  },
   "beyondpixels.de": {
    "name": null,
    "seen": 6,
@@ -159,15 +188,6 @@
    },
    "terms": 1,
    "imprint": 0
-  },
-  "tvmovie.de": {
-   "name": "TV Movie",
-   "seen": 31,
-   "ok": 18,
-   "raus": 0,
-   "gruende": {},
-   "terms": 31,
-   "imprint": 31
   },
   "lecker.de": {
    "name": "LECKER",
@@ -961,17 +981,6 @@
    },
    "terms": 23,
    "imprint": 23
-  },
-  "hallo-muenchen.de": {
-   "name": "Hallo München",
-   "seen": 16,
-   "ok": 1,
-   "raus": 5,
-   "gruende": {
-    "abgelaufen": 5
-   },
-   "terms": 0,
-   "imprint": 16
   },
   "carsformovies.de": {
    "name": "CarsForMovies",
@@ -2245,9 +2254,9 @@
    "name": "BLICK",
    "seen": 24,
    "ok": 4,
-   "raus": 12,
+   "raus": 13,
    "gruende": {
-    "abgelaufen": 12
+    "abgelaufen": 13
    },
    "terms": 16,
    "imprint": 24
@@ -10850,15 +10859,6 @@
    "gruende": {},
    "terms": 0,
    "imprint": 1
-  },
-  "mixx-online.de": {
-   "name": "falkemedia GmbH & Co. KG",
-   "seen": 2,
-   "ok": 2,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 2
   },
   "greinerbraeu.de": {
    "name": "Brauerei Greiner",
