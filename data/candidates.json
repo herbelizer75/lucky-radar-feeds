@@ -1,7 +1,69 @@
 {
- "updated": "2026-12-29T07:02:09Z",
- "count": 2627,
+ "updated": "2026-12-29T13:51:48Z",
+ "count": 2632,
  "items": [
+  {
+   "title": "EAT CLUB Gewinnspiel: Fünfmal 50 Euro für den Einkauf bei Netto gewinnen",
+   "link": "https://www.4kleeblatt.de/eat-club-gewinnspiel-50-netto-gutschein-gewinnen/",
+   "published": "2026-12-29T10:06:24Z",
+   "summary": "Teilnahmeschluss 31.12.2026 · 5 × Netto-Einkaufsgutschein (je 50 €).",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-29T13:51:48Z",
+   "deadline": "2026-12-31",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "GORILLA Gewinnspiel: Homeboy-Outfit und 100-Euro-Gutschein gewinnen",
+   "link": "https://www.4kleeblatt.de/gorilla-gewinnspiel-homeboy-outfit-gewinnen/",
+   "published": "2026-12-29T08:49:46Z",
+   "summary": "Teilnahmeschluss 31.12.2026 · 1 × Homeboy-Outfit mit 100-€-Gutschein.",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-29T13:51:48Z",
+   "deadline": "2026-12-31",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "TV direkt Gewinnspiel: Gutschein für dm im Wert von 50 Euro gewinnen",
+   "link": "https://www.4kleeblatt.de/tv-direkt-gewinnspiel-50-euro-dm-gutschein-gewinnen/",
+   "published": "2026-12-29T07:37:35Z",
+   "summary": "Teilnahmeschluss 05.02.2027 · 5 × dm-Gutschein (je 50 €) mit PERLWEISS-Paket.",
+   "source": "4kleeblatt.de",
+   "first_seen": "2026-12-29T13:51:48Z",
+   "deadline": "2027-02-05",
+   "excluded": null,
+   "dup_of": null,
+   "flags": [
+    "thema_konflikt"
+   ]
+  },
+  {
+   "title": "„Die Farben des Lebens“",
+   "link": "https://frizzgehtaus.de/verlosung/%E2%80%9Edie-farben-des-lebens%E2%80%9C/",
+   "published": "2026-12-28T23:00:00Z",
+   "summary": "CAVALLUNA kehrt zurück – und nimmt das Publikum mit dem einzigartigen neuen Programm „Die Farben des Lebens“ mit auf eine faszinierende und bunte Reise durch eine zauberhafte Welt voller Sinneserlebnisse und berührender…",
+   "source": "Region: FRIZZ Verlosungen",
+   "first_seen": "2026-12-29T13:51:48Z",
+   "deadline": null,
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "Cobario",
+   "link": "https://frizzgehtaus.de/verlosung/cobario/",
+   "published": "2026-12-28T23:00:00Z",
+   "summary": "Ihr neues Programm „Strings on Fire!“ ist ein musikalischer Tanz mit dem Feuer. Da glühen die Gitarrensaiten und der Geiger verzaubert mit atemberaubender Virtuosität.",
+   "source": "Region: FRIZZ Verlosungen",
+   "first_seen": "2026-12-29T13:51:48Z",
+   "deadline": null,
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
   {
    "title": "Marie Claire Gewinnspiel: KAJAL V Eau de Parfum im Wert von 230 Euro gewinnen",
    "link": "https://www.4kleeblatt.de/marie-claire-gewinnspiel-kajal-v-eau-de-parfum-gewinnen/",
@@ -6245,11 +6307,17 @@
    "summary": "",
    "source": "gewinnspielchecker.de Listen",
    "first_seen": "2026-12-21T05:36:23Z",
-   "deadline": null,
+   "deadline": "2027-02-05",
    "excluded": null,
    "dup_of": null,
    "flags": [
     "thema_konflikt"
+   ],
+   "also": [
+    {
+     "source": "4kleeblatt.de",
+     "link": "https://www.4kleeblatt.de/wmn-gewinnspiel-50-euro-dm-gutschein-gewinnen/"
+    }
    ]
   },
   {

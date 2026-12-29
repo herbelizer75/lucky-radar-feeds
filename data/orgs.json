@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-29T07:02:09Z",
+ "updated": "2026-12-29T13:51:48Z",
  "orgs": {
+  "funke.fun": {
+   "name": "FUNKE FUN",
+   "seen": 138,
+   "ok": 52,
+   "raus": 7,
+   "gruende": {
+    "abgelaufen": 7,
+    "beendet": 1,
+    "Konto nötig": 1
+   },
+   "terms": 0,
+   "imprint": 138
+  },
+  "letsgogorilla.de": {
+   "name": null,
+   "seen": 1,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
   "marieclaire.de": {
    "name": "Marie Claire Deutschland",
    "seen": 29,
@@ -79,19 +101,6 @@
    "gruende": {},
    "terms": 0,
    "imprint": 3
-  },
-  "funke.fun": {
-   "name": "FUNKE FUN",
-   "seen": 136,
-   "ok": 52,
-   "raus": 7,
-   "gruende": {
-    "abgelaufen": 7,
-    "beendet": 1,
-    "Konto nötig": 1
-   },
-   "terms": 0,
-   "imprint": 136
   },
   "wochenblatt-reporter.de": {
    "name": "OIE",
