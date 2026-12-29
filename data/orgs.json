@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-29T13:51:48Z",
+ "updated": "2026-12-29T17:14:34Z",
  "orgs": {
+  "hamburg-magazin.de": {
+   "name": "hamburg-magazin.de",
+   "seen": 15,
+   "ok": 0,
+   "raus": 15,
+   "gruende": {
+    "Aufwand zu groß": 15
+   },
+   "terms": 15,
+   "imprint": 15
+  },
+  "tvmovie.de": {
+   "name": "TV Movie",
+   "seen": 33,
+   "ok": 18,
+   "raus": 0,
+   "gruende": {},
+   "terms": 33,
+   "imprint": 33
+  },
+  "e-roller.com": {
+   "name": "e-roller.com",
+   "seen": 2,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 2
+  },
   "funke.fun": {
    "name": "FUNKE FUN",
    "seen": 138,
@@ -84,15 +113,6 @@
    "terms": 0,
    "imprint": 17
   },
-  "tvmovie.de": {
-   "name": "TV Movie",
-   "seen": 32,
-   "ok": 18,
-   "raus": 0,
-   "gruende": {},
-   "terms": 32,
-   "imprint": 32
-  },
   "mixx-online.de": {
    "name": "falkemedia GmbH & Co. KG",
    "seen": 3,
@@ -175,17 +195,6 @@
    },
    "terms": 31,
    "imprint": 31
-  },
-  "hamburg-magazin.de": {
-   "name": "hamburg-magazin.de",
-   "seen": 14,
-   "ok": 0,
-   "raus": 14,
-   "gruende": {
-    "Aufwand zu groß": 14
-   },
-   "terms": 14,
-   "imprint": 14
   },
   "wir-leben-outdoor.de": {
    "name": "MSV Medien (Bike&Travel) × BZEN",
@@ -7738,15 +7747,6 @@
    "gruende": {},
    "terms": 0,
    "imprint": 0
-  },
-  "e-roller.com": {
-   "name": "e-roller.com",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 1
   },
   "autozentrum-dobler.com": {
    "name": "Autozentrum Dobler",

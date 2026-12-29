@@ -110375,27 +110375,28 @@
 "title_org": "Adventskalender 2026 – Vet-Concept",
 "formular": {
 "felder": [
-"vorname",
-"nachname",
-"strasse",
-"plz",
-"ort",
-"land",
 "email",
 "text"
 ],
-"pflicht": 8,
-"checkboxen": [],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Passwort anzeigen mobil",
+"pflicht": false,
+"werbung": false
+}
+],
 "upload": false,
 "frage": null,
 "optionen": [],
 "embed": null,
 "embed_url": null,
 "mailto": null,
-"form_id": "cms-xmascalendar-form",
-"aufwand": "hoch"
+"action": "https://www.vet-concept.at/websale8/",
+"form_id": "quicklogin_input_mobile",
+"aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/taeglich-wein-und-genuss-gewinnen-6492/": {
 "checked": "2026-12-18T05:22Z",
@@ -110459,7 +110460,7 @@
 "action": "https://www.vinum.eu/de/solr-suche/",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/voelkel-instagram-adventskalender-5724/": {
 "checked": "2026-12-18T05:22Z",
@@ -110521,7 +110522,7 @@
 "phone_field": false,
 "title_org": "Voelkel Adventskalender 2026: Jetzt auf Instagram mitmachen",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/vogue-adventskalender-5702/": {
 "checked": "2026-12-18T05:22Z",
@@ -110569,7 +110570,7 @@
 "phone_field": false,
 "title_org": "VOGUE Adventskalender 2026: Mitmachen und 24 luxuriöse Gewinne entdecken | Vogue Germany",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/tagespreise-bei-der-volksbank-im-rheinland-5538/": {
 "checked": "2026-12-18T05:22Z",
@@ -110672,7 +110673,7 @@
 "phone_field": false,
 "title_org": "tnb-advent - Volksbank Lübeck eG",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/voltimum-adventskalender-5730/": {
 "checked": "2026-12-18T05:22Z",
@@ -110725,7 +110726,7 @@
 "phone_field": false,
 "title_org": "Memory game - Voltimum DE",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/24-tuerchen-im-vorablesen-adventskalender-5507/": {
 "checked": "2026-12-18T05:22Z",
@@ -110773,7 +110774,7 @@
 "phone_field": false,
 "title_org": "Vorablesen",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/tagespreise-im-vorwerk-adventskalender-4129/": {
 "checked": "2026-12-18T05:22Z",
@@ -110795,7 +110796,7 @@
 "ampel": "Offen"
 },
 "link_hinweis": null,
-"value_page": 2498,
+"value_page": null,
 "org_url": "https://www.vorwerk.com/de/de/c/home/landingpages/adventskalender",
 "terms_url": "https://www.vorwerk.com/de/de/c/home/allgemein/agb/teilnahmebedingungen-adventskalender-2026",
 "ev": {
@@ -110826,7 +110827,7 @@
 "phone_field": false,
 "title_org": "Vorwerk Adventskalender | Jeden Tag ein neuer Gewinn!",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/wahl-group-adventskalender-5700/": {
 "checked": "2026-12-18T05:22Z",
@@ -110895,7 +110896,7 @@
 "mailto": "service.horstwahl.aachen@wahl-group.de",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/weicon-adventskalender-5755/": {
 "checked": "2026-12-18T05:23Z",
@@ -110955,7 +110956,7 @@
 "phone_field": false,
 "title_org": "WEICON Adventskalender | Sprühende Vorfreude",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/taegliche-geschenkpakete-von-koelner-partnern-4345/": {
 "checked": "2026-12-18T05:23Z",
@@ -111005,7 +111006,7 @@
 "phone_field": false,
 "title_org": "Weihnachtszauber.koeln – Der Online-Adventskalender für Köln",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/wenko-adventskalender-5411/": {
 "checked": "2026-12-18T05:23Z",
@@ -111049,7 +111050,7 @@
 },
 "effort": {
 "satz": "Wäschesammler mit Deckel, atmungsaktivem Stoff oder cleverem Sortierfach: Lösungen, die Schmutzwäsche unsichtbar machen, Gerüche stoppen und in jeden Raum passen.",
-"aus": "Aktionsseite"
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-24",
@@ -111062,7 +111063,7 @@
 "phone_field": false,
 "title_org": "Adventskalender",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/weserpark-bremen-24-gewinne-fb-insta-6499/": {
 "checked": "2026-12-18T05:23Z",
@@ -111134,7 +111135,7 @@
 "form_id": "tx_indexedsearch",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/wgv-adventskalender-5721/": {
 "checked": "2026-12-18T05:23Z",
@@ -111194,7 +111195,7 @@
 "action": "https://www.wgv.de/wgv-vor-ort/",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/wild-und-hund-adventskalender-5791/": {
 "checked": "2026-12-18T05:23Z",
@@ -111254,7 +111255,7 @@
 "form_id": "loginForm",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/preise-fuer-hund-und-katze-bei-wildes-land-4167/": {
 "checked": "2026-12-18T05:23Z",
@@ -111312,7 +111313,7 @@
 "phone_field": false,
 "title_org": "Adventskalender 2026 | Wildes Land",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/arnsberger-adventskalender-5670/": {
 "checked": "2026-12-18T05:23Z",
@@ -111362,7 +111363,7 @@
 "phone_field": false,
 "title_org": "Loading ...",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/peiner-land-adventskalender-5748/": {
 "checked": "2026-12-18T05:23Z",
@@ -111448,7 +111449,7 @@
 "form_id": "topbarSearchContentForm",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/24-preise-im-monschauer-adventskalender-4199/": {
 "checked": "2026-12-18T05:23Z",
@@ -111480,7 +111481,7 @@
 },
 "freq_daily": {
 "satz": "Du kannst einmal pro Tag am Gewinnspiel teilnehmen.",
-"aus": "Aktionsseite"
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-24",
@@ -111493,7 +111494,7 @@
 "phone_field": false,
 "title_org": "Adventskalender - Wochenspiegel",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/tagesgewinne-bei-wood-mizer-5048/": {
 "checked": "2026-12-18T05:23Z",
@@ -111601,10 +111602,10 @@
 "embed": null,
 "embed_url": null,
 "mailto": null,
-"form_id": "webform_b4jHqG",
+"form_id": "webform_clwJ91",
 "aufwand": "hoch"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/woolworth-adventskalender-5271/": {
 "checked": "2026-12-18T05:23Z",
@@ -111677,7 +111678,7 @@
 "form_id": "form-newsletter-subscription-720",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/taeglich-fussball-preise-auf-instagram-6512/": {
 "checked": "2026-12-18T05:23Z",
@@ -111725,7 +111726,7 @@
 "phone_field": false,
 "title_org": "Jeden Tag ein neues Türchen - unser WFV-Adventskalender startet! | Württembergischer Fußballverband e.V.",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/yara-advents-gewinnspiele-5798/": {
 "checked": "2026-12-18T05:23Z",
@@ -111771,17 +111772,83 @@
 "title_org": "Adventskalender 2026 | Yara Deutschland",
 "formular": {
 "felder": [
+"antwort",
+"text",
 "anrede",
 "vorname",
 "nachname",
 "strasse",
 "email",
 "plz",
-"ort",
-"text"
+"ort"
 ],
 "pflicht": 6,
 "checkboxen": [
+{
+"text": "Stickstoff-Düngung",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Blattdüngung",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Biostimulanzien",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Klimawandel und Wetterextreme",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Digitalisierung und Precision Farming",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Nachhaltigkeit und reduzierter CO2-Fußabdruck",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Gesetzliche Vorgaben",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Praktische Tipps und Erfahrungen aus der Landwirtschaft",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Email Newsletter",
+"pflicht": false,
+"werbung": true
+},
+{
+"text": "WhatsApp",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Social Media (Facebook, Instagram, TikTok)",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Videos auf Youtube",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Podcasts",
+"pflicht": false,
+"werbung": false
+},
 {
 "text": "",
 "pflicht": false,
@@ -111799,15 +111866,15 @@
 }
 ],
 "upload": false,
-"frage": null,
+"frage": "Wie möchten Sie Informationen erhalten?",
 "optionen": [],
 "embed": null,
 "embed_url": null,
 "mailto": null,
-"form_id": "d9937a1d-eb42-4d26-bd4f-f9ec4004ad32",
-"aufwand": "mittel"
+"form_id": "02784ce2-db4b-4a62-a38d-501c76665de0",
+"aufwand": "hoch"
 },
-"bf": 7
+"bf": 9
 },
 "https://www.flaconi.at/gewinnspiel/game/": {
 "checked": "2026-12-18T19:55Z",
@@ -111904,7 +111971,7 @@
 "action": "https://hfsnews24.tv/wp-admin/admin-ajax.php?action=tnp&na=s",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/powerbank-oder-honig-maintal-werke-6259/": {
 "checked": "2026-12-18T05:24Z",
@@ -111965,7 +112032,7 @@
 "phone_field": false,
 "title_org": "Weihnachtsgewinnspiel 2026",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/familysurf-weihnachtsgewinnspiel-2026-5153/": {
 "checked": "2026-12-18T05:24Z",
@@ -112016,66 +112083,8 @@
 "form": true,
 "phone_field": false,
 "title_org": "Weihnachtsgewinnspiel 2026 für die ganze Familie - Familysurf - Freizeit, Natur, Gesundheit & Lifestyle",
-"formular": {
-"felder": [
-"vorname",
-"email",
-"plz"
-],
-"pflicht": 4,
-"checkboxen": [
-{
-"text": "Lovevery Zuschauer-Set",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Harry Potter Haustierdecke",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "RC Soccer Set Bundesliga",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Mini Brands Disney Schneekugel",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Bubble Fireworks",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Sad Baby Care Bear Schlüsselanhänger",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Ich möchte über weitere Events und Gewinnspiele benachrichtigt werden!",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Ich akzeptiere die Datenschutzerklärung sowie die AGB. (erforderlich)*",
-"pflicht": true,
-"werbung": false
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://www.familysurf.de/weihnachtsgewinnspiel-2026",
-"form_id": "torro-form-17269",
-"aufwand": "mittel"
-},
-"bf": 7
+"formular": null,
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/ysl-beauty-adventverlosungen-5438/": {
 "checked": "2026-12-18T05:24Z",
@@ -112140,7 +112149,7 @@
 "phone_field": false,
 "title_org": "Yves Saint Laurent - Adventskalender",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/design-quiz-mit-hauptpreis-50-inhale-design-5120/": {
 "checked": "2026-12-18T05:24Z",
@@ -112186,7 +112195,7 @@
 "phone_field": false,
 "title_org": "Design Battle Advent · Inhale Design",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/bmw-x3-lidl-weihnachtsgewinnspiel-1895/": {
 "checked": "2026-12-18T05:24Z",
@@ -112239,19 +112248,8 @@
 "form": false,
 "phone_field": false,
 "title_org": "Lidl Gewinnspiele: Gewinne Preise und entdecke tolle Aktionen!",
-"formular": {
-"felder": [],
-"pflicht": 0,
-"checkboxen": [],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": "gewinnspiele@lidl.de",
-"aufwand": "gering"
-},
-"bf": 7
+"formular": null,
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/ice-adventswichtel-familiengewinne-5496/": {
 "checked": "2026-12-18T05:24Z",
@@ -112320,7 +112318,7 @@
 "form_id": "adventswichtel-dkice",
 "aufwand": "mittel"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/grosses-weihnachtsgewinnspiel-kerzen-suchen-1344/": {
 "checked": "2026-12-18T05:24Z",
@@ -112377,7 +112375,7 @@
 "form_id": "eatsmarter-search-search-form",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/bilderraetsel-hamburg-wochenende-2224/": {
 "checked": "2026-12-18T05:24Z",
@@ -112448,7 +112446,7 @@
 "action": "https://www.weihnachtsbaeckerei-musical.de/gewinnspiel",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/play-doh-brutzelspass-kueche-fuer-weihnachten-3879/": {
 "checked": "2026-12-18T05:24Z",
@@ -112498,7 +112496,7 @@
 "phone_field": false,
 "title_org": "Gewinne die Play-Doh Brutzelspaß-Küche für kleine Chefköche! | Eltern.de",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/aldiana-merchandise-paket-fuer-familien-3880/": {
 "checked": "2026-12-18T05:24Z",
@@ -112548,7 +112546,7 @@
 "phone_field": false,
 "title_org": "Familienzeit, die bleibt: Mit Aldiana Urlaubsglück für zu Hause gewinnen! | Eltern.de",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/bruder-landwirtschaft-set-fuer-weihnachten-3881/": {
 "checked": "2026-12-18T05:24Z",
@@ -112598,7 +112596,7 @@
 "phone_field": false,
 "title_org": "Du siehst einen Spiel-Traktor. Dein Kind sieht 100 Bauernhof-Missionen. | Eltern.de",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/disney-weihnachts-paket-6-produkte-4403/": {
 "checked": "2026-12-18T05:24Z",
@@ -112638,7 +112636,7 @@
 "phone_field": false,
 "title_org": "Freude schenken, die bleibt – Gewinne ein Disney Weihnachts-Paket! | Eltern.de",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/eltern-ravensburger-weihnachtspaket-5959/": {
 "checked": "2026-12-18T05:24Z",
@@ -112683,7 +112681,7 @@
 "phone_field": false,
 "title_org": "Gewinne ein Ravensburger Weihnachtspaket voller Familienmomente | Eltern.de",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/hahnenklee-weihnachtsbaumsuche-6414/": {
 "checked": "2026-12-18T05:24Z",
@@ -112733,7 +112731,7 @@
 "phone_field": false,
 "title_org": "Weihnachtsbaumsuche",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/weihnachtsverlosung-watchguide-net-1695/": {
 "checked": "2026-12-18T05:24Z",
@@ -112834,7 +112832,7 @@
 "form_id": "mitmachen",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/cosmopolitan-disney-weihnachts-paket-5436/": {
 "checked": "2026-12-24T10:39Z",
@@ -112857,7 +112855,7 @@
 "zitat": "Die Gewinner sind damit einverstanden, dass die Heinrich Bauer Verlag KG ihre persönlichen Daten an den Kooperationspartner übermittelt, um so die Auslieferung des Gewinns zu ermöglichen."
 },
 "link_hinweis": null,
-"value_page": null,
+"value_page": 354,
 "org_url": "https://www.cosmopolitan.de/gewinnspiele/freude-schenken-die-bleibt",
 "terms_url": "https://www.cosmopolitan.de/gewinnspiele/freude-schenken-die-bleibt",
 "ev": {
@@ -112884,7 +112882,7 @@
 "phone_field": false,
 "title_org": "Freude schenken, die bleibt | COSMOPOLITAN",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/disney-weihnachts-paket-354-euro-6095/": {
 "checked": "2026-12-24T10:39Z",
@@ -112908,7 +112906,7 @@
 "zitat": "Die Gewinner sind damit einverstanden, dass die Heinrich Bauer Verlag KG ihre persönlichen Daten an den Kooperationspartner übermittelt, um so die Auslieferung des Gewinns zu ermöglichen."
 },
 "link_hinweis": null,
-"value_page": null,
+"value_page": 354,
 "org_url": "https://www.lecker.de/gewinnspiele/freude-schenken-die-bleibt",
 "terms_url": "https://www.lecker.de/gewinnspiele/freude-schenken-die-bleibt",
 "ev": {
@@ -112948,7 +112946,7 @@
 "mailto": null,
 "aufwand": "mittel"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/2x-mionetto-weihnachtspaket-gutschein-6143/": {
 "checked": "2026-12-18T05:24Z",
@@ -112988,7 +112986,7 @@
 "phone_field": false,
 "title_org": "Weihnachtsgenuss mit MIONETTO gewinnen",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/harry-potter-book-nooks-von-revell-6622/": {
 "checked": "2026-12-18T05:24Z",
@@ -113041,7 +113039,7 @@
 "phone_field": false,
 "title_org": "Magische Weihnachten mit Harry Potter und Revell",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/disney-weihnachtspaket-280-myself-6348/": {
 "checked": "2026-12-18T05:25Z",
@@ -113106,7 +113104,7 @@
 "action": "https://www.funke.fun/gewinnspiele/newsletter-register",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/5-x-4-eintrittsgutscheine-weihnachtscircus-2841/": {
 "checked": "2026-12-18T05:25Z",
@@ -113244,7 +113242,7 @@
 "phone_field": false,
 "title_org": "Gewinnspiel: Gewinnen Sie ein luxuriöses Collier von Ole Lynggaard",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/bottega-veneta-tasche-4-900-euro-6620/": {
 "checked": "2026-12-18T05:25Z",
@@ -113288,7 +113286,7 @@
 "phone_field": false,
 "title_org": "Elle verlost gemeinsam mit Unger eine Tasche von Bottega Veneta",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/jochen-schweizer-erlebnisbox-ca-180-euro-6625/": {
 "checked": "2026-12-18T05:25Z",
@@ -113340,7 +113338,7 @@
 "phone_field": false,
 "title_org": "Nikolaus: Gewinne eine Geschenkbox \"Weihnachten für Zwei\" von Jochen Schweizer | OK! Magazin",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/3-4-tickets-christmasrock-mendig-6727/": {
 "checked": "2026-12-18T05:25Z",
@@ -113375,7 +113373,7 @@
 },
 "local_only": {
 "satz": "Verbreitungsgebiet .",
-"aus": "Aktionsseite"
+"aus": "Bedingungen"
 }
 },
 "deadline": null,
@@ -113403,7 +113401,7 @@
 "action": "https://www.blick-aktuell.de/News/Modules/DocSendMailModule/DocSendMail",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/rea-garvey-hamburg-tickets-6730/": {
 "checked": "2026-12-18T05:25Z",
@@ -113484,7 +113482,7 @@
 "phone_field": false,
 "title_org": "Köstlicher Salami-Genuss aus Ungarn: PICK-Abendbrotset gewinnen. - [ESSEN UND TRINKEN]",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/weber-grill-im-auto-bild-club-1939/": {
 "checked": "2026-12-18T05:25Z",
@@ -113534,7 +113532,7 @@
 "phone_field": false,
 "title_org": "Gewinnen Sie einen Grill von Weber - AUTO BILD CLUB",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/champagner-abo-ein-halbjahr-wert-285-von-ein-3687/": {
 "checked": "2026-12-18T05:25Z",
@@ -113588,37 +113586,8 @@
 "form": true,
 "phone_field": false,
 "title_org": "Gewinnspiel: Ein Halbjahr Champagner frei Haus verschenken! – reisen EXCLUSIV",
-"formular": {
-"felder": [
-"antwort",
-"vorname",
-"nachname",
-"strasse",
-"email"
-],
-"pflicht": 6,
-"checkboxen": [
-{
-"text": "Möchtest Du unseren kostenfreien reisen EXCLUSIV Newsletter (inkl. \"Hotel der Woche\") bekommen? Neben tollen Reise-Ideen und Insider-Tipps v",
-"pflicht": false,
-"werbung": true
-},
-{
-"text": "form.fluent_form_177 .wpf_has_custom_css.ff-btn-submit { background-color:rgba(255, 255, 255, 1);border-color:rgba(0, 0, 0, 1);color:#000000",
-"pflicht": true,
-"werbung": false
-}
-],
-"upload": false,
-"frage": "Antwort",
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"form_id": "fluentform_177",
-"aufwand": "mittel"
-},
-"bf": 7
+"formular": null,
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/rewe-x-mars-advent-woechentlich-3-snack-boxen-4322/": {
 "checked": "2026-12-18T05:25Z",
@@ -113725,7 +113694,7 @@
 "action": "https://minerva-vision.de/wp-admin/admin-ajax.php?action=tnp&na=s",
 "aufwand": "mittel"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/vgn-fctry-pakete-10x-6415/": {
 "checked": "2026-12-18T05:25Z",
@@ -113784,7 +113753,7 @@
 "phone_field": false,
 "title_org": "Teilnahmebedingungen Gewinnspiel",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/coppenrath-wiese-adventskalender-2026-3716/": {
 "checked": "2026-12-18T05:25Z",
@@ -113857,7 +113826,7 @@
 "action": "https://www.coppenrath-wiese.de/unternehmen/newsletter-anmelden.aspx",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/5-pukka-tee-und-matcha-sets-bei-gala-3871/": {
 "checked": "2026-12-18T05:25Z",
@@ -113906,7 +113875,7 @@
 "phone_field": false,
 "title_org": "Gewinne winterliche Genussmomente mit Pukka Bio-Tee und Bio-Matcha | GALA.de",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/40-gutscheine-und-amarone-bei-vino24-4108/": {
 "checked": "2026-12-18T05:25Z",
@@ -113975,7 +113944,7 @@
 "form_id": "cms-form-newsletter",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/wein-gutscheine-bei-rindchen-zum-advent-4122/": {
 "checked": "2026-12-18T05:25Z",
@@ -114040,7 +114009,7 @@
 "form_id": "cms-form-newsletter",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/4x-schweppes-getraenkepaket-6249/": {
 "checked": "2026-12-18T05:25Z",
@@ -114099,7 +114068,7 @@
 "phone_field": false,
 "title_org": "4x ein Schweppes-Getränkepaket zu gewinnen - SCHÖNER WOHNEN",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/3x-chantr-set-mit-leder-tray-6559/": {
 "checked": "2026-12-18T05:26Z",
@@ -114122,7 +114091,7 @@
 "zitat": "Die Gewinner werden innerhalb von zwei Wochen nach dem Ende des Gewinnspiels über ihre E-Mail Adresse von Kouneli Media GmbH oder vom Gewinnspielpartner benachrichtigt."
 },
 "link_hinweis": null,
-"value_page": 40000,
+"value_page": null,
 "org_url": "https://www.playboy.de/stories/jetzt-mitmachen-und-eines-von-drei-sets-von-chantre-gewinnen",
 "terms_url": "https://www.playboy.de/stories/jetzt-mitmachen-und-eines-von-drei-sets-von-chantre-gewinnen",
 "ev": {
@@ -114160,36 +114129,8 @@
 "form": true,
 "phone_field": false,
 "title_org": "Jetzt mitmachen und eines von drei Sets von CHANTRÉ gewinnen! | Playboy",
-"formular": {
-"felder": [
-"anrede",
-"vorname",
-"nachname",
-"strasse",
-"plz",
-"ort",
-"land",
-"email"
-],
-"pflicht": 9,
-"checkboxen": [
-{
-"text": "Ihre Einwilligung ist jederzeit mit Wirkung für die Zukunft widerruflich per E-Mail an",
-"pflicht": true,
-"werbung": true
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://www.playboy.de/antibot",
-"form_id": "webform-submission-2612-weihnachten-chantre-paragraph-1308809-add-form",
-"aufwand": "hoch"
-},
-"bf": 7
+"formular": null,
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/freixenet-genusspaket-bei-funke-fun-1910/": {
 "checked": "2026-12-18T05:26Z",
@@ -114259,7 +114200,7 @@
 "action": "https://www.funke.fun/gewinnspiele/newsletter-register",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/fuerst-von-metternich-genusspaket-6378/": {
 "checked": "2026-12-24T10:39Z",
@@ -114282,7 +114223,7 @@
 "zitat": "ihre persönlichen Daten an den Kooperationspartner übermittelt, um so die Auslieferung des Gewinns zu ermöglichen."
 },
 "link_hinweis": null,
-"value_page": null,
+"value_page": 250,
 "org_url": "https://www.cosmopolitan.de/gewinnspiele/gewinne-prickelnde-festtagsmomente",
 "terms_url": "https://www.cosmopolitan.de/gewinnspiele/gewinne-prickelnde-festtagsmomente",
 "ev": {
@@ -114305,7 +114246,7 @@
 "phone_field": false,
 "title_org": "Gewinne prickelnde Festtagsmomente | COSMOPOLITAN",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/1-flasche-aberfeldy-21-jahre-malbec-771/": {
 "checked": "2026-12-18T05:26Z",
@@ -114355,7 +114296,7 @@
 "phone_field": false,
 "title_org": "Gewinne den Aberfeldy 21 Jahre Malbec im Wert von 200 Euro",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/5x-eat-smarter-x-visitmalta-kulinarikpaket-1403/": {
 "checked": "2026-12-18T05:26Z",
@@ -114414,7 +114355,7 @@
 "phone_field": false,
 "title_org": "Gewinnspiele — Malta-Gewinnspiele | VisitMalta",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/bierpakete-mit-code-im-deckel-von-landskron-1947/": {
 "checked": "2026-12-18T05:26Z",
@@ -114496,7 +114437,7 @@
 "action": "https://www.landskron.de/account/codes/redeem",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/bmw-i4-xdrive40-gran-coup-5x-2106/": {
 "checked": "2026-12-18T05:26Z",
@@ -114605,7 +114546,7 @@
 "action": "https://www.ferrero-pralinen.de/senden",
 "aufwand": "hoch"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/produktbewertungen-von-neff-gewinnspiel-2026-2157/": {
 "checked": "2026-12-18T05:26Z",
@@ -114704,7 +114645,7 @@
 "phone_field": false,
 "title_org": "Gewinnspiel Teilnahmebedingungen: Bewerten & Gewinnen | Siemens Hausgeräte DE",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/netto-einkaufsgutschein-50-euro-5x-2704/": {
 "checked": "2026-12-18T05:26Z",
@@ -114773,7 +114714,7 @@
 "action": "https://www.funke.fun/gewinnspiele/newsletter-register",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/wein-genuss-im-wert-von-799-4637/": {
 "checked": "2026-12-18T05:26Z",
@@ -114825,7 +114766,7 @@
 "phone_field": false,
 "title_org": "Gewinnspiel",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/5-weinabos-exklusiver-rotwein-4792/": {
 "checked": "2026-12-18T05:26Z",
@@ -114898,7 +114839,7 @@
 "action": "https://www.delinat.com/weinlese-raetsel",
 "aufwand": "hoch"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/250-kaffeegutschein-tchibo-6199/": {
 "checked": "2026-12-18T05:26Z",
@@ -114948,7 +114889,7 @@
 "phone_field": false,
 "title_org": "Monatlich ein Kaffeegutschein zu gewinnen!",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/100-gutschein-felsengartenkellerei-6608/": {
 "checked": "2026-12-18T05:26Z",
@@ -114993,7 +114934,7 @@
 "phone_field": false,
 "title_org": "80 Jahre auto motor und sport Gewinnspiel: 100-€-Wein-Gutschein der Felsengartenkellerei Besigheim",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/fuerst-von-metternich-genuss-paket-6665/": {
 "checked": "2026-12-18T05:26Z",
@@ -115089,7 +115030,7 @@
 "form_id": "webform-submission-paket-mit-f-rst-von-me-e17fbea5-node-4594-add-form",
 "aufwand": "hoch"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/flasche-malteserkreuz-aquavit-6216/": {
 "checked": "2026-12-18T05:26Z",
@@ -115130,7 +115071,7 @@
 "phone_field": false,
 "title_org": "Malte deckt auf | Gewinnspiele | genussmaenner.de",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/preise-hinter-den-advents-tuerchen-845/": {
 "checked": "2026-12-18T05:26Z",
@@ -115237,7 +115178,7 @@
 "form_id": "adventLotteryForm",
 "aufwand": "hoch"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/3-magnums-mouton-rothschild-2006-4798/": {
 "checked": "2026-12-18T05:26Z",
@@ -115301,7 +115242,7 @@
 "form_id": "login-form",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/2x-paket-aus-wonka-produkten-popcornmaschine-und-4402/": {
 "checked": "2026-12-18T05:26Z",
@@ -115366,7 +115307,7 @@
 "action": "https://www.funke.fun/gewinnspiele/newsletter-register",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/2-wonka-pakete-mit-popcornmaschine-tv-digital-4481/": {
 "checked": "2026-12-18T05:26Z",
@@ -115435,7 +115376,7 @@
 "action": "https://www.funke.fun/gewinnspiele/newsletter-register",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/koro-festive-season-box-6413/": {
 "checked": "2026-12-18T05:27Z",
@@ -115480,7 +115421,7 @@
 "phone_field": false,
 "title_org": "Winterüberraschung von Koro - geniesserinnen.de",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/weinpaket-kulturport-de-6673/": {
 "checked": "2026-12-18T05:27Z",
@@ -115556,7 +115497,7 @@
 "form_id": "lottery",
 "aufwand": "mittel"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/pick-genuss-set-cosmopolitan-5391/": {
 "checked": "2026-12-24T10:39Z",
@@ -115579,7 +115520,7 @@
 "zitat": "Die Gewinner sind damit einverstanden, dass die Heinrich Bauer Verlag KG ihre persönlichen Daten an den Kooperationspartner übermittelt, um so die Auslieferung des Gewinns zu ermöglichen."
 },
 "link_hinweis": null,
-"value_page": null,
+"value_page": 83,
 "org_url": "https://www.cosmopolitan.de/gewinnspiele/mit-pick-genussvolle-adventsmomente-gewinnen",
 "terms_url": "https://www.cosmopolitan.de/gewinnspiele/mit-pick-genussvolle-adventsmomente-gewinnen",
 "ev": {
@@ -115602,7 +115543,7 @@
 "phone_field": false,
 "title_org": "Mit PICK genussvolle Adventsmomente gewinnen | COSMOPOLITAN",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/4x-pick-genuss-set-6125/": {
 "checked": "2026-12-24T10:39Z",
@@ -183983,6 +183924,173 @@
 "form": false,
 "phone_field": false,
 "title_org": null,
+"formular": null,
+"bf": 9
+},
+"https://www.4kleeblatt.de/hamburg-magazin-gewinnspiel-puzzle-in-a-bag-gewinnen/": {
+"checked": "2026-12-29T17:16Z",
+"read": [
+"https://www.4kleeblatt.de/hamburg-magazin-gewinnspiel-puzzle-in-a-bag-gewinnen/",
+"https://www.hamburg-magazin.de/artikel/kreative-puzzle-von-puzzle-in-a-bag",
+"https://www.hamburg-magazin.de/gewinnspielbedingungen"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.hamburg-magazin.de/artikel/kreative-puzzle-von-puzzle-in-a-bag",
+"terms_url": "https://www.hamburg-magazin.de/gewinnspielbedingungen",
+"ev": {
+"free": {
+"satz": "Die Teilnahme ist kostenlos und nicht vom Kauf einer Ware oder Inanspruchnahme einer Dienstleistung abhängig.",
+"aus": "Bedingungen"
+},
+"de": {
+"satz": "Teilnahmeberechtigt sind natürliche Personen mit Wohnsitz in Deutschland, Österreich oder der Schweiz, die das 18.",
+"aus": "Bedingungen"
+},
+"email": {
+"satz": "11. Januar 2027, um 23:00 Uhr , eine E-Mail mit dem Betreff \"Puzzle in a Bag\" an: gewinnspiel@hamburg-magazin.de .",
+"aus": "Aktionsseite"
+},
+"age": {
+"satz": "Teilnahme ab 18 Jahren.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-01-11",
+"deadline_satz": "Teilnahmeschluss 11.01.2027 · 6 × Puzzle (je 29,95 €).",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Puzzle in a bag: Kreative Puzzle von lokalen Illustratoren - hamburg-magazin.de",
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.hamburg-magazin.de/suche",
+"form_id": "searchForm",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://www.4kleeblatt.de/tv-movie-gewinnspiel-panini-fifa-365-paket-gewinnen/": {
+"checked": "2026-12-29T17:16Z",
+"read": [
+"https://www.4kleeblatt.de/tv-movie-gewinnspiel-panini-fifa-365-paket-gewinnen/",
+"https://www.tvmovie.de/gewinnspiele/gewinne-die-neue-panini-fifa-365-axl-kollektion"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": 58,
+"org_url": "https://www.tvmovie.de/gewinnspiele/gewinne-die-neue-panini-fifa-365-axl-kollektion",
+"terms_url": "https://www.tvmovie.de/gewinnspiele/gewinne-die-neue-panini-fifa-365-axl-kollektion",
+"ev": {
+"de": {
+"satz": "Berechtigt zur persönlichen Teilnahme sind Personen über 18 Jahren und einem Wohnsitz in Deutschland, mit Ausnahme der Mitarbeiter der Unternehmen der Bauer Media Group sowie der teilnehmenden Unternehmen (nachfolgend „…",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2027-02-02",
+"deadline_satz": "Endet am: 2. Februar 2027 um 23:59 Uhr.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Gewinne die neue Panini FIFA 365 AXL Kollektion!",
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://www.kostenlos.de/pfannen-gewinnspiel": {
+"checked": "2026-12-29T17:16Z",
+"read": [
+"https://www.kostenlos.de/pfannen-gewinnspiel"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": null,
+"terms_url": null,
+"ev": {},
+"deadline": "2027-01-10",
+"deadline_satz": "Teilnahmezeitraum: bis 10.01.2027.",
+"org_name": null,
+"imprint": false,
+"privacy": false,
+"https": false,
+"form": false,
+"phone_field": false,
+"title_org": null,
+"formular": null,
+"bf": 9
+},
+"https://www.kostenlos.de/e-scooter-gewinnspiel": {
+"checked": "2026-12-29T17:16Z",
+"read": [
+"https://www.kostenlos.de/e-scooter-gewinnspiel",
+"https://e-roller.com/gewinnspiel/"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://e-roller.com/gewinnspiel/",
+"terms_url": null,
+"ev": {
+"purchase": {
+"satz": "Mit dem Kassenbon oder einem Aktionssticker nehmt ihr dann am Gewinnspiel teil.",
+"aus": "Fundstelle"
+},
+"captcha": {
+"satz": "Google reCaptcha: Ungültiger Website-Schlüssel.",
+"aus": "Aktionsseite"
+},
+"age": {
+"satz": "Mitmachen können Teilnehmer aus Deutschland, Schweiz, Österreich ab 14 Jahren.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-02-28",
+"deadline_satz": "Teilnahmezeitraum : bis 28.02.2027.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "E Scooter Gewinnspiel - Laufend E Scooter gewinnen! - e-Roller.com",
 "formular": null,
 "bf": 9
 }

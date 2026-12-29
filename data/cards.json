@@ -1,13 +1,298 @@
 {
 "schema": 1,
-"updated": "2026-12-29T13:51:48Z",
-"count": 2632,
+"updated": "2026-12-29T17:14:34Z",
+"count": 2636,
 "urteile": {
-"ok": 975,
-"unklar": 310,
-"raus": 1347
+"raus": 1348,
+"ok": 976,
+"unklar": 312
 },
 "cards": [
+{
+"link": "https://www.4kleeblatt.de/hamburg-magazin-gewinnspiel-puzzle-in-a-bag-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-29T17:14:34Z",
+"title": "HAMBURG MAGAZIN Gewinnspiel: Weihnachts- oder Hamburg-Puzzle gewinnen",
+"summary": "Teilnahmeschluss 11.01.2027 · 6 × Puzzle (je 29,95 €).",
+"also": [],
+"flags": [
+"thema_konflikt"
+],
+"topic_drop": null,
+"verdict": "raus",
+"why": [
+"Aufwand zu groß"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://www.hamburg-magazin.de/artikel/kreative-puzzle-von-puzzle-in-a-bag",
+"terms_url": "https://www.hamburg-magazin.de/gewinnspielbedingungen",
+"domain": "hamburg-magazin.de",
+"page_title": "Puzzle in a bag: Kreative Puzzle von lokalen Illustratoren - hamburg-magazin.de",
+"prize": "Weihnachts- oder Hamburg-Puzzle – 6 × Puzzle (je 29,95 €)",
+"cat": "Familienerlebnisse",
+"value": 29,
+"count": 6,
+"about": null,
+"ort": null,
+"deadline": "2027-01-11",
+"method": "email",
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.hamburg-magazin.de/suche",
+"form_id": "searchForm",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"email (Aktionsseite): 11. Januar 2027, um 23:00 Uhr , eine E-Mail mit dem Betreff \"Puzzle in a Bag\" an: gewinnspiel@hamburg-magazin.de .",
+"Frist: Teilnahmeschluss 11.01.2027 · 6 × Puzzle (je 29,95 €)."
+],
+"read": [
+"https://www.4kleeblatt.de/hamburg-magazin-gewinnspiel-puzzle-in-a-bag-gewinnen/",
+"https://www.hamburg-magazin.de/artikel/kreative-puzzle-von-puzzle-in-a-bag",
+"https://www.hamburg-magazin.de/gewinnspielbedingungen"
+],
+"errors": [],
+"checked": "2026-12-29T17:16Z",
+"org_memory": {
+"gesehen": 15,
+"ok": 0,
+"raus": 15
+}
+},
+{
+"link": "https://www.4kleeblatt.de/tv-movie-gewinnspiel-panini-fifa-365-paket-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-29T17:14:34Z",
+"title": "TV Movie Gewinnspiel: Eines von fünf Panini-FIFA-365-Paketen gewinnen",
+"summary": "Teilnahmeschluss 02.02.2027 · 5 × Panini-Produktpaket (58,80 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.tvmovie.de/gewinnspiele/gewinne-die-neue-panini-fifa-365-axl-kollektion",
+"terms_url": "https://www.tvmovie.de/gewinnspiele/gewinne-die-neue-panini-fifa-365-axl-kollektion",
+"domain": "tvmovie.de",
+"page_title": "Gewinne die neue Panini FIFA 365 AXL Kollektion!",
+"prize": "Eines von fünf Panini-FIFA-365-Paketen – 5 × Panini-Produktpaket (58,80 €)",
+"cat": "Technik & Elektronik",
+"value": 58,
+"count": 5,
+"about": null,
+"ort": null,
+"deadline": "2027-02-02",
+"method": null,
+"minAge": null,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Endet am: 2. Februar 2027 um 23:59 Uhr."
+],
+"read": [
+"https://www.4kleeblatt.de/tv-movie-gewinnspiel-panini-fifa-365-paket-gewinnen/",
+"https://www.tvmovie.de/gewinnspiele/gewinne-die-neue-panini-fifa-365-axl-kollektion"
+],
+"errors": [],
+"checked": "2026-12-29T17:16Z",
+"org_memory": {
+"gesehen": 33,
+"ok": 18,
+"raus": 0
+}
+},
+{
+"link": "https://www.kostenlos.de/pfannen-gewinnspiel",
+"source": "kostenlos.de",
+"first_seen": "2026-12-29T17:14:34Z",
+"title": "MÄLZERxWOLL-Pfanne im Wert von 80€ gewinnen",
+"summary": "„Bei Pfannen sollte man nicht sparen“ – den Satz habt ihr bestimmt auch schon gehört, oder? Die Idee dahinter: Eine gute Pfanne kostet einmal mehr, … weiterlesen>> Der Beitrag MÄLZERxWOLL-Pfanne im Wert von 80€ gewinnen…",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Veranstalterseite nicht gelesen",
+"Teilnahme aus Deutschland nicht belegt",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": null,
+"terms_url": null,
+"domain": null,
+"page_title": null,
+"prize": "MÄLZERxWOLL-Pfanne im Wert von 80€",
+"cat": "Sonstiges",
+"value": 80,
+"count": null,
+"about": "„Bei Pfannen sollte man nicht sparen“ – den Satz habt ihr bestimmt auch schon gehört, oder? Die Idee dahinter: Eine gute Pfanne kostet einmal mehr,",
+"ort": null,
+"deadline": "2027-01-10",
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": false,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmezeitraum: bis 10.01.2027."
+],
+"read": [
+"https://www.kostenlos.de/pfannen-gewinnspiel"
+],
+"errors": [],
+"checked": "2026-12-29T17:16Z",
+"org_memory": null
+},
+{
+"link": "https://www.kostenlos.de/e-scooter-gewinnspiel",
+"source": "kostenlos.de",
+"first_seen": "2026-12-29T17:14:34Z",
+"title": "E-Roller & E-Scooter gewinnen – Gewinnspiele in der Übersicht",
+"summary": "Ihr habt Lust, demnächst mit eurem eigenen E-Scooter oder E-Roller durch die Welt zu düsen? Dann haben wir hier für euch eine Übersicht mit Gewinnspielen … weiterlesen>> Der Beitrag E-Roller & E-Scooter gewinnen – Gewin…",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Teilnahme aus Deutschland nicht belegt",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [
+"Fundstelle nennt evtl. Kauf"
+],
+"schwach": false,
+"org": null,
+"org_url": "https://e-roller.com/gewinnspiel/",
+"terms_url": null,
+"domain": "e-roller.com",
+"page_title": "E Scooter Gewinnspiel - Laufend E Scooter gewinnen! - e-Roller.com",
+"prize": "E-Roller & E-Scooter gewinnen – Gewinnspiele in der Übersicht",
+"cat": "Auto & Mobilität",
+"value": null,
+"count": null,
+"about": "Ihr habt Lust, demnächst mit eurem eigenen E-Scooter oder E-Roller durch die Welt zu düsen? Dann haben wir hier für euch eine Übersicht mit Gewinnspielen",
+"ort": null,
+"deadline": "2027-02-28",
+"method": "webformular",
+"minAge": 14,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "ja",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"purchase (Fundstelle): Mit dem Kassenbon oder einem Aktionssticker nehmt ihr dann am Gewinnspiel teil.",
+"Frist: Teilnahmezeitraum : bis 28.02.2027."
+],
+"read": [
+"https://www.kostenlos.de/e-scooter-gewinnspiel",
+"https://e-roller.com/gewinnspiel/"
+],
+"errors": [],
+"checked": "2026-12-29T17:16Z",
+"org_memory": {
+"gesehen": 2,
+"ok": 1,
+"raus": 0
+}
+},
 {
 "link": "https://www.4kleeblatt.de/eat-club-gewinnspiel-50-netto-gutschein-gewinnen/",
 "source": "4kleeblatt.de",
@@ -1122,7 +1407,7 @@
 "errors": [],
 "checked": "2026-12-28T22:26Z",
 "org_memory": {
-"gesehen": 32,
+"gesehen": 33,
 "ok": 18,
 "raus": 0
 }
@@ -3661,9 +3946,9 @@
 "errors": [],
 "checked": "2026-12-27T19:47Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 15,
 "ok": 0,
-"raus": 14
+"raus": 15
 }
 },
 {
@@ -4609,7 +4894,7 @@
 "errors": [],
 "checked": "2026-12-27T13:15Z",
 "org_memory": {
-"gesehen": 32,
+"gesehen": 33,
 "ok": 18,
 "raus": 0
 }
@@ -4685,7 +4970,7 @@
 "errors": [],
 "checked": "2026-12-27T13:15Z",
 "org_memory": {
-"gesehen": 32,
+"gesehen": 33,
 "ok": 18,
 "raus": 0
 }
@@ -4761,7 +5046,7 @@
 "errors": [],
 "checked": "2026-12-27T13:15Z",
 "org_memory": {
-"gesehen": 32,
+"gesehen": 33,
 "ok": 18,
 "raus": 0
 }
@@ -5091,7 +5376,7 @@
 "errors": [],
 "checked": "2026-12-27T12:00Z",
 "org_memory": {
-"gesehen": 32,
+"gesehen": 33,
 "ok": 18,
 "raus": 0
 }
@@ -5243,7 +5528,7 @@
 "errors": [],
 "checked": "2026-12-27T12:00Z",
 "org_memory": {
-"gesehen": 32,
+"gesehen": 33,
 "ok": 18,
 "raus": 0
 }
@@ -6576,9 +6861,9 @@
 "errors": [],
 "checked": "2026-12-26T21:48Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 15,
 "ok": 0,
-"raus": 14
+"raus": 15
 }
 },
 {
@@ -8079,7 +8364,7 @@
 "errors": [],
 "checked": "2026-12-25T18:43Z",
 "org_memory": {
-"gesehen": 32,
+"gesehen": 33,
 "ok": 18,
 "raus": 0
 }
@@ -8155,7 +8440,7 @@
 "errors": [],
 "checked": "2026-12-25T18:43Z",
 "org_memory": {
-"gesehen": 32,
+"gesehen": 33,
 "ok": 18,
 "raus": 0
 }
@@ -8577,7 +8862,7 @@
 "errors": [],
 "checked": "2026-12-25T18:43Z",
 "org_memory": {
-"gesehen": 32,
+"gesehen": 33,
 "ok": 18,
 "raus": 0
 }
@@ -14347,7 +14632,7 @@
 "errors": [],
 "checked": "2026-12-25T01:19Z",
 "org_memory": {
-"gesehen": 32,
+"gesehen": 33,
 "ok": 18,
 "raus": 0
 }
@@ -14423,7 +14708,7 @@
 "errors": [],
 "checked": "2026-12-25T01:19Z",
 "org_memory": {
-"gesehen": 32,
+"gesehen": 33,
 "ok": 18,
 "raus": 0
 }
@@ -14776,7 +15061,7 @@
 "errors": [],
 "checked": "2026-12-24T18:45Z",
 "org_memory": {
-"gesehen": 32,
+"gesehen": 33,
 "ok": 18,
 "raus": 0
 }
@@ -20482,7 +20767,7 @@
 "errors": [],
 "checked": "2026-12-24T10:35Z",
 "org_memory": {
-"gesehen": 32,
+"gesehen": 33,
 "ok": 18,
 "raus": 0
 }
@@ -23073,7 +23358,7 @@
 "errors": [],
 "checked": "2026-12-24T10:35Z",
 "org_memory": {
-"gesehen": 32,
+"gesehen": 33,
 "ok": 18,
 "raus": 0
 }
@@ -23332,9 +23617,9 @@
 "errors": [],
 "checked": "2026-12-23T12:37Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 15,
 "ok": 0,
-"raus": 14
+"raus": 15
 }
 },
 {
@@ -23484,7 +23769,7 @@
 "errors": [],
 "checked": "2026-12-24T10:35Z",
 "org_memory": {
-"gesehen": 32,
+"gesehen": 33,
 "ok": 18,
 "raus": 0
 }
@@ -26342,7 +26627,7 @@
 "errors": [],
 "checked": "2026-12-24T10:35Z",
 "org_memory": {
-"gesehen": 32,
+"gesehen": 33,
 "ok": 18,
 "raus": 0
 }
@@ -32763,9 +33048,9 @@
 "errors": [],
 "checked": "2026-12-21T05:40Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 15,
 "ok": 0,
-"raus": 14
+"raus": 15
 }
 },
 {
@@ -33025,7 +33310,7 @@
 "errors": [],
 "checked": "2026-12-24T10:36Z",
 "org_memory": {
-"gesehen": 32,
+"gesehen": 33,
 "ok": 18,
 "raus": 0
 }
@@ -33468,7 +33753,7 @@
 "errors": [],
 "checked": "2026-12-24T10:36Z",
 "org_memory": {
-"gesehen": 32,
+"gesehen": 33,
 "ok": 18,
 "raus": 0
 }
@@ -34472,7 +34757,7 @@
 "errors": [],
 "checked": "2026-12-24T10:36Z",
 "org_memory": {
-"gesehen": 32,
+"gesehen": 33,
 "ok": 18,
 "raus": 0
 }
@@ -35250,7 +35535,7 @@
 "errors": [],
 "checked": "2026-12-24T10:37Z",
 "org_memory": {
-"gesehen": 32,
+"gesehen": 33,
 "ok": 18,
 "raus": 0
 }
@@ -35941,7 +36226,7 @@
 "errors": [],
 "checked": "2026-12-24T10:37Z",
 "org_memory": {
-"gesehen": 32,
+"gesehen": 33,
 "ok": 18,
 "raus": 0
 }
@@ -36467,7 +36752,7 @@
 "errors": [],
 "checked": "2026-12-24T10:37Z",
 "org_memory": {
-"gesehen": 32,
+"gesehen": 33,
 "ok": 18,
 "raus": 0
 }
@@ -48358,9 +48643,9 @@
 "errors": [],
 "checked": "2026-12-19T09:16Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 15,
 "ok": 0,
-"raus": 14
+"raus": 15
 }
 },
 {
@@ -48668,9 +48953,9 @@
 "errors": [],
 "checked": "2026-12-19T09:16Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 15,
 "ok": 0,
-"raus": 14
+"raus": 15
 }
 },
 {
@@ -48747,9 +49032,9 @@
 "errors": [],
 "checked": "2026-12-19T09:16Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 15,
 "ok": 0,
-"raus": 14
+"raus": 15
 }
 },
 {
@@ -48821,7 +49106,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 32,
+"gesehen": 33,
 "ok": 18,
 "raus": 0
 }
@@ -48895,7 +49180,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 32,
+"gesehen": 33,
 "ok": 18,
 "raus": 0
 }
@@ -65361,7 +65646,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 32,
+"gesehen": 33,
 "ok": 18,
 "raus": 0
 }
@@ -65498,7 +65783,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 32,
+"gesehen": 33,
 "ok": 18,
 "raus": 0
 }
@@ -65736,7 +66021,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 32,
+"gesehen": 33,
 "ok": 18,
 "raus": 0
 }
@@ -65967,7 +66252,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 32,
+"gesehen": 33,
 "ok": 18,
 "raus": 0
 }
@@ -66042,7 +66327,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 32,
+"gesehen": 33,
 "ok": 18,
 "raus": 0
 }
@@ -66117,7 +66402,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 32,
+"gesehen": 33,
 "ok": 18,
 "raus": 0
 }
@@ -70642,9 +70927,9 @@
 "errors": [],
 "checked": "2026-12-18T12:47Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 15,
 "ok": 0,
-"raus": 14
+"raus": 15
 }
 },
 {
@@ -81630,25 +81915,26 @@
 "freq_satz": "Preis Vet-Concept Adventskalender 2026: tägliche Gewinnfrage, Preise für Zwei- und Vierbeiner Teilnahme aus Deutschland ja · Österreich ja · Schweiz ja So machst du mit Quiz Kauf Ohne Kauf bestätigt Newsletter nötig nei…",
 "formular": {
 "felder": [
-"vorname",
-"nachname",
-"strasse",
-"plz",
-"ort",
-"land",
 "email",
 "text"
 ],
-"pflicht": 8,
-"checkboxen": [],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Passwort anzeigen mobil",
+"pflicht": false,
+"werbung": false
+}
+],
 "upload": false,
 "frage": null,
 "optionen": [],
 "embed": null,
 "embed_url": null,
 "mailto": null,
-"form_id": "cms-xmascalendar-form",
-"aufwand": "hoch"
+"action": "https://www.vet-concept.at/websale8/",
+"form_id": "quicklogin_input_mobile",
+"aufwand": "gering"
 },
 "form_read": true,
 "lokal": false,
@@ -82143,7 +82429,7 @@
 "page_title": "Vorwerk Adventskalender | Jeden Tag ein neuer Gewinn!",
 "prize": "Tagespreise im Vorwerk Adventskalender",
 "cat": "Reisen, Urlaub & Hotel",
-"value": 2498,
+"value": null,
 "count": null,
 "about": null,
 "ort": null,
@@ -82448,7 +82734,7 @@
 "belege": [
 "Verzeichnis: Den Gewinnversand übernimmt die FIEGE Logistik Stiftung & Co. KG",
 "social_alt (Aktionsseite): Oder über unser Kontaktformular.",
-"effort (Aktionsseite): Wäschesammler mit Deckel, atmungsaktivem Stoff oder cleverem Sortierfach: Lösungen, die Schmutzwäsche unsichtbar machen, Gerüche stoppen und in jeden Raum passen."
+"effort (Bedingungen): Wäschesammler mit Deckel, atmungsaktivem Stoff oder cleverem Sortierfach: Lösungen, die Schmutzwäsche unsichtbar machen, Gerüche stoppen und in jeden Raum passen."
 ],
 "read": [
 "https://gewinnspielchecker.de/gewinnspiel/wenko-adventskalender-5411/",
@@ -83079,7 +83365,7 @@
 "embed": null,
 "embed_url": null,
 "mailto": null,
-"form_id": "webform_b4jHqG",
+"form_id": "webform_clwJ91",
 "aufwand": "hoch"
 },
 "form_read": true,
@@ -83299,17 +83585,83 @@
 "freq_satz": "Preis YARA Advents-Gewinnspiele 2026: Düngerpakete und Zubehör für Landwirte Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Quiz Kauf Ohne Kauf bestätigt Newsletter nötig unklar Mehrfach…",
 "formular": {
 "felder": [
+"antwort",
+"text",
 "anrede",
 "vorname",
 "nachname",
 "strasse",
 "email",
 "plz",
-"ort",
-"text"
+"ort"
 ],
 "pflicht": 6,
 "checkboxen": [
+{
+"text": "Stickstoff-Düngung",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Blattdüngung",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Biostimulanzien",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Klimawandel und Wetterextreme",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Digitalisierung und Precision Farming",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Nachhaltigkeit und reduzierter CO2-Fußabdruck",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Gesetzliche Vorgaben",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Praktische Tipps und Erfahrungen aus der Landwirtschaft",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Email Newsletter",
+"pflicht": false,
+"werbung": true
+},
+{
+"text": "WhatsApp",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Social Media (Facebook, Instagram, TikTok)",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Videos auf Youtube",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Podcasts",
+"pflicht": false,
+"werbung": false
+},
 {
 "text": "",
 "pflicht": false,
@@ -83327,13 +83679,13 @@
 }
 ],
 "upload": false,
-"frage": null,
+"frage": "Wie möchten Sie Informationen erhalten?",
 "optionen": [],
 "embed": null,
 "embed_url": null,
 "mailto": null,
-"form_id": "d9937a1d-eb42-4d26-bd4f-f9ec4004ad32",
-"aufwand": "mittel"
+"form_id": "02784ce2-db4b-4a62-a38d-501c76665de0",
+"aufwand": "hoch"
 },
 "form_read": true,
 "lokal": false,
@@ -83610,65 +83962,7 @@
 "mehrfach": null,
 "freq": "einmalig",
 "freq_satz": "(15 Preise) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig unklar Mehrfach teilnehmen nein, nur einmal .",
-"formular": {
-"felder": [
-"vorname",
-"email",
-"plz"
-],
-"pflicht": 4,
-"checkboxen": [
-{
-"text": "Lovevery Zuschauer-Set",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Harry Potter Haustierdecke",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "RC Soccer Set Bundesliga",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Mini Brands Disney Schneekugel",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Bubble Fireworks",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Sad Baby Care Bear Schlüsselanhänger",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Ich möchte über weitere Events und Gewinnspiele benachrichtigt werden!",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Ich akzeptiere die Datenschutzerklärung sowie die AGB. (erforderlich)*",
-"pflicht": true,
-"werbung": false
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://www.familysurf.de/weihnachtsgewinnspiel-2026",
-"form_id": "torro-form-17269",
-"aufwand": "mittel"
-},
+"formular": null,
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -83864,18 +84158,7 @@
 "mehrfach": null,
 "freq": "einmalig",
 "freq_satz": "Preis Weihnachtsgewinnspiel: BMW X3 20 xDrive Wert Geschätzter Wert: 55.000 € Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig unklar Kont…",
-"formular": {
-"felder": [],
-"pflicht": 0,
-"checkboxen": [],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": "gewinnspiele@lidl.de",
-"aufwand": "gering"
-},
+"formular": null,
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -84629,7 +84912,7 @@
 "page_title": "Freude schenken, die bleibt | COSMOPOLITAN",
 "prize": "Cosmopolitan: Disney Weihnachts-Paket",
 "cat": "Sonstiges",
-"value": null,
+"value": 354,
 "count": null,
 "about": null,
 "ort": null,
@@ -85323,7 +85606,7 @@
 "link_hinweis": null,
 "belege": [
 "news_req (Fundstelle): Preis 3×4 Tickets für das ChristmasRock-Konzert am 22.12. im Hummes-Hof (BLICK aktuell) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Sonstiges Kauf Ohne Kauf bestätigt Newsletter nötig…",
-"local_only (Aktionsseite): Verbreitungsgebiet ."
+"local_only (Bedingungen): Verbreitungsgebiet ."
 ],
 "read": [
 "https://gewinnspielchecker.de/gewinnspiel/3-4-tickets-christmasrock-mendig-6727/",
@@ -85570,36 +85853,7 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": {
-"felder": [
-"antwort",
-"vorname",
-"nachname",
-"strasse",
-"email"
-],
-"pflicht": 6,
-"checkboxen": [
-{
-"text": "Möchtest Du unseren kostenfreien reisen EXCLUSIV Newsletter (inkl. \"Hotel der Woche\") bekommen? Neben tollen Reise-Ideen und Insider-Tipps v",
-"pflicht": false,
-"werbung": true
-},
-{
-"text": "form.fluent_form_177 .wpf_has_custom_css.ff-btn-submit { background-color:rgba(255, 255, 255, 1);border-color:rgba(0, 0, 0, 1);color:#000000",
-"pflicht": true,
-"werbung": false
-}
-],
-"upload": false,
-"frage": "Antwort",
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"form_id": "fluentform_177",
-"aufwand": "mittel"
-},
+"formular": null,
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -86239,7 +86493,7 @@
 "page_title": "Jetzt mitmachen und eines von drei Sets von CHANTRÉ gewinnen! | Playboy",
 "prize": "3x CHANTRÉ-Set mit Leder-Tray",
 "cat": "Sonstiges",
-"value": 40000,
+"value": null,
 "count": 3,
 "about": null,
 "ort": null,
@@ -86261,35 +86515,7 @@
 "mehrfach": null,
 "freq": "einmalig",
 "freq_satz": "Preis 3x CHANTRÉ-Set mit 0,7-l-Flasche, Gläsern und Leder-Tray (Playboy) Teilnahme aus Deutschland ja · Österreich ja · Schweiz ja So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig ja Konto nötig nein…",
-"formular": {
-"felder": [
-"anrede",
-"vorname",
-"nachname",
-"strasse",
-"plz",
-"ort",
-"land",
-"email"
-],
-"pflicht": 9,
-"checkboxen": [
-{
-"text": "Ihre Einwilligung ist jederzeit mit Wirkung für die Zukunft widerruflich per E-Mail an",
-"pflicht": true,
-"werbung": true
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://www.playboy.de/antibot",
-"form_id": "webform-submission-2612-weihnachten-chantre-paragraph-1308809-add-form",
-"aufwand": "hoch"
-},
+"formular": null,
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -86415,7 +86641,7 @@
 "page_title": "Gewinne prickelnde Festtagsmomente | COSMOPOLITAN",
 "prize": "Fürst-von-Metternich-Genusspaket",
 "cat": "Kulinarik & Restaurants",
-"value": null,
+"value": 250,
 "count": null,
 "about": null,
 "ort": null,
@@ -87938,7 +88164,7 @@
 "page_title": "Mit PICK genussvolle Adventsmomente gewinnen | COSMOPOLITAN",
 "prize": "PICK Genuss-Set (Cosmopolitan)",
 "cat": "Kulinarik & Restaurants",
-"value": null,
+"value": 83,
 "count": null,
 "about": null,
 "ort": null,
@@ -121168,7 +121394,7 @@
 "errors": [],
 "checked": "2026-12-24T10:40Z",
 "org_memory": {
-"gesehen": 1,
+"gesehen": 2,
 "ok": 1,
 "raus": 0
 }
@@ -184737,9 +184963,9 @@
 "errors": [],
 "checked": "2026-12-15T15:26Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 15,
 "ok": 0,
-"raus": 14
+"raus": 15
 }
 },
 {
@@ -184916,9 +185142,9 @@
 "errors": [],
 "checked": "2026-12-15T15:26Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 15,
 "ok": 0,
-"raus": 14
+"raus": 15
 }
 },
 {
@@ -185341,9 +185567,9 @@
 "errors": [],
 "checked": "2026-12-15T15:26Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 15,
 "ok": 0,
-"raus": 14
+"raus": 15
 }
 },
 {
@@ -185421,9 +185647,9 @@
 "errors": [],
 "checked": "2026-12-15T15:26Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 15,
 "ok": 0,
-"raus": 14
+"raus": 15
 }
 },
 {
@@ -186021,9 +186247,9 @@
 "errors": [],
 "checked": "2026-12-15T15:27Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 15,
 "ok": 0,
-"raus": 14
+"raus": 15
 }
 },
 {
@@ -186350,7 +186576,7 @@
 "errors": [],
 "checked": "2026-12-24T10:40Z",
 "org_memory": {
-"gesehen": 32,
+"gesehen": 33,
 "ok": 18,
 "raus": 0
 }
@@ -186488,7 +186714,7 @@
 "errors": [],
 "checked": "2026-12-24T10:40Z",
 "org_memory": {
-"gesehen": 32,
+"gesehen": 33,
 "ok": 18,
 "raus": 0
 }
@@ -186799,9 +187025,9 @@
 "errors": [],
 "checked": "2026-12-15T15:27Z",
 "org_memory": {
-"gesehen": 14,
+"gesehen": 15,
 "ok": 0,
-"raus": 14
+"raus": 15
 }
 },
 {
@@ -196814,7 +197040,9 @@
 "first_seen": "2026-12-08T22:00:25Z",
 "title": "Einfach-Sparsam Gewinnspiel: Samsung Smart-TV mit 50 Zoll gewinnen",
 "summary": "Teilnahmeschluss 31.12.2026 · 1 × Samsung Crystal 50 Zoll Smart TV.",
-"also": [],
+"also": [
+"https://www.4kleeblatt.de/einfach-sparsam-gewinnspiel-samsung-tv-mit-50-zoll-gewinnen/"
+],
 "flags": [],
 "topic_drop": null,
 "verdict": "ok",
