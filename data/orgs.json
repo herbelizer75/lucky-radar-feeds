@@ -1,6 +1,44 @@
 {
- "updated": "2026-12-28T22:25:04Z",
+ "updated": "2026-12-29T07:02:09Z",
  "orgs": {
+  "marieclaire.de": {
+   "name": "Marie Claire Deutschland",
+   "seen": 29,
+   "ok": 2,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 29
+  },
+  "moebel-martin.de": {
+   "name": "Möbel Martin",
+   "seen": 5,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 5
+  },
+  "armbanduhren-online.de": {
+   "name": "ARMBANDUHREN",
+   "seen": 2,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 2
+  },
+  "hitchecker.de": {
+   "name": "hitchecker",
+   "seen": 106,
+   "ok": 60,
+   "raus": 46,
+   "gruende": {
+    "abgelaufen": 46
+   },
+   "terms": 0,
+   "imprint": 106
+  },
   "urlaub-tipps.reise": {
    "name": "urlaub-tipps.reise",
    "seen": 7,
@@ -44,16 +82,16 @@
   },
   "funke.fun": {
    "name": "FUNKE FUN",
-   "seen": 138,
-   "ok": 54,
-   "raus": 6,
+   "seen": 136,
+   "ok": 52,
+   "raus": 7,
    "gruende": {
-    "abgelaufen": 6,
+    "abgelaufen": 7,
     "beendet": 1,
     "Konto nötig": 1
    },
    "terms": 0,
-   "imprint": 138
+   "imprint": 136
   },
   "wochenblatt-reporter.de": {
    "name": "OIE",
@@ -86,26 +124,6 @@
    "gruende": {},
    "terms": 8,
    "imprint": 8
-  },
-  "hitchecker.de": {
-   "name": "hitchecker",
-   "seen": 104,
-   "ok": 63,
-   "raus": 41,
-   "gruende": {
-    "abgelaufen": 41
-   },
-   "terms": 0,
-   "imprint": 104
-  },
-  "armbanduhren-online.de": {
-   "name": "ARMBANDUHREN",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 1
   },
   "urlaubspiraten.de": {
    "name": "HolidayPirates GmbH",
@@ -149,15 +167,6 @@
    "terms": 31,
    "imprint": 31
   },
-  "beyondpixels.de": {
-   "name": null,
-   "seen": 6,
-   "ok": 0,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 6
-  },
   "hamburg-magazin.de": {
    "name": "hamburg-magazin.de",
    "seen": 14,
@@ -199,15 +208,6 @@
    },
    "terms": 36,
    "imprint": 36
-  },
-  "marieclaire.de": {
-   "name": "Marie Claire Deutschland",
-   "seen": 28,
-   "ok": 2,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 28
   },
   "interliving.com": {
    "name": "Interliving",
@@ -358,15 +358,15 @@
   },
   "moviebreak.de": {
    "name": "Moviebreak",
-   "seen": 28,
+   "seen": 26,
    "ok": 0,
-   "raus": 27,
+   "raus": 25,
    "gruende": {
-    "Konto nötig": 20,
+    "Konto nötig": 18,
     "abgelaufen": 8
    },
    "terms": 0,
-   "imprint": 28
+   "imprint": 26
   },
   "agravis.de": {
    "name": "AGRAVIS Raiffeisen AG",
@@ -410,14 +410,14 @@
   },
   "green-lifestyle-magazin.de": {
    "name": "green Lifestyle (mit Plant-for-the-Planet)",
-   "seen": 14,
+   "seen": 13,
    "ok": 2,
    "raus": 8,
    "gruende": {
     "abgelaufen": 8
    },
    "terms": 0,
-   "imprint": 14
+   "imprint": 13
   },
   "wuestenrot.de": {
    "name": "Wüstenrot Bausparkasse",
@@ -485,15 +485,6 @@
    },
    "terms": 1,
    "imprint": 1
-  },
-  "lascana.de": {
-   "name": "LASCANA",
-   "seen": 4,
-   "ok": 3,
-   "raus": 0,
-   "gruende": {},
-   "terms": 4,
-   "imprint": 4
   },
   "nestle-produkttests.de": {
    "name": null,
@@ -823,9 +814,11 @@
   "caravaning.info": {
    "name": "Caravaning Industrie Verband (caravaning.info)",
    "seen": 2,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 2,
    "imprint": 2
   },
@@ -949,16 +942,14 @@
    "terms": 0,
    "imprint": 1
   },
-  "gipfelfieber.com": {
-   "name": "Gipfelfieber",
-   "seen": 2,
-   "ok": 1,
-   "raus": 1,
-   "gruende": {
-    "abgelaufen": 1
-   },
-   "terms": 2,
-   "imprint": 2
+  "beyondpixels.de": {
+   "name": null,
+   "seen": 5,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 5
   },
   "playboy.de": {
    "name": "PLAYBOY",
@@ -1234,14 +1225,14 @@
   },
   "freiepresse.de": {
    "name": "Freie Presse",
-   "seen": 8,
+   "seen": 7,
    "ok": 1,
    "raus": 3,
    "gruende": {
     "abgelaufen": 3
    },
-   "terms": 7,
-   "imprint": 8
+   "terms": 6,
+   "imprint": 7
   },
   "prinz.de": {
    "name": "PRINZ",
@@ -1418,9 +1409,11 @@
   "rewe-reisen.de": {
    "name": "REWE",
    "seen": 4,
-   "ok": 3,
-   "raus": 0,
-   "gruende": {},
+   "ok": 2,
+   "raus": 2,
+   "gruende": {
+    "abgelaufen": 2
+   },
    "terms": 2,
    "imprint": 4
   },
@@ -1642,15 +1635,6 @@
    "terms": 1,
    "imprint": 1
   },
-  "moebel-martin.de": {
-   "name": "Möbel Martin",
-   "seen": 4,
-   "ok": 0,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 4
-  },
   "saturn.de": {
    "name": "Saturn",
    "seen": 2,
@@ -1705,33 +1689,6 @@
    "terms": 0,
    "imprint": 3
   },
-  "sitzsack.de": {
-   "name": "sitzsack.de",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 1,
-   "imprint": 1
-  },
-  "wochenanzeiger.de": {
-   "name": "Münchner Wochenanzeiger",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 1
-  },
-  "spielfilm.de": {
-   "name": "spielfilm.de",
-   "seen": 2,
-   "ok": 2,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 2
-  },
   "madame.de": {
    "name": "Madame",
    "seen": 1,
@@ -1743,6 +1700,15 @@
   },
   "whisky-erlebnis-ol.de": {
    "name": "Whisky Erlebnis",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 1
+  },
+  "spielfilm.de": {
+   "name": "spielfilm.de",
    "seen": 1,
    "ok": 1,
    "raus": 0,
@@ -2080,8 +2046,10 @@
    "name": "FuPa",
    "seen": 1,
    "ok": 0,
-   "raus": 0,
-   "gruende": {},
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 1,
    "imprint": 0
   },
@@ -2252,14 +2220,14 @@
   },
   "blick.de": {
    "name": "BLICK",
-   "seen": 24,
-   "ok": 4,
+   "seen": 23,
+   "ok": 3,
    "raus": 13,
    "gruende": {
     "abgelaufen": 13
    },
-   "terms": 16,
-   "imprint": 24
+   "terms": 15,
+   "imprint": 23
   },
   "bleib-gesund.de": {
    "name": "AOK Rheinland/Hamburg",
@@ -4202,9 +4170,11 @@
   "yara.de": {
    "name": "YARA Deutschland",
    "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
    "terms": 1,
    "imprint": 1
   },
@@ -6680,7 +6650,8 @@
    "ok": 0,
    "raus": 1,
    "gruende": {
-    "Social Media": 1
+    "Social Media": 1,
+    "abgelaufen": 1
    },
    "terms": 1,
    "imprint": 1
@@ -7082,6 +7053,17 @@
    "gruende": {},
    "terms": 1,
    "imprint": 1
+  },
+  "lascana.de": {
+   "name": "LASCANA",
+   "seen": 2,
+   "ok": 1,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
+   "terms": 2,
+   "imprint": 2
   },
   "twq.de": {
    "name": "Thüringer Waldquell Mineralbrunnen GmbH",
@@ -10686,7 +10668,8 @@
    "raus": 1,
    "gruende": {
     "Aufwand zu groß": 1,
-    "beendet": 1
+    "beendet": 1,
+    "abgelaufen": 1
    },
    "terms": 1,
    "imprint": 1
@@ -11201,15 +11184,15 @@
   },
   "kino.de": {
    "name": "kino.de",
-   "seen": 7,
+   "seen": 6,
    "ok": 0,
-   "raus": 7,
+   "raus": 6,
    "gruende": {
-    "Aufwand zu groß": 7,
+    "Aufwand zu groß": 6,
     "abgelaufen": 2
    },
-   "terms": 7,
-   "imprint": 7
+   "terms": 6,
+   "imprint": 6
   },
   "be-outdoor.de": {
    "name": "be-outdoor.de",
@@ -12803,6 +12786,17 @@
     "abgelaufen": 1
    },
    "terms": 0,
+   "imprint": 1
+  },
+  "gipfelfieber.com": {
+   "name": "Gipfelfieber",
+   "seen": 1,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
+   "terms": 1,
    "imprint": 1
   },
   "ludwigmeister.de": {
