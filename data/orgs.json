@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-29T17:14:34Z",
+ "updated": "2026-12-29T23:34:57Z",
  "orgs": {
+  "game7days.de": {
+   "name": null,
+   "seen": 29,
+   "ok": 26,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
+   "terms": 29,
+   "imprint": 29
+  },
+  "einfach-sparsam.de": {
+   "name": null,
+   "seen": 20,
+   "ok": 7,
+   "raus": 3,
+   "gruende": {
+    "abgelaufen": 3
+   },
+   "terms": 7,
+   "imprint": 20
+  },
   "hamburg-magazin.de": {
    "name": "hamburg-magazin.de",
    "seen": 15,
@@ -32,7 +54,7 @@
   },
   "funke.fun": {
    "name": "FUNKE FUN",
-   "seen": 138,
+   "seen": 132,
    "ok": 52,
    "raus": 7,
    "gruende": {
@@ -41,7 +63,7 @@
     "Konto nötig": 1
    },
    "terms": 0,
-   "imprint": 138
+   "imprint": 132
   },
   "letsgogorilla.de": {
    "name": null,
@@ -54,12 +76,12 @@
   },
   "marieclaire.de": {
    "name": "Marie Claire Deutschland",
-   "seen": 29,
+   "seen": 28,
    "ok": 2,
    "raus": 0,
    "gruende": {},
    "terms": 0,
-   "imprint": 29
+   "imprint": 28
   },
   "moebel-martin.de": {
    "name": "Möbel Martin",
@@ -136,7 +158,7 @@
   },
   "bergwelten.com": {
    "name": "Bergwelten",
-   "seen": 3,
+   "seen": 2,
    "ok": 0,
    "raus": 1,
    "gruende": {
@@ -167,7 +189,7 @@
   },
   "aida.de": {
    "name": "AIDA Cruises",
-   "seen": 3,
+   "seen": 2,
    "ok": 1,
    "raus": 0,
    "gruende": {},
@@ -184,17 +206,6 @@
    },
    "terms": 4,
    "imprint": 3
-  },
-  "game7days.de": {
-   "name": null,
-   "seen": 31,
-   "ok": 27,
-   "raus": 1,
-   "gruende": {
-    "abgelaufen": 1
-   },
-   "terms": 31,
-   "imprint": 31
   },
   "wir-leben-outdoor.de": {
    "name": "MSV Medien (Bike&Travel) × BZEN",
@@ -218,14 +229,14 @@
   },
   "lecker.de": {
    "name": "LECKER",
-   "seen": 36,
+   "seen": 34,
    "ok": 15,
    "raus": 1,
    "gruende": {
     "abgelaufen": 1
    },
-   "terms": 36,
-   "imprint": 36
+   "terms": 34,
+   "imprint": 34
   },
   "interliving.com": {
    "name": "Interliving",
@@ -316,17 +327,6 @@
    "terms": 0,
    "imprint": 3
   },
-  "einfach-sparsam.de": {
-   "name": null,
-   "seen": 24,
-   "ok": 11,
-   "raus": 3,
-   "gruende": {
-    "abgelaufen": 3
-   },
-   "terms": 14,
-   "imprint": 24
-  },
   "familyflair.de": {
    "name": "familyflair",
    "seen": 4,
@@ -364,15 +364,15 @@
   },
   "schweizerkaese.de": {
    "name": "Switzerland Cheese Marketing",
-   "seen": 5,
+   "seen": 4,
    "ok": 1,
    "raus": 2,
    "gruende": {
     "Kauf nötig": 1,
     "abgelaufen": 1
    },
-   "terms": 4,
-   "imprint": 5
+   "terms": 3,
+   "imprint": 4
   },
   "moviebreak.de": {
    "name": "Moviebreak",
@@ -506,14 +506,14 @@
   },
   "nestle-produkttests.de": {
    "name": null,
-   "seen": 2,
+   "seen": 1,
    "ok": 0,
    "raus": 1,
    "gruende": {
     "abgelaufen": 1
    },
-   "terms": 2,
-   "imprint": 2
+   "terms": 1,
+   "imprint": 1
   },
   "badische-zeitung.de": {
    "name": "Badische Zeitung",
@@ -1410,6 +1410,17 @@
    "terms": 1,
    "imprint": 1
   },
+  "rewe-reisen.de": {
+   "name": "REWE",
+   "seen": 5,
+   "ok": 2,
+   "raus": 2,
+   "gruende": {
+    "abgelaufen": 2
+   },
+   "terms": 3,
+   "imprint": 5
+  },
   "mibaby.de": {
    "name": "miBaby",
    "seen": 10,
@@ -1422,17 +1433,6 @@
     "Konto nötig": 1
    },
    "terms": 6,
-   "imprint": 4
-  },
-  "rewe-reisen.de": {
-   "name": "REWE",
-   "seen": 4,
-   "ok": 2,
-   "raus": 2,
-   "gruende": {
-    "abgelaufen": 2
-   },
-   "terms": 2,
    "imprint": 4
   },
   "moroder-scheideanstalt.de": {
@@ -1698,14 +1698,14 @@
   },
   "motorradonline.de": {
    "name": "Motor Presse Stuttgart (MOTORRAD Online)",
-   "seen": 3,
+   "seen": 2,
    "ok": 0,
    "raus": 1,
    "gruende": {
     "abgelaufen": 1
    },
    "terms": 0,
-   "imprint": 3
+   "imprint": 2
   },
   "madame.de": {
    "name": "Madame",
@@ -2240,21 +2240,21 @@
    "name": "BLICK",
    "seen": 23,
    "ok": 3,
-   "raus": 13,
+   "raus": 14,
    "gruende": {
-    "abgelaufen": 13
+    "abgelaufen": 14
    },
    "terms": 15,
    "imprint": 23
   },
   "bleib-gesund.de": {
    "name": "AOK Rheinland/Hamburg",
-   "seen": 6,
-   "ok": 5,
+   "seen": 3,
+   "ok": 2,
    "raus": 0,
    "gruende": {},
-   "terms": 6,
-   "imprint": 6
+   "terms": 3,
+   "imprint": 3
   },
   "tq-ebike.com": {
    "name": "TQ-Systems",
@@ -3675,14 +3675,14 @@
   },
   "test.de": {
    "name": "Stiftung Warentest",
-   "seen": 2,
+   "seen": 1,
    "ok": 0,
-   "raus": 2,
+   "raus": 1,
    "gruende": {
-    "abgelaufen": 2
+    "abgelaufen": 1
    },
-   "terms": 2,
-   "imprint": 2
+   "terms": 1,
+   "imprint": 1
   },
   "styleupyourlife.at": {
    "name": "StyleUpYourLife",
@@ -7404,14 +7404,14 @@
   },
   "kopfhoerer.de": {
    "name": "kopfhoerer.de",
-   "seen": 2,
+   "seen": 1,
    "ok": 0,
-   "raus": 2,
+   "raus": 1,
    "gruende": {
-    "abgelaufen": 2
+    "abgelaufen": 1
    },
-   "terms": 2,
-   "imprint": 2
+   "terms": 1,
+   "imprint": 1
   },
   "euronics-adventskalender.de": {
    "name": "EURONICS",
@@ -8258,15 +8258,15 @@
   },
   "schauinsland-reisen.de": {
    "name": "schauinsland-reisen",
-   "seen": 2,
+   "seen": 1,
    "ok": 0,
-   "raus": 2,
+   "raus": 1,
    "gruende": {
-    "Aufwand zu groß": 2,
-    "abgelaufen": 2
+    "Aufwand zu groß": 1,
+    "abgelaufen": 1
    },
-   "terms": 2,
-   "imprint": 2
+   "terms": 1,
+   "imprint": 1
   },
   "ameropa.de": {
    "name": "Ameropa",
@@ -8336,6 +8336,15 @@
     "Konto nötig": 1,
     "abgelaufen": 1
    },
+   "terms": 1,
+   "imprint": 1
+  },
+  "adacreisen.de": {
+   "name": "ADAC Reisen",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
    "terms": 1,
    "imprint": 1
   },
@@ -10057,14 +10066,14 @@
   },
   "alcar-adventcalendar.com": {
    "name": "ALCAR",
-   "seen": 2,
+   "seen": 1,
    "ok": 0,
-   "raus": 2,
+   "raus": 1,
    "gruende": {
-    "abgelaufen": 2
+    "abgelaufen": 1
    },
-   "terms": 2,
-   "imprint": 2
+   "terms": 1,
+   "imprint": 1
   },
   "advent24.de": {
    "name": "eins energie",
@@ -13164,37 +13173,6 @@
    "gruende": {},
    "terms": 0,
    "imprint": 0
-  },
-  "adacreisen.de": {
-   "name": null,
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 1,
-   "imprint": 1
-  },
-  "femme.de": {
-   "name": null,
-   "seen": 1,
-   "ok": 0,
-   "raus": 1,
-   "gruende": {
-    "abgelaufen": 1
-   },
-   "terms": 1,
-   "imprint": 1
-  },
-  "cinetrend.de": {
-   "name": null,
-   "seen": 1,
-   "ok": 0,
-   "raus": 1,
-   "gruende": {
-    "abgelaufen": 1
-   },
-   "terms": 1,
-   "imprint": 1
   }
  }
 }
