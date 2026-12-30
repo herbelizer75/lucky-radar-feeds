@@ -1,13 +1,1573 @@
 {
 "schema": 1,
-"updated": "2026-12-30T16:59:05Z",
-"count": 2626,
+"updated": "2026-12-30T23:37:12Z",
+"count": 2645,
 "urteile": {
-"unklar": 302,
-"ok": 981,
-"raus": 1343
+"ok": 998,
+"raus": 1344,
+"unklar": 303
 },
 "cards": [
+{
+"link": "https://www.4kleeblatt.de/tv-movie-gewinnspiel-wacom-zeichentablet-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-30T23:37:12Z",
+"title": "TV Movie Gewinnspiel: Zeichentablet Wacom MovinkPad 11 gewinnen",
+"summary": "Teilnahmeschluss 17.01.2027 · 1 × Wacom MovinkPad 11 (499,99 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.tvmovie.de/gewinnspiele/einfach-zeichnen-digital-und-ohne-grenzen",
+"terms_url": "https://www.tvmovie.de/gewinnspiele/einfach-zeichnen-digital-und-ohne-grenzen",
+"domain": "tvmovie.de",
+"page_title": "Einfach Zeichnen. Digital und ohne Grenzen",
+"prize": "Zeichentablet Wacom MovinkPad 11 – 1 × Wacom MovinkPad 11 (499,99 €)",
+"cat": "Technik & Elektronik",
+"value": 499,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-01-17",
+"method": null,
+"minAge": 18,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Endet am: 17. Januar 2027 um 23:59 Uhr."
+],
+"read": [
+"https://www.4kleeblatt.de/tv-movie-gewinnspiel-wacom-zeichentablet-gewinnen/",
+"https://www.tvmovie.de/gewinnspiele/einfach-zeichnen-digital-und-ohne-grenzen"
+],
+"errors": [],
+"checked": "2026-12-30T23:39Z",
+"org_memory": {
+"gesehen": 36,
+"ok": 18,
+"raus": 0
+}
+},
+{
+"link": "https://www.4kleeblatt.de/tv-movie-gewinnspiel-sandisk-ssd-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-30T23:37:12Z",
+"title": "TV Movie Gewinnspiel: SANDISK Creator Phone SSD mit 1 TB gewinnen",
+"summary": "Teilnahmeschluss 21.01.2027 · 1 × SANDISK Creator Phone SSD 1 TB (249,99 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.tvmovie.de/gewinnspiele/Gewinne-die-SANDISK-Creator-Phone-SSD-mit-1-TB",
+"terms_url": "https://www.tvmovie.de/gewinnspiele/Gewinne-die-SANDISK-Creator-Phone-SSD-mit-1-TB",
+"domain": "tvmovie.de",
+"page_title": "Gewinne die SANDISK Creator Phone SSD mit 1 TB",
+"prize": "SANDISK Creator Phone SSD mit 1 TB – 1 × SANDISK Creator Phone SSD 1 TB (249,99 €)",
+"cat": "Technik & Elektronik",
+"value": 249,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-01-21",
+"method": null,
+"minAge": null,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Endet am: 21. Januar 2027 um 23:59 Uhr."
+],
+"read": [
+"https://www.4kleeblatt.de/tv-movie-gewinnspiel-sandisk-ssd-gewinnen/",
+"https://www.tvmovie.de/gewinnspiele/Gewinne-die-SANDISK-Creator-Phone-SSD-mit-1-TB"
+],
+"errors": [],
+"checked": "2026-12-30T23:39Z",
+"org_memory": {
+"gesehen": 36,
+"ok": 18,
+"raus": 0
+}
+},
+{
+"link": "https://www.4kleeblatt.de/tv-movie-gewinnspiel-teufel-lautsprecher-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-30T23:37:12Z",
+"title": "TV Movie Gewinnspiel: Teufel ULTIMA 25 AKTIV 2 im Wert von 550 Euro gewinnen",
+"summary": "Teilnahmeschluss 31.01.2027 · 1 × Teufel ULTIMA 25 AKTIV 2 (549,99 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.tvmovie.de/gewinnspiele/gewinne-starken-hifi-sound-von-teufel",
+"terms_url": "https://www.tvmovie.de/gewinnspiele/gewinne-starken-hifi-sound-von-teufel",
+"domain": "tvmovie.de",
+"page_title": "Gewinne starken HiFi-Sound von Teufel",
+"prize": "Teufel ULTIMA 25 AKTIV 2 im Wert von 550 Euro – 1 × Teufel ULTIMA 25 AKTIV 2 (549,99 €)",
+"cat": "Technik & Elektronik",
+"value": 550,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-01-31",
+"method": null,
+"minAge": 18,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Endet am: 31. Januar 2027 um 23:59 Uhr."
+],
+"read": [
+"https://www.4kleeblatt.de/tv-movie-gewinnspiel-teufel-lautsprecher-gewinnen/",
+"https://www.tvmovie.de/gewinnspiele/gewinne-starken-hifi-sound-von-teufel"
+],
+"errors": [],
+"checked": "2026-12-30T23:39Z",
+"org_memory": {
+"gesehen": 36,
+"ok": 18,
+"raus": 0
+}
+},
+{
+"link": "https://www.4kleeblatt.de/alternate-gewinnspiel-meaco-luftentfeuchter-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-30T23:37:12Z",
+"title": "ALTERNATE Gewinnspiel: Luftentfeuchter Meaco Dry Arete One 20L gewinnen",
+"summary": "Teilnahmeschluss 02.01.2027 · 2 × Meaco Dry Arete One 20L.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.alternate.de/lottery.xhtml?key=5f8fb2a1-32d1-3d89-8524-65d5aaacb3ea",
+"terms_url": "https://www.alternate.de/lottery.xhtml?key=5f8fb2a1-32d1-3d89-8524-65d5aaacb3ea",
+"domain": "alternate.de",
+"page_title": "Elektronik & mehr online kaufen | ALTERNATE Online Shop",
+"prize": "Luftentfeuchter Meaco Dry Arete One 20L – 2 × Meaco Dry Arete One 20L",
+"cat": "Familienerlebnisse",
+"value": null,
+"count": 2,
+"about": null,
+"ort": null,
+"deadline": "2027-01-02",
+"method": "webformular",
+"minAge": 16,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"strasse",
+"plz",
+"ort",
+"geburtsdatum",
+"email"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Ich habe die",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.alternate.de/mobile/lottery.xhtml",
+"form_id": "subscribe",
+"aufwand": "mittel"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"email (Bedingungen): Der Teilnehmer kann dieser Veröffentlichung jederzeit per E-Mail an gewinnspiel@alternate.de widersprechen.",
+"Frist: Teilnahmeschluss 02.01.2027 · 2 × Meaco Dry Arete One 20L."
+],
+"read": [
+"https://www.4kleeblatt.de/alternate-gewinnspiel-meaco-luftentfeuchter-gewinnen/",
+"https://www.alternate.de/lottery.xhtml?key=5f8fb2a1-32d1-3d89-8524-65d5aaacb3ea"
+],
+"errors": [],
+"checked": "2026-12-30T23:38Z",
+"org_memory": {
+"gesehen": 7,
+"ok": 1,
+"raus": 2
+}
+},
+{
+"link": "https://www.4kleeblatt.de/alternate-gewinnspiel-fairphone-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-30T23:37:12Z",
+"title": "ALTERNATE Gewinnspiel: Fairphone (Gen. 6) mit 256 GB gewinnen",
+"summary": "Teilnahmeschluss 03.01.2027 · 1 × Fairphone (Gen. 6) 256 GB.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.alternate.de/lottery.xhtml?key=38bb24ed-0458-38aa-a6bd-cc0a855e9434",
+"terms_url": "https://www.alternate.de/lottery.xhtml?key=38bb24ed-0458-38aa-a6bd-cc0a855e9434",
+"domain": "alternate.de",
+"page_title": "Elektronik & mehr online kaufen | ALTERNATE Online Shop",
+"prize": "Fairphone (Gen. 6) mit 256 GB – 1 × Fairphone (Gen. 6) 256 GB",
+"cat": "Familienerlebnisse",
+"value": null,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-01-03",
+"method": "webformular",
+"minAge": 16,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"strasse",
+"plz",
+"ort",
+"geburtsdatum",
+"email"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Ich habe die",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.alternate.de/mobile/lottery.xhtml",
+"form_id": "subscribe",
+"aufwand": "mittel"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"email (Bedingungen): Der Teilnehmer kann dieser Veröffentlichung jederzeit per E-Mail an gewinnspiel@alternate.de widersprechen.",
+"Frist: Teilnahmeschluss 03.01.2027 · 1 × Fairphone (Gen."
+],
+"read": [
+"https://www.4kleeblatt.de/alternate-gewinnspiel-fairphone-gewinnen/",
+"https://www.alternate.de/lottery.xhtml?key=38bb24ed-0458-38aa-a6bd-cc0a855e9434"
+],
+"errors": [],
+"checked": "2026-12-30T23:38Z",
+"org_memory": {
+"gesehen": 7,
+"ok": 1,
+"raus": 2
+}
+},
+{
+"link": "https://www.4kleeblatt.de/alternate-gewinnspiel-benq-gaming-monitor-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-30T23:37:12Z",
+"title": "ALTERNATE Gewinnspiel: Gaming-Monitor von BenQ oder Zowie-Zubehör gewinnen",
+"summary": "Teilnahmeschluss 04.01.2027 · 1 × BenQ MOBIUZ EX271QZ mit Zubehör, weitere Zowie-Preise.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.alternate.de/lottery.xhtml?key=7f7f5029-22b8-36a3-9be6-fc00bdee1453",
+"terms_url": "https://www.alternate.de/lottery.xhtml?key=7f7f5029-22b8-36a3-9be6-fc00bdee1453",
+"domain": "alternate.de",
+"page_title": "Elektronik & mehr online kaufen | ALTERNATE Online Shop",
+"prize": "Gaming-Monitor von BenQ oder Zowie-Zubehör – 1 × BenQ MOBIUZ EX271QZ mit Zubehör, weitere Zowie-Preise",
+"cat": "Reisen, Urlaub & Hotel",
+"value": null,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-01-04",
+"method": "webformular",
+"minAge": 16,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"strasse",
+"plz",
+"ort",
+"geburtsdatum",
+"email"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Ich habe die",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.alternate.de/mobile/lottery.xhtml",
+"form_id": "subscribe",
+"aufwand": "mittel"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"email (Bedingungen): Der Teilnehmer kann dieser Veröffentlichung jederzeit per E-Mail an gewinnspiel@alternate.de widersprechen.",
+"Frist: Teilnahmeschluss 04.01.2027 · 1 × BenQ MOBIUZ EX271QZ mit Zubehör, weitere Zowie-Preise."
+],
+"read": [
+"https://www.4kleeblatt.de/alternate-gewinnspiel-benq-gaming-monitor-gewinnen/",
+"https://www.alternate.de/lottery.xhtml?key=7f7f5029-22b8-36a3-9be6-fc00bdee1453"
+],
+"errors": [],
+"checked": "2026-12-30T23:38Z",
+"org_memory": {
+"gesehen": 7,
+"ok": 1,
+"raus": 2
+}
+},
+{
+"link": "https://www.4kleeblatt.de/alternate-gewinnspiel-geekom-notebook-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-30T23:37:12Z",
+"title": "ALTERNATE Gewinnspiel: Notebook GEEKOM GeekBook M16 gewinnen",
+"summary": "Teilnahmeschluss 05.01.2027 · 1 × GEEKOM GeekBook M16.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.alternate.de/lottery.xhtml?key=a1bd5f3b-c194-3523-b5ad-c38edf70c7cd",
+"terms_url": "https://www.alternate.de/lottery.xhtml?key=a1bd5f3b-c194-3523-b5ad-c38edf70c7cd",
+"domain": "alternate.de",
+"page_title": "Elektronik & mehr online kaufen | ALTERNATE Online Shop",
+"prize": "Notebook GEEKOM GeekBook M16 – 1 × GEEKOM GeekBook M16",
+"cat": "Technik & Elektronik",
+"value": null,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-01-05",
+"method": "webformular",
+"minAge": 16,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"strasse",
+"plz",
+"ort",
+"geburtsdatum",
+"email"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Ich habe die",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.alternate.de/mobile/lottery.xhtml",
+"form_id": "subscribe",
+"aufwand": "mittel"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"email (Bedingungen): Der Teilnehmer kann dieser Veröffentlichung jederzeit per E-Mail an gewinnspiel@alternate.de widersprechen.",
+"Frist: Teilnahmeschluss 05.01.2027 · 1 × GEEKOM GeekBook M16."
+],
+"read": [
+"https://www.4kleeblatt.de/alternate-gewinnspiel-geekom-notebook-gewinnen/",
+"https://www.alternate.de/lottery.xhtml?key=a1bd5f3b-c194-3523-b5ad-c38edf70c7cd"
+],
+"errors": [],
+"checked": "2026-12-30T23:38Z",
+"org_memory": {
+"gesehen": 7,
+"ok": 1,
+"raus": 2
+}
+},
+{
+"link": "https://www.4kleeblatt.de/hallo-muenchen-gewinnspiel-fc-bayern-tickets-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-30T23:37:12Z",
+"title": "Hallo München Gewinnspiel: Tickets für FC Bayern gegen Leverkusen gewinnen",
+"summary": "Teilnahmeschluss 07.01.2027 · 2 × 2 Tickets der Kategorie 1.",
+"also": [],
+"flags": [
+"thema_konflikt"
+],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.hallo-muenchen.de/gewinnspiele/fussball-kracher-in-der-allianz-arena-hallo-verlost-tickets-fuer-fc-bayern-heimspiel-gegen-leverkusen-94652726.html",
+"terms_url": null,
+"domain": "hallo-muenchen.de",
+"page_title": "Fußball-Kracher in der Allianz Arena: Hallo verlost Tickets für FC-Bayern-Heimspiel gegen Leverkusen",
+"prize": "Tickets für FC Bayern gegen Leverkusen – 2 × 2 Tickets der Kategorie 1",
+"cat": "Kultur & Events",
+"value": null,
+"count": 2,
+"about": null,
+"ort": null,
+"deadline": "2027-01-07",
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss 07.01.2027 · 2 × 2 Tickets der Kategorie 1."
+],
+"read": [
+"https://www.4kleeblatt.de/hallo-muenchen-gewinnspiel-fc-bayern-tickets-gewinnen/",
+"https://www.hallo-muenchen.de/gewinnspiele/fussball-kracher-in-der-allianz-arena-hallo-verlost-tickets-fuer-fc-bayern-heimspiel-gegen-leverkusen-94652726.html"
+],
+"errors": [],
+"checked": "2026-12-30T23:38Z",
+"org_memory": {
+"gesehen": 19,
+"ok": 2,
+"raus": 5
+}
+},
+{
+"link": "https://www.4kleeblatt.de/enkelkind-de-gewinnspiel-neinhorn-paket-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-30T23:37:12Z",
+"title": "Enkelkind.de Gewinnspiel: NEINhorn-Paket mit Kinotickets gewinnen",
+"summary": "Teilnahmeschluss 31.12.2026 · 2 × NEINhorn-Paket mit 4 Kinotickets.",
+"also": [],
+"flags": [],
+"topic_drop": "Kino & Filmevents",
+"verdict": "raus",
+"why": [
+"Aufwand zu groß"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://www.enkelkind.de/neinhorn-gewinnspiel/",
+"terms_url": "https://www.enkelkind.de/teilnahmebedingungen-fuer-gewinnspiele/",
+"domain": "enkelkind.de",
+"page_title": "Das NEINhorn erobert die Kinoleinwand – gewinnen Sie tolle Preise zum Film! – Enkelkind.de",
+"prize": "NEINhorn-Paket mit Kinotickets – 2 × NEINhorn-Paket mit 4 Kinotickets",
+"cat": "Kultur & Events",
+"value": 250,
+"count": 2,
+"about": null,
+"ort": null,
+"deadline": "2026-12-31",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"social_alt (Bedingungen): Innerhalb dieses Zeitraums erhalten Nutzer die Möglichkeit, per Email oder Kontaktformular am Gewinnspiel teilzunehmen.",
+"email (Aktionsseite): Um am Gewinnspiel teilzunehmen, senden Sie eine Email mit dem Betreff „NEINhorn“, Ihrem Namen und Ihrer Anschrift an gewinnspiele@enkelkind.de oder senden Sie uns diese Infos über unser Kontaktformular.",
+"effort (Bedingungen): Auf Enkelkind.de ist sie die Fachfrau für alle Themen rund ums Basteln und Kreativ-Sein und schreibt unter anderem Erfahrungsberichte aus ihrer eigenen Familie.",
+"Frist: Teilnahmeschluss 31.12.2026 · 2 × NEINhorn-Paket mit 4 Kinotickets."
+],
+"read": [
+"https://www.4kleeblatt.de/enkelkind-de-gewinnspiel-neinhorn-paket-gewinnen/",
+"https://www.enkelkind.de/neinhorn-gewinnspiel/",
+"https://www.enkelkind.de/teilnahmebedingungen-fuer-gewinnspiele/"
+],
+"errors": [],
+"checked": "2026-12-30T23:38Z",
+"org_memory": {
+"gesehen": 2,
+"ok": 0,
+"raus": 2
+}
+},
+{
+"link": "https://www.4kleeblatt.de/men-s-health-gewinnspiel-toniebox-2-mit-bluey-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-30T23:37:12Z",
+"title": "Men's Health Gewinnspiel: Toniebox 2 mit Bluey-Set gewinnen",
+"summary": "Teilnahmeschluss 31.12.2026 · 2 × Bluey-Set mit Toniebox 2 (je über 200 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.menshealth.de/familie-vaterschaft/bluey-abenteuer-fuer-die-toniebox/",
+"terms_url": null,
+"domain": "menshealth.de",
+"page_title": "Bluey-Abenteuer für die Toniebox",
+"prize": "Toniebox 2 mit Bluey-Set – 2 × Bluey-Set mit Toniebox 2 (je über 200 €)",
+"cat": "Familienerlebnisse",
+"value": 200,
+"count": 2,
+"about": null,
+"ort": null,
+"deadline": "2026-12-31",
+"method": null,
+"minAge": 18,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss 31.12.2026 · 2 × Bluey-Set mit Toniebox 2 (je über 200 €)."
+],
+"read": [
+"https://www.4kleeblatt.de/men-s-health-gewinnspiel-toniebox-2-mit-bluey-gewinnen/",
+"https://www.menshealth.de/familie-vaterschaft/bluey-abenteuer-fuer-die-toniebox/"
+],
+"errors": [],
+"checked": "2026-12-30T23:38Z",
+"org_memory": {
+"gesehen": 4,
+"ok": 0,
+"raus": 3
+}
+},
+{
+"link": "https://www.4kleeblatt.de/kinowetter-gewinnspiel-asterix-plueschfiguren-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-30T23:37:12Z",
+"title": "kinowetter Gewinnspiel: Asterix-Plüschfiguren zum neuen Kinofilm gewinnen",
+"summary": "Teilnahmeschluss 31.01.2027 · Set aus 3 Asterix-Plüschfiguren.",
+"also": [],
+"flags": [],
+"topic_drop": "Kino & Filmevents",
+"verdict": "unklar",
+"why": [
+"Kostenfreiheit nicht belegt"
+],
+"warn": [
+"Telefonnummer evtl. Pflicht"
+],
+"schwach": false,
+"org": null,
+"org_url": "https://www.kinowetter.de/gewinnspiele/20230810/gewinne-von-asterix-und-das-koenigreich-nubien-/",
+"terms_url": "https://www.kinowetter.de/gewinnspiele/20230810/gewinne-von-asterix-und-das-koenigreich-nubien-/",
+"domain": "kinowetter.de",
+"page_title": "kinowetter | Das Film- und Serienportal",
+"prize": "Asterix-Plüschfiguren zum neuen Kinofilm – Set aus 3 Asterix-Plüschfiguren",
+"cat": "Kultur & Events",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2027-01-31",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"anrede",
+"vorname",
+"nachname",
+"geburtsdatum",
+"land",
+"email",
+"telefon"
+],
+"pflicht": 8,
+"checkboxen": [
+{
+"text": "Action",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Animation",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Dieses Feld ist ein Pflichtfeld.",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Drama",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Familie",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Fantasy",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Horror",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Komödie",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Mystery",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Romantisch",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Science Fiction",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Thriller",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Teilnahmeberechtigt sind in Deutschland wohnhafte Personen, ausgenommen Mitarbeitende von kinowetter und deren beauftragte Firmen.",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "Ich möchte über weitere Gewinnspiele und News zu neuen Filmen informiert werden.",
+"pflicht": false,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.kinowetter.de/gewinnspiele/20230810/gewinne-von-asterix-und-das-koenigreich-nubien-/send/",
+"aufwand": "hoch"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Sets aus drei Plüschfiguren (Endet am 31.1.)."
+],
+"read": [
+"https://www.4kleeblatt.de/kinowetter-gewinnspiel-asterix-plueschfiguren-gewinnen/",
+"https://www.kinowetter.de/gewinnspiele/20230810/gewinne-von-asterix-und-das-koenigreich-nubien-/"
+],
+"errors": [],
+"checked": "2026-12-30T23:39Z",
+"org_memory": {
+"gesehen": 1,
+"ok": 0,
+"raus": 0
+}
+},
+{
+"link": "https://www.4kleeblatt.de/moviebreak-gewinnspiel-lego-rapunzels-schloss-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-30T23:37:12Z",
+"title": "Moviebreak Gewinnspiel: LEGO Rapunzels Schloss oder Marvel-Figuren gewinnen",
+"summary": "Teilnahmeschluss 02.01.2027 · 3 Fanpakete von LEGO, Mattel, Hasbro und Funko.",
+"also": [],
+"flags": [],
+"topic_drop": "Spielzeug, LEGO & Fanpakete",
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.moviebreak.de/gewinnspiele/grosses-weihnachtsgewinnspiel-gewinnt-fantastische-geschenke-von-disney-pixar-und-marvel",
+"terms_url": null,
+"domain": "moviebreak.de",
+"page_title": "Großes Weihnachtsgewinnspiel: Gewinnt fantastische | Moviebreak.de",
+"prize": "LEGO Rapunzels Schloss oder Marvel-Figuren – 3 Fanpakete von LEGO, Mattel, Hasbro und Funko",
+"cat": "Familienerlebnisse",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2027-01-02",
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Das Gewinnspiel läuft bis einschließlich 02.01.2027 ."
+],
+"read": [
+"https://www.4kleeblatt.de/moviebreak-gewinnspiel-lego-rapunzels-schloss-gewinnen/",
+"https://www.moviebreak.de/gewinnspiele/grosses-weihnachtsgewinnspiel-gewinnt-fantastische-geschenke-von-disney-pixar-und-marvel"
+],
+"errors": [],
+"checked": "2026-12-30T23:38Z",
+"org_memory": {
+"gesehen": 28,
+"ok": 0,
+"raus": 25
+}
+},
+{
+"link": "https://www.4kleeblatt.de/lifeline-gewinnspiel-wonka-paket-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-30T23:37:12Z",
+"title": "Lifeline Gewinnspiel: Wonka-Produktpaket mit Popcornmaschine gewinnen",
+"summary": "Teilnahmeschluss 10.01.2027 · 2 × Wonka-Paket (Gesamtwert 300 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.funke.fun/gewinnspiele/lifeline/detail-11",
+"terms_url": null,
+"domain": "funke.fun",
+"page_title": "Eine neue Ära von Wonka: Entdecke sechs fantasievolle Süßwarenkreationen und gewinne! | Lifeline",
+"prize": "Wonka-Produktpaket mit Popcornmaschine – 2 × Wonka-Paket (Gesamtwert 300 €)",
+"cat": "Familienerlebnisse",
+"value": null,
+"count": 2,
+"about": null,
+"ort": null,
+"deadline": "2027-01-10",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 10.01.2027, 23:59 Uhr ."
+],
+"read": [
+"https://www.4kleeblatt.de/lifeline-gewinnspiel-wonka-paket-gewinnen/",
+"https://www.funke.fun/gewinnspiele/lifeline/detail-11"
+],
+"errors": [],
+"checked": "2026-12-30T23:38Z",
+"org_memory": {
+"gesehen": 134,
+"ok": 52,
+"raus": 7
+}
+},
+{
+"link": "https://www.4kleeblatt.de/9monate-de-gewinnspiel-wonka-filmabend-paket-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-30T23:37:12Z",
+"title": "9monate.de Gewinnspiel: Wonka-Paket mit Popcornmaschine und Netflix-Gutschein gewinnen",
+"summary": "Teilnahmeschluss 10.01.2027 · 2 × Wonka-Paket (Gesamtwert 300 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.funke.fun/gewinnspiele/9monate/detail-11",
+"terms_url": null,
+"domain": "funke.fun",
+"page_title": "Eine neue Ära von Wonka: Entdecke sechs fantasievolle Süßwarenkreationen und gewinne! | 9monate",
+"prize": "Wonka-Paket mit Popcornmaschine und Netflix-Gutschein – 2 × Wonka-Paket (Gesamtwert 300 €)",
+"cat": "Einkaufsgutscheine",
+"value": null,
+"count": 2,
+"about": null,
+"ort": null,
+"deadline": "2027-01-10",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Jetzt gewinnen Teilnahmebedingungen Teilnahmeschluss: 10.01.2027, 23:59 Uhr ."
+],
+"read": [
+"https://www.4kleeblatt.de/9monate-de-gewinnspiel-wonka-filmabend-paket-gewinnen/",
+"https://www.funke.fun/gewinnspiele/9monate/detail-11"
+],
+"errors": [],
+"checked": "2026-12-30T23:38Z",
+"org_memory": {
+"gesehen": 134,
+"ok": 52,
+"raus": 7
+}
+},
+{
+"link": "https://www.4kleeblatt.de/genussmaenner-de-gewinnspiel-gereiften-balsamico-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-30T23:37:12Z",
+"title": "genussmaenner.de Gewinnspiel: Sieben Jahre gereiften Balsamico von Delidia gewinnen",
+"summary": "Teilnahmeschluss 08.01.2027 · 1 × Balsamico Deliziosissimo, 100 ml (34 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://genussmaenner.de/aid=93107.phtml",
+"terms_url": null,
+"domain": "genussmaenner.de",
+"page_title": "Balsamico Deliziosissimo - 7 Jahre gereift | Gewinnspiele | genussmaenner.de",
+"prize": "Sieben Jahre gereiften Balsamico von Delidia – 1 × Balsamico Deliziosissimo, 100 ml (34 €)",
+"cat": "Kulinarik & Restaurants",
+"value": 34,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-01-08",
+"method": null,
+"minAge": 18,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Die Verlosung endet am 8.1.2027, die Auslosung des Gewinners erfolgt am Folgetag."
+],
+"read": [
+"https://www.4kleeblatt.de/genussmaenner-de-gewinnspiel-gereiften-balsamico-gewinnen/",
+"https://genussmaenner.de/aid=93107.phtml"
+],
+"errors": [],
+"checked": "2026-12-30T23:38Z",
+"org_memory": {
+"gesehen": 10,
+"ok": 5,
+"raus": 1
+}
+},
+{
+"link": "https://www.4kleeblatt.de/eat-smarter-gewinnspiel-fermentier-set-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-30T23:37:12Z",
+"title": "EAT SMARTER Gewinnspiel: Eines von fünf GEFU-Fermentier-Sets gewinnen",
+"summary": "Teilnahmeschluss 31.01.2027 · 5 × GEFU NATIVO Fermentier-Set (zusammen ca. 250 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://eatsmarter.de/gewinnspiele/keep-calm-and-kimchi-on-der-supertrend-fermentieren",
+"terms_url": null,
+"domain": "eatsmarter.de",
+"page_title": "Keep calm and kimchi on: der Supertrend Fermentieren | EAT SMARTER",
+"prize": "Eines von fünf GEFU-Fermentier-Sets – 5 × GEFU NATIVO Fermentier-Set (zusammen ca. 250 €)",
+"cat": "Familienerlebnisse",
+"value": 250,
+"count": 5,
+"about": null,
+"ort": null,
+"deadline": "2027-01-31",
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"nachricht"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://eatsmarter.de/suche/rezepte",
+"form_id": "eatsmarter-search-search-form",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss 31.01.2027 · 5 × GEFU NATIVO Fermentier-Set (zusammen ca."
+],
+"read": [
+"https://www.4kleeblatt.de/eat-smarter-gewinnspiel-fermentier-set-gewinnen/",
+"https://eatsmarter.de/gewinnspiele/keep-calm-and-kimchi-on-der-supertrend-fermentieren"
+],
+"errors": [],
+"checked": "2026-12-30T23:39Z",
+"org_memory": {
+"gesehen": 11,
+"ok": 6,
+"raus": 0
+}
+},
+{
+"link": "https://www.4kleeblatt.de/eat-smarter-gewinnspiel-weinpaket-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-30T23:37:12Z",
+"title": "EAT SMARTER Gewinnspiel: Eines von 13 deutschen Weinpaketen gewinnen",
+"summary": "Teilnahmeschluss 31.01.2027 · 13 × Weinpaket.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://eatsmarter.de/gewinnspiele/comfort-food-mit-wow-faktor-unsere-liebsten-winterrezepte",
+"terms_url": null,
+"domain": "eatsmarter.de",
+"page_title": "Comfort Food mit Wow-Faktor: Unsere liebsten Winterrezepte | EAT SMARTER",
+"prize": "Eines von 13 deutschen Weinpaketen – 13 × Weinpaket",
+"cat": "Kulinarik & Restaurants",
+"value": null,
+"count": 13,
+"about": null,
+"ort": null,
+"deadline": "2027-01-31",
+"method": null,
+"minAge": 18,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"nachricht"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://eatsmarter.de/suche/rezepte",
+"form_id": "eatsmarter-search-search-form",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss 31.01.2027 · 13 × Weinpaket."
+],
+"read": [
+"https://www.4kleeblatt.de/eat-smarter-gewinnspiel-weinpaket-gewinnen/",
+"https://eatsmarter.de/gewinnspiele/comfort-food-mit-wow-faktor-unsere-liebsten-winterrezepte"
+],
+"errors": [],
+"checked": "2026-12-30T23:39Z",
+"org_memory": {
+"gesehen": 11,
+"ok": 6,
+"raus": 0
+}
+},
+{
+"link": "https://www.4kleeblatt.de/eat-smarter-gewinnspiel-bosch-kuechenmaschine-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-30T23:37:12Z",
+"title": "EAT SMARTER Gewinnspiel: Bosch-Küchenmaschine MUM 5 gewinnen",
+"summary": "Teilnahmeschluss 28.02.2027 · 1 × Bosch MUM 5 (ca. 360 €) mit Produktpaket.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://eatsmarter.de/gewinnspiele/kleine-routinen-statt-grosser-vorsaetze-mit-deli-reform-omega-3-daily-bewusst-ins-neue",
+"terms_url": null,
+"domain": "eatsmarter.de",
+"page_title": "Kleine Routinen statt großer Vorsätze: Mit Deli Reform Omega-3 Daily bewusst ins neue Jahr starten | EAT SMARTER",
+"prize": "Bosch-Küchenmaschine MUM 5 – 1 × Bosch MUM 5 (ca. 360 €) mit Produktpaket",
+"cat": "Kulinarik & Restaurants",
+"value": 360,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-02-28",
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"nachricht"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://eatsmarter.de/suche/rezepte",
+"form_id": "eatsmarter-search-search-form",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss 28.02.2027 · 1 × Bosch MUM 5 (ca."
+],
+"read": [
+"https://www.4kleeblatt.de/eat-smarter-gewinnspiel-bosch-kuechenmaschine-gewinnen/",
+"https://eatsmarter.de/gewinnspiele/kleine-routinen-statt-grosser-vorsaetze-mit-deli-reform-omega-3-daily-bewusst-ins-neue"
+],
+"errors": [],
+"checked": "2026-12-30T23:39Z",
+"org_memory": {
+"gesehen": 11,
+"ok": 6,
+"raus": 0
+}
+},
+{
+"link": "https://www.4kleeblatt.de/eat-smarter-gewinnspiel-mutti-tellerset-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2026-12-30T23:37:12Z",
+"title": "EAT SMARTER Gewinnspiel: MUTTI-Tellerset im Wert von 310 Euro gewinnen",
+"summary": "Teilnahmeschluss 28.02.2027 · 1 × MUTTI-Tellerset (310 €), 3 × Produktpaket mit Jahresabo.",
+"also": [],
+"flags": [],
+"topic_drop": "Romane, Krimis & Sachbücher",
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://eatsmarter.de/gewinnspiele/tomate-ist-nicht-gleich-tomate-der-produkt-check",
+"terms_url": null,
+"domain": "eatsmarter.de",
+"page_title": "Tomate ist nicht gleich Tomate: Der Produkt-Check | EAT SMARTER",
+"prize": "MUTTI-Tellerset im Wert von 310 Euro – 1 × MUTTI-Tellerset (310 €), 3 × Produktpaket mit Jahresabo",
+"cat": "Familienerlebnisse",
+"value": 310,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-02-28",
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"nachricht"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://eatsmarter.de/suche/rezepte",
+"form_id": "eatsmarter-search-search-form",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss 28.02.2027 · 1 × MUTTI-Tellerset (310 €), 3 × Produktpaket mit Jahresabo."
+],
+"read": [
+"https://www.4kleeblatt.de/eat-smarter-gewinnspiel-mutti-tellerset-gewinnen/",
+"https://eatsmarter.de/gewinnspiele/tomate-ist-nicht-gleich-tomate-der-produkt-check"
+],
+"errors": [],
+"checked": "2026-12-30T23:39Z",
+"org_memory": {
+"gesehen": 11,
+"ok": 6,
+"raus": 0
+}
+},
 {
 "link": "https://www.kostenlos.de/guinness-gewinnspiel",
 "source": "kostenlos.de",
@@ -745,7 +2305,7 @@
 "errors": [],
 "checked": "2026-12-30T13:06Z",
 "org_memory": {
-"gesehen": 27,
+"gesehen": 28,
 "ok": 0,
 "raus": 25
 }
@@ -2046,7 +3606,7 @@
 "errors": [],
 "checked": "2026-12-30T06:23Z",
 "org_memory": {
-"gesehen": 18,
+"gesehen": 19,
 "ok": 2,
 "raus": 5
 }
@@ -5015,7 +6575,7 @@
 "errors": [],
 "checked": "2026-12-29T17:16Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 36,
 "ok": 18,
 "raus": 0
 }
@@ -5225,7 +6785,7 @@
 "errors": [],
 "checked": "2026-12-29T13:53Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -5409,7 +6969,7 @@
 "errors": [],
 "checked": "2026-12-29T13:53Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -6187,7 +7747,7 @@
 "errors": [],
 "checked": "2026-12-28T22:26Z",
 "org_memory": {
-"gesehen": 18,
+"gesehen": 19,
 "ok": 2,
 "raus": 5
 }
@@ -6263,7 +7823,7 @@
 "errors": [],
 "checked": "2026-12-28T22:26Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 36,
 "ok": 18,
 "raus": 0
 }
@@ -6425,7 +7985,7 @@
 "errors": [],
 "checked": "2026-12-28T22:26Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -7101,7 +8661,7 @@
 "errors": [],
 "checked": "2026-12-28T11:27Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -8805,7 +10365,7 @@
 "errors": [],
 "checked": "2026-12-27T19:47Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -9216,7 +10776,7 @@
 "errors": [],
 "checked": "2026-12-27T19:46Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -9300,7 +10860,7 @@
 "errors": [],
 "checked": "2026-12-27T19:46Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -9383,7 +10943,7 @@
 "errors": [],
 "checked": "2026-12-27T19:46Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -9466,7 +11026,7 @@
 "errors": [],
 "checked": "2026-12-27T19:46Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -9552,7 +11112,7 @@
 "errors": [],
 "checked": "2026-12-27T19:47Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -9636,7 +11196,7 @@
 "errors": [],
 "checked": "2026-12-27T19:46Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -9835,7 +11395,7 @@
 "errors": [],
 "checked": "2026-12-27T13:15Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 36,
 "ok": 18,
 "raus": 0
 }
@@ -9911,7 +11471,7 @@
 "errors": [],
 "checked": "2026-12-27T13:15Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 36,
 "ok": 18,
 "raus": 0
 }
@@ -9987,7 +11547,7 @@
 "errors": [],
 "checked": "2026-12-27T13:15Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 36,
 "ok": 18,
 "raus": 0
 }
@@ -10073,7 +11633,7 @@
 "errors": [],
 "checked": "2026-12-27T12:00Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -10157,7 +11717,7 @@
 "errors": [],
 "checked": "2026-12-27T12:00Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -10241,7 +11801,7 @@
 "errors": [],
 "checked": "2026-12-27T12:00Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -10317,7 +11877,7 @@
 "errors": [],
 "checked": "2026-12-27T12:00Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 36,
 "ok": 18,
 "raus": 0
 }
@@ -10469,7 +12029,7 @@
 "errors": [],
 "checked": "2026-12-27T12:00Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 36,
 "ok": 18,
 "raus": 0
 }
@@ -10707,7 +12267,7 @@
 "errors": [],
 "checked": "2026-12-27T05:43Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -10856,7 +12416,7 @@
 "errors": [],
 "checked": "2026-12-27T05:43Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -11719,7 +13279,7 @@
 "errors": [],
 "checked": "2026-12-26T21:48Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 10,
 "ok": 5,
 "raus": 1
 }
@@ -12078,7 +13638,7 @@
 "errors": [],
 "checked": "2026-12-26T17:41Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -12245,7 +13805,7 @@
 "errors": [],
 "checked": "2026-12-26T17:41Z",
 "org_memory": {
-"gesehen": 27,
+"gesehen": 28,
 "ok": 0,
 "raus": 25
 }
@@ -13240,7 +14800,7 @@
 "errors": [],
 "checked": "2026-12-25T18:43Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 36,
 "ok": 18,
 "raus": 0
 }
@@ -13316,7 +14876,7 @@
 "errors": [],
 "checked": "2026-12-25T18:43Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 36,
 "ok": 18,
 "raus": 0
 }
@@ -13659,7 +15219,7 @@
 "errors": [],
 "checked": "2026-12-25T18:43Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -13738,7 +15298,7 @@
 "errors": [],
 "checked": "2026-12-25T18:43Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 36,
 "ok": 18,
 "raus": 0
 }
@@ -13954,7 +15514,7 @@
 "errors": [],
 "checked": "2026-12-25T12:33Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -14610,7 +16170,7 @@
 "errors": [],
 "checked": "2026-12-25T10:28Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -19370,7 +20930,7 @@
 "errors": [],
 "checked": "2026-12-25T01:19Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -19446,7 +21006,7 @@
 "errors": [],
 "checked": "2026-12-25T01:19Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 36,
 "ok": 18,
 "raus": 0
 }
@@ -19522,7 +21082,7 @@
 "errors": [],
 "checked": "2026-12-25T01:19Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 36,
 "ok": 18,
 "raus": 0
 }
@@ -19585,7 +21145,7 @@
 "errors": [],
 "checked": "2026-12-25T01:19Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 10,
 "ok": 5,
 "raus": 1
 }
@@ -19875,7 +21435,7 @@
 "errors": [],
 "checked": "2026-12-24T18:45Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 36,
 "ok": 18,
 "raus": 0
 }
@@ -21060,7 +22620,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -21143,7 +22703,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -21226,7 +22786,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -21309,7 +22869,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -21393,7 +22953,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -21476,7 +23036,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -21559,7 +23119,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -21642,7 +23202,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -21725,7 +23285,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -21808,7 +23368,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -21891,7 +23451,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -21974,7 +23534,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -22057,7 +23617,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -22140,7 +23700,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -22223,7 +23783,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -22306,7 +23866,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -23690,7 +25250,7 @@
 "errors": [],
 "checked": "2026-12-24T09:58Z",
 "org_memory": {
-"gesehen": 18,
+"gesehen": 19,
 "ok": 2,
 "raus": 5
 }
@@ -23852,7 +25412,7 @@
 "errors": [],
 "checked": "2026-12-24T09:58Z",
 "org_memory": {
-"gesehen": 27,
+"gesehen": 28,
 "ok": 0,
 "raus": 25
 }
@@ -24371,7 +25931,7 @@
 "errors": [],
 "checked": "2026-12-24T09:58Z",
 "org_memory": {
-"gesehen": 27,
+"gesehen": 28,
 "ok": 0,
 "raus": 25
 }
@@ -24450,7 +26010,7 @@
 "errors": [],
 "checked": "2026-12-24T09:58Z",
 "org_memory": {
-"gesehen": 27,
+"gesehen": 28,
 "ok": 0,
 "raus": 25
 }
@@ -24529,7 +26089,7 @@
 "errors": [],
 "checked": "2026-12-24T09:58Z",
 "org_memory": {
-"gesehen": 27,
+"gesehen": 28,
 "ok": 0,
 "raus": 25
 }
@@ -24608,7 +26168,7 @@
 "errors": [],
 "checked": "2026-12-24T09:58Z",
 "org_memory": {
-"gesehen": 27,
+"gesehen": 28,
 "ok": 0,
 "raus": 25
 }
@@ -24687,7 +26247,7 @@
 "errors": [],
 "checked": "2026-12-24T09:58Z",
 "org_memory": {
-"gesehen": 27,
+"gesehen": 28,
 "ok": 0,
 "raus": 25
 }
@@ -24766,7 +26326,7 @@
 "errors": [],
 "checked": "2026-12-24T09:58Z",
 "org_memory": {
-"gesehen": 27,
+"gesehen": 28,
 "ok": 0,
 "raus": 25
 }
@@ -24845,7 +26405,7 @@
 "errors": [],
 "checked": "2026-12-24T09:59Z",
 "org_memory": {
-"gesehen": 27,
+"gesehen": 28,
 "ok": 0,
 "raus": 25
 }
@@ -24924,7 +26484,7 @@
 "errors": [],
 "checked": "2026-12-24T09:59Z",
 "org_memory": {
-"gesehen": 27,
+"gesehen": 28,
 "ok": 0,
 "raus": 25
 }
@@ -25003,7 +26563,7 @@
 "errors": [],
 "checked": "2026-12-24T09:59Z",
 "org_memory": {
-"gesehen": 27,
+"gesehen": 28,
 "ok": 0,
 "raus": 25
 }
@@ -25581,7 +27141,7 @@
 "errors": [],
 "checked": "2026-12-24T10:35Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 36,
 "ok": 18,
 "raus": 0
 }
@@ -27206,7 +28766,7 @@
 "errors": [],
 "checked": "2026-12-23T20:41Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -27628,7 +29188,7 @@
 "errors": [],
 "checked": "2026-12-23T20:41Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -27711,7 +29271,7 @@
 "errors": [],
 "checked": "2026-12-23T20:41Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -27794,7 +29354,7 @@
 "errors": [],
 "checked": "2026-12-23T20:41Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -27878,7 +29438,7 @@
 "errors": [],
 "checked": "2026-12-23T20:41Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -27961,7 +29521,7 @@
 "errors": [],
 "checked": "2026-12-23T20:41Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -28045,7 +29605,7 @@
 "errors": [],
 "checked": "2026-12-23T20:41Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -28257,7 +29817,7 @@
 "errors": [],
 "checked": "2026-12-24T10:35Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 36,
 "ok": 18,
 "raus": 0
 }
@@ -28668,7 +30228,7 @@
 "errors": [],
 "checked": "2026-12-24T10:35Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 36,
 "ok": 18,
 "raus": 0
 }
@@ -29288,7 +30848,7 @@
 "errors": [],
 "checked": "2026-12-23T06:00Z",
 "org_memory": {
-"gesehen": 27,
+"gesehen": 28,
 "ok": 0,
 "raus": 25
 }
@@ -29387,7 +30947,7 @@
 "errors": [],
 "checked": "2026-12-23T06:00Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -29474,7 +31034,7 @@
 "errors": [],
 "checked": "2026-12-23T06:00Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -29557,7 +31117,7 @@
 "errors": [],
 "checked": "2026-12-23T06:00Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -29636,7 +31196,7 @@
 "errors": [],
 "checked": "2026-12-23T06:00Z",
 "org_memory": {
-"gesehen": 27,
+"gesehen": 28,
 "ok": 0,
 "raus": 25
 }
@@ -29718,7 +31278,7 @@
 "errors": [],
 "checked": "2026-12-23T06:00Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -30393,7 +31953,7 @@
 "errors": [],
 "checked": "2026-12-23T06:00Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -30721,7 +32281,7 @@
 "errors": [],
 "checked": "2026-12-23T06:00Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -31526,7 +33086,7 @@
 "errors": [],
 "checked": "2026-12-24T10:35Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 36,
 "ok": 18,
 "raus": 0
 }
@@ -32800,7 +34360,7 @@
 "errors": [],
 "checked": "2026-12-22T23:04Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -33223,7 +34783,7 @@
 "errors": [],
 "checked": "2026-12-22T12:56Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -33544,7 +35104,7 @@
 "errors": [],
 "checked": "2026-12-22T12:56Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -34475,7 +36035,7 @@
 "errors": [],
 "checked": "2026-12-21T15:14Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -35622,7 +37182,7 @@
 "errors": [],
 "checked": "2026-12-21T05:38Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -36402,7 +37962,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -36807,7 +38367,7 @@
 "errors": [],
 "checked": "2026-12-22T06:43Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -36889,7 +38449,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -36971,7 +38531,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -37053,7 +38613,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -37135,7 +38695,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -37217,7 +38777,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -37301,7 +38861,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -37383,7 +38943,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -37465,7 +39025,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -37547,7 +39107,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -37629,7 +39189,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -37713,7 +39273,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -37798,7 +39358,7 @@
 "errors": [],
 "checked": "2026-12-21T05:40Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -37880,7 +39440,7 @@
 "errors": [],
 "checked": "2026-12-21T05:40Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -37962,7 +39522,7 @@
 "errors": [],
 "checked": "2026-12-21T05:40Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -38303,7 +39863,7 @@
 "errors": [],
 "checked": "2026-12-24T10:36Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 36,
 "ok": 18,
 "raus": 0
 }
@@ -38746,7 +40306,7 @@
 "errors": [],
 "checked": "2026-12-24T10:36Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 36,
 "ok": 18,
 "raus": 0
 }
@@ -39686,7 +41246,9 @@
 "first_seen": "2026-12-21T05:36:23Z",
 "title": "TV Movie: Krombacher Jahresvorrat",
 "summary": "",
-"also": [],
+"also": [
+"https://www.4kleeblatt.de/tv-movie-gewinnspiel-krombacher-jahresvorrat-gewinnen/"
+],
 "flags": [],
 "topic_drop": null,
 "verdict": "ok",
@@ -39750,7 +41312,7 @@
 "errors": [],
 "checked": "2026-12-24T10:36Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 36,
 "ok": 18,
 "raus": 0
 }
@@ -40464,7 +42026,9 @@
 "first_seen": "2026-12-21T05:36:23Z",
 "title": "TV Movie: HONOR Watch 6 Pro",
 "summary": "",
-"also": [],
+"also": [
+"https://www.4kleeblatt.de/tv-movie-gewinnspiel-honor-smartwatch-gewinnen/"
+],
 "flags": [],
 "topic_drop": null,
 "verdict": "ok",
@@ -40528,7 +42092,7 @@
 "errors": [],
 "checked": "2026-12-24T10:37Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 36,
 "ok": 18,
 "raus": 0
 }
@@ -41219,7 +42783,7 @@
 "errors": [],
 "checked": "2026-12-24T10:37Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 36,
 "ok": 18,
 "raus": 0
 }
@@ -41680,7 +43244,8 @@
 "title": "TV Movie: Nintendo Switch 2 + Zelda",
 "summary": "",
 "also": [
-"https://www.4kleeblatt.de/tv-digital-gewinnspiel-nintendo-switch-2-mit-zelda-gewinnen/"
+"https://www.4kleeblatt.de/tv-digital-gewinnspiel-nintendo-switch-2-mit-zelda-gewinnen/",
+"https://www.4kleeblatt.de/tv-movie-gewinnspiel-nintendo-switch-2-gewinnen/"
 ],
 "flags": [],
 "topic_drop": null,
@@ -41745,7 +43310,7 @@
 "errors": [],
 "checked": "2026-12-24T10:37Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 36,
 "ok": 18,
 "raus": 0
 }
@@ -41981,7 +43546,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -42065,7 +43630,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -42149,7 +43714,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -42233,7 +43798,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -42317,7 +43882,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -42403,7 +43968,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -42487,7 +44052,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -42571,7 +44136,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -42655,7 +44220,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -42739,7 +44304,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -42823,7 +44388,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -42909,7 +44474,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -42993,7 +44558,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -43077,7 +44642,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -44192,7 +45757,7 @@
 "errors": [],
 "checked": "2026-12-20T21:35Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -44315,7 +45880,7 @@
 "errors": [],
 "checked": "2026-12-20T17:21Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 10,
 "ok": 5,
 "raus": 1
 }
@@ -44683,7 +46248,7 @@
 "errors": [],
 "checked": "2026-12-20T17:21Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -45427,7 +46992,7 @@
 "errors": [],
 "checked": "2026-12-20T11:06Z",
 "org_memory": {
-"gesehen": 27,
+"gesehen": 28,
 "ok": 0,
 "raus": 25
 }
@@ -45801,7 +47366,7 @@
 "errors": [],
 "checked": "2026-12-20T11:07Z",
 "org_memory": {
-"gesehen": 27,
+"gesehen": 28,
 "ok": 0,
 "raus": 25
 }
@@ -45880,7 +47445,7 @@
 "errors": [],
 "checked": "2026-12-20T11:07Z",
 "org_memory": {
-"gesehen": 27,
+"gesehen": 28,
 "ok": 0,
 "raus": 25
 }
@@ -45959,7 +47524,7 @@
 "errors": [],
 "checked": "2026-12-20T11:07Z",
 "org_memory": {
-"gesehen": 27,
+"gesehen": 28,
 "ok": 0,
 "raus": 25
 }
@@ -46038,7 +47603,7 @@
 "errors": [],
 "checked": "2026-12-20T11:07Z",
 "org_memory": {
-"gesehen": 27,
+"gesehen": 28,
 "ok": 0,
 "raus": 25
 }
@@ -47009,7 +48574,7 @@
 "errors": [],
 "checked": "2026-12-20T11:07Z",
 "org_memory": {
-"gesehen": 7,
+"gesehen": 11,
 "ok": 6,
 "raus": 0
 }
@@ -47266,7 +48831,7 @@
 "errors": [],
 "checked": "2026-12-20T11:07Z",
 "org_memory": {
-"gesehen": 7,
+"gesehen": 11,
 "ok": 6,
 "raus": 0
 }
@@ -48898,7 +50463,7 @@
 "errors": [],
 "checked": "2026-12-19T19:07Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -49942,7 +51507,7 @@
 "errors": [],
 "checked": "2026-12-19T09:13Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -54072,7 +55637,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 36,
 "ok": 18,
 "raus": 0
 }
@@ -54146,7 +55711,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 36,
 "ok": 18,
 "raus": 0
 }
@@ -55934,7 +57499,7 @@
 "count": null,
 "about": null,
 "ort": null,
-"deadline": null,
+"deadline": "2027-01-31",
 "method": "webformular",
 "minAge": 18,
 "de": "ja",
@@ -56027,7 +57592,8 @@
 "lokal": false,
 "link_hinweis": null,
 "belege": [
-"social (Bedingungen): Sämtliche Fragen, Kommentare oder Beschwerden zur Aktion sind nicht an Facebook oder Instagram zu richten, sondern an uns unter werbung@thienemann.de."
+"social (Bedingungen): Sämtliche Fragen, Kommentare oder Beschwerden zur Aktion sind nicht an Facebook oder Instagram zu richten, sondern an uns unter werbung@thienemann.de.",
+"Frist: Teilnahmezeitraum: 01 September 2026 bis 31. Januar 2027."
 ],
 "read": [
 "https://www.thienemann.de/gewinnspiele/juli-im-land-der-zeitgeister",
@@ -56199,7 +57765,7 @@
 "errors": [],
 "checked": "2026-12-19T00:30Z",
 "org_memory": {
-"gesehen": 7,
+"gesehen": 11,
 "ok": 6,
 "raus": 0
 }
@@ -61856,7 +63422,7 @@
 "errors": [],
 "checked": "2026-12-18T19:49Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 10,
 "ok": 5,
 "raus": 1
 }
@@ -64830,7 +66396,7 @@
 "errors": [],
 "checked": "2026-12-18T19:52Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -64913,7 +66479,7 @@
 "errors": [],
 "checked": "2026-12-18T19:52Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -66359,7 +67925,7 @@
 "link_hinweis": null,
 "belege": [
 "news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
-"effort (Aktionsseite): Bewertung schreiben.",
+"effort (Bedingungen): Bewertung schreiben.",
 "Frist: Mitmachen bis 31.12.2026."
 ],
 "read": [
@@ -68080,33 +69646,7 @@
 "mehrfach": null,
 "freq": "einmalig",
 "freq_satz": "Preis Bootsführerschein-Ausbildungspaket SBF See & Binnen von Bootsschule1 (Sports Illustrated) Teilnahme aus Deutschland ja · Österreich ja · Schweiz ja So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nöt…",
-"formular": {
-"felder": [
-"anrede",
-"vorname",
-"nachname",
-"ort",
-"land",
-"email"
-],
-"pflicht": 6,
-"checkboxen": [
-{
-"text": "Ihre Einwilligung ist jederzeit mit Wirkung für die Zukunft widerruflich per E-Mail an",
-"pflicht": true,
-"werbung": true
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://www.sportsillustrated.de/antibot",
-"form_id": "webform-submission-2612-weihnachten-gewinnspiel-boo-node-38289-add-form",
-"aufwand": "mittel"
-},
+"formular": null,
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -68734,7 +70274,7 @@
 "count": null,
 "about": null,
 "ort": "Alltag",
-"deadline": null,
+"deadline": "2027-01-11",
 "method": "telefon",
 "minAge": null,
 "de": "ja",
@@ -68770,7 +70310,8 @@
 "lokal": false,
 "link_hinweis": null,
 "belege": [
-"phone_call (Bedingungen): Teilnahme per Telefon ."
+"phone_call (Bedingungen): Teilnahme per Telefon .",
+"Frist: Das Gewinnspiel endet am 11. Januar 2027 um 9 Uhr."
 ],
 "read": [
 "https://www.ksta.de/gewinnspiele/gewinnspiel-ehrlich-brothers-koeln-wonderworld-2-1435041",
@@ -68812,7 +70353,7 @@
 "count": 2,
 "about": null,
 "ort": null,
-"deadline": null,
+"deadline": "2027-01-04",
 "method": "telefon",
 "minAge": null,
 "de": "ja",
@@ -68848,7 +70389,8 @@
 "lokal": false,
 "link_hinweis": null,
 "belege": [
-"phone_call (Bedingungen): Teilnahme per Telefon ."
+"phone_call (Bedingungen): Teilnahme per Telefon .",
+"Frist: Das Gewinnspiel endet am 04. Januar 2027 um 9 Uhr."
 ],
 "read": [
 "https://www.ksta.de/gewinnspiele/lachende-paenzarena-2027-1439561",
@@ -68995,7 +70537,7 @@
 "errors": [],
 "checked": "2026-12-18T19:55Z",
 "org_memory": {
-"gesehen": 3,
+"gesehen": 4,
 "ok": 0,
 "raus": 3
 }
@@ -69855,7 +71397,7 @@
 "errors": [],
 "checked": "2026-12-18T12:43Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -70271,7 +71813,7 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -70346,7 +71888,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 36,
 "ok": 18,
 "raus": 0
 }
@@ -70483,7 +72025,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 36,
 "ok": 18,
 "raus": 0
 }
@@ -70721,7 +72263,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 36,
 "ok": 18,
 "raus": 0
 }
@@ -70952,7 +72494,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 36,
 "ok": 18,
 "raus": 0
 }
@@ -71027,7 +72569,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 36,
 "ok": 18,
 "raus": 0
 }
@@ -71102,7 +72644,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 36,
 "ok": 18,
 "raus": 0
 }
@@ -71548,7 +73090,7 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 7,
+"gesehen": 11,
 "ok": 6,
 "raus": 0
 }
@@ -71735,7 +73277,7 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -72225,7 +73767,7 @@
 "errors": [],
 "checked": "2026-12-18T12:45Z",
 "org_memory": {
-"gesehen": 27,
+"gesehen": 28,
 "ok": 0,
 "raus": 25
 }
@@ -74617,7 +76159,7 @@
 "errors": [],
 "checked": "2026-12-18T12:47Z",
 "org_memory": {
-"gesehen": 3,
+"gesehen": 4,
 "ok": 0,
 "raus": 3
 }
@@ -76927,7 +78469,7 @@
 "errors": [],
 "checked": "2026-12-18T12:48Z",
 "org_memory": {
-"gesehen": 3,
+"gesehen": 7,
 "ok": 1,
 "raus": 2
 }
@@ -80045,7 +81587,7 @@
 "errors": [],
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -88522,7 +90064,7 @@
 "errors": [],
 "checked": "2026-12-18T05:24Z",
 "org_memory": {
-"gesehen": 7,
+"gesehen": 11,
 "ok": 6,
 "raus": 0
 }
@@ -89414,7 +90956,7 @@
 "errors": [],
 "checked": "2026-12-18T05:25Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -90801,7 +92343,7 @@
 "errors": [],
 "checked": "2026-12-18T05:26Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -91397,7 +92939,7 @@
 "errors": [],
 "checked": "2026-12-18T05:26Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -91833,7 +93375,7 @@
 "errors": [],
 "checked": "2026-12-18T05:26Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 10,
 "ok": 5,
 "raus": 1
 }
@@ -92097,7 +93639,7 @@
 "errors": [],
 "checked": "2026-12-18T05:26Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -92179,7 +93721,7 @@
 "errors": [],
 "checked": "2026-12-18T05:26Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -92878,7 +94420,7 @@
 "errors": [],
 "checked": "2026-12-18T05:27Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -93562,7 +95104,7 @@
 "errors": [],
 "checked": "2026-12-17T22:06Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -95959,7 +97501,7 @@
 "errors": [],
 "checked": "2026-12-17T22:07Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -101453,7 +102995,7 @@
 "errors": [],
 "checked": "2026-12-17T22:13Z",
 "org_memory": {
-"gesehen": 3,
+"gesehen": 4,
 "ok": 0,
 "raus": 3
 }
@@ -101690,7 +103232,7 @@
 "errors": [],
 "checked": "2026-12-17T22:13Z",
 "org_memory": {
-"gesehen": 27,
+"gesehen": 28,
 "ok": 0,
 "raus": 25
 }
@@ -106766,7 +108308,7 @@
 "errors": [],
 "checked": "2026-12-17T17:57Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -108296,9 +109838,9 @@
 "errors": [],
 "checked": "2026-12-17T17:58Z",
 "org_memory": {
-"gesehen": 1,
+"gesehen": 2,
 "ok": 0,
-"raus": 1
+"raus": 2
 }
 },
 {
@@ -108657,7 +110199,7 @@
 "errors": [],
 "checked": "2026-12-17T17:59Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 10,
 "ok": 5,
 "raus": 1
 }
@@ -117257,7 +118799,7 @@
 "errors": [],
 "checked": "2026-12-17T09:46Z",
 "org_memory": {
-"gesehen": 27,
+"gesehen": 28,
 "ok": 0,
 "raus": 25
 }
@@ -117334,7 +118876,7 @@
 "errors": [],
 "checked": "2026-12-17T09:46Z",
 "org_memory": {
-"gesehen": 27,
+"gesehen": 28,
 "ok": 0,
 "raus": 25
 }
@@ -117411,7 +118953,7 @@
 "errors": [],
 "checked": "2026-12-17T09:46Z",
 "org_memory": {
-"gesehen": 27,
+"gesehen": 28,
 "ok": 0,
 "raus": 25
 }
@@ -117488,7 +119030,7 @@
 "errors": [],
 "checked": "2026-12-17T09:46Z",
 "org_memory": {
-"gesehen": 27,
+"gesehen": 28,
 "ok": 0,
 "raus": 25
 }
@@ -117565,7 +119107,7 @@
 "errors": [],
 "checked": "2026-12-17T09:46Z",
 "org_memory": {
-"gesehen": 27,
+"gesehen": 28,
 "ok": 0,
 "raus": 25
 }
@@ -117711,7 +119253,7 @@
 "errors": [],
 "checked": "2026-12-18T05:27Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -121734,7 +123276,7 @@
 "errors": [],
 "checked": "2026-12-17T09:50Z",
 "org_memory": {
-"gesehen": 3,
+"gesehen": 7,
 "ok": 1,
 "raus": 2
 }
@@ -127818,7 +129360,7 @@
 "errors": [],
 "checked": "2026-12-17T09:54Z",
 "org_memory": {
-"gesehen": 18,
+"gesehen": 19,
 "ok": 2,
 "raus": 5
 }
@@ -127880,7 +129422,7 @@
 "errors": [],
 "checked": "2026-12-17T09:54Z",
 "org_memory": {
-"gesehen": 18,
+"gesehen": 19,
 "ok": 2,
 "raus": 5
 }
@@ -127942,7 +129484,7 @@
 "errors": [],
 "checked": "2026-12-17T09:54Z",
 "org_memory": {
-"gesehen": 18,
+"gesehen": 19,
 "ok": 2,
 "raus": 5
 }
@@ -128004,7 +129546,7 @@
 "errors": [],
 "checked": "2026-12-17T09:54Z",
 "org_memory": {
-"gesehen": 18,
+"gesehen": 19,
 "ok": 2,
 "raus": 5
 }
@@ -139768,7 +141310,7 @@
 "errors": [],
 "checked": "2026-12-17T01:57Z",
 "org_memory": {
-"gesehen": 18,
+"gesehen": 19,
 "ok": 2,
 "raus": 5
 }
@@ -139828,7 +141370,7 @@
 "errors": [],
 "checked": "2026-12-17T01:57Z",
 "org_memory": {
-"gesehen": 18,
+"gesehen": 19,
 "ok": 2,
 "raus": 5
 }
@@ -139890,7 +141432,7 @@
 "errors": [],
 "checked": "2026-12-17T01:57Z",
 "org_memory": {
-"gesehen": 18,
+"gesehen": 19,
 "ok": 2,
 "raus": 5
 }
@@ -139950,7 +141492,7 @@
 "errors": [],
 "checked": "2026-12-17T01:57Z",
 "org_memory": {
-"gesehen": 18,
+"gesehen": 19,
 "ok": 2,
 "raus": 5
 }
@@ -143382,7 +144924,7 @@
 "errors": [],
 "checked": "2026-12-16T19:30Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -145138,7 +146680,7 @@
 "errors": [],
 "checked": "2026-12-16T19:31Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -160582,7 +162124,7 @@
 "errors": [],
 "checked": "2026-12-16T11:08Z",
 "org_memory": {
-"gesehen": 7,
+"gesehen": 11,
 "ok": 6,
 "raus": 0
 }
@@ -163651,7 +165193,7 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -164207,7 +165749,7 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -164899,7 +166441,7 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 18,
+"gesehen": 19,
 "ok": 2,
 "raus": 5
 }
@@ -164959,7 +166501,7 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 18,
+"gesehen": 19,
 "ok": 2,
 "raus": 5
 }
@@ -165021,7 +166563,7 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 18,
+"gesehen": 19,
 "ok": 2,
 "raus": 5
 }
@@ -165083,7 +166625,7 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 18,
+"gesehen": 19,
 "ok": 2,
 "raus": 5
 }
@@ -165657,7 +167199,7 @@
 "errors": [],
 "checked": "2026-12-16T10:41Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -170426,7 +171968,7 @@
 "errors": [],
 "checked": "2026-12-16T10:45Z",
 "org_memory": {
-"gesehen": 7,
+"gesehen": 11,
 "ok": 6,
 "raus": 0
 }
@@ -176992,7 +178534,7 @@
 "errors": [],
 "checked": "2026-12-16T10:04Z",
 "org_memory": {
-"gesehen": 18,
+"gesehen": 19,
 "ok": 2,
 "raus": 5
 }
@@ -180824,7 +182366,7 @@
 "errors": [],
 "checked": "2026-12-16T10:07Z",
 "org_memory": {
-"gesehen": 27,
+"gesehen": 28,
 "ok": 0,
 "raus": 25
 }
@@ -181867,7 +183409,7 @@
 "errors": [],
 "checked": "2026-12-16T10:08Z",
 "org_memory": {
-"gesehen": 18,
+"gesehen": 19,
 "ok": 2,
 "raus": 5
 }
@@ -185248,7 +186790,7 @@
 "errors": [],
 "checked": "2026-12-16T10:10Z",
 "org_memory": {
-"gesehen": 18,
+"gesehen": 19,
 "ok": 2,
 "raus": 5
 }
@@ -188110,7 +189652,7 @@
 "errors": [],
 "checked": "2026-12-16T08:32Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -188194,7 +189736,7 @@
 "errors": [],
 "checked": "2026-12-16T08:32Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -188280,7 +189822,7 @@
 "errors": [],
 "checked": "2026-12-16T08:32Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -188403,7 +189945,7 @@
 "errors": [],
 "checked": "2026-12-16T08:34Z",
 "org_memory": {
-"gesehen": 3,
+"gesehen": 7,
 "ok": 1,
 "raus": 2
 }
@@ -189235,7 +190777,7 @@
 "errors": [],
 "checked": "2026-12-15T15:26Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 10,
 "ok": 5,
 "raus": 1
 }
@@ -189752,7 +191294,7 @@
 "errors": [],
 "checked": "2026-12-15T15:26Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 10,
 "ok": 5,
 "raus": 1
 }
@@ -190083,7 +191625,7 @@
 "errors": [],
 "checked": "2026-12-15T15:26Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -190248,7 +191790,7 @@
 "errors": [],
 "checked": "2026-12-15T15:26Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 10,
 "ok": 5,
 "raus": 1
 }
@@ -190930,7 +192472,7 @@
 "errors": [],
 "checked": "2026-12-24T10:40Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 36,
 "ok": 18,
 "raus": 0
 }
@@ -191068,7 +192610,7 @@
 "errors": [],
 "checked": "2026-12-24T10:40Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 36,
 "ok": 18,
 "raus": 0
 }
@@ -191637,7 +193179,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -191721,7 +193263,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -191805,7 +193347,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -191889,7 +193431,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -191973,7 +193515,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -192057,7 +193599,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -192911,7 +194453,7 @@
 "errors": [],
 "checked": "2026-12-14T19:09Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -193582,7 +195124,7 @@
 "errors": [],
 "checked": "2026-12-14T00:53Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -194321,7 +195863,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -194405,7 +195947,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -194489,7 +196031,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -194573,7 +196115,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -196371,7 +197913,7 @@
 "errors": [],
 "checked": "2026-12-13T11:00Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -198120,7 +199662,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -198203,7 +199745,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -198286,7 +199828,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -198369,7 +199911,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
@@ -198741,7 +200283,7 @@
 "errors": [],
 "checked": "2026-12-13T11:03Z",
 "org_memory": {
-"gesehen": 132,
+"gesehen": 134,
 "ok": 52,
 "raus": 7
 }
