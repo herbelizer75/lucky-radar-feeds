@@ -122243,8 +122243,7 @@
 "formular": {
 "felder": [
 "email",
-"text",
-"nachricht"
+"text"
 ],
 "pflicht": 3,
 "checkboxen": [
@@ -122263,7 +122262,7 @@
 "form_id": "cf13",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/family-guy-kochbuch-5974/": {
 "checked": "2026-12-18T19:48Z",
@@ -122307,7 +122306,8 @@
 "formular": {
 "felder": [
 "email",
-"text"
+"text",
+"nachricht"
 ],
 "pflicht": 3,
 "checkboxen": [
@@ -122326,7 +122326,7 @@
 "form_id": "cf13",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/kochbuch-la-lege-5967/": {
 "checked": "2026-12-18T19:48Z",
@@ -122370,8 +122370,7 @@
 "formular": {
 "felder": [
 "email",
-"text",
-"vorname"
+"text"
 ],
 "pflicht": 3,
 "checkboxen": [
@@ -122390,7 +122389,7 @@
 "form_id": "cf13",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/roman-save-us-von-mona-kasten-5968/": {
 "checked": "2026-12-18T19:48Z",
@@ -122454,7 +122453,7 @@
 "form_id": "cf13",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/bildbiografie-ueber-selena-gomez-5970/": {
 "checked": "2026-12-18T19:48Z",
@@ -122499,7 +122498,7 @@
 "felder": [
 "email",
 "text",
-"nachname"
+"name"
 ],
 "pflicht": 3,
 "checkboxen": [
@@ -122518,7 +122517,7 @@
 "form_id": "cf13",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/reisefuehrer-citytrip-liverpool-6333/": {
 "checked": "2026-12-18T19:48Z",
@@ -122563,7 +122562,7 @@
 "felder": [
 "email",
 "text",
-"nachname"
+"telefon"
 ],
 "pflicht": 3,
 "checkboxen": [
@@ -122582,7 +122581,7 @@
 "form_id": "cf13",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/potsdam-reisefuehrer-hitchecker-6532/": {
 "checked": "2026-12-18T19:48Z",
@@ -122626,7 +122625,8 @@
 "formular": {
 "felder": [
 "email",
-"text"
+"text",
+"nachricht"
 ],
 "pflicht": 3,
 "checkboxen": [
@@ -122645,7 +122645,7 @@
 "form_id": "cf13",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/3-buecher-15-entscheidungen-schlaganfall-hilfe-5148/": {
 "checked": "2026-12-18T19:48Z",
@@ -122684,7 +122684,7 @@
 },
 "freq_once": {
 "satz": "Es ist pro „Teilnehmer\" nur eine Teilnahme möglich.",
-"aus": "Aktionsseite"
+"aus": "Bedingungen"
 }
 },
 "deadline": "2027-01-24",
@@ -122711,7 +122711,7 @@
 "action": "https://www.schlaganfall-hilfe.de/de/suchergebnisseite",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/5x-buch-auf-der-demo-in-muenchen-6684/": {
 "checked": "2026-12-18T19:48Z",
@@ -122849,7 +122849,7 @@
 "form_id": "gewinnspiel_relevanz",
 "aufwand": "hoch"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/3x-buch-willkommen-kleines-baby-6320/": {
 "checked": "2026-12-18T19:48Z",
@@ -122881,7 +122881,7 @@
 "aus": "Fundstelle"
 },
 "email": {
-"satz": "Januar 2027 eine Mail mit dem Stichwort: „Willkommen, kleines Baby“ und Ihren Kontaktdaten an gewinnen@hellas-bote.de.",
+"satz": "Dann senden Sie uns bis zum 30. Januar 2027 eine Mail mit dem Stichwort: „Willkommen, kleines Baby“ und Ihren Kontaktdaten an gewinnen@hellas-bote.de.",
 "aus": "Aktionsseite"
 }
 },
@@ -122895,7 +122895,7 @@
 "phone_field": false,
 "title_org": "Buchtipp: Willkommen, kleines Baby! – Das erste Kinderbuch mit HALLOHEBAMME - Hellas Bote",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/gewinnspiel-zur-lesereise-von-briony-may-smith-1150/": {
 "checked": "2026-12-18T19:48Z",
@@ -123020,7 +123020,7 @@
 "form_id": "form-9104",
 "aufwand": "mittel"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/buchpaket-triceratops-honigpops-1151/": {
 "checked": "2026-12-18T19:48Z",
@@ -123145,7 +123145,7 @@
 "form_id": "form-8615",
 "aufwand": "mittel"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/kinderbett-und-buchpakete-2812/": {
 "checked": "2026-12-18T19:48Z",
@@ -123269,7 +123269,7 @@
 "form_id": "form-8887",
 "aufwand": "mittel"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/buchpakete-mit-tisch-uhr-2860/": {
 "checked": "2026-12-18T19:49Z",
@@ -123397,7 +123397,7 @@
 "form_id": "form-8775",
 "aufwand": "mittel"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/signierte-buchpakete-2861/": {
 "checked": "2026-12-18T19:49Z",
@@ -123524,7 +123524,7 @@
 "form_id": "form-8654",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/schoenerlesen-raetsel-ausgabe-28-2222/": {
 "checked": "2026-12-18T19:49Z",
@@ -123591,7 +123591,7 @@
 "mailto": "gewinnspiel@schoenerlesen.de",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/3-buch-me-eye-4840/": {
 "checked": "2026-12-18T19:49Z",
@@ -123696,7 +123696,7 @@
 "mailto": null,
 "aufwand": "mittel"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/astronomie-buchpaket-bei-kosmos-1953/": {
 "checked": "2026-12-18T19:49Z",
@@ -123755,7 +123755,7 @@
 "phone_field": false,
 "title_org": "Das große Astro-Gewinnspiel",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/3x-buch-maestro-muti-von-kirsten-liese-770/": {
 "checked": "2026-12-18T19:49Z",
@@ -123787,7 +123787,7 @@
 },
 "effort": {
 "satz": "Geburtstag anhand von Rezensionen, persönlichen Begegnungen und Interviews mit Weggefährten ein Porträt seiner Arbeit und künstlerischen Grundsätze.",
-"aus": "Aktionsseite"
+"aus": "Bedingungen"
 }
 },
 "deadline": null,
@@ -123800,7 +123800,7 @@
 "phone_field": false,
 "title_org": "[beendet] Buch-Verlosung: Kirsten Liese – Maestro Muti | concerti.de",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/monatliches-buchpaket-2276/": {
 "checked": "2026-12-18T19:49Z",
@@ -123872,7 +123872,7 @@
 "form_id": "GewinnspielForm",
 "aufwand": "mittel"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/buecherpaket-monatlich-2324/": {
 "checked": "2026-12-18T19:49Z",
@@ -123951,7 +123951,7 @@
 "form_id": "gewinnspiel_schmetterling",
 "aufwand": "hoch"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/vorschlag-einsenden-und-buchpreis-2865/": {
 "checked": "2026-12-18T19:49Z",
@@ -124009,7 +124009,7 @@
 "mailto": "wort-des-jahres@gfds.de",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/woodwalkers-pakete-beim-arena-verlag-4111/": {
 "checked": "2026-12-18T19:49Z",
@@ -124098,7 +124098,7 @@
 "phone_field": false,
 "title_org": "Eine Mordsgaudi: Der Eberhofer ist wieder da!",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/buch-hollywood-ending-john-green-6693/": {
 "checked": "2026-12-18T19:49Z",
@@ -124146,7 +124146,7 @@
 "phone_field": false,
 "title_org": "Gewinnspiel: Hollywood, Ending von John Green - kulturnews.de",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/buch-ferrari-ikonen-6710/": {
 "checked": "2026-12-18T19:49Z",
@@ -124181,7 +124181,7 @@
 },
 "email": {
 "satz": "Eine Mail an hharff@instock.de (Stichwort: Ferrari Ikonen ) genügt, um an der Verlosung (Der Rechtsweg ist ausgeschlossen) teilzunehmen.",
-"aus": "Aktionsseite"
+"aus": "Bedingungen"
 }
 },
 "deadline": null,
@@ -124205,7 +124205,7 @@
 "mailto": "hharff@instock.de",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/4-kuechenpakete-bei-gaumenfreundin-4115/": {
 "checked": "2026-12-18T19:49Z",
@@ -124253,41 +124253,8 @@
 "form": true,
 "phone_field": false,
 "title_org": "Adventsgewinnspiel 2026 - Gaumenfreundin Foodblog – schnelle und einfache Rezepte für jeden Tag",
-"formular": {
-"felder": [
-"text",
-"vorname",
-"email",
-"antwort"
-],
-"pflicht": 5,
-"checkboxen": [
-{
-"text": "Ja, ich möchte den Newsletter erhalten und willige hierfür in die Verarbeitung meiner E-Mail-Adresse ein. (optional)",
-"pflicht": false,
-"werbung": true
-},
-{
-"text": "Ich habe die Teilnahmebedingungen und die Datenschutzerklärung gelesen und stimme ihnen zu.",
-"pflicht": true,
-"werbung": false
-},
-{
-"text": "form.fluent_form_15 .wpf_has_custom_css.ff-btn-submit { background-color:rgba(219, 116, 122, 1);border-color:rgba(219, 116, 122, 1);color:#f",
-"pflicht": true,
-"werbung": false
-}
-],
-"upload": false,
-"frage": "Deine Antwort",
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"form_id": "fluentform_15",
-"aufwand": "mittel"
-},
-"bf": 7
+"formular": null,
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/lelit-elizabeth-siebtraeger-und-mehr-4785/": {
 "checked": "2026-12-18T19:49Z",
@@ -124308,7 +124275,7 @@
 "ampel": "Offen"
 },
 "link_hinweis": null,
-"value_page": 1818,
+"value_page": 150,
 "org_url": "https://aachenweihnachtsmarkt.de/de/seiten/gewinnspiel/",
 "terms_url": null,
 "ev": {
@@ -124327,7 +124294,7 @@
 "phone_field": false,
 "title_org": "Gewinnspiel : Aachener Weihnachtsmarkt",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/kenwood-kuechenmaschine-promotion-2132/": {
 "checked": "2026-12-18T19:50Z",
@@ -124380,83 +124347,8 @@
 "form": true,
 "phone_field": false,
 "title_org": "Rama Gewinnspiel",
-"formular": {
-"felder": [
-"datei",
-"text",
-"geburtsdatum",
-"anrede",
-"vorname",
-"nachname",
-"email",
-"antwort"
-],
-"pflicht": 16,
-"checkboxen": [
-{
-"text": "Aufs Brot (Frühstück/Abendbrot)",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Suppen",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Gratins",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Pfannengerichte",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Pastagerichte",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Zum Backen",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Zum Braten",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Zum Verfeinern",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Jetzt abschicken",
-"pflicht": true,
-"werbung": false
-}
-],
-"upload": true,
-"frage": "Wie bist Du auf die Aktion aufmerksam geworden?",
-"optionen": [
-"Bitte wählen",
-"Mehrmals pro Woche",
-"Einmal pro Woche",
-"Einmal im Monat",
-"Gelegentlich",
-"Nur zu besonderen Anlässen"
-],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://www.rama-promotion.de/de/",
-"form_id": "teilnahme",
-"aufwand": "hoch"
-},
-"bf": 7
+"formular": null,
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/15-sets-mit-wasserkocher-beim-edeka-spiel-4786/": {
 "checked": "2026-12-18T19:50Z",
@@ -124530,7 +124422,7 @@
 "mailto": "service@edeka-ferrero-gewinnspiel.de",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/2x-meaco-airdryer-arete-two-6239/": {
 "checked": "2026-12-18T19:50Z",
@@ -124578,7 +124470,7 @@
 "phone_field": false,
 "title_org": "Airdryer gewinnen, Alltag erleichtern!",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/3x-lechuza-pflanzenpflege-set-6241/": {
 "checked": "2026-12-18T19:50Z",
@@ -124637,7 +124529,7 @@
 "phone_field": false,
 "title_org": "3x ein Pflanzenpflege-Set im Wert von je 125 € zu gewinnen - SCHÖNER WOHNEN",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/hisense-speedoven-6247/": {
 "checked": "2026-12-18T19:50Z",
@@ -124696,7 +124588,7 @@
 "phone_field": false,
 "title_org": "Einen Hisense SpeedOven im Wert von 479 € zu gewinnen - SCHÖNER WOHNEN",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/ecovacs-winbot-fensterputzroboter-6251/": {
 "checked": "2026-12-18T19:50Z",
@@ -124755,7 +124647,7 @@
 "phone_field": false,
 "title_org": "Ein Winbot W2S Pro Omni im Wert von 599 € zu gewinnen - SCHÖNER WOHNEN",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/bora-vakuumierset-qvac-move-6358/": {
 "checked": "2026-12-18T19:50Z",
@@ -124811,34 +124703,8 @@
 "form": true,
 "phone_field": false,
 "title_org": "BORA QVac Move: Marinieren und vakuumieren auf Knopfdruck | Sports Illustrated",
-"formular": {
-"felder": [
-"anrede",
-"vorname",
-"nachname",
-"ort",
-"land",
-"email"
-],
-"pflicht": 6,
-"checkboxen": [
-{
-"text": "Ihre Einwilligung ist jederzeit mit Wirkung für die Zukunft widerruflich per E-Mail an",
-"pflicht": true,
-"werbung": true
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://www.sportsillustrated.de/antibot",
-"form_id": "webform-submission-2612-weihnachten-gewinnspiel-bor-node-38306-add-form",
-"aufwand": "mittel"
-},
-"bf": 7
+"formular": null,
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/kitchenaid-heavy-duty-6-6-l-u-a-3058/": {
 "checked": "2026-12-18T19:50Z",
@@ -124927,7 +124793,7 @@
 "form_id": "servicebundde_lotteryform",
 "aufwand": "hoch"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/5-000-hausbau-gutschein-505/": {
 "checked": "2026-12-18T19:50Z",
@@ -125015,7 +124881,7 @@
 "form_id": "teilnahme",
 "aufwand": "hoch"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/44x-rommelsbacher-heissluftfritteuse-frh-1700-775/": {
 "checked": "2026-12-18T19:50Z",
@@ -125048,7 +124914,7 @@
 },
 "email": {
 "satz": "Du kannst die Speicherung jederzeit per Mail an service@green-legend.com widerrufen.",
-"aus": "Aktionsseite"
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-31",
@@ -125090,7 +124956,7 @@
 "form_id": "FormBuilder_lottery-code",
 "aufwand": "mittel"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/lechuza-preis-bei-zuhausewohnen-de-1154/": {
 "checked": "2026-12-18T19:50Z",
@@ -125165,7 +125031,7 @@
 "form_id": "fluentform_37",
 "aufwand": "mittel"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/1-von-222-ninja-creami-eismaschinen-glueckscode-1284/": {
 "checked": "2026-12-18T19:50Z",
@@ -125238,7 +125104,7 @@
 "mailto": "mail@samt-gewinnspiel.de",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/3x-kitchenaid-kuechenmaschine-kaufaktion-1435/": {
 "checked": "2026-12-18T19:50Z",
@@ -125318,7 +125184,7 @@
 "mailto": null,
 "aufwand": "hoch"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/5x-tefal-easy-fry-grill-heissluftfritteuse-1549/": {
 "checked": "2026-12-18T19:51Z",
@@ -125450,7 +125316,7 @@
 "form_id": "FormBuilder_lottery-code",
 "aufwand": "mittel"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/samsung-smarthome-paket-backofen-waschmaschine-kuehlschrank-3012/": {
 "checked": "2026-12-18T19:51Z",
@@ -125475,7 +125341,7 @@
 "zitat": "Samsung teilt Namen sowie E-Mail-Adressen der Gewinner mit der TRACK GmbH, um die Einhaltung der Teilnahmevoraussetzungen gem. Ziffer 2.1 verifizieren zu können."
 },
 "link_hinweis": null,
-"value_page": 5800,
+"value_page": null,
 "org_url": "https://hptotosamsung.com/de/smartthings/",
 "terms_url": null,
 "ev": {
@@ -125502,7 +125368,7 @@
 "phone_field": false,
 "title_org": "Ein intelligentes Zuhause mit Samsung SmartThings | Samsung DE",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/tecworld-bosch-kuechenmaschine-5431/": {
 "checked": "2026-12-18T19:51Z",
@@ -125541,7 +125407,7 @@
 },
 "email": {
 "satz": "Sie können Ihre Einwilligung zur Nutzung Ihrer E-Mail-Adresse für Werbezwecke jederzeit mit Wirkung für die Zukunft über den Abmelde-Link im Newsletter oder durch E-Mail an tecworld@deha.de widerrufen.",
-"aus": "Aktionsseite"
+"aus": "Bedingungen"
 },
 "captcha": {
 "satz": "Falsches Captcha.",
@@ -125590,7 +125456,7 @@
 "action": "https://www.tecworld.com/ajax-contest/",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/yayla-pizzaofen-switch-2-u-a-5442/": {
 "checked": "2026-12-18T19:51Z",
@@ -125612,7 +125478,7 @@
 "ampel": "Offen"
 },
 "link_hinweis": null,
-"value_page": 6000,
+"value_page": null,
 "org_url": "https://gewinnspiel.yayla.de/",
 "terms_url": "https://gewinnspiel.yayla.de/page/terms",
 "ev": {
@@ -125672,7 +125538,7 @@
 "action": "https://gewinnspiel.yayla.de/register/participant/create",
 "aufwand": "hoch"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/tchibo-esperto-mini-kaffeevorrat-6119/": {
 "checked": "2026-12-18T19:51Z",
@@ -125712,7 +125578,7 @@
 "phone_field": false,
 "title_org": "Gewinnspiel: 1x den Esperto mini samt Kaffeevorrat",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/3-hot-pots-mit-heizplatte-von-kikkoman-5116/": {
 "checked": "2026-12-18T19:51Z",
@@ -125797,7 +125663,7 @@
 "form_id": "winterSeason2026-57727",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/thomas-tierhaar-staubsauger-6195/": {
 "checked": "2026-12-18T19:51Z",
@@ -125902,7 +125768,7 @@
 "form_id": "form_cos_waunachten_2026_thomas",
 "aufwand": "hoch"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/jura-a8-kaffeevollautomat-4639/": {
 "checked": "2026-12-18T19:51Z",
@@ -125983,7 +125849,7 @@
 "form_id": "promotionForm",
 "aufwand": "mittel"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/steinel-gluematic-klebepistole-4880/": {
 "checked": "2026-12-18T19:51Z",
@@ -126036,7 +125902,7 @@
 "phone_field": false,
 "title_org": "Gewinnen Sie eine STEINEL Tools GlueMatic - COMPUTER BILD VIP-CLUB",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/breville-kaffeevollautomat-4882/": {
 "checked": "2026-12-18T19:51Z",
@@ -126089,7 +125955,7 @@
 "phone_field": false,
 "title_org": "Gewinnen Sie einen Kaffeevollautomaten von Breville - COMPUTER BILD VIP-CLUB",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/ninja-crispi-dualzone-glas-airfryer-3455/": {
 "checked": "2026-12-18T19:51Z",
@@ -126165,7 +126031,7 @@
 "form_id": "form-70e8862e48bf5d46f806bce4db45485e",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/4x-medisana-waerme-wohlfuehlpaket-6098/": {
 "checked": "2026-12-24T10:38Z",
@@ -126189,7 +126055,7 @@
 "zitat": "Die Gewinner sind damit einverstanden, dass die Heinrich Bauer Verlag KG ihre persönlichen Daten an den Kooperationspartner übermittelt, um so die Auslieferung des Gewinns zu ermöglichen."
 },
 "link_hinweis": null,
-"value_page": null,
+"value_page": 64,
 "org_url": "https://www.autozeitung.de/gewinnspiele/4x-medisana-warme-wohlfuhlpaket-gewinnen",
 "terms_url": "https://www.autozeitung.de/gewinnspiele/4x-medisana-warme-wohlfuhlpaket-gewinnen",
 "ev": {
@@ -126229,7 +126095,7 @@
 "mailto": null,
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/5-febreze-winter-pakete-6110/": {
 "checked": "2026-12-24T10:38Z",
@@ -126253,7 +126119,7 @@
 "zitat": "Die Gewinner sind damit einverstanden, dass die Heinrich Bauer Verlag KG ihre persönlichen Daten an den Kooperationspartner übermittelt, um so die Auslieferung des Gewinns zu ermöglichen."
 },
 "link_hinweis": null,
-"value_page": null,
+"value_page": 50,
 "org_url": "https://www.autozeitung.de/gewinnspiele/weihnachtsstimmung-liegt-in-der-luft",
 "terms_url": "https://www.autozeitung.de/gewinnspiele/weihnachtsstimmung-liegt-in-der-luft",
 "ev": {
@@ -126293,7 +126159,7 @@
 "mailto": null,
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/2x-tempur-luxe-duo-decke-6144/": {
 "checked": "2026-12-18T19:51Z",
@@ -126333,7 +126199,7 @@
 "phone_field": false,
 "title_org": "2x 1 TEMPUR® Duo-Decke im Wert von max. 549 €",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/villeroy-boch-geschirr-set-ferrero-6105/": {
 "checked": "2026-12-24T10:38Z",
@@ -126357,7 +126223,7 @@
 "zitat": "Die Gewinner sind damit einverstanden, dass die Heinrich Bauer Verlag KG ihre persönlichen Daten an den Kooperationspartner übermittelt, um so die Auslieferung des Gewinns zu ermöglichen."
 },
 "link_hinweis": null,
-"value_page": null,
+"value_page": 560,
 "org_url": "https://www.autozeitung.de/gewinnspiele/ferrero-bringt-festliche-freude-auf-den-tisch",
 "terms_url": "https://www.autozeitung.de/gewinnspiele/ferrero-bringt-festliche-freude-auf-den-tisch",
 "ev": {
@@ -126397,7 +126263,7 @@
 "mailto": null,
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/v-b-geschirr-set-ferrero-produkte-6129/": {
 "checked": "2026-12-24T10:38Z",
@@ -126421,7 +126287,7 @@
 "zitat": "Die Gewinner sind damit einverstanden, dass die Heinrich Bauer Verlag KG ihre persönlichen Daten an den Kooperationspartner übermittelt, um so die Auslieferung des Gewinns zu ermöglichen."
 },
 "link_hinweis": null,
-"value_page": null,
+"value_page": 560,
 "org_url": "https://www.lecker.de/gewinnspiele/ferrero-bringt-festliche-freude-auf-den-tisch",
 "terms_url": "https://www.lecker.de/gewinnspiele/ferrero-bringt-festliche-freude-auf-den-tisch",
 "ev": {
@@ -126457,7 +126323,7 @@
 "mailto": null,
 "aufwand": "mittel"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/kitchenaid-von-nutella-lecker-6531/": {
 "checked": "2026-12-24T10:38Z",
@@ -126481,7 +126347,7 @@
 "zitat": "Die Gewinner sind damit einverstanden, dass die Heinrich Bauer Verlag KG ihre persönlichen Daten an den Kooperationspartner übermittelt, um so die Auslieferung des Gewinns zu ermöglichen."
 },
 "link_hinweis": null,
-"value_page": null,
+"value_page": 459,
 "org_url": "https://www.lecker.de/gewinnspiele/gewinne-mit-nutella-eine-kitchenaid-2",
 "terms_url": "https://www.lecker.de/gewinnspiele/gewinne-mit-nutella-eine-kitchenaid-2",
 "ev": {
@@ -126517,7 +126383,7 @@
 "mailto": null,
 "aufwand": "mittel"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/astrowoche-kitchenaid-mit-nutella-6547/": {
 "checked": "2026-12-24T10:38Z",
@@ -126541,7 +126407,7 @@
 "zitat": "Die Gewinner sind damit einverstanden, dass die Heinrich Bauer Verlag KG ihre persönlichen Daten an den Kooperationspartner übermittelt, um so die Auslieferung des Gewinns zu ermöglichen."
 },
 "link_hinweis": null,
-"value_page": null,
+"value_page": 459,
 "org_url": "https://www.astrowoche.de/gewinnspiele/gewinne-mit-nutella-eine-kitchenaid-2",
 "terms_url": "https://www.astrowoche.de/gewinnspiele/gewinne-mit-nutella-eine-kitchenaid-2",
 "ev": {
@@ -126564,7 +126430,7 @@
 "phone_field": false,
 "title_org": "Gewinne mit nutella eine KitchenAid | Astrowoche",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/kitchenaid-mit-nutella-auto-zeitung-6551/": {
 "checked": "2026-12-24T10:38Z",
@@ -126588,7 +126454,7 @@
 "zitat": "Die Gewinner sind damit einverstanden, dass die Heinrich Bauer Verlag KG ihre persönlichen Daten an den Kooperationspartner übermittelt, um so die Auslieferung des Gewinns zu ermöglichen."
 },
 "link_hinweis": null,
-"value_page": null,
+"value_page": 459,
 "org_url": "https://www.autozeitung.de/gewinnspiele/gewinne-mit-nutella-eine-kitchenaid-2",
 "terms_url": "https://www.autozeitung.de/gewinnspiele/gewinne-mit-nutella-eine-kitchenaid-2",
 "ev": {
@@ -126624,7 +126490,7 @@
 "mailto": null,
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/kitchenaid-mit-nutella-cosmopolitan-6565/": {
 "checked": "2026-12-24T10:38Z",
@@ -126648,7 +126514,7 @@
 "zitat": "Die Gewinner sind damit einverstanden, dass die Heinrich Bauer Verlag KG ihre persönlichen Daten an den Kooperationspartner übermittelt, um so die Auslieferung des Gewinns zu ermöglichen."
 },
 "link_hinweis": null,
-"value_page": null,
+"value_page": 459,
 "org_url": "https://www.cosmopolitan.de/gewinnspiele/gewinne-mit-nutella-eine-kitchenaid-2",
 "terms_url": "https://www.cosmopolitan.de/gewinnspiele/gewinne-mit-nutella-eine-kitchenaid-2",
 "ev": {
@@ -126671,7 +126537,7 @@
 "phone_field": false,
 "title_org": "Gewinne mit nutella eine KitchenAid | COSMOPOLITAN",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/softeismaschine-5330/": {
 "checked": "2026-12-18T19:52Z",
@@ -126737,7 +126603,7 @@
 "form_id": "form-eedf5602c244f6cd20e4ee506667b92c",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/kitchenaid-kuechenmaschine-nutella-6383/": {
 "checked": "2026-12-18T19:52Z",
@@ -126802,7 +126668,7 @@
 "action": "https://www.funke.fun/gewinnspiele/newsletter-register",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/tchibo-esperto-mini-kaffee-6456/": {
 "checked": "2026-12-18T19:52Z",
@@ -126876,7 +126742,7 @@
 "action": "https://www.funke.fun/gewinnspiele/newsletter-register",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/philips-kaffeevollautomat-5328/": {
 "checked": "2026-12-18T19:52Z",
@@ -126907,7 +126773,7 @@
 },
 "freq_daily": {
 "satz": "Zur Erhöhung Ihrer Gewinnchancen können Sie ab sofort täglich erneut mitspielen .",
-"aus": "Aktionsseite"
+"aus": "Bedingungen"
 }
 },
 "deadline": "2027-01-28",
@@ -126946,7 +126812,7 @@
 "form_id": "form-b551c09aa70ee8d22ddc9fe30fac3387",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/thermomix-tm7-und-marzipanpakete-4825/": {
 "checked": "2026-12-18T19:52Z",
@@ -127014,7 +126880,7 @@
 "form_id": "bb-form-0199287546a67db9865096ae3edf2325",
 "aufwand": "mittel"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/kitchenaid-artisan-5-kochbuecher-6386/": {
 "checked": "2026-12-18T19:52Z",
@@ -127104,7 +126970,7 @@
 "form_id": "powermail_form_reginl",
 "aufwand": "hoch"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/reiseplaza-kitchenaid-artisan-5446/": {
 "checked": "2026-12-18T19:52Z",
@@ -127143,7 +127009,7 @@
 },
 "freq_daily": {
 "satz": "Zur Erhöhung Ihrer Gewinnchancen können Sie täglich erneut mitspielen .",
-"aus": "Aktionsseite"
+"aus": "Bedingungen"
 }
 },
 "deadline": "2027-02-03",
@@ -127182,7 +127048,7 @@
 "form_id": "form-a76ba927d575980a386cfc7b3c577da7",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/mondamin-kuechentraum-25000-3263/": {
 "checked": "2026-12-18T19:52Z",
@@ -127283,7 +127149,7 @@
 "form_id": "promotion-form",
 "aufwand": "hoch"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/aperol-spritz-glaeserset-600x-2093/": {
 "checked": "2026-12-18T19:52Z",
@@ -127349,7 +127215,7 @@
 "mailto": null,
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/600-campari-4er-glaesersets-3604/": {
 "checked": "2026-12-18T19:52Z",
@@ -127411,7 +127277,7 @@
 "mailto": null,
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/600-crodino-4er-glaesersets-rezeptkarte-3605/": {
 "checked": "2026-12-18T19:52Z",
@@ -127491,7 +127357,7 @@
 "mailto": null,
 "aufwand": "mittel"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/einkaufsgutscheine-ueber-1-000-und-10-000-609/": {
 "checked": "2026-12-18T19:52Z",
@@ -127515,7 +127381,7 @@
 "zitat": "Im Gewinnfall geben wir Daten weiter, soweit dies zur Abwicklung erforderlich ist: an Versanddienstleister für die Zustellung von Gewinnen, an den Anbieter der Kinogutscheine, soweit dieser den Gutschein direkt an Sie a…"
 },
 "link_hinweis": null,
-"value_page": 20000,
+"value_page": 10000,
 "org_url": "https://www.interliving.com/gewinnspiel",
 "terms_url": "https://www.interliving.com/gewinnspiel-teilnahmebedingungen",
 "ev": {
@@ -127554,7 +127420,7 @@
 "phone_field": false,
 "title_org": "Gewinnspiel",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/braun-heissluftfritteuse-2700/": {
 "checked": "2026-12-18T19:52Z",
@@ -127603,7 +127469,7 @@
 "phone_field": false,
 "title_org": "Cookie Bros x BRAUN Gewinnspiel",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/kitchenaid-artisan-kuechenmaschine-2171/": {
 "checked": "2026-12-18T19:53Z",
@@ -127646,7 +127512,7 @@
 "phone_field": false,
 "title_org": "Jetzt mit Cashback Geld sparen ?️marktguru MONATS-JACKPOT - marktguru",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/tennisgewinne-beim-mttc-iphitos-advent-4121/": {
 "checked": "2026-12-18T19:53Z",
@@ -127690,7 +127556,7 @@
 },
 "freq_once": {
 "satz": "Jede Person kann pro Wochen-Gewinnspiel nur einmal teilnehmen.",
-"aus": "Aktionsseite"
+"aus": "Bedingungen"
 }
 },
 "deadline": "2026-12-19",
@@ -127714,7 +127580,7 @@
 "mailto": "tennisschule@iphitos.de",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/playboy-bootsfuehrerschein-6543/": {
 "checked": "2026-12-18T19:53Z",
@@ -127737,7 +127603,7 @@
 "zitat": "Die Gewinner werden innerhalb von zwei Wochen nach dem Ende des Gewinnspiels über ihre E-Mail Adresse von Kouneli Media GmbH oder vom Gewinnspielpartner benachrichtigt."
 },
 "link_hinweis": null,
-"value_page": 40000,
+"value_page": null,
 "org_url": "https://www.playboy.de/stories/jetzt-mitmachen-und-eines-von-drei-ausbildungspaketen-fuer-einen-bootsfuehrerschein-mit",
 "terms_url": "https://www.playboy.de/stories/jetzt-mitmachen-und-eines-von-drei-ausbildungspaketen-fuer-einen-bootsfuehrerschein-mit",
 "ev": {
@@ -127775,36 +127641,8 @@
 "form": true,
 "phone_field": false,
 "title_org": "Jetzt mitmachen und eines von drei Ausbildungspaketen für einen Bootsführerschein mit Bootsschule1 gewinnen! | Playboy",
-"formular": {
-"felder": [
-"anrede",
-"vorname",
-"nachname",
-"strasse",
-"plz",
-"ort",
-"land",
-"email"
-],
-"pflicht": 9,
-"checkboxen": [
-{
-"text": "Ihre Einwilligung ist jederzeit mit Wirkung für die Zukunft widerruflich per E-Mail an",
-"pflicht": true,
-"werbung": true
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://www.playboy.de/antibot",
-"form_id": "webform-submission-2612-weihnachten-boot1-paragraph-1308812-add-form",
-"aufwand": "hoch"
-},
-"bf": 7
+"formular": null,
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/apple-watch-ultra-3057/": {
 "checked": "2026-12-18T19:53Z",
@@ -127867,7 +127705,7 @@
 "phone_field": false,
 "title_org": "Gewinnen Sie eine Apple Watch Ultra - SPORT BILD-FANMEILE",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/6x2-karten-fuer-vfb-stuttgart-gegen-augsburg-5245/": {
 "checked": "2026-12-18T19:53Z",
@@ -127925,7 +127763,7 @@
 "phone_field": false,
 "title_org": "VfB Stuttgart gegen FC Augsburg am 09.01.: VVS",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/nba-trikots-coca-cola-the-club-6612/": {
 "checked": "2026-12-18T19:53Z",
@@ -127981,7 +127819,7 @@
 "mailto": "dpo-europe@coca-cola.com",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/comt-puzzle-2026-2811/": {
 "checked": "2026-12-18T19:53Z",
@@ -128021,7 +127859,7 @@
 "phone_field": false,
 "title_org": "Jetzt das COMTÉ Puzzle lösen und attraktive Preise gewinnen",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/1-2-tickets-vfb-gegen-mainz-05-5292/": {
 "checked": "2026-12-18T19:53Z",
@@ -179521,6 +179359,353 @@
 "form": false,
 "phone_field": false,
 "title_org": null,
+"formular": null,
+"bf": 9
+},
+"https://www.kostenlos.de/guinness-gewinnspiel": {
+"checked": "2026-12-30T17:00Z",
+"read": [
+"https://www.kostenlos.de/guinness-gewinnspiel"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": null,
+"terms_url": null,
+"ev": {
+"de": {
+"satz": "Gut zu wissen: Mitmachen dürft ihr ab 18 Jahren mit Wohnsitz in Deutschland.",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Gut zu wissen: Mitmachen dürft ihr ab 18 Jahren mit Wohnsitz in Deutschland.",
+"aus": "Fundstelle"
+},
+"freq_weekly": {
+"satz": "So werde ich mindestens einmal pro Woche gefragt: \"Claudi, wo gibt's das kostenlos?!\".",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2026-12-31",
+"deadline_satz": "Teilnahmezeitraum: bis 31.12.2026, 23:59 Uhr.",
+"org_name": null,
+"imprint": false,
+"privacy": false,
+"https": false,
+"form": false,
+"phone_field": false,
+"title_org": null,
+"formular": null,
+"bf": 9
+},
+"https://www.gewinnspielwelt.de/gewinnspiel/gratis-lotto-und-eurojackpot-tipps-bei-faber-sichern/": {
+"checked": "2026-12-30T17:00Z",
+"read": [
+"https://www.gewinnspielwelt.de/gewinnspiel/gratis-lotto-und-eurojackpot-tipps-bei-faber-sichern/"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": null,
+"terms_url": null,
+"ev": {},
+"deadline": null,
+"deadline_satz": null,
+"org_name": null,
+"imprint": false,
+"privacy": false,
+"https": false,
+"form": false,
+"phone_field": false,
+"title_org": null,
+"formular": null,
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/2-filmpakete-eine-schule-fuer-jane-cumming-5867/": {
+"checked": "2026-12-30T17:00Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/2-filmpakete-eine-schule-fuer-jane-cumming-5867/",
+"https://reisemagazin-online.com/gewinnspiel-eine-schule-fuer-jane-cumming/"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-10",
+"org": "reisemagazin-online.com",
+"prize": "2 Filmpakete „Eine Schule für Jane Cumming“",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "unklar",
+"ampel": "Grün",
+"zitat": "Alle eingehenden Daten werden ausschließlich für die Verwendung in Zusammenhang mit unserem Gewinnspiel gespeichert"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://reisemagazin-online.com/gewinnspiel-eine-schule-fuer-jane-cumming/",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Preis 2 Filmpakete zu „Eine Schule für Jane Cumming“ (je 2 Kinokarten und Regenschirm) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig un…",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Nur Wohnsitz Deutschland, ab 18.",
+"aus": "Fundstelle"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-01-10",
+"deadline_satz": null,
+"org_name": "reisemagazin-online.com",
+"imprint": false,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Gewinnspiel: Eine Schule für Jane Cumming – Kinokarten gewinnen",
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"email",
+"text",
+"ort",
+"plz"
+],
+"pflicht": 7,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://reisemagazin-online.com/gewinnspiel-eine-schule-fuer-jane-cumming/",
+"form_id": "gform_12",
+"aufwand": "hoch"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/familien-kurzurlaub-sonnenlandpark-lichtenau-5887/": {
+"checked": "2026-12-30T17:00Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/familien-kurzurlaub-sonnenlandpark-lichtenau-5887/",
+"https://www.kribbelbunt.de/gewinnspiele-1/weihnachtsgewinnspiel-2026/silvestergewinnspiel-sonnenlandpark-lichtenau-familienabenteuer-das-ganze-jahr/",
+"https://www.kribbelbunt.de/teilnahmebedingungen/"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2026-12-31",
+"org": "Kribbelbunt",
+"prize": "Familien-Kurzurlaub Sonnenlandpark Lichtenau",
+"free": true,
+"de": "ja",
+"weg": "Quiz",
+"kauf": "Ohne Kauf bestätigt",
+"news": "unklar",
+"ampel": "Gelb",
+"zitat": "Der Teilnehmer stimmt mit Einwilligung in das Gewinnspiel auch der Weitergabe seiner Daten an den jeweiligen Gewinnspielpartner sowie durch diesen mit der Abwicklung des Gewinnspiels beauftragte Unternehmen wie z.B. Age…"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.kribbelbunt.de/gewinnspiele-1/weihnachtsgewinnspiel-2026/silvestergewinnspiel-sonnenlandpark-lichtenau-familienabenteuer-das-ganze-jahr/",
+"terms_url": "https://www.kribbelbunt.de/teilnahmebedingungen/",
+"ev": {
+"social_alt": {
+"satz": "Die Einwilligung kann jederzeit über den Abmeldelink im Newsletter oder per E-Mail widerrufen werden.",
+"aus": "Bedingungen"
+},
+"free": {
+"satz": "Die Teilnahme ist kostenlos.",
+"aus": "Bedingungen"
+},
+"de": {
+"satz": "Die Teilnehmer müssen ihren ständigen Wohnsitz in Deutschland oder Österreich haben (nachfolgend „Teilnehmer“).",
+"aus": "Bedingungen"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+},
+"post": {
+"satz": "Die Gewinne werden an die Postanschrift des Gewinners per Post versandt.",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2026-12-31",
+"deadline_satz": "Bei unserem exklusiven Silvestergewinnspiel habt ihr die Chance auf Familien-Kurz-Urlaub im Sonnenlandpark Lichtenau . inkl. einer Übernachtung mit Frühstück im Hotel am Sonnenlandpark, Abendessen im Hotelrestaurant sow…",
+"org_name": "Kribbelbunt",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": true,
+"title_org": "Silvestergewinnspiel Sonnenlandpark Lichtenau – Familienabenteuer das ganze Jahr | Kribbelbunt - Rezepte für Familien, b",
+"formular": {
+"felder": [
+"email",
+"nachricht",
+"antwort"
+],
+"pflicht": 6,
+"checkboxen": [],
+"upload": false,
+"frage": "Wie hoch ist die Aussichtsplattform an der Erlebnispyramide?*",
+"optionen": [
+"Bitte auswählen...",
+"a) 15 m",
+"b) 25 m",
+"c) 35 m"
+],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.kribbelbunt.de/gewinnspiele-1/weihnachtsgewinnspiel-2026/silvestergewinnspiel-sonnenlandpark-lichtenau-familienabenteuer-das-ganze-jahr/?tx_powermail_pi1%5Baction%5D=create&tx_powermail_pi1%5Bcontroller%5D=Form&cHash=fecc0857144de1938c397f33a433d56d#c9659",
+"aufwand": "mittel"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/3-pakete-mit-je-6-glaesern-mr-tom-naughty-nuts-5869/": {
+"checked": "2026-12-30T17:00Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/3-pakete-mit-je-6-glaesern-mr-tom-naughty-nuts-5869/",
+"https://www.ueber-bio.de/gewinnspiel-dezember-2026/",
+"https://www.ueber-bio.de/teilnahmebedingungen-gewinnspiele/"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2026-12-31",
+"org": "über bio",
+"prize": "3 Pakete mit je 6 Gläsern Mr. Tom (Naughty Nuts)",
+"free": true,
+"de": "ja",
+"weg": "Quiz",
+"kauf": "Ohne Kauf bestätigt",
+"news": "unklar",
+"ampel": "Gelb",
+"zitat": "wozu Anschrift und gegebenenfalls E-Mail-Adresse an den Versanddienstleister übermittelt werden"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.ueber-bio.de/gewinnspiel-dezember-2026/",
+"terms_url": "https://www.ueber-bio.de/teilnahmebedingungen-gewinnspiele/",
+"ev": {
+"free": {
+"satz": "Tom“-Creme von Naughty Nuts Teilnahme aus Deutschland ja · Österreich ja · Schweiz nein So machst du mit Quiz Kauf Ohne Kauf bestätigt Newsletter nötig unklar .",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Nur Wohnsitz Deutschland, ab 18.",
+"aus": "Fundstelle"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Teilnahmeberechtigt sind ausschließlich volljährige natürliche Personen mit einem ständigen Wohnsitz in der Europäischen Union, die für die Teilnahme am Gewinnspiel ihre vollständige Postadresse (kein Postfach) und eine…",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2026-12-31",
+"deadline_satz": null,
+"org_name": "über bio",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Gewinnspiel Dezember 2026 - über bio",
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"strasse",
+"plz",
+"email",
+"antwort"
+],
+"pflicht": 5,
+"checkboxen": [
+{
+"text": "Teilnahmebedingungen (Pflichtfeld) Ja, ich habe die Teilnahmebedingungen gelesen und akzeptiere sie (für Teilnahme nötig).",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": "Ihre Antwort (Pflichtfeld)",
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.ueber-bio.de/gewinnspiel-dezember-2026/#wpcf7-f15757-p25416-o1",
+"aufwand": "mittel"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/catan-juri-knorr-20-fan-trikots-meet-play-5858/": {
+"checked": "2026-12-30T17:00Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/catan-juri-knorr-20-fan-trikots-meet-play-5858/",
+"https://www.kosmos.de/pages/gewinnspiel/catan-x-juri-knorr-das-gewinnspiel",
+"https://www.kosmos.de/pages/teilnahmebedingungen-fur-das-catan-x-juri-knorr-gewinnspiel"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-03-31",
+"org": "Franckh-Kosmos Verlag",
+"prize": "CATAN × Juri Knorr: 20 Fan-Trikots, Meet & Play",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "ja",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.kosmos.de/pages/gewinnspiel/catan-x-juri-knorr-das-gewinnspiel",
+"terms_url": "https://www.kosmos.de/pages/teilnahmebedingungen-fur-das-catan-x-juri-knorr-gewinnspiel",
+"ev": {
+"free": {
+"satz": "Preis CATAN x Juri Knorr: 20x CATAN-Deutschland-Fan-Trikot und 5x Meet & Play mit Juri Knorr Teilnahme aus Deutschland ja · Österreich ja · Schweiz ja So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig…",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Teilnahmeberechtigt sind ausschließlich natürliche Personen mit Wohnsitz in Deutschland, der Schweiz und in Österreich, die das 18.",
+"aus": "Bedingungen"
+},
+"news_req": {
+"satz": "Die Anmeldung zu den Newslettern von „KOSMOS“ und „CATAN“ ist erforderlich.",
+"aus": "Bedingungen"
+},
+"post": {
+"satz": "Sachpreise werden den Gewinnern per Post an die von ihnen angegebene Adresse (nur innerhalb Deutschlands, Österreich und der Schweiz) versandt.",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2027-03-31",
+"deadline_satz": "Teilnahmezeitraum: 01.11.2026 - 31.03.2027.",
+"org_name": "CATAN GmbH",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "CATAN x Juri Knorr: Das Gewinnspiel",
 "formular": null,
 "bf": 9
 }

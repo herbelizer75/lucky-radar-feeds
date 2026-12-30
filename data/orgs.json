@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-30T13:04:43Z",
+ "updated": "2026-12-30T16:59:05Z",
  "orgs": {
+  "reisemagazin-online.com": {
+   "name": "reisemagazin-online.com",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 0
+  },
+  "kribbelbunt.de": {
+   "name": "Kribbelbunt",
+   "seen": 2,
+   "ok": 0,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
+   "terms": 2,
+   "imprint": 2
+  },
+  "ueber-bio.de": {
+   "name": "über bio",
+   "seen": 1,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 1,
+   "imprint": 1
+  },
+  "kosmos.de": {
+   "name": "CATAN GmbH",
+   "seen": 3,
+   "ok": 2,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
+   "terms": 2,
+   "imprint": 3
+  },
   "rewe.de": {
    "name": "REWE",
    "seen": 3,
@@ -2067,17 +2107,6 @@
    "terms": 1,
    "imprint": 1
   },
-  "kribbelbunt.de": {
-   "name": null,
-   "seen": 1,
-   "ok": 0,
-   "raus": 1,
-   "gruende": {
-    "abgelaufen": 1
-   },
-   "terms": 1,
-   "imprint": 1
-  },
   "memorypc.de": {
    "name": "Memory PC",
    "seen": 2,
@@ -2620,17 +2649,6 @@
    "gruende": {},
    "terms": 6,
    "imprint": 6
-  },
-  "kosmos.de": {
-   "name": "KOSMOS",
-   "seen": 2,
-   "ok": 1,
-   "raus": 1,
-   "gruende": {
-    "abgelaufen": 1
-   },
-   "terms": 1,
-   "imprint": 2
   },
   "concerti.de": {
    "name": "concerti",

@@ -1,13 +1,457 @@
 {
 "schema": 1,
-"updated": "2026-12-30T13:04:43Z",
-"count": 2620,
+"updated": "2026-12-30T16:59:05Z",
+"count": 2626,
 "urteile": {
-"raus": 1343,
-"unklar": 299,
-"ok": 978
+"unklar": 302,
+"ok": 981,
+"raus": 1343
 },
 "cards": [
+{
+"link": "https://www.kostenlos.de/guinness-gewinnspiel",
+"source": "kostenlos.de",
+"first_seen": "2026-12-30T16:59:05Z",
+"title": "Guinness X-Mas Gewinnspiel: Samsung OLED-TV mit Soundbar gewinnen",
+"summary": "Last call beim Guinness X-Mas Gewinnspiel : In der letzten Runde wird ein Samsung 65 Zoll OLED-TV samt Soundbar verlost. Kauf ist nicht nötig. Ihr … weiterlesen>> Der Beitrag Guinness X-Mas Gewinnspiel: Samsung OLED-TV…",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Veranstalterseite nicht gelesen",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": null,
+"terms_url": null,
+"domain": null,
+"page_title": null,
+"prize": "Samsung OLED-TV mit Soundbar",
+"cat": "Technik & Elektronik",
+"value": null,
+"count": null,
+"about": "Last call beim Guinness X-Mas Gewinnspiel : In der letzten Runde wird ein Samsung 65 Zoll OLED-TV samt Soundbar verlost. Kauf ist nicht nötig. Ihr",
+"ort": null,
+"deadline": "2026-12-31",
+"method": null,
+"minAge": 18,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": false,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "wöchentlich",
+"freq_satz": "So werde ich mindestens einmal pro Woche gefragt: \"Claudi, wo gibt's das kostenlos?!\".",
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmezeitraum: bis 31.12.2026, 23:59 Uhr."
+],
+"read": [
+"https://www.kostenlos.de/guinness-gewinnspiel"
+],
+"errors": [],
+"checked": "2026-12-30T17:00Z",
+"org_memory": null
+},
+{
+"link": "https://www.gewinnspielwelt.de/gewinnspiel/gratis-lotto-und-eurojackpot-tipps-bei-faber-sichern/",
+"source": "gewinnspielwelt.de",
+"first_seen": "2026-12-30T16:59:05Z",
+"title": "Gratis Lotto- und Eurojackpot-Tipps bei FABER sichern",
+"summary": "Bei FABER kannst du dir 60 kostenlose Tipps für Lotto 6aus49 oder den Eurojackpot sichern. Die Teilnahme erfolgt über eine Spielgemeinschaft, in der du gemeinsam mit anderen Mitspielern auf einen großen Jackpot hoffst.…",
+"also": [],
+"flags": [],
+"topic_drop": "Lose, Lotto & Rubbellose",
+"verdict": "unklar",
+"why": [
+"Veranstalterseite nicht gelesen",
+"Teilnahme aus Deutschland nicht belegt",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": null,
+"terms_url": null,
+"domain": null,
+"page_title": null,
+"prize": "Gratis Lotto- und Eurojackpot-Tipps bei FABER sichern",
+"cat": "Sonstiges",
+"value": null,
+"count": null,
+"about": "Bei FABER kannst du dir 60 kostenlose Tipps für Lotto 6aus49 oder den Eurojackpot sichern. Die Teilnahme erfolgt über eine Spielgemeinschaft, in der du gemeinsam mit anderen Mitspielern auf einen großen Jackpot hoffst.…",
+"ort": null,
+"deadline": null,
+"method": null,
+"minAge": null,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": false,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [],
+"read": [
+"https://www.gewinnspielwelt.de/gewinnspiel/gratis-lotto-und-eurojackpot-tipps-bei-faber-sichern/"
+],
+"errors": [],
+"checked": "2026-12-30T17:00Z",
+"org_memory": null
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/2-filmpakete-eine-schule-fuer-jane-cumming-5867/",
+"source": "gewinnspielchecker.de Listen",
+"first_seen": "2026-12-30T16:59:05Z",
+"title": "2 Filmpakete „Eine Schule für Jane Cumming“",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": "DVD, Blu-ray & Serien",
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "reisemagazin-online.com",
+"org_url": "https://reisemagazin-online.com/gewinnspiel-eine-schule-fuer-jane-cumming/",
+"terms_url": null,
+"domain": "reisemagazin-online.com",
+"page_title": "Gewinnspiel: Eine Schule für Jane Cumming – Kinokarten gewinnen",
+"prize": "2 Filmpakete „Eine Schule für Jane Cumming“",
+"cat": "Sonstiges",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2027-01-10",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Grün",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"email",
+"text",
+"ort",
+"plz"
+],
+"pflicht": 7,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://reisemagazin-online.com/gewinnspiel-eine-schule-fuer-jane-cumming/",
+"form_id": "gform_12",
+"aufwand": "hoch"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Verzeichnis: Alle eingehenden Daten werden ausschließlich für die Verwendung in Zusammenhang mit unserem Gewinnspiel gespeichert",
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post)."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/2-filmpakete-eine-schule-fuer-jane-cumming-5867/",
+"https://reisemagazin-online.com/gewinnspiel-eine-schule-fuer-jane-cumming/"
+],
+"errors": [],
+"checked": "2026-12-30T17:00Z",
+"org_memory": {
+"gesehen": 1,
+"ok": 1,
+"raus": 0
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/familien-kurzurlaub-sonnenlandpark-lichtenau-5887/",
+"source": "gewinnspielchecker.de Listen",
+"first_seen": "2026-12-30T16:59:05Z",
+"title": "Familien-Kurzurlaub Sonnenlandpark Lichtenau",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Hinweise prüfen"
+],
+"warn": [
+"Telefonnummer evtl. Pflicht"
+],
+"schwach": false,
+"org": "Kribbelbunt",
+"org_url": "https://www.kribbelbunt.de/gewinnspiele-1/weihnachtsgewinnspiel-2026/silvestergewinnspiel-sonnenlandpark-lichtenau-familienabenteuer-das-ganze-jahr/",
+"terms_url": "https://www.kribbelbunt.de/teilnahmebedingungen/",
+"domain": "kribbelbunt.de",
+"page_title": "Silvestergewinnspiel Sonnenlandpark Lichtenau – Familienabenteuer das ganze Jahr | Kribbelbunt - Rezepte für Familien, b",
+"prize": "Familien-Kurzurlaub Sonnenlandpark Lichtenau",
+"cat": "Reisen, Urlaub & Hotel",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2026-12-31",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": "Gelb",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email",
+"nachricht",
+"antwort"
+],
+"pflicht": 6,
+"checkboxen": [],
+"upload": false,
+"frage": "Wie hoch ist die Aussichtsplattform an der Erlebnispyramide?*",
+"optionen": [
+"Bitte auswählen...",
+"a) 15 m",
+"b) 25 m",
+"c) 35 m"
+],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.kribbelbunt.de/gewinnspiele-1/weihnachtsgewinnspiel-2026/silvestergewinnspiel-sonnenlandpark-lichtenau-familienabenteuer-das-ganze-jahr/?tx_powermail_pi1%5Baction%5D=create&tx_powermail_pi1%5Bcontroller%5D=Form&cHash=fecc0857144de1938c397f33a433d56d#c9659",
+"aufwand": "mittel"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Verzeichnis: Der Teilnehmer stimmt mit Einwilligung in das Gewinnspiel auch der Weitergabe seiner Daten an den jeweiligen Gewinnspielpartner sowie durch diesen mit der Abwicklung des Gewinnspiels beauftragte Unternehmen wie z.B. Age…",
+"social_alt (Bedingungen): Die Einwilligung kann jederzeit über den Abmeldelink im Newsletter oder per E-Mail widerrufen werden.",
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"post (Bedingungen): Die Gewinne werden an die Postanschrift des Gewinners per Post versandt.",
+"Frist: Bei unserem exklusiven Silvestergewinnspiel habt ihr die Chance auf Familien-Kurz-Urlaub im Sonnenlandpark Lichtenau . inkl. einer Übernachtung mit Frühstück im Hotel am Sonnenlandpark, Abendessen im Hotelrestaurant sow…"
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/familien-kurzurlaub-sonnenlandpark-lichtenau-5887/",
+"https://www.kribbelbunt.de/gewinnspiele-1/weihnachtsgewinnspiel-2026/silvestergewinnspiel-sonnenlandpark-lichtenau-familienabenteuer-das-ganze-jahr/",
+"https://www.kribbelbunt.de/teilnahmebedingungen/"
+],
+"errors": [],
+"checked": "2026-12-30T17:00Z",
+"org_memory": {
+"gesehen": 2,
+"ok": 0,
+"raus": 1
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/3-pakete-mit-je-6-glaesern-mr-tom-naughty-nuts-5869/",
+"source": "gewinnspielchecker.de Listen",
+"first_seen": "2026-12-30T16:59:05Z",
+"title": "3 Pakete mit je 6 Gläsern Mr. Tom (Naughty Nuts)",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "über bio",
+"org_url": "https://www.ueber-bio.de/gewinnspiel-dezember-2026/",
+"terms_url": "https://www.ueber-bio.de/teilnahmebedingungen-gewinnspiele/",
+"domain": "ueber-bio.de",
+"page_title": "Gewinnspiel Dezember 2026 - über bio",
+"prize": "3 Pakete mit je 6 Gläsern Mr. Tom (Naughty Nuts)",
+"cat": "Sonstiges",
+"value": null,
+"count": 3,
+"about": null,
+"ort": null,
+"deadline": "2026-12-31",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": "Gelb",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"strasse",
+"plz",
+"email",
+"antwort"
+],
+"pflicht": 5,
+"checkboxen": [
+{
+"text": "Teilnahmebedingungen (Pflichtfeld) Ja, ich habe die Teilnahmebedingungen gelesen und akzeptiere sie (für Teilnahme nötig).",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": "Ihre Antwort (Pflichtfeld)",
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.ueber-bio.de/gewinnspiel-dezember-2026/#wpcf7-f15757-p25416-o1",
+"aufwand": "mittel"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Verzeichnis: wozu Anschrift und gegebenenfalls E-Mail-Adresse an den Versanddienstleister übermittelt werden",
+"news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post)."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/3-pakete-mit-je-6-glaesern-mr-tom-naughty-nuts-5869/",
+"https://www.ueber-bio.de/gewinnspiel-dezember-2026/",
+"https://www.ueber-bio.de/teilnahmebedingungen-gewinnspiele/"
+],
+"errors": [],
+"checked": "2026-12-30T17:00Z",
+"org_memory": {
+"gesehen": 1,
+"ok": 1,
+"raus": 0
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/catan-juri-knorr-20-fan-trikots-meet-play-5858/",
+"source": "gewinnspielchecker.de Listen",
+"first_seen": "2026-12-30T16:59:05Z",
+"title": "CATAN × Juri Knorr: 20 Fan-Trikots, Meet & Play",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": "Fußball, Eishockey & andere Fan-Artikel",
+"verdict": "ok",
+"why": [],
+"warn": [
+"Newsletter/Werbeeinwilligung evtl. Pflicht"
+],
+"schwach": false,
+"org": "CATAN GmbH",
+"org_url": "https://www.kosmos.de/pages/gewinnspiel/catan-x-juri-knorr-das-gewinnspiel",
+"terms_url": "https://www.kosmos.de/pages/teilnahmebedingungen-fur-das-catan-x-juri-knorr-gewinnspiel",
+"domain": "kosmos.de",
+"page_title": "CATAN x Juri Knorr: Das Gewinnspiel",
+"prize": "CATAN × Juri Knorr: 20 Fan-Trikots, Meet & Play",
+"cat": "Sonstiges",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2027-03-31",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"news_req (Bedingungen): Die Anmeldung zu den Newslettern von „KOSMOS“ und „CATAN“ ist erforderlich.",
+"post (Bedingungen): Sachpreise werden den Gewinnern per Post an die von ihnen angegebene Adresse (nur innerhalb Deutschlands, Österreich und der Schweiz) versandt.",
+"Frist: Teilnahmezeitraum: 01.11.2026 - 31.03.2027."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/catan-juri-knorr-20-fan-trikots-meet-play-5858/",
+"https://www.kosmos.de/pages/gewinnspiel/catan-x-juri-knorr-das-gewinnspiel",
+"https://www.kosmos.de/pages/teilnahmebedingungen-fur-das-catan-x-juri-knorr-gewinnspiel"
+],
+"errors": [],
+"checked": "2026-12-30T17:00Z",
+"org_memory": {
+"gesehen": 3,
+"ok": 2,
+"raus": 1
+}
+},
 {
 "link": "https://www.4kleeblatt.de/rewe-gewinnspiel-ninja-crispi-air-fryer-gewinnen/",
 "source": "4kleeblatt.de",
@@ -48369,7 +48813,7 @@
 "errors": [],
 "checked": "2026-12-19T23:53Z",
 "org_memory": {
-"gesehen": 1,
+"gesehen": 2,
 "ok": 0,
 "raus": 1
 }
@@ -59082,8 +59526,7 @@
 "formular": {
 "felder": [
 "email",
-"text",
-"nachricht"
+"text"
 ],
 "pflicht": 3,
 "checkboxen": [
@@ -59166,7 +59609,8 @@
 "formular": {
 "felder": [
 "email",
-"text"
+"text",
+"nachricht"
 ],
 "pflicht": 3,
 "checkboxen": [
@@ -59249,8 +59693,7 @@
 "formular": {
 "felder": [
 "email",
-"text",
-"vorname"
+"text"
 ],
 "pflicht": 3,
 "checkboxen": [
@@ -59418,7 +59861,7 @@
 "felder": [
 "email",
 "text",
-"nachname"
+"name"
 ],
 "pflicht": 3,
 "checkboxen": [
@@ -59502,7 +59945,7 @@
 "felder": [
 "email",
 "text",
-"nachname"
+"telefon"
 ],
 "pflicht": 3,
 "checkboxen": [
@@ -59585,7 +60028,8 @@
 "formular": {
 "felder": [
 "email",
-"text"
+"text",
+"nachricht"
 ],
 "pflicht": 3,
 "checkboxen": [
@@ -59912,7 +60356,7 @@
 "lokal": false,
 "link_hinweis": null,
 "belege": [
-"email (Aktionsseite): Januar 2027 eine Mail mit dem Stichwort: „Willkommen, kleines Baby“ und Ihren Kontaktdaten an gewinnen@hellas-bote.de."
+"email (Aktionsseite): Dann senden Sie uns bis zum 30. Januar 2027 eine Mail mit dem Stichwort: „Willkommen, kleines Baby“ und Ihren Kontaktdaten an gewinnen@hellas-bote.de."
 ],
 "read": [
 "https://gewinnspielchecker.de/gewinnspiel/3x-buch-willkommen-kleines-baby-6320/",
@@ -60842,8 +61286,8 @@
 "errors": [],
 "checked": "2026-12-18T19:49Z",
 "org_memory": {
-"gesehen": 2,
-"ok": 1,
+"gesehen": 3,
+"ok": 2,
 "raus": 1
 }
 },
@@ -60897,7 +61341,7 @@
 "link_hinweis": null,
 "belege": [
 "Verzeichnis: Eine Weitergabe der Daten an Dritte findet nur dann statt, wenn sie beispielsweise für den Versand von Abonnements oder Gewinnprämien nötig ist.",
-"effort (Aktionsseite): Geburtstag anhand von Rezensionen, persönlichen Begegnungen und Interviews mit Weggefährten ein Porträt seiner Arbeit und künstlerischen Grundsätze."
+"effort (Bedingungen): Geburtstag anhand von Rezensionen, persönlichen Begegnungen und Interviews mit Weggefährten ein Porträt seiner Arbeit und künstlerischen Grundsätze."
 ],
 "read": [
 "https://gewinnspielchecker.de/gewinnspiel/3x-buch-maestro-muti-von-kirsten-liese-770/",
@@ -61403,7 +61847,7 @@
 "lokal": false,
 "link_hinweis": null,
 "belege": [
-"email (Aktionsseite): Eine Mail an hharff@instock.de (Stichwort: Ferrari Ikonen ) genügt, um an der Verlosung (Der Rechtsweg ist ausgeschlossen) teilzunehmen."
+"email (Bedingungen): Eine Mail an hharff@instock.de (Stichwort: Ferrari Ikonen ) genügt, um an der Verlosung (Der Rechtsweg ist ausgeschlossen) teilzunehmen."
 ],
 "read": [
 "https://gewinnspielchecker.de/gewinnspiel/buch-ferrari-ikonen-6710/",
@@ -61461,40 +61905,7 @@
 "mehrfach": null,
 "freq": "wöchentlich",
 "freq_satz": "Du kannst in jeder Adventswoche erneut teilnehmen und dir so jede Woche eine neue Gewinnchance auf das aktuelle Überraschungspaket sichern.",
-"formular": {
-"felder": [
-"text",
-"vorname",
-"email",
-"antwort"
-],
-"pflicht": 5,
-"checkboxen": [
-{
-"text": "Ja, ich möchte den Newsletter erhalten und willige hierfür in die Verarbeitung meiner E-Mail-Adresse ein. (optional)",
-"pflicht": false,
-"werbung": true
-},
-{
-"text": "Ich habe die Teilnahmebedingungen und die Datenschutzerklärung gelesen und stimme ihnen zu.",
-"pflicht": true,
-"werbung": false
-},
-{
-"text": "form.fluent_form_15 .wpf_has_custom_css.ff-btn-submit { background-color:rgba(219, 116, 122, 1);border-color:rgba(219, 116, 122, 1);color:#f",
-"pflicht": true,
-"werbung": false
-}
-],
-"upload": false,
-"frage": "Deine Antwort",
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"form_id": "fluentform_15",
-"aufwand": "mittel"
-},
+"formular": null,
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -61536,7 +61947,7 @@
 "page_title": "Gewinnspiel : Aachener Weihnachtsmarkt",
 "prize": "Lelit-Elizabeth-Siebträger und mehr",
 "cat": "Sonstiges",
-"value": 1818,
+"value": 150,
 "count": null,
 "about": null,
 "ort": null,
@@ -61622,82 +62033,7 @@
 "mehrfach": null,
 "freq": "wöchentlich",
 "freq_satz": "Bitte wählen Mehrmals pro Woche Einmal pro Woche Einmal im Monat Gelegentlich Nur zu besonderen Anlässen .",
-"formular": {
-"felder": [
-"datei",
-"text",
-"geburtsdatum",
-"anrede",
-"vorname",
-"nachname",
-"email",
-"antwort"
-],
-"pflicht": 16,
-"checkboxen": [
-{
-"text": "Aufs Brot (Frühstück/Abendbrot)",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Suppen",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Gratins",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Pfannengerichte",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Pastagerichte",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Zum Backen",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Zum Braten",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Zum Verfeinern",
-"pflicht": false,
-"werbung": false
-},
-{
-"text": "Jetzt abschicken",
-"pflicht": true,
-"werbung": false
-}
-],
-"upload": true,
-"frage": "Wie bist Du auf die Aktion aufmerksam geworden?",
-"optionen": [
-"Bitte wählen",
-"Mehrmals pro Woche",
-"Einmal pro Woche",
-"Einmal im Monat",
-"Gelegentlich",
-"Nur zu besonderen Anlässen"
-],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://www.rama-promotion.de/de/",
-"form_id": "teilnahme",
-"aufwand": "hoch"
-},
+"formular": null,
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -62113,33 +62449,7 @@
 "mehrfach": null,
 "freq": "unbekannt",
 "freq_satz": null,
-"formular": {
-"felder": [
-"anrede",
-"vorname",
-"nachname",
-"ort",
-"land",
-"email"
-],
-"pflicht": 6,
-"checkboxen": [
-{
-"text": "Ihre Einwilligung ist jederzeit mit Wirkung für die Zukunft widerruflich per E-Mail an",
-"pflicht": true,
-"werbung": true
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://www.sportsillustrated.de/antibot",
-"form_id": "webform-submission-2612-weihnachten-gewinnspiel-bor-node-38306-add-form",
-"aufwand": "mittel"
-},
+"formular": null,
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -62433,7 +62743,7 @@
 "belege": [
 "Verzeichnis: Im Gewinnfall werden die für den Versand des Gewinns erforderlichen personenbezogenen Daten an ROMMELSBACHER weitergegeben. Eine darüber hinausgehende Weitergabe deiner Daten an Dritte erfolgt nicht.",
 "news_req (Fundstelle): Preis 44x Rommelsbacher Heißluftfritteuse FRH 1700 Wert Geschätzter Wert: 140 € Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Kauf/Code-Eingabe Kauf Kauf nötig Newsletter nötig unklar Ko…",
-"email (Aktionsseite): Du kannst die Speicherung jederzeit per Mail an service@green-legend.com widerrufen."
+"email (Bedingungen): Du kannst die Speicherung jederzeit per Mail an service@green-legend.com widerrufen."
 ],
 "read": [
 "https://gewinnspielchecker.de/gewinnspiel/44x-rommelsbacher-heissluftfritteuse-frh-1700-775/",
@@ -62894,7 +63204,7 @@
 "page_title": "Ein intelligentes Zuhause mit Samsung SmartThings | Samsung DE",
 "prize": "Samsung SmartHome-Paket (Backofen, Waschmaschine, Kühlschrank)",
 "cat": "Technik & Elektronik",
-"value": 5800,
+"value": null,
 "count": null,
 "about": null,
 "ort": null,
@@ -63014,7 +63324,7 @@
 "link_hinweis": null,
 "belege": [
 "news_req (Fundstelle): Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
-"email (Aktionsseite): Sie können Ihre Einwilligung zur Nutzung Ihrer E-Mail-Adresse für Werbezwecke jederzeit mit Wirkung für die Zukunft über den Abmelde-Link im Newsletter oder durch E-Mail an tecworld@deha.de widerrufen.",
+"email (Bedingungen): Sie können Ihre Einwilligung zur Nutzung Ihrer E-Mail-Adresse für Werbezwecke jederzeit mit Wirkung für die Zukunft über den Abmelde-Link im Newsletter oder durch E-Mail an tecworld@deha.de widerrufen.",
 "Frist: Das Gewinnspiel startet am 01.12.2026 und endet am 31.12.2026."
 ],
 "read": [
@@ -63053,7 +63363,7 @@
 "page_title": "YAYLA Winter Gewinnspiel",
 "prize": "YAYLA: Pizzaofen, Switch 2 u. a.",
 "cat": "Sonstiges",
-"value": 6000,
+"value": null,
 "count": null,
 "about": null,
 "ort": null,
@@ -63742,7 +64052,7 @@
 "page_title": "4x medisana Wärme-Wohlfühlpaket gewinnen!",
 "prize": "4x medisana Wärme-Wohlfühlpaket",
 "cat": "Sonstiges",
-"value": null,
+"value": 64,
 "count": 4,
 "about": null,
 "ort": null,
@@ -63819,7 +64129,7 @@
 "page_title": "Weihnachtsstimmung liegt in der Luft",
 "prize": "5 Febreze Winter-Pakete",
 "cat": "Sonstiges",
-"value": null,
+"value": 50,
 "count": null,
 "about": null,
 "ort": null,
@@ -63955,7 +64265,7 @@
 "page_title": "Ferrero bringt festliche Freude auf den Tisch",
 "prize": "Villeroy & Boch Geschirr-Set + Ferrero",
 "cat": "Sonstiges",
-"value": null,
+"value": 560,
 "count": null,
 "about": null,
 "ort": null,
@@ -64030,7 +64340,7 @@
 "page_title": "Ferrero bringt festliche Freude auf den Tisch | LECKER",
 "prize": "V&B Geschirr-Set + Ferrero-Produkte",
 "cat": "Sonstiges",
-"value": null,
+"value": 560,
 "count": null,
 "about": null,
 "ort": null,
@@ -64104,7 +64414,7 @@
 "page_title": "Gewinne mit nutella eine KitchenAid | LECKER",
 "prize": "KitchenAid von nutella (LECKER)",
 "cat": "Kulinarik & Restaurants",
-"value": null,
+"value": 459,
 "count": null,
 "about": null,
 "ort": null,
@@ -64178,7 +64488,7 @@
 "page_title": "Gewinne mit nutella eine KitchenAid | Astrowoche",
 "prize": "Astrowoche: KitchenAid mit nutella",
 "cat": "Kulinarik & Restaurants",
-"value": null,
+"value": 459,
 "count": null,
 "about": null,
 "ort": null,
@@ -64241,7 +64551,7 @@
 "page_title": "Gewinne mit nutella eine KitchenAid",
 "prize": "KitchenAid mit nutella (AUTO ZEITUNG)",
 "cat": "Auto & Mobilität",
-"value": null,
+"value": 459,
 "count": null,
 "about": null,
 "ort": null,
@@ -64315,7 +64625,7 @@
 "page_title": "Gewinne mit nutella eine KitchenAid | COSMOPOLITAN",
 "prize": "KitchenAid mit nutella (Cosmopolitan)",
 "cat": "Kulinarik & Restaurants",
-"value": null,
+"value": 459,
 "count": null,
 "about": null,
 "ort": null,
@@ -65593,7 +65903,7 @@
 "page_title": "Jetzt mitmachen und eines von drei Ausbildungspaketen für einen Bootsführerschein mit Bootsschule1 gewinnen! | Playboy",
 "prize": "Playboy: Bootsführerschein",
 "cat": "Sonstiges",
-"value": 40000,
+"value": null,
 "count": null,
 "about": null,
 "ort": null,
@@ -65615,35 +65925,7 @@
 "mehrfach": null,
 "freq": "einmalig",
 "freq_satz": "Preis 3 Ausbildungspakete Sportbootführerschein See & Binnen von Bootsschule1 (Playboy) Teilnahme aus Deutschland ja · Österreich ja · Schweiz ja So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig ja Ko…",
-"formular": {
-"felder": [
-"anrede",
-"vorname",
-"nachname",
-"strasse",
-"plz",
-"ort",
-"land",
-"email"
-],
-"pflicht": 9,
-"checkboxen": [
-{
-"text": "Ihre Einwilligung ist jederzeit mit Wirkung für die Zukunft widerruflich per E-Mail an",
-"pflicht": true,
-"werbung": true
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://www.playboy.de/antibot",
-"form_id": "webform-submission-2612-weihnachten-boot1-paragraph-1308812-add-form",
-"aufwand": "hoch"
-},
+"formular": null,
 "form_read": true,
 "lokal": false,
 "link_hinweis": null,
@@ -74202,8 +74484,8 @@
 "errors": [],
 "checked": "2026-12-18T12:47Z",
 "org_memory": {
-"gesehen": 2,
-"ok": 1,
+"gesehen": 3,
+"ok": 2,
 "raus": 1
 }
 },
@@ -192432,7 +192714,9 @@
 "first_seen": "2026-12-15T15:25:31Z",
 "title": "Aktion-Mensch Gewinnspiel – 3 Wunschgutscheine im Wert von je 200 € gewinnen",
 "summary": "Beim neuen Aktion Mensch Gewinnspiel hast du die Chance auf einen von drei Wunschgutscheinen im Wert von jeweils 200 Euro. Dafür musst du dich lediglich kostenlos zum Newsletter anmelden und das Teilnahmeformular vollst…",
-"also": [],
+"also": [
+"https://www.kostenlos.de/aktion-mensch-gewinnspiel"
+],
 "flags": [
 "newsletter",
 "thema_konflikt"
