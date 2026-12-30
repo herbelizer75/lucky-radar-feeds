@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-30T06:19:39Z",
+ "updated": "2026-12-30T13:04:43Z",
  "orgs": {
+  "rewe.de": {
+   "name": "REWE",
+   "seen": 3,
+   "ok": 0,
+   "raus": 3,
+   "gruende": {
+    "Kauf nötig": 3,
+    "Konto nötig": 2,
+    "abgelaufen": 2
+   },
+   "terms": 3,
+   "imprint": 3
+  },
+  "marieclaire.de": {
+   "name": "Marie Claire Deutschland",
+   "seen": 29,
+   "ok": 2,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 29
+  },
+  "moviebreak.de": {
+   "name": "Moviebreak",
+   "seen": 27,
+   "ok": 0,
+   "raus": 25,
+   "gruende": {
+    "Konto nötig": 18,
+    "abgelaufen": 8
+   },
+   "terms": 0,
+   "imprint": 27
+  },
   "bleib-gesund.de": {
    "name": "AOK Rheinland/Hamburg",
    "seen": 6,
@@ -95,8 +129,8 @@
   },
   "mucke-und-mehr.de": {
    "name": "Mucke und mehr",
-   "seen": 14,
-   "ok": 9,
+   "seen": 11,
+   "ok": 6,
    "raus": 0,
    "gruende": {},
    "terms": 8,
@@ -346,15 +380,6 @@
    "gruende": {},
    "terms": 1,
    "imprint": 1
-  },
-  "marieclaire.de": {
-   "name": "Marie Claire Deutschland",
-   "seen": 28,
-   "ok": 2,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 28
   },
   "moebel-martin.de": {
    "name": "Möbel Martin",
@@ -615,18 +640,6 @@
    },
    "terms": 3,
    "imprint": 4
-  },
-  "moviebreak.de": {
-   "name": "Moviebreak",
-   "seen": 26,
-   "ok": 0,
-   "raus": 25,
-   "gruende": {
-    "Konto nötig": 18,
-    "abgelaufen": 8
-   },
-   "terms": 0,
-   "imprint": 26
   },
   "agravis.de": {
    "name": "AGRAVIS Raiffeisen AG",
@@ -2055,15 +2068,15 @@
    "imprint": 1
   },
   "kribbelbunt.de": {
-   "name": "Kribbelbunt",
-   "seen": 2,
+   "name": null,
+   "seen": 1,
    "ok": 0,
    "raus": 1,
    "gruende": {
     "abgelaufen": 1
    },
-   "terms": 2,
-   "imprint": 2
+   "terms": 1,
+   "imprint": 1
   },
   "memorypc.de": {
    "name": "Memory PC",
@@ -2610,14 +2623,14 @@
   },
   "kosmos.de": {
    "name": "KOSMOS",
-   "seen": 3,
-   "ok": 2,
+   "seen": 2,
+   "ok": 1,
    "raus": 1,
    "gruende": {
     "abgelaufen": 1
    },
-   "terms": 2,
-   "imprint": 3
+   "terms": 1,
+   "imprint": 2
   },
   "concerti.de": {
    "name": "concerti",
@@ -8424,19 +8437,6 @@
    "terms": 1,
    "imprint": 1
   },
-  "rewe.de": {
-   "name": "REWE",
-   "seen": 2,
-   "ok": 0,
-   "raus": 2,
-   "gruende": {
-    "Konto nötig": 2,
-    "Kauf nötig": 2,
-    "abgelaufen": 2
-   },
-   "terms": 2,
-   "imprint": 2
-  },
   "magiclife.com": {
    "name": "TUI MAGIC LIFE",
    "seen": 1,
@@ -13278,24 +13278,6 @@
    },
    "terms": 1,
    "imprint": 1
-  },
-  "ueber-bio.de": {
-   "name": "über bio",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 1,
-   "imprint": 1
-  },
-  "reisemagazin-online.com": {
-   "name": "reisemagazin-online.com",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 0
   }
  }
 }
