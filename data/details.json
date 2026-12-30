@@ -114457,7 +114457,7 @@
 "ampel": "Offen"
 },
 "link_hinweis": null,
-"value_page": 990,
+"value_page": null,
 "org_url": "https://semperopernball.de/pages/gewinnspiel-semperopernball-2027",
 "terms_url": "https://semperopernball.de/pages/gewinnspielbedingungen",
 "ev": {
@@ -114500,7 +114500,7 @@
 "phone_field": false,
 "title_org": "Gewinnspiel Semperopernball 2027 – Semper Opernball e.V.",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/asterix-paket-kinokarten-playmobil-puzzle-6233/": {
 "checked": "2026-12-18T12:45Z",
@@ -114548,7 +114548,7 @@
 "phone_field": false,
 "title_org": "Gewinnspiel zum Filmstart von \"Asterix und das Königreich Nubien\" | Eltern.de",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/arte-maria-jarema-muenchen-6308/": {
 "checked": "2026-12-18T12:45Z",
@@ -114630,7 +114630,7 @@
 "mailto": null,
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/tickets-ausstellung-zuerich-arte-6339/": {
 "checked": "2026-12-18T12:45Z",
@@ -114708,7 +114708,7 @@
 "mailto": null,
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/tickets-nie-wieder-bonn-6368/": {
 "checked": "2026-12-18T12:45Z",
@@ -114782,7 +114782,7 @@
 "mailto": null,
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/10x2-tickets-susan-hiller-berlin-6445/": {
 "checked": "2026-12-18T12:45Z",
@@ -114868,7 +114868,7 @@
 "mailto": null,
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/watchmaker-uhr-sicura-hexa-400-6544/": {
 "checked": "2026-12-18T12:45Z",
@@ -114946,7 +114946,7 @@
 "action": "https://www.the-watchmaker.store/wp-admin/admin-post.php",
 "aufwand": "mittel"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/ruhr-topcard-familienpaket-6546/": {
 "checked": "2026-12-18T12:45Z",
@@ -114997,10 +114997,10 @@
 "title_org": "RUHR.TOPCARD – von A wie Achterbahn bis Z wie Zoo | Wir in Dortmund",
 "formular": {
 "felder": [
-"nachname",
+"telefon",
 "vorname",
 "strasse",
-"telefon",
+"nachname",
 "ort",
 "email",
 "text"
@@ -115028,7 +115028,7 @@
 "form_id": "wpforms-form-323049",
 "aufwand": "hoch"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/vilsa-moulin-rouge-tickets-hotel-6702/": {
 "checked": "2026-12-18T12:45Z",
@@ -115073,7 +115073,7 @@
 "phone_field": false,
 "title_org": "Moulin Rouge - VILSA",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/gewinnspiel-besser-schlafen-2309/": {
 "checked": "2026-12-18T12:46Z",
@@ -115130,7 +115130,7 @@
 "phone_field": false,
 "title_org": "Gewinnspiel Besser schlafen |",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/europa-park-vip-20-2-parktickets-6725/": {
 "checked": "2026-12-18T12:46Z",
@@ -115163,6 +115163,10 @@
 "age": {
 "satz": "Teilnahmeberechtigt sind natürliche Personen mit Wohnsitz in Deutschland, Österreich, der Schweiz, den Niederlanden, Belgien, Frankreich oder Luxemburg, die zum Zeitpunkt der Teilnahme mindestens 18 Jahre alt sind.",
 "aus": "Bedingungen"
+},
+"email": {
+"satz": "Eine separate Anmeldung ist nicht erforderlich. b) Per E-Mail, ohne Vorbestellung: Alternativ genügt eine E-Mail mit dem Betreff „Gewinnspiel 2027“ sowie Vor- und Nachname und Wohnsitzland an [email protected].",
+"aus": "Bedingungen"
 }
 },
 "deadline": "2027-04-01",
@@ -115175,7 +115179,7 @@
 "phone_field": false,
 "title_org": "Freizeitpark Guide Gewinnspiel - Freizeitpark Traveller - Der Freizeitpark Blog",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/pulmoll-gewinnspiel-cabrio-wochenende-2697/": {
 "checked": "2026-12-18T12:46Z",
@@ -115197,7 +115201,7 @@
 "zitat": "Die Daten werden ausschließlich für die Abwicklung dieses Gewinnspiels verwendet."
 },
 "link_hinweis": null,
-"value_page": 500,
+"value_page": null,
 "org_url": "https://pulmoll-aktion.de/",
 "terms_url": "https://pulmoll-aktion.de/",
 "ev": {
@@ -115276,7 +115280,7 @@
 "form_id": "promotion-form",
 "aufwand": "hoch"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/reise-nach-hollywood-fuer-4-personen-2112/": {
 "checked": "2026-12-18T12:46Z",
@@ -115317,7 +115321,7 @@
 "phone_field": false,
 "title_org": "HARIBO x Harry Potter Gewinnspiel",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/hipp-gewinnspiel-von-mamas-fuer-mamas-2121/": {
 "checked": "2026-12-18T12:46Z",
@@ -115399,7 +115403,7 @@
 "mailto": null,
 "aufwand": "hoch"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/monatspreise-beim-ikea-family-gewinnspiel-1954/": {
 "checked": "2026-12-18T12:46Z",
@@ -115457,7 +115461,7 @@
 "phone_field": false,
 "title_org": "Teilnahmebedingungen für das IKEA Family Gewinnspiel - IKEA Deutschland",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/urlaub-zurueck-uab-oberoesterreich-1866/": {
 "checked": "2026-12-18T12:46Z",
@@ -115541,7 +115545,7 @@
 "action": "https://www.urlaubambauernhof.at/de/kampagnen/oberoesterreich/gewinnspiel-katalog-27-28",
 "aufwand": "mittel"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/europa-park-aufenthalt-fuer-4-229/": {
 "checked": "2026-12-18T12:46Z",
@@ -115614,7 +115618,7 @@
 "mailto": null,
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/1x-konsolenspiel-nach-wahl-bis-70-4319/": {
 "checked": "2026-12-18T12:46Z",
@@ -115657,31 +115661,8 @@
 "form": true,
 "phone_field": false,
 "title_org": "Konsolenspiel bis 70 € von Ankauf Bender | Türchen 18",
-"formular": {
-"felder": [
-"vorname",
-"nachname",
-"email",
-"text"
-],
-"pflicht": 4,
-"checkboxen": [
-{
-"text": "Ich akzeptiere die Teilnahmebedingungen.",
-"pflicht": true,
-"werbung": false
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://luebeck-verliebt.de/wp-admin/admin-post.php",
-"aufwand": "mittel"
-},
-"bf": 7
+"formular": null,
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/stanley-cup-gluehwein-von-deutsches-weintor-4441/": {
 "checked": "2026-12-18T12:46Z",
@@ -115762,7 +115743,7 @@
 "form_id": "v-0-7-0-0-4-0-0-0",
 "aufwand": "mittel"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/jahresvorrat-die-gute-schokolade-1878/": {
 "checked": "2026-12-18T12:46Z",
@@ -115832,7 +115813,7 @@
 "form_id": "sib-form",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/2-diy-sets-von-pure-xocolate-4841/": {
 "checked": "2026-12-18T12:46Z",
@@ -115937,7 +115918,7 @@
 "mailto": null,
 "aufwand": "mittel"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/5-sesamstrasse-keks-pakete-4842/": {
 "checked": "2026-12-18T12:46Z",
@@ -116042,7 +116023,7 @@
 "mailto": null,
 "aufwand": "mittel"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/alpenschnaps-preise-monatlich-alpenglueck-1251/": {
 "checked": "2026-12-18T12:46Z",
@@ -116129,7 +116110,7 @@
 "action": "https://www.alpenschnaps.de/alpenglueck/send.php",
 "aufwand": "mittel"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/profi-dartscheiben-2606/": {
 "checked": "2026-12-18T12:46Z",
@@ -116215,7 +116196,7 @@
 "phone_field": false,
 "title_org": "Gewinnt ein Tchibo-Kaffeepaket im Wert von über 100 Euro! | Radio Hamburg",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/150-feinkosttaschen-vom-carlsplatz-4119/": {
 "checked": "2026-12-18T12:46Z",
@@ -116287,7 +116268,7 @@
 "form_id": "mailchimp-subscribe-59",
 "aufwand": "mittel"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/krombacher-jahresvorrat-t-online-6680/": {
 "checked": "2026-12-18T12:47Z",
@@ -116331,7 +116312,7 @@
 "phone_field": false,
 "title_org": "Gewinnen Sie einen Jahresvorrat Krombacher Pils",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/kosmos-paket-zum-3-advent-6200/": {
 "checked": "2026-12-18T12:47Z",
@@ -116372,7 +116353,7 @@
 "phone_field": false,
 "title_org": "Gewinnspiel zum 3. Advent",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/spielepakete-im-amigo-adventsgewinnspiel-4114/": {
 "checked": "2026-12-18T12:47Z",
@@ -116442,7 +116423,7 @@
 "phone_field": false,
 "title_org": "Teilnahmebedingungen Adventsgewinnspiel",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/5x-obi-kinderwerkbank-4408/": {
 "checked": "2026-12-18T12:47Z",
@@ -116486,7 +116467,7 @@
 "phone_field": false,
 "title_org": "OBI Kinderwerkbank gewinnen: 5 Werkbänke",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/bluebrixx-mainzer-dom-bauset-2x-6405/": {
 "checked": "2026-12-18T12:47Z",
@@ -116567,7 +116548,7 @@
 "action": "https://www.meine-vrm.de/gewinnspiele/mv/weihnachten_26587748#form",
 "aufwand": "hoch"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/kartenspiel-verbrechen-4920/": {
 "checked": "2026-12-18T12:47Z",
@@ -116607,30 +116588,8 @@
 "form": true,
 "phone_field": false,
 "title_org": "Aktenzeichen XY... Ungelöst: Das sind die Fälle der zweiten November-Ausgabe",
-"formular": {
-"felder": [
-"email",
-"text",
-"vorname"
-],
-"pflicht": 3,
-"checkboxen": [
-{
-"text": "Abschicken",
-"pflicht": true,
-"werbung": false
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"form_id": "cf13",
-"aufwand": "gering"
-},
-"bf": 7
+"formular": null,
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/monatlich-50-pampers-familienboxen-3079/": {
 "checked": "2026-12-18T12:47Z",
@@ -116675,7 +116634,7 @@
 "phone_field": false,
 "title_org": "dm-drogerie markt - dauerhaft günstig online kaufen",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/fuxtec-bollerwagen-windeln-monatlich-3080/": {
 "checked": "2026-12-18T12:47Z",
@@ -116720,7 +116679,7 @@
 "phone_field": false,
 "title_org": "dm-drogerie markt - dauerhaft günstig online kaufen",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/beba-family-tripp-trapp-3162/": {
 "checked": "2026-12-18T12:47Z",
@@ -116783,7 +116742,7 @@
 "form_id": "views-exposed-form-np-search-header-search-block",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/18-geburtstagsfeiern-im-kids-funpark-marburg-4796/": {
 "checked": "2026-12-18T12:47Z",
@@ -116828,7 +116787,7 @@
 "phone_field": false,
 "title_org": "Kids Funpark Marburg",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/nanit-pro-babyphone-babyclub-de-6671/": {
 "checked": "2026-12-18T12:47Z",
@@ -116894,7 +116853,7 @@
 "action": "https://www.babyclub.de/mybabyclub/login.html",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/3-qookie-go-huefttragen-5898/": {
 "checked": "2026-12-18T12:47Z",
@@ -116958,7 +116917,7 @@
 "action": "https://www.babyclub.de/mybabyclub/login.html",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/wobie-box-babyclub-de-6672/": {
 "checked": "2026-12-18T12:47Z",
@@ -117024,7 +116983,7 @@
 "action": "https://www.babyclub.de/mybabyclub/login.html",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/insektenfanpaket-schmetterling-4799/": {
 "checked": "2026-12-18T12:47Z",
@@ -117096,7 +117055,7 @@
 "mailto": "hallo@bioland.de",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/5x-huch-spielepaket-6149/": {
 "checked": "2026-12-18T12:47Z",
@@ -117173,7 +117132,7 @@
 "aus": "Bedingungen"
 },
 "email": {
-"satz": "Januar 2027, um 23:00 Uhr , eine E-Mail mit dem Betreff \"Hui Buh\" an: gewinnspiel@hamburg-magazin.de .",
+"satz": "11. Januar 2027, um 23:00 Uhr , eine E-Mail mit dem Betreff \"Hui Buh\" an: gewinnspiel@hamburg-magazin.de .",
 "aus": "Aktionsseite"
 },
 "age": {
@@ -117206,7 +117165,7 @@
 "form_id": "searchForm",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/nici-25-glubschis-pakete-6326/": {
 "checked": "2026-12-18T12:47Z",
@@ -117264,7 +117223,7 @@
 "form_id": "newsletter-formular",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/1-von-10-000-funzy-family-sitzsaecken-698/": {
 "checked": "2026-12-18T12:48Z",
@@ -117364,7 +117323,7 @@
 "action": "https://www.kinder.com/de/de/xp/pingui-danke/senden",
 "aufwand": "mittel"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/tatort-quizspiel-hitchecker-6441/": {
 "checked": "2026-12-18T12:48Z",
@@ -117416,8 +117375,7 @@
 "formular": {
 "felder": [
 "email",
-"text",
-"nachricht"
+"text"
 ],
 "pflicht": 3,
 "checkboxen": [
@@ -117436,7 +117394,7 @@
 "form_id": "cf13",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/kinder-trinkflasche-kaufaktion-1381/": {
 "checked": "2026-12-18T12:48Z",
@@ -117542,7 +117500,7 @@
 "action": "https://www.kinder.com/de/de/xp/trinkflasche/senden",
 "aufwand": "hoch"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/robby-bubble-gewinnspiel-1880/": {
 "checked": "2026-12-18T12:48Z",
@@ -117604,7 +117562,7 @@
 "phone_field": false,
 "title_org": "Teilnahmebedingungen",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/3-50-gutscheine-fuer-supaw-hundebetten-4843/": {
 "checked": "2026-12-18T12:48Z",
@@ -117708,7 +117666,7 @@
 "mailto": null,
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/50x-jolly-produkt-set-24er-fasermaler-duo-24er-4540/": {
 "checked": "2026-12-18T12:48Z",
@@ -117802,7 +117760,7 @@
 "action": "https://www.rupp.at/wp-admin/admin-post.php",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/lillifee-500-euro-bauernhofurlaub-gutscheine-6135/": {
 "checked": "2026-12-18T12:48Z",
@@ -117897,7 +117855,7 @@
 "form_id": "boeklunderGewinnspielLillifee-895",
 "aufwand": "hoch"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/preise-beim-magic-gewinnspiel-2026-2027-4731/": {
 "checked": "2026-12-18T12:48Z",
@@ -118032,7 +117990,7 @@
 "action": "https://www.ehrlich-brothers.com/gewinnspiel-01/?tx_powermail_pi1%5Baction%5D=create&tx_powermail_pi1%5Bcontroller%5D=Form&cHash=11c0997b0e4d1e41ce2e9bc4a0360ad8#c26",
 "aufwand": "hoch"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/monatlich-20-coocazoo-freche-freunde-pakete-3073/": {
 "checked": "2026-12-18T12:48Z",
@@ -118077,7 +118035,7 @@
 "phone_field": false,
 "title_org": "dm-drogerie markt - dauerhaft günstig online kaufen",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/monatlich-20-gruenspecht-kuschelhasen-3075/": {
 "checked": "2026-12-18T12:48Z",
@@ -118122,7 +118080,7 @@
 "phone_field": false,
 "title_org": "dm-drogerie markt - dauerhaft günstig online kaufen",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/monatlich-20-hipp-pakete-stokke-nomi-3076/": {
 "checked": "2026-12-18T12:48Z",
@@ -118167,7 +118125,7 @@
 "phone_field": false,
 "title_org": "dm-drogerie markt - dauerhaft günstig online kaufen",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/monatlich-t-shirt-20-fruchtbar-pakete-3077/": {
 "checked": "2026-12-18T12:48Z",
@@ -118212,7 +118170,7 @@
 "phone_field": false,
 "title_org": "dm-drogerie markt - dauerhaft günstig online kaufen",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/25-mediamarkt-gutscheine-200-bei-penny-1917/": {
 "checked": "2026-12-18T12:48Z",
@@ -118295,7 +118253,7 @@
 "phone_field": false,
 "title_org": "Capri-Sun & Shaun das Schaf – Spuk im Kürbisfeld Gewinnspiel",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/personalisierte-windelkiste-2046/": {
 "checked": "2026-12-18T12:48Z",
@@ -118342,7 +118300,7 @@
 "phone_field": false,
 "title_org": "Gewinne eine personalisierte Windelkiste",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/alternate-newsletter-gewinnspiel-november-2149/": {
 "checked": "2026-12-18T12:48Z",
@@ -118410,7 +118368,7 @@
 "form_id": "subscribe-form",
 "aufwand": "mittel"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/amazon-baby-wunschliste-bis-1-000-euro-2318/": {
 "checked": "2026-12-18T12:48Z",
@@ -118463,7 +118421,7 @@
 "phone_field": false,
 "title_org": "Wunschlisten Verlosung!",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/eine-babyschale-2351/": {
 "checked": "2026-12-18T12:49Z",
@@ -118516,7 +118474,7 @@
 "phone_field": false,
 "title_org": "Gewinne jetzt eine Babyschale!",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/das-nachtlicht-ollie-die-eule-2352/": {
 "checked": "2026-12-18T12:49Z",
@@ -118555,7 +118513,7 @@
 "phone_field": false,
 "title_org": "Gewinne das Nachtlicht Ollie die Eule",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/kinderwagen-bis-1-000-2353/": {
 "checked": "2026-12-18T12:49Z",
@@ -118577,7 +118535,7 @@
 "zitat": "Der Empfänger der vom Teilnehmer bereitgestellten Informationen ist nicht Facebook, sondern die miBaby GmbH. Die bereitgestellten Informationen werden ausschließlich im Rahmen dieser Promotion verwendet, um die Gewinner…"
 },
 "link_hinweis": null,
-"value_page": 1000,
+"value_page": 1500,
 "org_url": "https://www.mibaby.de/gewinnspiel-baby/kinderwagen-gewinnspiel",
 "terms_url": "https://www.mibaby.de/Teilnahmebedingungen-Gewinnspiel",
 "ev": {
@@ -118608,7 +118566,7 @@
 "phone_field": false,
 "title_org": "Du wünschst Dir einen neuen Kinderwagen?",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/gewinnspiel-des-tages-2726/": {
 "checked": "2026-12-18T12:49Z",
@@ -118652,7 +118610,7 @@
 "phone_field": false,
 "title_org": "Gewinnspiel des Tages",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/monatsverlosung-kinder-set-2844/": {
 "checked": "2026-12-18T12:49Z",
@@ -118755,7 +118713,7 @@
 "phone_field": false,
 "title_org": "Disney Adventskalender Paare-Gewinnspiel",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/5x-transformers-bumblebee-t-online-6681/": {
 "checked": "2026-12-18T12:49Z",
@@ -118799,7 +118757,7 @@
 "phone_field": false,
 "title_org": "Gewinnen Sie das perfekte Weihnachtsgeschenk von Transformers",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/jeep-50-000-20x-hundeurlaub-1-100-1230/": {
 "checked": "2026-12-18T12:49Z",
@@ -118858,7 +118816,7 @@
 "phone_field": false,
 "title_org": "20 Jahre WOLFSBLUT Gewinnspiel – Jetzt mitmachen & gewinnen!",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/3x-sonax-winterset-1292/": {
 "checked": "2026-12-18T12:49Z",
@@ -118908,7 +118866,7 @@
 "phone_field": false,
 "title_org": "80 Jahre auto motor und sport Gewinnspiel: SONAX WinterSet gewinnen",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/gefu-set-ruehrschuessel-quirlbesen-teigroller-3x-2095/": {
 "checked": "2026-12-18T12:49Z",
@@ -118997,7 +118955,7 @@
 "action": "https://www.gefu.com/swag/cms-extensions/form",
 "aufwand": "hoch"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/vw-california-camper-van-2137/": {
 "checked": "2026-12-18T12:49Z",
@@ -119041,7 +118999,7 @@
 "phone_field": false,
 "title_org": "TRIXIE Gewinnspiel, Jetzt mitmachen & sofort gewinnen!",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/adac-fahrsicherheitstraining-gutschein-5369/": {
 "checked": "2026-12-18T12:49Z",
@@ -119131,7 +119089,7 @@
 "action": "https://www.wochenspiegelonline.de/gewinnspiele?tx_swvgewinnspiel_swvgewinnspielefe%5Baction%5D=create&tx_swvgewinnspiel_swvgewinnspielefe%5Bcontroller%5D=Teilnehmer&cHash=1b32438543ee847068d768b2142d456e",
 "aufwand": "mittel"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/falken-reifensatz-gutschein-6365/": {
 "checked": "2026-12-18T12:49Z",
@@ -119167,7 +119125,7 @@
 },
 "freq_once": {
 "satz": "Die Teilnahme ist kostenlos und nur einmal pro Person möglich.",
-"aus": "Aktionsseite"
+"aus": "Bedingungen"
 }
 },
 "deadline": "2027-01-03",
@@ -119180,7 +119138,7 @@
 "phone_field": false,
 "title_org": "Gewinnen Sie einen FALKEN WILDPEAK Reifensatz - AUTO BILD CLUB",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/saisonbegleiter-2027-2810/": {
 "checked": "2026-12-18T12:49Z",
@@ -119272,7 +119230,7 @@
 "form_id": "tradefair-contest-form",
 "aufwand": "hoch"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/area-m-experience-snow-lego-m3-6134/": {
 "checked": "2026-12-18T12:49Z",
@@ -119320,7 +119278,7 @@
 "phone_field": false,
 "title_org": "LEGO Gewinnspiel",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/6-monate-hyundai-ioniq-3-fahren-6178/": {
 "checked": "2026-12-18T12:49Z",
@@ -119372,7 +119330,7 @@
 "phone_field": false,
 "title_org": "IONIQ 3-Gewinnspiel | Hyundai Motor Deutschland",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/10-obdeleven-diagnosegeraet-6714/": {
 "checked": "2026-12-18T12:49Z",
@@ -119421,7 +119379,7 @@
 "phone_field": false,
 "title_org": "Gewinnen Sie ein Diagnosegerät von OBDeleven - AUTO BILD CLUB",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/go-e-charger-gemini-flex-2-0-6364/": {
 "checked": "2026-12-18T12:49Z",
@@ -119470,7 +119428,7 @@
 "phone_field": false,
 "title_org": "Gewinnen Sie einen go-e Charger Gemini Flex 2.0 - AUTO BILD CLUB",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/sarti-spritz-set-mit-4-sonnenliegen-2102/": {
 "checked": "2026-12-18T12:50Z",
@@ -119531,7 +119489,7 @@
 "mailto": null,
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/3-audi-driving-experience-800-6713/": {
 "checked": "2026-12-18T12:50Z",
@@ -119580,7 +119538,7 @@
 "phone_field": false,
 "title_org": "Gewinnen Sie einen Gutschein für die Audi driving experience - AUTO BILD CLUB",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/e-bike-ado-air28-ultra-5327/": {
 "checked": "2026-12-18T12:50Z",
@@ -119646,7 +119604,7 @@
 "form_id": "form-ecda7164b82adac6b1ab01edc7b6a45d",
 "aufwand": "gering"
 },
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/basketball-2026-gluecksrad-2690/": {
 "checked": "2026-12-18T12:50Z",
@@ -119691,7 +119649,7 @@
 "phone_field": false,
 "title_org": "Sprite Basketball 2026 | Coca-Cola DE",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/cupra-raval-oder-smart-2-bei-auto-bild-1952/": {
 "checked": "2026-12-18T12:50Z",
@@ -119715,7 +119673,7 @@
 "zitat": "Mit dieser Form der Veröffentlichung erklärt sich der Gewinner ausdrücklich einverstanden. autobild.de ist berechtigt, die Daten des Gewinners an die Kooperationspartner zu übermitteln, um so die Auslieferung des Gewinn…"
 },
 "link_hinweis": null,
-"value_page": 70000,
+"value_page": null,
 "org_url": "https://www.autobild.de/artikel/die-besten-marken-in-allen-klassen-2026-27-28881131.html",
 "terms_url": "https://www.autobild.de/sonderseite/gewinnspiel-richtlinien-20635605.html",
 "ev": {
@@ -119750,7 +119708,7 @@
 "phone_field": false,
 "title_org": "Die besten Marken in allen Klassen 2026/27 - AUTO BILD",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/vespa-primavera-elettrica-und-weitere-preise-4802/": {
 "checked": "2026-12-18T12:50Z",
@@ -119790,7 +119748,7 @@
 },
 "customer_only": {
 "satz": "Dann wird es höchste Zeit: Jetzt im LEW Kundenkonto registrieren und Ihren Vertrag mittels Vertragskonto- und Zählernummer hinzufügen.",
-"aus": "Aktionsseite"
+"aus": "Bedingungen"
 }
 },
 "deadline": "2027-02-28",
@@ -119803,7 +119761,7 @@
 "phone_field": false,
 "title_org": "LEW Gewinnspiel: Teilnehmen und Chance auf Prämie sichern",
 "formular": null,
-"bf": 7
+"bf": 9
 },
 "https://gewinnspielchecker.de/gewinnspiel/e-bike-brussels-wert-3-309-709/": {
 "checked": "2026-12-18T12:50Z",
@@ -178903,6 +178861,3413 @@
 "ev": {},
 "deadline": null,
 "deadline_satz": null,
+"org_name": null,
+"imprint": false,
+"privacy": false,
+"https": false,
+"form": false,
+"phone_field": false,
+"title_org": null,
+"formular": null,
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/vibrationsplatte-bei-bleibgesund-5263/": {
+"checked": "2026-12-30T06:22Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/vibrationsplatte-bei-bleibgesund-5263/",
+"https://bleib-gesund.de/gewinnspiele/gewinnspiel-vibrationsplatte"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2026-12-31",
+"org": "AOK Rheinland/Hamburg",
+"prize": "Vibrationsplatte bei BleibGesund",
+"free": true,
+"de": "ja",
+"weg": "Quiz",
+"kauf": "Kein Kauf erwähnt",
+"news": "unklar",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://bleib-gesund.de/gewinnspiele/gewinnspiel-vibrationsplatte",
+"terms_url": "https://bleib-gesund.de/gewinnspiele/gewinnspiel-vibrationsplatte",
+"ev": {
+"social_alt": {
+"satz": "Sie können den Widerruf auch per E-Mail senden an: widerruf@rh.aok.de.",
+"aus": "Bedingungen"
+},
+"free": {
+"satz": "Preis BleibGesund (AOK): Vibrationsplatte im Wert von rund 100 € Wert 100 € Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Quiz Kauf Kein Kauf erwähnt Newsletter nötig unklar Mehrfach tei…",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Teilnahmeberechtigt sind natürliche Personen ab 18 Jahren mit Wohnsitz in Deutschland.",
+"aus": "Bedingungen"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Teilnahmeberechtigt sind natürliche Personen ab 18 Jahren mit Wohnsitz in Deutschland.",
+"aus": "Bedingungen"
+},
+"freq_once": {
+"satz": "Preis BleibGesund (AOK): Vibrationsplatte im Wert von rund 100 € Wert 100 € Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Quiz Kauf Kein Kauf erwähnt Newsletter nötig unklar Mehrfach tei…",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2026-12-31",
+"deadline_satz": "Teilnahmeschluss ist der 31.12.2026.",
+"org_name": "AOK Rheinland/Hamburg",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "BleibGesund: Gewinnspiel: Vibrationsplatte",
+"formular": {
+"felder": [
+"email",
+"geburtsdatum"
+],
+"pflicht": 8,
+"checkboxen": [
+{
+"text": "Bitte bestätigen Sie Ihre Anmeldung für AOK BleibGesund mit dem Code: _CODE_",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://bleib-gesund.de/gewinnspiele/gewinnspiel-vibrationsplatte?tx_powermail_pi1%5Baction%5D=create&tx_powermail_pi1%5Bcontroller%5D=Form&cHash=7b3e4f365031e5a2be488fccd203144290893fbebe7767e1fb7f7507546af177#c1678",
+"aufwand": "hoch"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/3x-buch-vom-mut-frei-zu-sein-5264/": {
+"checked": "2026-12-30T06:22Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/3x-buch-vom-mut-frei-zu-sein-5264/",
+"https://bleib-gesund.de/gewinnspiele/gewinnspiel-buch-vom-mut-frei-zu-sein"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2026-12-31",
+"org": "AOK Rheinland/Hamburg",
+"prize": "3x Buch „Vom Mut, frei zu sein“",
+"free": true,
+"de": "ja",
+"weg": "Quiz",
+"kauf": "Kein Kauf erwähnt",
+"news": "unklar",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://bleib-gesund.de/gewinnspiele/gewinnspiel-buch-vom-mut-frei-zu-sein",
+"terms_url": "https://bleib-gesund.de/gewinnspiele/gewinnspiel-buch-vom-mut-frei-zu-sein",
+"ev": {
+"social_alt": {
+"satz": "Sie können den Widerruf auch per E-Mail senden an: widerruf@rh.aok.de.",
+"aus": "Bedingungen"
+},
+"free": {
+"satz": "Preis BleibGesund (AOK): 3x Buch „Vom Mut, frei zu sein“ Wert 17 € Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Quiz Kauf Kein Kauf erwähnt Newsletter nötig unklar Mehrfach teilnehmen n…",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Teilnahmeberechtigt sind natürliche Personen ab 18 Jahren mit Wohnsitz in Deutschland.",
+"aus": "Bedingungen"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Teilnahmeberechtigt sind natürliche Personen ab 18 Jahren mit Wohnsitz in Deutschland.",
+"aus": "Bedingungen"
+},
+"freq_once": {
+"satz": "Preis BleibGesund (AOK): 3x Buch „Vom Mut, frei zu sein“ Wert 17 € Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Quiz Kauf Kein Kauf erwähnt Newsletter nötig unklar Mehrfach teilnehmen n…",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2026-12-31",
+"deadline_satz": "Teilnahmeschluss ist der 31.12.2026.",
+"org_name": "AOK Rheinland/Hamburg",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "BleibGesund: Gewinnspiel: Buch „Vom Mut, frei zu sein\"",
+"formular": {
+"felder": [
+"email",
+"geburtsdatum"
+],
+"pflicht": 8,
+"checkboxen": [
+{
+"text": "Bitte bestätigen Sie Ihre Anmeldung für AOK BleibGesund mit dem Code: _CODE_",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://bleib-gesund.de/gewinnspiele/gewinnspiel-buch-vom-mut-frei-zu-sein?tx_powermail_pi1%5Baction%5D=create&tx_powermail_pi1%5Bcontroller%5D=Form&cHash=0811063b4a8f97c7c1c8151c39294831f9582ef397edaac156304fd6594c4440#c1676",
+"aufwand": "hoch"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/2x2-tickets-fis-weltcup-klingenthal-7688/": {
+"checked": "2026-12-30T06:22Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/2x2-tickets-fis-weltcup-klingenthal-7688/",
+"https://www.tag24.de/anzeige/intersport-gue-sport-angebote-alpin-ski-salomon-blizzard-tickets-fis-weltcup-klingenthal-3559252",
+"https://www.tag24.de/content/gewinnspielbedingungen"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2026-12-31",
+"org": "TAG24",
+"prize": "2x2 Tickets FIS Weltcup Klingenthal",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "unklar",
+"konto": "nein",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.tag24.de/anzeige/intersport-gue-sport-angebote-alpin-ski-salomon-blizzard-tickets-fis-weltcup-klingenthal-3559252",
+"terms_url": "https://www.tag24.de/content/gewinnspielbedingungen",
+"ev": {
+"free": {
+"satz": "Die kostenlose Teilnahme an einem Gewinnspiel des Verantwortlichen TAG24 ist von der vertraglich vereinbarten Gegenleistung abhängig, dass der Teilnehmer damit einverstanden ist, dass TAG24 ihn per E-Mail zum Zweck der…",
+"aus": "Bedingungen"
+},
+"de": {
+"satz": "Nur Wohnsitz Deutschland, ab 18.",
+"aus": "Fundstelle"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+},
+"post": {
+"satz": "Für den Widerspruch genügt jederzeit eine kurze Nachricht per E-Mail an [email protected] mit konkreter Angabe des Gewinnspiels oder per Post an TAG24 NEWS Deutschland GmbH, Ostra-Allee 18, 01067 Dresden.",
+"aus": "Bedingungen"
+},
+"age": {
+"satz": "Teilnahmeberechtigt sind alle Personen, die zum Zeitpunkt ihrer Teilnahme mindestens 18 Jahre alt sind oder ordnungsgemäß durch ihre gesetzlichen Vertreter/Erziehungsberechtigten vertreten werden.",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2026-12-31",
+"deadline_satz": "Teilnahmeschluss ist der 31.12.2026. *Pflichtfelder .",
+"org_name": "TAG24",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Wenn Ihr in Sachsen Ski-Ausrüstung günstig kaufen wollt, dann bei INTERSPORT",
+"formular": {
+"felder": [
+"vorname",
+"name",
+"email",
+"telefon",
+"text"
+],
+"pflicht": 4,
+"checkboxen": [
+{
+"text": "Die Teilnahmebedingungen und Hinweise zum Datenschutz habe ich zur Kenntnis genommen. *",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.tag24.de/form/submit/7133",
+"form_id": "ad-form-7133",
+"aufwand": "mittel"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/5x-buch-martina-rosenberg-7690/": {
+"checked": "2026-12-30T06:22Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/5x-buch-martina-rosenberg-7690/",
+"https://www.pflege.de/gewinnspiel/"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2026-12-31",
+"org": "pflege.de",
+"prize": "5x Buch Martina Rosenberg",
+"free": true,
+"de": "ja",
+"weg": "Social",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"ampel": "Gelb",
+"zitat": "Zur Erfüllung unserer vertraglichen und gesetzlichen Pflichten werden Ihre personenbezogenen Daten nur im erforderlichen Maße an unsere Dienstleister und weitere Empfänger übermittelt"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.pflege.de/gewinnspiel/",
+"terms_url": "https://www.pflege.de/gewinnspiel/",
+"ev": {
+"social_alt": {
+"satz": "Die mehrfache Übermittlung einer E-Mail-Adresse sowie die Teilnahme mit unterschiedlichen E-Mail-Adressen erhöhen die Gewinnchancen nicht. pflege.de behält sich das Recht vor, Teilnehmer/innen bei Verstößen gegen die Te…",
+"aus": "Bedingungen"
+},
+"free": {
+"satz": "Die Teilnahme ist kostenlos.",
+"aus": "Bedingungen"
+},
+"de": {
+"satz": "Teilnehmer/innen müssen volljährig (mindestens 18 Jahre alt) sein mit Wohnsitz in Deutschland.",
+"aus": "Bedingungen"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+},
+"post": {
+"satz": "Die Gewinne werden anschließend kostenlos per Post verschickt.",
+"aus": "Bedingungen"
+},
+"age": {
+"satz": "Teilnehmer/innen müssen volljährig (mindestens 18 Jahre alt) sein mit Wohnsitz in Deutschland.",
+"aus": "Bedingungen"
+},
+"freq_once": {
+"satz": "Pro Teilnehmer/in ist jeweils nur eine Teilnahme möglich.",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2026-12-31",
+"deadline_satz": "Das Gewinnspiel beginnt am 21.12.2026 um 08:00 Uhr (MEZ) und endet am 31.12.2026 um 23:59 Uhr (MEZ).",
+"org_name": "pflege.de",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Teilnahmebedingungen für das Gewinnspiel von pflege.de",
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "service@pflege.de",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/bastel-mystery-box-wert-100-euro-7693/": {
+"checked": "2026-12-30T06:22Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/bastel-mystery-box-wert-100-euro-7693/"
+],
+"errors": [
+"Aktion: URLError"
+],
+"gz": 1,
+"struct": {
+"deadline": "2026-12-31",
+"org": "spielplatz.de",
+"prize": "Bastel-Mystery-Box (Wert 100 Euro)",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "ja",
+"konto": "nein",
+"ampel": "Grün",
+"zitat": "Ihre personenbezogenen Daten werden ausschließlich von der Meng GmbH verarbeitet und weder an Dritte verkauft noch weitergegeben."
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": null,
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Preis Bastel-Mystery-Box Schneiden und Kleben Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig ja Konto nötig nein .",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Nur Wohnsitz Deutschland, ab 18.",
+"aus": "Fundstelle"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2026-12-31",
+"deadline_satz": null,
+"org_name": "spielplatz.de",
+"imprint": false,
+"privacy": false,
+"https": false,
+"form": false,
+"phone_field": false,
+"title_org": null,
+"formular": null,
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/3x2-tickets-neujahrsrevue-edith-berlin-7676/": {
+"checked": "2026-12-30T06:22Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/3x2-tickets-neujahrsrevue-edith-berlin-7676/",
+"https://www.queer.de/detail.php?article_id=60987"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-02",
+"org": "queer.de",
+"prize": "3x2 Tickets Neujahrsrevue Edith, Berlin",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.queer.de/detail.php?article_id=60987",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Preis 3x2 Tickets für „Hallo 2027 – mit Edith ins neue Jahr!“, BKA-Theater Berlin (queer.de) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nö…",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Nur Wohnsitz Deutschland, ab 18.",
+"aus": "Fundstelle"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-01-02",
+"deadline_satz": null,
+"org_name": "queer.de",
+"imprint": true,
+"privacy": false,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Die Ades Zabel Company: Hallo 2027  mit Edith ins neue Jahr! - queer.de",
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 1,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.queer.de/suche.php",
+"form_id": "searchForm",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/3-cds-emil-miszk-modulaire-jazz-fun-de-7660/": {
+"checked": "2026-12-30T06:22Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/3-cds-emil-miszk-modulaire-jazz-fun-de-7660/",
+"https://www.jazz-fun.de/gewinnspiele/verlosung-3-x-cd-von-emil-miszk-modulaire-megalopolis.html"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-02",
+"org": "jazz-fun.de",
+"prize": "3 CDs Emil Miszk Modulaire (jazz-fun.de)",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.jazz-fun.de/gewinnspiele/verlosung-3-x-cd-von-emil-miszk-modulaire-megalopolis.html",
+"terms_url": null,
+"ev": {
+"social_alt": {
+"satz": "Diese Einverständniserklärung kann ich jederzeit schriftlich (auch per Email) widerrufen.",
+"aus": "Aktionsseite"
+},
+"free": {
+"satz": "Preis 3 x CD „Megalopolis“ von Emil Miszk Modulaire (jazz-fun.de) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig nein Konto nötig nein .",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Nur Wohnsitz Deutschland, ab 18.",
+"aus": "Fundstelle"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-01-02",
+"deadline_satz": "Senden Sie bis Samstag 02.01.2027 das Teilnahme-Formular ab.",
+"org_name": "jazz-fun.de",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Verlosung: 3 x CD von Emil Miszk Modulaire – Megalopolis",
+"formular": {
+"felder": [
+"vorname",
+"name",
+"email",
+"strasse",
+"plz",
+"ort"
+],
+"pflicht": 7,
+"checkboxen": [
+{
+"text": "Jetzt teilnehmen",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "hoch"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/hahnenkamm-vip-erlebnis-fuer-2-bild-7658/": {
+"checked": "2026-12-30T06:22Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/hahnenkamm-vip-erlebnis-fuer-2-bild-7658/",
+"https://www.bild.de/sport/vip-erlebnis-auf-der-hahnenkamm-streif-mit-erdinger-gewinnen-6b2252892390cebdff15f82c"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-03",
+"org": "BILD",
+"prize": "Hahnenkamm-VIP-Erlebnis für 2 (BILD)",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.bild.de/sport/vip-erlebnis-auf-der-hahnenkamm-streif-mit-erdinger-gewinnen-6b2252892390cebdff15f82c",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Übernachtung (BILD, ERDINGER) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig nein Voraussetzung Abo nötig .",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Nur Wohnsitz Deutschland, ab 18.",
+"aus": "Fundstelle"
+},
+"news_req": {
+"satz": "Übernachtung (BILD, ERDINGER) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig nein Voraussetzung Abo nötig .",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Teilnehmen können registrierte BILDplus-Kunden mit aktivem Abo ab 18 Jahren bis zum 3. Januar 2027.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-01-03",
+"deadline_satz": null,
+"org_name": "BILD",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "VIP-Erlebnis auf der Hahnenkamm-Streif mit Erdinger gewinnen! | Sport | BILD.de",
+"formular": null,
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/disney-marvel-weihnachtsverlosung-6-preise-7681/": {
+"checked": "2026-12-30T06:22Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/disney-marvel-weihnachtsverlosung-6-preise-7681/",
+"https://www.film-rezensionen.de/2026/12/disney-weihnachtsverlosung-2026-gewinnspiel/"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-03",
+"org": "film-rezensionen.de",
+"prize": "Disney/Marvel Weihnachtsverlosung (6 Preise)",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.film-rezensionen.de/2026/12/disney-weihnachtsverlosung-2026-gewinnspiel/",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "(film-rezensionen.de) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig nein Konto nötig nein .",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Nur Wohnsitz Deutschland, ab 18.",
+"aus": "Fundstelle"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-01-03",
+"deadline_satz": null,
+"org_name": "film-rezensionen.de",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Disney Weihnachtsverlosung 2026 [Gewinnspiel] | Film-Rezensionen.de",
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Angemeldet bleiben",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.film-rezensionen.de/wp-login.php?template=default",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/5x2-karten-neujahrsempfang-8-1-2027-7707/": {
+"checked": "2026-12-30T06:23Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/5x2-karten-neujahrsempfang-8-1-2027-7707/",
+"https://www.saarbruecken.de/rathaus/gewinnspiel"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-04",
+"org": "Landeshauptstadt Saarbrücken",
+"prize": "5x2 Karten Neujahrsempfang 8.1.2027",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Grün",
+"zitat": "Der Veranstalter weist darauf hin, dass sämtliche personenbezogenen Daten des Teilnehmers ohne Einverständnis weder an Dritte weitergegeben noch diesen zur Nutzung überlassen werden."
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.saarbruecken.de/rathaus/gewinnspiel",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Die Teilnahme ist nicht vom Erwerb einer Ware oder Dienstleistung abhängig.",
+"aus": "Aktionsseite"
+},
+"de": {
+"satz": "Nur Wohnsitz Deutschland, ab 18.",
+"aus": "Fundstelle"
+},
+"ended": {
+"satz": "Eine Teilnahme am Gewinnspiel ist dann nicht mehr möglich.",
+"aus": "Aktionsseite"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+},
+"email": {
+"satz": "Der Widerruf kann formlos, insbesondere per E-Mail an internet@saarbruecken.de , erklärt werden.",
+"aus": "Aktionsseite"
+},
+"freq_once": {
+"satz": "Preis Gewinnspiel zum Neujahrsempfang 2027 Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig nein Konto nötig nein Mehrfach teilnehmen nein…",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-01-04",
+"deadline_satz": null,
+"org_name": "Landeshauptstadt Saarbrücken",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": true,
+"title_org": "Gewinnspiel zum Neujahrsempfang 2027 | Landeshauptstadt Saarbrücken",
+"formular": {
+"felder": [
+"text",
+"vorname",
+"strasse",
+"plz",
+"email",
+"telefon"
+],
+"pflicht": 5,
+"checkboxen": [
+{
+"text": "Mit Setzen des Häkchens im nebenstehenden Kontrollkästchen erklären Sie sich einverstanden, dass die von Ihnen eingegebenen Daten elektronis",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ich habe die Teilnahmebedingungen zur Kenntnis genommen.",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ja",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.saarbruecken.de/rathaus/gewinnspiel",
+"form_id": "formo",
+"aufwand": "mittel"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/rottler-jahreswechsel-gewinnspiel-7700/": {
+"checked": "2026-12-30T06:23Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/rottler-jahreswechsel-gewinnspiel-7700/",
+"https://www.rottler.de/gewinnspiel"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-04",
+"org": "Brillen Rottler",
+"prize": "Rottler Jahreswechsel-Gewinnspiel",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "unklar",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.rottler.de/gewinnspiel",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Die Teilnahme ist kostenlos und an keinen Kauf gebunden.",
+"aus": "Aktionsseite"
+},
+"de": {
+"satz": "Nur Wohnsitz Deutschland, ab 18.",
+"aus": "Fundstelle"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-01-04",
+"deadline_satz": "Nach Teilnahmeschluss am 04.01.2027.",
+"org_name": "Brillen Rottler",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "ROTTLER-Gewinnspiel: Deine Chance auf Preise im Wert von über 2.000 €",
+"formular": {
+"felder": [
+"plz"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.rottler.de/termin-buchen/",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/mucke-und-mehr-1x2-freikarten-werwulf-7668/": {
+"checked": "2026-12-30T06:23Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/mucke-und-mehr-1x2-freikarten-werwulf-7668/",
+"https://www.mucke-und-mehr.de/film/film-stories/werwulf-gewinnspiel/"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-06",
+"org": "Mucke und mehr",
+"prize": "MUCKE UND MEHR: 1x2 Freikarten Werwulf",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Grün",
+"zitat": "Die Daten werden nur zum Zweck des Gewinnspiels genutzt und niemals an Dritte weiter geleitet."
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.mucke-und-mehr.de/film/film-stories/werwulf-gewinnspiel/",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Preis 1x2 Freikarten zum Kinofilm „Werwulf“ (MUCKE UND MEHR) Teilnahme aus Deutschland ja · Österreich ja · Schweiz ja So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig nein Konto nötig nein .",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Nur Wohnsitz Deutschland, ab 18.",
+"aus": "Fundstelle"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-01-06",
+"deadline_satz": null,
+"org_name": "Mucke und mehr",
+"imprint": false,
+"privacy": false,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Bot Verification",
+"formular": null,
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/mucke-und-mehr-2x2-freikarten-venus-von-paris-7669/": {
+"checked": "2026-12-30T06:23Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/mucke-und-mehr-2x2-freikarten-venus-von-paris-7669/",
+"https://www.mucke-und-mehr.de/film/film-stories/die-venus-von-paris-gewinnspiel/"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-06",
+"org": "Mucke und mehr",
+"prize": "MUCKE UND MEHR: 2x2 Freikarten Venus von Paris",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Grün",
+"zitat": "Die Daten werden nur zum Zweck des Gewinnspiels genutzt und niemals an Dritte weiter geleitet."
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.mucke-und-mehr.de/film/film-stories/die-venus-von-paris-gewinnspiel/",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Preis 2x2 Freikarten zum Kinofilm „Die Venus von Paris“ (MUCKE UND MEHR) Teilnahme aus Deutschland ja · Österreich ja · Schweiz ja So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig nein Konto nötig nei…",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Nur Wohnsitz Deutschland, ab 18.",
+"aus": "Fundstelle"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-01-06",
+"deadline_satz": null,
+"org_name": "Mucke und mehr",
+"imprint": false,
+"privacy": false,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Bot Verification",
+"formular": null,
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/fanpaket-zum-film-fjord-7677/": {
+"checked": "2026-12-30T06:23Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/fanpaket-zum-film-fjord-7677/",
+"https://www.film-rezensionen.de/2026/12/fjord-gewinnspiel/"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-06",
+"org": "film-rezensionen.de",
+"prize": "Fanpaket zum Film „Fjord“",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.film-rezensionen.de/2026/12/fjord-gewinnspiel/",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Preis Fanpaket zum Film „Fjord“ (2 Kinotickets, Cap, Sweater) (film-rezensionen.de) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig nein…",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Nur Wohnsitz Deutschland, ab 18.",
+"aus": "Fundstelle"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-01-06",
+"deadline_satz": null,
+"org_name": "film-rezensionen.de",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Fjord [Gewinnspiel] | Film-Rezensionen.de",
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Angemeldet bleiben",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.film-rezensionen.de/wp-login.php?template=default",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/2x2-tickets-fc-bayern-gegen-leverkusen-7673/": {
+"checked": "2026-12-30T06:23Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/2x2-tickets-fc-bayern-gegen-leverkusen-7673/",
+"https://www.hallo-muenchen.de/gewinnspiele/fussball-kracher-in-der-allianz-arena-hallo-verlost-tickets-fuer-fc-bayern-heimspiel-gegen-leverkusen-94652726.html"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-07",
+"org": "Hallo München",
+"prize": "2x2 Tickets FC Bayern gegen Leverkusen",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "unklar",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.hallo-muenchen.de/gewinnspiele/fussball-kracher-in-der-allianz-arena-hallo-verlost-tickets-fuer-fc-bayern-heimspiel-gegen-leverkusen-94652726.html",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Preis 2x2 Tickets Kategorie 1 für FC Bayern gegen Bayer Leverkusen, Allianz Arena (Hallo München/Paulaner) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt…",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Nur Wohnsitz Deutschland, ab 18.",
+"aus": "Fundstelle"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-01-07",
+"deadline_satz": null,
+"org_name": "Hallo München",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Fußball-Kracher in der Allianz Arena: Hallo verlost Tickets für FC-Bayern-Heimspiel gegen Leverkusen",
+"formular": null,
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/5x2-karten-mhp-riesen-gegen-jena-7698/": {
+"checked": "2026-12-30T06:23Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/5x2-karten-mhp-riesen-gegen-jena-7698/",
+"https://www.vvs.de/gewinnspiel-portal/detail/mhp-riesen-gegen-science-city-jena-am-1601",
+"https://www.vvs.de/teilnahmebedingungen"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-07",
+"org": "VVS",
+"prize": "5x2 Karten MHP RIESEN gegen Jena",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "unklar",
+"konto": "nein",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.vvs.de/gewinnspiel-portal/detail/mhp-riesen-gegen-science-city-jena-am-1601",
+"terms_url": "https://www.vvs.de/teilnahmebedingungen",
+"ev": {
+"free": {
+"satz": "Preis 5x2 Karten für das Heimspiel MHP RIESEN Ludwigsburg gegen Science City Jena am 16.01.2027 Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter…",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Nur Wohnsitz Deutschland, ab 18.",
+"aus": "Fundstelle"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Teilnahmeberechtigt sind alle Personen ab 18 Jahren.",
+"aus": "Bedingungen"
+},
+"freq_once": {
+"satz": "Jeder Teilnehmende darf nur einmal an dem Gewinnspiel teilnehmen.",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2027-01-07",
+"deadline_satz": "Das Gewinnspiel endet am 7. Januar — wir wünschen viel Glück!.",
+"org_name": "VVS",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "MHP RIESEN gegen Science City Jena am 16.01.: VVS",
+"formular": null,
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/5-buecher-alte-braeuche-neu-entdecken-7704/": {
+"checked": "2026-12-30T06:23Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/5-buecher-alte-braeuche-neu-entdecken-7704/",
+"https://www.missio.com/missio-magazin/gewinnspiel"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-08",
+"org": "missio - Internationales Katholisches Missionswerk",
+"prize": "5 Bücher Alte Bräuche neu entdecken",
+"free": true,
+"de": "ja",
+"weg": "Quiz",
+"kauf": "Ohne Kauf bestätigt",
+"news": "unklar",
+"konto": "nein",
+"ampel": "Grün",
+"zitat": "Alle eingesandten Namen und Adressen werden vertraulich behandelt und nicht an Dritte weitergegeben."
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.missio.com/missio-magazin/gewinnspiel",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Preis missio magazin Rätsel: Buch Alte Bräuche neu entdecken Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Quiz Kauf Ohne Kauf bestätigt Newsletter nötig unklar Konto nötig nein .",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Nur Wohnsitz Deutschland, ab 18.",
+"aus": "Fundstelle"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+},
+"post": {
+"satz": "Per Post, ich bin regelmäßige/r Bezieher/in Per Austräger/in Ich bin E-Paper-Abonnent/in Ich lese das aktuelle E-Paper online Ich lese online über die Plattform Yumpu Ich nehme es in meiner Kirchengemeinde mit Ich bekom…",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-01-08",
+"deadline_satz": null,
+"org_name": "missio - Internationales Katholisches Missionswerk",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Gewinnspiel – missio München",
+"formular": {
+"felder": [
+"antwort",
+"anrede",
+"vorname",
+"name",
+"strasse",
+"plz",
+"ort",
+"email",
+"text"
+],
+"pflicht": 6,
+"checkboxen": [
+{
+"text": "Ohne Zustimmung können wir Ihre Spende nicht bearbeiten.",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Bitte geben Sie Ihre Zustimmung.",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": "Lösungswort(*)",
+"optionen": [
+"Per Post, ich bin regelmäßige/r Bezieher/in",
+"Per Austräger/in",
+"Ich bin E-Paper-Abonnent/in",
+"Ich lese das aktuelle E-Paper online",
+"Ich lese online über die Plattform Yumpu",
+"Ich nehme es in meiner Kirchengemeinde mit",
+"Ich bekomme es durch Familie/Bekanntenkreis",
+"Ungültige Eingabe"
+],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.missio.com/missio-magazin/gewinnspiel",
+"form_id": "userForm",
+"aufwand": "hoch"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/kakao-box-juice-plus-7674/": {
+"checked": "2026-12-30T06:23Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/kakao-box-juice-plus-7674/",
+"https://www.nachhaltig-leben-magazin.de/post/gewinnspiel-juice-plus-kakao-box"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-10",
+"org": "Nachhaltig Leben",
+"prize": "Kakao-Box Juice Plus+",
+"free": true,
+"de": "ja",
+"weg": "Mail",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Gelb",
+"zitat": "Zum Versand des Gewinns werden Name und Anschrift der Gewinnerin oder des Gewinners an den Hersteller übermittelt."
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.nachhaltig-leben-magazin.de/post/gewinnspiel-juice-plus-kakao-box",
+"terms_url": "https://www.nachhaltig-leben-magazin.de/post/gewinnspiel-juice-plus-kakao-box",
+"ev": {
+"free": {
+"satz": "Die kostenlose Teilnahme erfolgt per E-Mail innerhalb der angegebenen Teilnahmefrist.",
+"aus": "Bedingungen"
+},
+"de": {
+"satz": "Teilnahmeberechtigt sind Personen ab 18 Jahren, die ihren Wohnsitz in Deutschland oder Österreich haben.",
+"aus": "Bedingungen"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+},
+"email": {
+"satz": "Schick eine E-Mail mit dem Betreff „Nachhaltig leben – Juice Plus+“ an gewinnspiel@nachhaltig-leben-magazin.de und du bist bei der Verlosung dabei.",
+"aus": "Bedingungen"
+},
+"age": {
+"satz": "Teilnahmeberechtigt sind Personen ab 18 Jahren, die ihren Wohnsitz in Deutschland oder Österreich haben.",
+"aus": "Bedingungen"
+},
+"freq_once": {
+"satz": "Preis Kakao-Box Juice Plus+ im Wert von 79 Euro (Nachhaltig Leben) Teilnahme aus Deutschland ja · Österreich ja · Schweiz nein So machst du mit Mail Kauf Ohne Kauf bestätigt Newsletter nötig nein Konto nötig nein Mehrfa…",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-01-10",
+"deadline_satz": "Teilnahmeschluss: 10.01.2027 um 23:59 Uhr.",
+"org_name": "Nachhaltig Leben",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Gewinnspiel: Gewinne eine Kakao-Box von Juice Plus+",
+"formular": {
+"felder": [
+"name",
+"email",
+"text",
+"nachricht"
+],
+"pflicht": 2,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "comp-kng11mym",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/traumreise-sansibar-fuer-2-7694/": {
+"checked": "2026-12-30T06:23Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/traumreise-sansibar-fuer-2-7694/",
+"https://www.condorholidays.com/de/gewinnspiel-sansibar",
+"https://www.condorholidays.com/de/teilnahmebedingungen"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-10",
+"org": "Condor Holidays Reisen GmbH",
+"prize": "Traumreise Sansibar fuer 2",
+"free": true,
+"de": "ja",
+"weg": "Mail",
+"kauf": "Ohne Kauf bestätigt",
+"news": "ja",
+"konto": "nein",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": 100,
+"org_url": "https://www.condorholidays.com/de/gewinnspiel-sansibar",
+"terms_url": "https://www.condorholidays.com/de/teilnahmebedingungen",
+"ev": {
+"free": {
+"satz": "Preis Traumreise Sansibar fuer 2 Personen Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Mail Kauf Ohne Kauf bestätigt Newsletter nötig ja Konto nötig nein Mehrfach teilnehmen nein, nur e…",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Teilnahmeberechtigt sind Personen ab 18 Jahren mit Wohnsitz in Deutschland.",
+"aus": "Bedingungen"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+},
+"email": {
+"satz": "Im nächsten Schritt erhalten Sie von uns eine Bestätigungs-E-Mail mit dem Betreff „Bitte bestätigen Sie Ihre Anmeldung\", die Sie noch bestätigen müssen, um Ihre Anmeldung für das Gewinnspiel abzuschließen.",
+"aus": "Bedingungen"
+},
+"age": {
+"satz": "Teilnahmeberechtigt sind Personen ab 18 Jahren mit Wohnsitz in Deutschland.",
+"aus": "Bedingungen"
+},
+"freq_once": {
+"satz": "Pro Person ist nur eine Teilnahme zulässig.",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2027-01-10",
+"deadline_satz": "Die Anmeldung zur Verlosung findet vom 25.12.2026 bis 10.01.2027 (23:59 Uhr MESZ) über die Newsletter-Anmeldung statt.",
+"org_name": "Condor Holidays Reisen GmbH",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Traumreise nach Sansibar gewinnen 🎁 | Condor Holidays | Flug & Hotel im Paket buchen | Condor Holidays",
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Jetzt mitmachen",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/3-delinat-rotweinabos-7699/": {
+"checked": "2026-12-30T06:23Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/3-delinat-rotweinabos-7699/",
+"https://www.nachhaltig-leben-magazin.de/post/gewinnspiel-gewinne-eines-von-drei-delinat-weinabos"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-10",
+"org": "nachhaltig leben Magazin",
+"prize": "3 Delinat-Rotweinabos",
+"free": true,
+"de": "ja",
+"weg": "Mail",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Gelb",
+"zitat": "Für die Zusendung des Gewinns geben wir Name und Adresse der Gewinnerinnen und Gewinner an den Hersteller weiter."
+},
+"link_hinweis": null,
+"value_page": 480,
+"org_url": "https://www.nachhaltig-leben-magazin.de/post/gewinnspiel-gewinne-eines-von-drei-delinat-weinabos",
+"terms_url": "https://www.nachhaltig-leben-magazin.de/post/gewinnspiel-gewinne-eines-von-drei-delinat-weinabos",
+"ev": {
+"free": {
+"satz": "Die Teilnahme ist kostenlos und erfolgt per E-Mail bis zum Teilnahmeschluss.",
+"aus": "Bedingungen"
+},
+"de": {
+"satz": "Teilnehmen können alle Personen ab 18 Jahren mit Wohnsitz in Deutschland oder Österreich.",
+"aus": "Bedingungen"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+},
+"email": {
+"satz": "Schick eine E-Mail mit dem Betreff „Nachhaltig leben – Delinat“ an gewinnspiel@nachhaltig-leben-magazin.de und du bist bei der Verlosung dabei.",
+"aus": "Bedingungen"
+},
+"age": {
+"satz": "Teilnehmen können alle Personen ab 18 Jahren mit Wohnsitz in Deutschland oder Österreich.",
+"aus": "Bedingungen"
+},
+"freq_once": {
+"satz": "Preis 3x Delinat Rotweinabo (je 1 Jahr, Gesamtwert 480 Euro) Teilnahme aus Deutschland ja · Österreich ja · Schweiz nein So machst du mit Mail Kauf Ohne Kauf bestätigt Newsletter nötig nein Konto nötig nein Mehrfach tei…",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-01-10",
+"deadline_satz": "Teilnahmeschluss: 10.01.2027 um 23:59 Uhr.",
+"org_name": "nachhaltig leben Magazin",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Gewinnspiel: Gewinne eines von drei Delinat Weinabos",
+"formular": {
+"felder": [
+"name",
+"email",
+"text",
+"nachricht"
+],
+"pflicht": 2,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "comp-kng11mym",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/5-naechte-fuer-2-im-hotel-deimann-4-000-euro-7706/": {
+"checked": "2026-12-30T06:23Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/5-naechte-fuer-2-im-hotel-deimann-4-000-euro-7706/",
+"https://www.heine.de/content/wellness-gewinnspiel",
+"https://www.heine.de/content/teilnahmebedingungen_deimann"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-10",
+"org": "heine.at",
+"prize": "5 Nächte für 2 im Hotel Deimann (4.000 Euro)",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "ja",
+"konto": "nein",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.heine.de/content/wellness-gewinnspiel",
+"terms_url": "https://www.heine.de/content/teilnahmebedingungen_deimann",
+"ev": {
+"free": {
+"satz": "Die Teilnahme ist kostenlos.",
+"aus": "Bedingungen"
+},
+"de": {
+"satz": "Lebensjahr und Wohnsitz in der Bundesrepublik Deutschland.",
+"aus": "Bedingungen"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+},
+"post": {
+"satz": "Der Gewinner wird zeitnah nach der Auslosung telefonisch oder per Post benachrichtigt.",
+"aus": "Bedingungen"
+},
+"freq_once": {
+"satz": "Die Teilnahme ist nur einmal pro teilnahmeberechtigter Person zulässig.",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2027-01-10",
+"deadline_satz": "Sie haben zwei Möglichkeiten, am Gewinnspiel teilzunehmen: . a, Teilnahme durch Bestellung: Mit einer Bestellung bis zum 10.01.2027 – per Telefon, schriftlich oder im Online-Shop – nehmen Sie automatisch am Gewinnspiel…",
+"org_name": "heine.at",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Inspirierende Damenmode, Schuhe und Wohnideen | heine",
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/10x2-tagestickets-boot-duesseldorf-2027-7661/": {
+"checked": "2026-12-30T06:23Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/10x2-tagestickets-boot-duesseldorf-2027-7661/",
+"https://reisemobil-international.de/news-termine/wassersport-messe-boot-duesseldorf-2027/",
+"https://www.doldemedien.de/gewinnspiel-teilnahmebedingungen/"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-12",
+"org": "REISEMOBIL CARAVAN",
+"prize": "10x2 Tagestickets Boot Düsseldorf 2027",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Grün",
+"zitat": "Die von Ihnen angegebenen Daten werden ausschließlich zum Versand des Gewinns verwendet, nach Beendigung des Gewinnspiels gelöscht und nicht an Dritte weitergegeben."
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://reisemobil-international.de/news-termine/wassersport-messe-boot-duesseldorf-2027/",
+"terms_url": "https://www.doldemedien.de/gewinnspiel-teilnahmebedingungen/",
+"ev": {
+"free": {
+"satz": "Die reguläre Tageskarte als Privatbesucher kostet 23 Euro, werktags gibt es ab 14 Uhr ein Nachmittagsticket für 13 Euro und Kinder unter 13 Jahren erhalten kostenfreien Eintritt.",
+"aus": "Aktionsseite"
+},
+"de": {
+"satz": "Teilnahmeberechtigt sind ausschließlich volljährige natürliche Personen, mit einem ständigen Wohnsitz in Deutschland, Österreich oder der Schweiz.",
+"aus": "Bedingungen"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+},
+"post": {
+"satz": "Der Gewinner wird schriftlich benachrichtigt (per E-Mail oder per Post).",
+"aus": "Aktionsseite"
+},
+"age": {
+"satz": "Teilnahmeberechtigt sind ausschließlich volljährige natürliche Personen, mit einem ständigen Wohnsitz in Deutschland, Österreich oder der Schweiz.",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2027-01-12",
+"deadline_satz": null,
+"org_name": "REISEMOBIL CARAVAN",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Wassersport-Messe Boot Düsseldorf 2027 - Reisemobil International",
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"email",
+"text"
+],
+"pflicht": 4,
+"checkboxen": [
+{
+"text": "Ich habe die Teilnahmebedingungen gelesen und verstanden.*",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "Ja, die DoldeMedien Verlag GmbH, darf mich zukünftig per E-Mail über eigene Angebote aus den Bereichen Caravaning und mobile Freizeit sowohl",
+"pflicht": false,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "form_rmcgewinnspielboot2027",
+"aufwand": "mittel"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/chalet-fuer-2-300-euro-gutschein-7692/": {
+"checked": "2026-12-30T06:23Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/chalet-fuer-2-300-euro-gutschein-7692/",
+"https://www.cabaia.com/de/pages/gewinnspiel-cabaia-nutchel"
+],
+"errors": [
+"Bedingungen: kein HTML (application/pdf)"
+],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-14",
+"org": "Cabaia x Nutchel",
+"prize": "Chalet fuer 2 + 300 Euro Gutschein",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "ja",
+"konto": "nein",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.cabaia.com/de/pages/gewinnspiel-cabaia-nutchel",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Teilnahme aus Deutschland ja · Österreich ja · Schweiz ja So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig ja Konto nötig nein .",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Nur Wohnsitz Deutschland, ab 18.",
+"aus": "Fundstelle"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-01-14",
+"deadline_satz": null,
+"org_name": "Cabaia x Nutchel",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Cabaia x Nutchel",
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"telefon",
+"geburtsdatum",
+"email",
+"text"
+],
+"pflicht": 2,
+"checkboxen": [
+{
+"text": "Anmeldung",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.cabaia.com/de/account",
+"form_id": "create_customer",
+"aufwand": "mittel"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/dvd-blu-ray-spaziergang-nach-syrakus-7682/": {
+"checked": "2026-12-30T06:23Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/dvd-blu-ray-spaziergang-nach-syrakus-7682/"
+],
+"errors": [
+"Aktion: URLError"
+],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-20",
+"org": "event-magazin (promi-eventfotos.de)",
+"prize": "DVD/Blu-ray \"Spaziergang nach Syrakus\"",
+"free": true,
+"de": "ja",
+"weg": "Mail",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": null,
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Preis 1x DVD und 1x Blu-ray \"Spaziergang nach Syrakus\" Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Mail Kauf Ohne Kauf bestätigt Newsletter nötig nein Konto nötig nein .",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Nur Wohnsitz Deutschland, ab 18.",
+"aus": "Fundstelle"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-01-20",
+"deadline_satz": null,
+"org_name": "event-magazin (promi-eventfotos.de)",
+"imprint": false,
+"privacy": false,
+"https": false,
+"form": false,
+"phone_field": false,
+"title_org": null,
+"formular": null,
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/blu-ray-twins-zwillinge-7680/": {
+"checked": "2026-12-30T06:24Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/blu-ray-twins-zwillinge-7680/",
+"https://www.mucke-und-mehr.de/film/film-stories/twins-zwillinge-2026/"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-26",
+"org": "Mucke und mehr",
+"prize": "Blu-ray \"Twins - Zwillinge\"",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Grün",
+"zitat": "Die Daten werden nur zum Zweck des Gewinnspiels genutzt und niemals an Dritte weiter geleitet."
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.mucke-und-mehr.de/film/film-stories/twins-zwillinge-2026/",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Preis 1x Blu-ray \"Twins - Zwillinge\" (MUCKE UND MEHR) Teilnahme aus Deutschland ja · Österreich ja · Schweiz ja So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig nein Konto nötig nein Mehrfach teilnehm…",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Nur Wohnsitz Deutschland, ab 18.",
+"aus": "Fundstelle"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+},
+"freq_once": {
+"satz": "Preis 1x Blu-ray \"Twins - Zwillinge\" (MUCKE UND MEHR) Teilnahme aus Deutschland ja · Österreich ja · Schweiz ja So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig nein Konto nötig nein Mehrfach teilnehm…",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-01-26",
+"deadline_satz": null,
+"org_name": "Mucke und mehr",
+"imprint": false,
+"privacy": false,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Bot Verification",
+"formular": null,
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/dvd-stockholm-bloodbath-7687/": {
+"checked": "2026-12-30T06:24Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/dvd-stockholm-bloodbath-7687/",
+"https://www.hitchecker.de/tv-film/neuigkeiten/stockholm-bloodbath-im-zdf-montagskino.html"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-27",
+"org": "hitchecker",
+"prize": "DVD Stockholm Bloodbath",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "unklar",
+"konto": "nein",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.hitchecker.de/tv-film/neuigkeiten/stockholm-bloodbath-im-zdf-montagskino.html",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Preis Stockholm Bloodbath auf DVD Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig unklar Konto nötig nein .",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Nur Wohnsitz Deutschland, ab 18.",
+"aus": "Fundstelle"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-01-27",
+"deadline_satz": "Teilnahmeschluss: 04.02.2027.",
+"org_name": "hitchecker",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Stockholm Bloodbath: Historischer Actionstreifen mit viel schwarzem Humor",
+"formular": {
+"felder": [
+"email",
+"text"
+],
+"pflicht": 3,
+"checkboxen": [
+{
+"text": "Abschicken",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cf13",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/schlafsack-christmas-wishes-molis-co-7662/": {
+"checked": "2026-12-30T06:24Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/schlafsack-christmas-wishes-molis-co-7662/",
+"https://www.babyclub.de/gewinnspiel/2027/molis.html"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-31",
+"org": "babyclub.de",
+"prize": "Schlafsack „Christmas Wishes“ molis&co",
+"free": true,
+"de": "ja",
+"weg": "Quiz",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": 239,
+"org_url": "https://www.babyclub.de/gewinnspiel/2027/molis.html",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Preis Babyschlafsack aus der Kollektion „Christmas Wishes“ von molis&co (babyclub.de) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Quiz Kauf Ohne Kauf bestätigt Newsletter nötig nein .",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Nur Wohnsitz Deutschland, ab 18.",
+"aus": "Fundstelle"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-01-31",
+"deadline_satz": "Teile uns im Feld Bemerkung mit, welche Größe du benötigst Einsendeschluss ist der 31.01.2027.",
+"org_name": "babyclub.de",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Gewinnspiel molis&co. - babyclub.de",
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Passwort vergessen?",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.babyclub.de/mybabyclub/login.html",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/30-gutschein-digitaldisc-7663/": {
+"checked": "2026-12-30T06:24Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/30-gutschein-digitaldisc-7663/",
+"https://digitaldisc.de/gewinnspiel/",
+"https://digitaldisc.de/gewinnspiel/teilnahmebedingungen/"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-31",
+"org": "Digitaldisc",
+"prize": "30-€-Gutschein Digitaldisc",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Grün",
+"zitat": "Ihre Angaben werden nicht an Dritte weitergegeben und spätestens nach dem 30.06.2027 gelöscht, unbestätigte Anmeldungen nach 7 Tagen."
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://digitaldisc.de/gewinnspiel/",
+"terms_url": "https://digitaldisc.de/gewinnspiel/teilnahmebedingungen/",
+"ev": {
+"social_alt": {
+"satz": "Sie können Ihre Teilnahme jederzeit bis zur Auslosung zurückziehen, über den Link in der Bestätigungsmail oder per E-Mail an uns.",
+"aus": "Bedingungen"
+},
+"free": {
+"satz": "Die Teilnahme ist kostenlos und unabhängig vom Kauf einer Ware oder Dienstleistung.",
+"aus": "Bedingungen"
+},
+"de": {
+"satz": "Teilnehmen dürfen natürliche Personen, die mindestens 18 Jahre alt sind und ihren Wohnsitz in Deutschland haben.",
+"aus": "Bedingungen"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Teilnehmen dürfen natürliche Personen, die mindestens 18 Jahre alt sind und ihren Wohnsitz in Deutschland haben.",
+"aus": "Bedingungen"
+},
+"freq_once": {
+"satz": "Jede Person darf nur einmal teilnehmen.",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2027-01-31",
+"deadline_satz": "Das Gewinnspiel beginnt mit der Veröffentlichung auf digitaldisc.de/gewinnspiel/ und endet am 31.01.2027 um 23:59 Uhr (Teilnahmeschluss).",
+"org_name": "Digitaldisc",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Gewinnspiel: Gutschein über 30 € gewinnen | Digitaldisc",
+"formular": {
+"felder": [
+"vorname",
+"email",
+"text"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Familienvideos",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Hochzeit",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Musik",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Fotos",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Filme",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ich bin mindestens 18 Jahre alt, wohne in Deutschland und akzeptiere die Teilnahmebedingungen.",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "gsf",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/sanivita-10-omron-blutdruckmessgeraete-7671/": {
+"checked": "2026-12-30T06:24Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/sanivita-10-omron-blutdruckmessgeraete-7671/",
+"https://www.sanivita.de/gewinnspiel",
+"https://www.sanivita.de/teilnahmebedingungen"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-31",
+"org": "Sanivita",
+"prize": "Sanivita: 10 OMRON Blutdruckmessgeräte",
+"free": true,
+"de": "ja",
+"weg": "Quiz",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.sanivita.de/gewinnspiel",
+"terms_url": "https://www.sanivita.de/teilnahmebedingungen",
+"ev": {
+"free": {
+"satz": "Vor Ort Beratung in Ihrem Sanivita Fachgeschäft • Rechnungskauf • Über 750 Produkte • Ab 100€ versandkostenfrei.",
+"aus": "Bedingungen"
+},
+"de": {
+"satz": "Nur Wohnsitz Deutschland, ab 18.",
+"aus": "Fundstelle"
+},
+"news_req": {
+"satz": "Erteilt der Teilnehmer eine Einwilligung zum Erhalt des Newsletters, werden die hierfür erforderlichen personenbezogenen Daten (Name und E-Mail-Adresse) gespeichert, bis der Teilnehmer diese Einwilligung widerruft.",
+"aus": "Bedingungen"
+},
+"email": {
+"satz": "Dafür genügt es, eine E-Mail an info@sanivita.de oder eine Widerrufserklärung an Ludwig Bertram GmbH, Stichwort: Sanivita Gewinnspiel, Im Torfstich 7, 30916 Isernhagen, zu senden. § 4 Haftungsbeschränkung .",
+"aus": "Bedingungen"
+},
+"age": {
+"satz": "In diesem Fall ist Ludwig Bertram berechtigt, erneut einen Gewinner per Los zu ermitteln. e) Die Aushändigung des Gewinns erfolgt entweder durch Zusendung an eine Adresse in der Bundesrepublik Deutschland oder durch per…",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2027-01-31",
+"deadline_satz": "Das Gewinnspiel wird von der Firma Ludwig Bertram GmbH, Im Torfstich 7, 30916 Isernhagen (nachfolgend „Ludwig Bertram“ genannt) durchgeführt. § 2 Gewinnspiel . a) Das Gewinnspiel beginnt am 12.11.2026 und endet am 31.01…",
+"org_name": "Sanivita",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Gewinnspiel",
+"formular": {
+"felder": [
+"email",
+"anrede",
+"vorname",
+"nachname",
+"strasse",
+"plz",
+"ort",
+"geburtsdatum"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Ich akzeptiere die Teilnahmebedingungen.",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Die Datenschutzerklärung habe ich zur Kenntnis genommen.",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "'use strict'; document.addEventListener('DOMContentLoaded', function () { function setButtonDisabled(disabled) { const button = Array .from(",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.sanivita.de/gewinnspiel/index/subscribe/",
+"form_id": "simple-contest-form",
+"aufwand": "mittel"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/abendessen-schloss-spangenberg-gutscheine-7705/": {
+"checked": "2026-12-30T06:24Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/abendessen-schloss-spangenberg-gutscheine-7705/",
+"https://www.nvv.de/gewinnspiel-magazin"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-31",
+"org": "Nordhessischer VerkehrsVerbund",
+"prize": "Abendessen Schloss Spangenberg + Gutscheine",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": 250,
+"org_url": "https://www.nvv.de/gewinnspiel-magazin",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Preis NVV Gewinnspiel Magazin: Erlebe unvergessliche Momente mit dem NVV Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig nein Konto nötig…",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Nur Wohnsitz Deutschland, ab 18.",
+"aus": "Fundstelle"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Teilnahmeberechtigt sind alle natürlichen Personen, die mindestens 18 Jahre alt sind und sich über das NVV-Gewinnspielformular zum Gewinnspiel: „Erlebe unvergessliche Momente mit dem NVV!“ registriert haben.",
+"aus": "Aktionsseite"
+},
+"freq_once": {
+"satz": "Preis NVV Gewinnspiel Magazin: Erlebe unvergessliche Momente mit dem NVV Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig nein Konto nötig…",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-01-31",
+"deadline_satz": null,
+"org_name": "Nordhessischer VerkehrsVerbund",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "NVV: Gewinnspiel Magazin",
+"formular": {
+"felder": [
+"strasse",
+"geburtsdatum",
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "timetable-form",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/monatsverlosung-wechselnde-sachpreise-7708/": {
+"checked": "2026-12-30T06:24Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/monatsverlosung-wechselnde-sachpreise-7708/",
+"https://www.myferrero.de/loyalty-route/teilnahmebedingungen",
+"https://www.myferrero.de/loyalty-route/teilnahmebedingungen"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-31",
+"org": "Ferrero",
+"prize": "Monatsverlosung wechselnde Sachpreise",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "ja",
+"ampel": "Gelb",
+"zitat": "Die Gewinnerdaten werden zur Abwicklung des Gewinnspiels an eine Ferrero-Agentur/den Kooperationspartner übermittelt."
+},
+"link_hinweis": "nur_bedingungen",
+"value_page": null,
+"org_url": "https://www.myferrero.de/loyalty-route/teilnahmebedingungen",
+"terms_url": "https://www.myferrero.de/loyalty-route/teilnahmebedingungen",
+"ev": {
+"free": {
+"satz": "Preis Ferrero Monatsverlosung für Newsletter-Empfänger (Januar 2027) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig ja Mehrfach teilnehm…",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Teilnahme . a) Teilnahmeberechtigt sind alle volljährigen Personen mit Wohnsitz in Deutschland.",
+"aus": "Bedingungen"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+},
+"post": {
+"satz": "Der Anspruch. auf den Gewinn verfällt ebenfalls, wenn die Übermittlung des Gewinns nicht innerhalb von zwei Monaten nach der ersten Benachrichtigung über den Gewinn, aus Gründen, die in der Person des Gewinners liegen,…",
+"aus": "Bedingungen"
+},
+"age": {
+"satz": "Teilnahme . a) Teilnahmeberechtigt sind alle volljährigen Personen mit Wohnsitz in Deutschland.",
+"aus": "Bedingungen"
+},
+"freq_once": {
+"satz": "Pro Person kann (auch bei Teilnahme in mehreren Teilnahmezeiträumen) nur einmal gewonnen werden. c) Der Teilnahmeschluss für das Gewinnspiel ist am jeweils letzten Tag eines jeden Teilnahmezeitraums, um 23:59 Uhr.",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2027-01-31",
+"deadline_satz": null,
+"org_name": "Ferrero",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Jetzt teilnehmen & Chance sichern - Ferrero Deutschland",
+"formular": null,
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/roman-blutbusse-taschenbuch-7657/": {
+"checked": "2026-12-30T06:24Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/roman-blutbusse-taschenbuch-7657/",
+"https://www.hitchecker.de/tv-film/neuigkeiten/die-are-morde-staffel-2-bei-netflix.html"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-02-03",
+"org": "hitchecker",
+"prize": "Roman „Blutbuße“ (Taschenbuch)",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.hitchecker.de/tv-film/neuigkeiten/die-are-morde-staffel-2-bei-netflix.html",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Preis Roman „Blutbuße“ von Viveca Sten, Taschenbuch (hitchecker.de) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig nein Konto nötig nein…",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Nur Wohnsitz Deutschland, ab 18.",
+"aus": "Fundstelle"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-02-03",
+"deadline_satz": "Teilnahmeschluss: 03.02.2027.",
+"org_name": "hitchecker",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Nordic-Noir-Nachschub: Netflix serviert „Die Åre-Morde“ kurz nach Weihnachten",
+"formular": {
+"felder": [
+"email",
+"text",
+"telefon"
+],
+"pflicht": 3,
+"checkboxen": [
+{
+"text": "Abschicken",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cf13",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/hitchecker-roman-von-ethan-hawke-7667/": {
+"checked": "2026-12-30T06:24Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/hitchecker-roman-von-ethan-hawke-7667/",
+"https://www.hitchecker.de/tv-film/neuigkeiten/the-lowdown-staffel-2-neu-bei-disneyplus.html"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-02-03",
+"org": "hitchecker",
+"prize": "hitchecker: Roman von Ethan Hawke",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.hitchecker.de/tv-film/neuigkeiten/the-lowdown-staffel-2-neu-bei-disneyplus.html",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Preis 1 Roman „Hell strahlt die Dunkelheit“ von Ethan Hawke, Taschenbuch (hitchecker.de) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig…",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Nur Wohnsitz Deutschland, ab 18.",
+"aus": "Fundstelle"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-02-03",
+"deadline_satz": "Teilnahmeschluss: 03.02.2027.",
+"org_name": "hitchecker",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "The Lowdown: Staffel 2 kommt an Weihnachten zu Disney+",
+"formular": {
+"felder": [
+"email",
+"text",
+"vorname"
+],
+"pflicht": 3,
+"checkboxen": [
+{
+"text": "Abschicken",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cf13",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/quizspiel-wer-weiss-denn-sowas-7679/": {
+"checked": "2026-12-30T06:24Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/quizspiel-wer-weiss-denn-sowas-7679/",
+"https://www.hitchecker.de/tv-film/neuigkeiten/shows-mit-kai-pflaume-im-ersten.html"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-02-05",
+"org": "hitchecker",
+"prize": "Quizspiel \"Wer weiß denn sowas?\"",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.hitchecker.de/tv-film/neuigkeiten/shows-mit-kai-pflaume-im-ersten.html",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Preis 1x Quizspiel zu \"Wer weiß denn sowas?\" (hitchecker.de) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig nein Konto nötig nein .",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Nur Wohnsitz Deutschland, ab 18.",
+"aus": "Fundstelle"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-02-05",
+"deadline_satz": "Teilnahmeschluss: 05.02.2027.",
+"org_name": "hitchecker",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Kai-Pflaume-Überdosis im Ersten: Drei Shows in einer Woche",
+"formular": {
+"felder": [
+"email",
+"text"
+],
+"pflicht": 3,
+"checkboxen": [
+{
+"text": "Abschicken",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cf13",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/dvd-box-harter-brocken-staffel-2-7656/": {
+"checked": "2026-12-30T06:24Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/dvd-box-harter-brocken-staffel-2-7656/",
+"https://www.hitchecker.de/tv-film/neuigkeiten/harter-brocken-die-entfuehrung.html"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-02-06",
+"org": "hitchecker",
+"prize": "DVD-Box „Harter Brocken“ Staffel 2",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.hitchecker.de/tv-film/neuigkeiten/harter-brocken-die-entfuehrung.html",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Preis DVD-Box Staffel 2 „Harter Brocken“ (Filme 5 bis 8) (hitchecker.de) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig nein Konto nötig…",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Nur Wohnsitz Deutschland, ab 18.",
+"aus": "Fundstelle"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-02-06",
+"deadline_satz": "Teilnahmeschluss: 06.02.2027.",
+"org_name": "hitchecker",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Neue Folge von „Harter Brocken“: Postbote Heiner gerät in tödliche Gefahr",
+"formular": {
+"felder": [
+"email",
+"text",
+"telefon"
+],
+"pflicht": 3,
+"checkboxen": [
+{
+"text": "Abschicken",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cf13",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/hitchecker-2-dvds-conjuring-die-heimsuchung-7666/": {
+"checked": "2026-12-30T06:24Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/hitchecker-2-dvds-conjuring-die-heimsuchung-7666/",
+"https://www.hitchecker.de/tv-film/neuigkeiten/netflix-filme-im-januar-2027.html"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-02-06",
+"org": "hitchecker",
+"prize": "hitchecker: 2 DVDs Conjuring: Die Heimsuchung",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.hitchecker.de/tv-film/neuigkeiten/netflix-filme-im-januar-2027.html",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Preis 2 DVDs „Conjuring: Die Heimsuchung“ (hitchecker.de) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig nein Konto nötig nein .",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Nur Wohnsitz Deutschland, ab 18.",
+"aus": "Fundstelle"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-02-06",
+"deadline_satz": "Teilnahmeschluss: 06.02.2027.",
+"org_name": "hitchecker",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Netflix-Filme im Januar: „The Take“, „Just Picture It“, „Ohne Gesicht“, „Die Liebe ist gefährlich“ und mehr",
+"formular": {
+"felder": [
+"email",
+"text"
+],
+"pflicht": 3,
+"checkboxen": [
+{
+"text": "Abschicken",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cf13",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/kochbuch-dinner-for-one-7686/": {
+"checked": "2026-12-30T06:25Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/kochbuch-dinner-for-one-7686/",
+"https://www.hitchecker.de/tv-film/neuigkeiten/tv-tipps-fuer-silvester.html"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-02-07",
+"org": "hitchecker",
+"prize": "Kochbuch Dinner For One",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "unklar",
+"konto": "nein",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.hitchecker.de/tv-film/neuigkeiten/tv-tipps-fuer-silvester.html",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Preis Dinner For One - Das Kochbuch Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig unklar Konto nötig nein .",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Nur Wohnsitz Deutschland, ab 18.",
+"aus": "Fundstelle"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-02-07",
+"deadline_satz": "Teilnahmeschluss: 07.02.2027.",
+"org_name": "hitchecker",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Silvestershow „Willkommen 2027“ findet nicht statt: Welche Alternativen laufen im TV?",
+"formular": {
+"felder": [
+"email",
+"text",
+"vorname"
+],
+"pflicht": 3,
+"checkboxen": [
+{
+"text": "Abschicken",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cf13",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/5-reisepakete-duisburg-mit-iga-besuch-7683/": {
+"checked": "2026-12-30T06:25Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/5-reisepakete-duisburg-mit-iga-besuch-7683/",
+"https://cleverreisen.club/2026/12/18/duisburg-gewinnen/",
+"https://cleverreisen.club/teilnahmebedingungen/"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-03-15",
+"org": "Clever reisen! CLUB",
+"prize": "5 Reisepakete Duisburg mit IGA-Besuch",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Grün",
+"zitat": "Datenschutz: Ihre Daten werden nicht an Dritte weitergegeben."
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://cleverreisen.club/2026/12/18/duisburg-gewinnen/",
+"terms_url": "https://cleverreisen.club/teilnahmebedingungen/",
+"ev": {
+"free": {
+"satz": "Sachpreise werden kostenfrei durch den jeweiligen Gewinnspielpartner oder einen von ihm beauftragten Dritten versendet.",
+"aus": "Bedingungen"
+},
+"de": {
+"satz": "Teilnahmeberechtigt sind ausschließlich volljährige Personen mit Wohnsitz oder gewöhnlichem Aufenthalt in Deutschland.",
+"aus": "Bedingungen"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Teilnahmeberechtigt sind ausschließlich volljährige Personen mit Wohnsitz oder gewöhnlichem Aufenthalt in Deutschland.",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2027-03-15",
+"deadline_satz": "Einsendeschluss: 15.03.2027.",
+"org_name": "Clever reisen! CLUB",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Duisburg entdecken! Gewinnen Sie ein tolles Reisepaket mit IGA-Besuch - cleverreisen.club",
+"formular": {
+"felder": [
+"text",
+"vorname",
+"nachname",
+"email"
+],
+"pflicht": 4,
+"checkboxen": [
+{
+"text": "Ja, ich möchte mehr über Clever reisen!, das Insider-Reisemagazin, wissen. Bitte einmalig attraktive Abo-Angebote per E-Mail zusenden.",
+"pflicht": false,
+"werbung": true
+},
+{
+"text": "Ja, ich möchte regelmäßig den kostenlosen Clever reisen!-Club-Newsletter mit vielen Reisetipps und Spartricks erhalten. Abmeldung vom Newsle",
+"pflicht": false,
+"werbung": true
+},
+{
+"text": "Ich habe die Datenschutzerklärung gelesen und bin damit einverstanden.",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://cleverreisen.club/2026/12/18/duisburg-gewinnen/#wpcf7-f36459-p36461-o1",
+"aufwand": "mittel"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/5-naechte-muehl-vital-resort-7689/": {
+"checked": "2026-12-30T06:25Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/5-naechte-muehl-vital-resort-7689/",
+"https://cleverreisen.club/2026/12/18/reisegewinnen-2/",
+"https://cleverreisen.club/teilnahmebedingungen/"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-03-15",
+"org": "Markt Control Multimedia Verlag",
+"prize": "5 Nächte Mühl Vital Resort",
+"free": true,
+"de": "ja",
+"weg": "Quiz",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Grün",
+"zitat": "Datenschutz: Ihre Daten werden nicht an Dritte weitergegeben."
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://cleverreisen.club/2026/12/18/reisegewinnen-2/",
+"terms_url": "https://cleverreisen.club/teilnahmebedingungen/",
+"ev": {
+"free": {
+"satz": "Sachpreise werden kostenfrei durch den jeweiligen Gewinnspielpartner oder einen von ihm beauftragten Dritten versendet.",
+"aus": "Bedingungen"
+},
+"de": {
+"satz": "Teilnahmeberechtigt sind ausschließlich volljährige Personen mit Wohnsitz oder gewöhnlichem Aufenthalt in Deutschland.",
+"aus": "Bedingungen"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Teilnahmeberechtigt sind ausschließlich volljährige Personen mit Wohnsitz oder gewöhnlichem Aufenthalt in Deutschland.",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2027-03-15",
+"deadline_satz": "Einsendeschluss: 15.03.2027.",
+"org_name": "Markt Control Multimedia Verlag",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Reisegewinnspiel Harz: Wohlfühlurlaub im Mühl Vital Resort zu gewinnen - cleverreisen.club",
+"formular": {
+"felder": [
+"text",
+"vorname",
+"nachname",
+"email"
+],
+"pflicht": 4,
+"checkboxen": [
+{
+"text": "Ja, ich möchte mehr über Clever reisen!, das Insider-Reisemagazin, wissen. Bitte einmalig attraktive Abo-Angebote per E-Mail zusenden.",
+"pflicht": false,
+"werbung": true
+},
+{
+"text": "Ja, ich möchte regelmäßig den kostenlosen Clever reisen!-Club-Newsletter mit vielen Reisetipps und Spartricks erhalten. Abmeldung vom Newsle",
+"pflicht": false,
+"werbung": true
+},
+{
+"text": "Ich habe die Datenschutzerklärung gelesen und bin damit einverstanden.",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://cleverreisen.club/2026/12/18/reisegewinnen-2/#wpcf7-f30271-p36449-o1",
+"aufwand": "mittel"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/15-gewinner-buecher-nach-wahl-7703/": {
+"checked": "2026-12-30T06:25Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/15-gewinner-buecher-nach-wahl-7703/"
+],
+"errors": [
+"Aktion: URLError"
+],
+"gz": 1,
+"struct": {
+"deadline": "2027-03-31",
+"org": "Dorling Kindersley Verlag GmbH",
+"prize": "15 Gewinner: Bücher nach Wahl",
+"free": true,
+"de": "ja",
+"weg": "Kommentar",
+"kauf": "Ohne Kauf bestätigt",
+"news": "unklar",
+"konto": "ja",
+"ampel": "Gelb",
+"zitat": "Die zur Teilnahme übermittelten Daten werden vom DK Verlag nicht an Dritte weitergegeben und werden nur im Zusammenhang mit dem Gewinnspiel verwendet. Ausgenommen sind die Daten der Gewinner*innen, die nur zum Zwecke de…"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": null,
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Preis DK Gewinnspiel Durchblick 2026 (Bücher nach Wahl) Teilnahme aus Deutschland ja · Österreich ja · Schweiz ja So machst du mit Kommentar Kauf Ohne Kauf bestätigt Newsletter nötig unklar Voraussetzung Konto nötig .",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Nur Wohnsitz Deutschland, ab 18.",
+"aus": "Fundstelle"
+},
+"news_req": {
+"satz": "Preis DK Gewinnspiel Durchblick 2026 (Bücher nach Wahl) Teilnahme aus Deutschland ja · Österreich ja · Schweiz ja So machst du mit Kommentar Kauf Ohne Kauf bestätigt Newsletter nötig unklar Voraussetzung Konto nötig .",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-03-31",
+"deadline_satz": null,
+"org_name": "Dorling Kindersley Verlag GmbH",
+"imprint": false,
+"privacy": false,
+"https": false,
+"form": false,
+"phone_field": false,
+"title_org": null,
+"formular": null,
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/3x-erste-hilfe-set-bei-bleibgesund-5265/": {
+"checked": "2026-12-30T06:25Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/3x-erste-hilfe-set-bei-bleibgesund-5265/",
+"https://bleib-gesund.de/gewinnspiele/gewinnspiel-3-kompakte-erste-hilfe-sets"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-05-05",
+"org": "AOK Rheinland/Hamburg",
+"prize": "3x Erste-Hilfe-Set bei BleibGesund",
+"free": true,
+"de": "ja",
+"weg": "Quiz",
+"kauf": "Kein Kauf erwähnt",
+"news": "unklar",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://bleib-gesund.de/gewinnspiele/gewinnspiel-3-kompakte-erste-hilfe-sets",
+"terms_url": "https://bleib-gesund.de/gewinnspiele/gewinnspiel-3-kompakte-erste-hilfe-sets",
+"ev": {
+"social_alt": {
+"satz": "Sie können den Widerruf auch per E-Mail senden an: widerruf@rh.aok.de.",
+"aus": "Bedingungen"
+},
+"free": {
+"satz": "Preis BleibGesund (AOK): 3x kompaktes Erste-Hilfe-Set Wert 22 € Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Quiz Kauf Kein Kauf erwähnt Newsletter nötig unklar Mehrfach teilnehmen nein…",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Teilnahmeberechtigt sind natürliche Personen ab 18 Jahren mit Wohnsitz in Deutschland.",
+"aus": "Bedingungen"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Teilnahmeberechtigt sind natürliche Personen ab 18 Jahren mit Wohnsitz in Deutschland.",
+"aus": "Bedingungen"
+},
+"freq_once": {
+"satz": "Preis BleibGesund (AOK): 3x kompaktes Erste-Hilfe-Set Wert 22 € Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Quiz Kauf Kein Kauf erwähnt Newsletter nötig unklar Mehrfach teilnehmen nein…",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-05-05",
+"deadline_satz": "Teilnahmeschluss ist der 05.05.2027.",
+"org_name": "AOK Rheinland/Hamburg",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "BleibGesund: Gewinnspiel: 3 kompakte Erste-Hilfe-Sets",
+"formular": {
+"felder": [
+"email",
+"geburtsdatum"
+],
+"pflicht": 8,
+"checkboxen": [
+{
+"text": "Bitte bestätigen Sie Ihre Anmeldung für AOK BleibGesund mit dem Code: _CODE_",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://bleib-gesund.de/gewinnspiele/gewinnspiel-3-kompakte-erste-hilfe-sets?tx_powermail_pi1%5Baction%5D=create&tx_powermail_pi1%5Bcontroller%5D=Form&cHash=4261a4b9c253605da70a01d0dc7079df85e8e19147815f067c1c6934120337da#c1553",
+"aufwand": "hoch"
+},
+"bf": 9
+},
+"https://www.gewinnspielwelt.de/gewinnspiel/wellnessurlaub-in-tirol-gewinnen-aqua-dome-fuer-1-200-euro/": {
+"checked": "2026-12-30T06:25Z",
+"read": [
+"https://www.gewinnspielwelt.de/gewinnspiel/wellnessurlaub-in-tirol-gewinnen-aqua-dome-fuer-1-200-euro/"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": null,
+"terms_url": null,
+"ev": {},
+"deadline": "2027-01-05",
+"deadline_satz": "Dezember 2026 | von: Gewinnspielwelt-Team | läuft bis 05.01.2027 | verfügbar.",
+"org_name": null,
+"imprint": false,
+"privacy": false,
+"https": false,
+"form": false,
+"phone_field": false,
+"title_org": null,
+"formular": null,
+"bf": 9
+},
+"https://www.gewinnspielwelt.de/gewinnspiel/f-a-z-adventskalender-2026-10-000-e-reisegutschein-und-hochwertige-sachpreise-gewinnen/": {
+"checked": "2026-12-30T06:25Z",
+"read": [
+"https://www.gewinnspielwelt.de/gewinnspiel/f-a-z-adventskalender-2026-10-000-e-reisegutschein-und-hochwertige-sachpreise-gewinnen/"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": null,
+"terms_url": null,
+"ev": {},
+"deadline": "2026-12-31",
+"deadline_satz": "Dezember 2026 | von: Gewinnspielwelt-Team | läuft bis 31.12.2026 | verfügbar.",
+"org_name": null,
+"imprint": false,
+"privacy": false,
+"https": false,
+"form": false,
+"phone_field": false,
+"title_org": null,
+"formular": null,
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/haribo-x-otto-code-gewinnspiel-1794/": {
+"checked": "2026-12-30T06:25Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/haribo-x-otto-code-gewinnspiel-1794/",
+"https://www.otto.haribo.com/"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2026-12-30",
+"org": "HARIBO x OTTO",
+"prize": "HARIBO x OTTO Code-Gewinnspiel",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Kauf nötig",
+"news": "unklar",
+"konto": "nein",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.otto.haribo.com/",
+"terms_url": null,
+"ev": {
+"news_req": {
+"satz": "Preis HARIBO x OTTO-Gewinnspiel (Code aus Aktionspackung) Teilnahme aus Deutschland ja · Österreich ja · Schweiz nein So machst du mit Formular Kauf Kauf nötig Newsletter nötig unklar Konto nötig nein Voraussetzung Kauf…",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2026-12-30",
+"deadline_satz": null,
+"org_name": "HARIBO x OTTO",
+"imprint": false,
+"privacy": false,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "HARIBO x OTTO-Gewinnspiel",
+"formular": null,
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/blood-sinners-auf-dvd-2395/": {
+"checked": "2026-12-30T06:25Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/blood-sinners-auf-dvd-2395/",
+"https://www.hitchecker.de/tv-film/neuigkeiten/netflix-filme-im-november-2026.html"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2026-12-30",
+"org": "hitchecker",
+"prize": "„Blood & Sinners“ auf DVD",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Kein Kauf erwähnt",
+"news": "unklar",
+"ampel": "Gelb",
+"zitat": "Die Daten werden ausschließlich für die Gewinnspielabwicklung genutzt. […] hitchecker.de ist berechtigt, die Daten des Gewinners an Kooperationspartner / Preissponsoren zu übermitteln, um so die Auslieferung des Gewinns…"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.hitchecker.de/tv-film/neuigkeiten/netflix-filme-im-november-2026.html",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Preis hitchecker.de Verlosung: „Blood & Sinners“ auf DVD Wert Geschätzter Wert: 12 € Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Kein Kauf erwähnt Newsletter nötig unklar…",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Nur Wohnsitz Deutschland, ab 18.",
+"aus": "Fundstelle"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2026-12-30",
+"deadline_satz": "Teilnahmeschluss: 30.12.2026.",
+"org_name": "hitchecker",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Netflix-Filme im November: „Winstead“, „Guarding Stars“, „Heartland“, „Ein guter Anwalt“ und Co",
+"formular": {
+"felder": [
+"email",
+"text"
+],
+"pflicht": 3,
+"checkboxen": [
+{
+"text": "Abschicken",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cf13",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/staffel-14-von-criminal-minds-auf-dvd-4935/": {
+"checked": "2026-12-30T06:25Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/staffel-14-von-criminal-minds-auf-dvd-4935/",
+"https://www.hitchecker.de/tv-film/neuigkeiten/serien-der-woche-im-tv-ab-23-november-2026.html"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2026-12-30",
+"org": "hitchecker",
+"prize": "Staffel 14 von „Criminal Minds“ auf DVD",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"ampel": "Gelb",
+"zitat": "hitchecker.de ist berechtigt, die Daten des Gewinners an Kooperationspartner / Preissponsoren zu übermitteln, um so die Auslieferung des Gewinns zu ermöglichen. Für die Gewinnspielabwicklung erklären sich die Teilnehmer…"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.hitchecker.de/tv-film/neuigkeiten/serien-der-woche-im-tv-ab-23-november-2026.html",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Preis Staffel 14 von „Criminal Minds“ auf DVD Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig nein .",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Nur Wohnsitz Deutschland, ab 18.",
+"aus": "Fundstelle"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2026-12-30",
+"deadline_satz": "Teilnahmeschluss: 30.12.2026.",
+"org_name": "hitchecker",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Serien der Woche im TV: „Ludwig – Mörderische Rätsel“, „KRANK Berlin“, „Criminal Minds“ und weitere Tipps",
+"formular": {
+"felder": [
+"email",
+"text",
+"vorname"
+],
+"pflicht": 3,
+"checkboxen": [
+{
+"text": "Abschicken",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cf13",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/wiha-werkzeug-set-woechentlich-6431/": {
+"checked": "2026-12-30T06:25Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/wiha-werkzeug-set-woechentlich-6431/",
+"https://www.elektropraktiker.de/nachrichten/nachricht/wiha-werkzeug-glueck",
+"https://www.elektropraktiker.de/adventskalender/2026/teilnahmebedingungen"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2026-12-30",
+"org": "Elektropraktiker",
+"prize": "Wiha-Werkzeug-Set (wöchentlich)",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "unklar",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.elektropraktiker.de/nachrichten/nachricht/wiha-werkzeug-glueck",
+"terms_url": "https://www.elektropraktiker.de/adventskalender/2026/teilnahmebedingungen",
+"ev": {
+"free": {
+"satz": "Preis Wöchentlich ein Wiha-Werkzeug-Set beim Wiha-Werkzeug-Glück (Elektropraktiker) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig unkla…",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Teilnahmeberechtigt sind alle Personen ab 18 Jahren mit Wohnsitz in Deutschland.",
+"aus": "Bedingungen"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Teilnahmeberechtigt sind alle Personen ab 18 Jahren mit Wohnsitz in Deutschland.",
+"aus": "Bedingungen"
+},
+"freq_once": {
+"satz": "Preis Wöchentlich ein Wiha-Werkzeug-Set beim Wiha-Werkzeug-Glück (Elektropraktiker) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig unkla…",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2026-12-30",
+"deadline_satz": "Der Teilnahmezeitraum läuft vom 1. bis einschließlich 24.12.2026, 23:59 Uhr.",
+"org_name": "Elektropraktiker",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Wiha-Werkzeug-Glück - Elektropraktiker",
+"formular": {
+"felder": [
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.elektropraktiker.de/suche",
+"form_id": "searchform-header",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/tagespreise-im-sifa-sibe-adventskalender-5591/": {
+"checked": "2026-12-30T06:25Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/tagespreise-im-sifa-sibe-adventskalender-5591/",
+"https://www.sifa-sibe.de/adventskalender-2026/"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2026-12-31",
+"org": "sifa-sibe",
+"prize": "Tagespreise im sifa-sibe-Adventskalender",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "unklar",
+"konto": "nein",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.sifa-sibe.de/adventskalender-2026/",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Preis sifa-sibe Adventskalender 2026: täglich ein Sachpreis (Arbeitsschutz-Portal) Wert Geschätzter Wert: 50 € Teilnahme aus Deutschland ja · Österreich ja · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestäti…",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Nur Wohnsitz Deutschland, ab 18.",
+"aus": "Fundstelle"
+},
+"news_req": {
+"satz": "Zur Anzeige: Teilnahme online nur mit Werbeeinwilligung; deine Daten gehen an den Sponsor eismann (eismann Tiefkühl-Heimservice GmbH, Werbung per E-Mail und Post).",
+"aus": "Fundstelle"
+},
+"post": {
+"satz": "Ich kann meine Einwilligung jederzeit mit Wirkung für die Zukunft gegenüber Konradin per E-Mail an datenschutz-online@konradin.de sowie jeweils gegenüber den anderen Firmen per Post, Telefax oder E-Mail widerrufen.",
+"aus": "Aktionsseite"
+},
+"email": {
+"satz": "Ich kann meine Einwilligung jederzeit mit Wirkung für die Zukunft gegenüber Konradin per E-Mail an datenschutz-online@konradin.de sowie jeweils gegenüber den anderen Firmen per Post, Telefax oder E-Mail widerrufen.",
+"aus": "Aktionsseite"
+},
+"freq_daily": {
+"satz": "Preis sifa-sibe Adventskalender 2026: täglich ein Sachpreis (Arbeitsschutz-Portal) Wert Geschätzter Wert: 50 € Teilnahme aus Deutschland ja · Österreich ja · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestäti…",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2026-12-31",
+"deadline_satz": "Status 2026 2026 bestätigt Start 01.12.2026 Ende 31.12.2026 Türchen täglich Kauf Ohne Kauf bestätigt Konto Ohne Konto Teilnahme aus Österreich ja Teilnahme aus Deutschland aus DE 2026 bestätigt Geprüft am 25.12.2026 24…",
+"org_name": "sifa-sibe",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Adventskalender 2026 -",
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "datenschutz-online@konradin.de",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://www.kostenlos.de/gfk-digital-trends-gewinnspiel": {
+"checked": "2026-12-30T06:25Z",
+"read": [
+"https://www.kostenlos.de/gfk-digital-trends-gewinnspiel"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": null,
+"terms_url": null,
+"ev": {
+"ended": {
+"satz": "Jetzt 50€ Gutschein gewinnen Update Diese Aktion ist leider abgelaufen.",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2026-12-27",
+"deadline_satz": "Teilnahmezeitraum: bis 27.12.2026.",
 "org_name": null,
 "imprint": false,
 "privacy": false,

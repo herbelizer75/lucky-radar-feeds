@@ -1,9 +1,793 @@
 {
- "updated": "2026-12-29T23:34:57Z",
+ "updated": "2026-12-30T06:19:39Z",
  "keep_days": 21,
- "count": 3453,
+ "count": 3515,
  "pages": 25,
  "items": [
+  {
+   "title": "Wellnessurlaub in Tirol gewinnen – AQUA DOME für 1.200 Euro",
+   "link": "https://www.gewinnspielwelt.de/gewinnspiel/wellnessurlaub-in-tirol-gewinnen-aqua-dome-fuer-1-200-euro/",
+   "published": "2026-12-30T06:00:05Z",
+   "summary": "Du möchtest einen Wellnessurlaub in Tirol gewinnen? Beim aktuellen Gewinnspiel von Zaunteam hast du die Chance auf zwei Übernachtungen für zwei Personen im AQUA DOME. Inklusive Thermenbesuch, exklusivem Spa-Bereich und…",
+   "source": "gewinnspielwelt.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": null,
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "BleibGesund (AOK): Vibrationsplatte im Wert von rund 100 €",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/vibrationsplatte-bei-bleibgesund-5263/",
+   "published": "2026-12-30T05:33:43Z",
+   "summary": "BleibGesund (AOK): Vibrationsplatte im Wert von rund 100 €. Von AOK Rheinland/Hamburg, Teilnahme bis 31.12.. Kauf nicht erwähnt.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2026-12-31",
+   "excluded": null,
+   "dup_of": null,
+   "flags": [
+    "thema_konflikt"
+   ]
+  },
+  {
+   "title": "BleibGesund (AOK): 3x Buch „Vom Mut, frei zu sein“",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/3x-buch-vom-mut-frei-zu-sein-5264/",
+   "published": "2026-12-30T05:33:43Z",
+   "summary": "BleibGesund (AOK): 3x Buch „Vom Mut, frei zu sein“. Von AOK Rheinland/Hamburg, Teilnahme bis 31.12.. Kauf nicht erwähnt.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2026-12-31",
+   "excluded": null,
+   "dup_of": null,
+   "flags": [
+    "thema_konflikt"
+   ]
+  },
+  {
+   "title": "BleibGesund (AOK): 3x kompaktes Erste-Hilfe-Set",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/3x-erste-hilfe-set-bei-bleibgesund-5265/",
+   "published": "2026-12-30T05:33:43Z",
+   "summary": "BleibGesund (AOK): 3x kompaktes Erste-Hilfe-Set. Von AOK Rheinland/Hamburg, Teilnahme bis 05.05.. Kauf nicht erwähnt.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2027-05-05",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "2x2 Tickets FIS Weltcup Klingenthal 2027",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/2x2-tickets-fis-weltcup-klingenthal-7688/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "2x2 Tickets FIS Weltcup Klingenthal 2027. Von TAG24, Teilnahme bis 31.12.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2026-12-31",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "5x Buch von Martina Rosenberg",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/5x-buch-martina-rosenberg-7690/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "5x Buch von Martina Rosenberg. Von pflege.de, Teilnahme bis 31.12.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2026-12-31",
+   "excluded": null,
+   "dup_of": null,
+   "flags": [],
+   "topic_drop": "Romane, Krimis & Sachbücher"
+  },
+  {
+   "title": "Bastel-Mystery-Box Schneiden und Kleben",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/bastel-mystery-box-wert-100-euro-7693/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "Bastel-Mystery-Box Schneiden und Kleben. Von spielplatz.de, Teilnahme bis 31.12.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2026-12-31",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "3x2 Tickets für „Hallo 2027 – mit Edith ins neue Jahr!“, BKA-Theater Berlin (queer.de)",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/3x2-tickets-neujahrsrevue-edith-berlin-7676/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "3x2 Tickets für „Hallo 2027 – mit Edith ins neue Jahr!“, BKA-Theater Berlin (queer.de). Von queer.de, Teilnahme bis 02.01.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2027-01-02",
+   "excluded": null,
+   "dup_of": null,
+   "flags": [
+    "thema_konflikt"
+   ]
+  },
+  {
+   "title": "3 x CD „Megalopolis“ von Emil Miszk Modulaire (jazz-fun.de)",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/3-cds-emil-miszk-modulaire-jazz-fun-de-7660/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "3 x CD „Megalopolis“ von Emil Miszk Modulaire (jazz-fun.de). Von jazz-fun.de, Teilnahme bis 02.01.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2027-01-02",
+   "excluded": null,
+   "dup_of": null,
+   "flags": [],
+   "topic_drop": "Musik (CD, Vinyl, Merch)"
+  },
+  {
+   "title": "VIP-Erlebnis Hahnenkamm-Rennen Kitzbühel für zwei Personen inkl. Übernachtung (BILD, ERDINGER)",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/hahnenkamm-vip-erlebnis-fuer-2-bild-7658/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "VIP-Erlebnis Hahnenkamm-Rennen Kitzbühel für zwei Personen inkl. Übernachtung (BILD, ERDINGER). Von BILD, Teilnahme bis 03.01.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2027-01-03",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "6 Spielzeug-Preise: Vaiana-Puppe, Cars-Set, Toy Story 5, Funko Mister Fantastic u. a. (film-rezensionen.de)",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/disney-marvel-weihnachtsverlosung-6-preise-7681/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "6 Spielzeug-Preise: Vaiana-Puppe, Cars-Set, Toy Story 5, Funko Mister Fantastic u. a. (film-rezensionen.de). Von film-rezensionen.de, Teilnahme bis 03.01.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2027-01-03",
+   "excluded": null,
+   "dup_of": null,
+   "flags": [],
+   "topic_drop": "Spielzeug, LEGO & Fanpakete"
+  },
+  {
+   "title": "Gewinnspiel zum Neujahrsempfang 2027",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/5x2-karten-neujahrsempfang-8-1-2027-7707/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "Gewinnspiel zum Neujahrsempfang 2027. Von Landeshauptstadt Saarbrücken, Teilnahme bis 04.01.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2027-01-04",
+   "excluded": null,
+   "dup_of": null,
+   "flags": [],
+   "topic_drop": "Klassik, Jazz & Neujahrskonzerte"
+  },
+  {
+   "title": "Jahreswechsel-Gewinnspiel: 6 Gaming-Sets, 20 Emporio Armani Beauty Bags, Juicy-Beats-Wochenendtickets, Oakley-Pakete und Rottler-Gutscheine",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/rottler-jahreswechsel-gewinnspiel-7700/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "Jahreswechsel-Gewinnspiel: 6 Gaming-Sets, 20 Emporio Armani Beauty Bags, Juicy-Beats-Wochenendtickets, Oakley-Pakete und Rottler-Gutscheine. Von Brillen Rottler, Teilnahme bis 04.01.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2027-01-04",
+   "excluded": null,
+   "dup_of": null,
+   "flags": [
+    "thema_konflikt"
+   ]
+  },
+  {
+   "title": "1x2 Freikarten zum Kinofilm „Werwulf“ (MUCKE UND MEHR)",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/mucke-und-mehr-1x2-freikarten-werwulf-7668/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "1x2 Freikarten zum Kinofilm „Werwulf“ (MUCKE UND MEHR). Von Mucke und mehr, Teilnahme bis 06.01.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2027-01-06",
+   "excluded": null,
+   "dup_of": null,
+   "flags": [],
+   "topic_drop": "Kino & Filmevents"
+  },
+  {
+   "title": "2x2 Freikarten zum Kinofilm „Die Venus von Paris“ (MUCKE UND MEHR)",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/mucke-und-mehr-2x2-freikarten-venus-von-paris-7669/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "2x2 Freikarten zum Kinofilm „Die Venus von Paris“ (MUCKE UND MEHR). Von Mucke und mehr, Teilnahme bis 06.01.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2027-01-06",
+   "excluded": null,
+   "dup_of": null,
+   "flags": [],
+   "topic_drop": "Kino & Filmevents"
+  },
+  {
+   "title": "Fanpaket zum Film „Fjord“ (2 Kinotickets, Cap, Sweater) (film-rezensionen.de)",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/fanpaket-zum-film-fjord-7677/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "Fanpaket zum Film „Fjord“ (2 Kinotickets, Cap, Sweater) (film-rezensionen.de). Von film-rezensionen.de, Teilnahme bis 06.01.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2027-01-06",
+   "excluded": null,
+   "dup_of": null,
+   "flags": [],
+   "topic_drop": "Kino & Filmevents"
+  },
+  {
+   "title": "Zelda: Ocarina of Time Fan-Paket inkl. Switch 2 Zelda-Edition plus 5 Shirts (GameStar)",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/zelda-ocarina-of-time-switch-2-paket-7684/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "Zelda: Ocarina of Time Fan-Paket inkl. Switch 2 Zelda-Edition plus 5 Shirts (GameStar). Von GameStar, Teilnahme bis 06.01.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2027-01-06",
+   "excluded": null,
+   "dup_of": "https://gewinnspielchecker.de/gewinnspiel/zelda-ocarina-of-time-switch-2-6450/",
+   "flags": []
+  },
+  {
+   "title": "2x2 Tickets Kategorie 1 für FC Bayern gegen Bayer Leverkusen, Allianz Arena (Hallo München/Paulaner)",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/2x2-tickets-fc-bayern-gegen-leverkusen-7673/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "2x2 Tickets Kategorie 1 für FC Bayern gegen Bayer Leverkusen, Allianz Arena (Hallo München/Paulaner). Von Hallo München, Teilnahme bis 07.01.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2027-01-07",
+   "excluded": null,
+   "dup_of": null,
+   "flags": [
+    "thema_konflikt"
+   ]
+  },
+  {
+   "title": "5x2 Karten für das Heimspiel MHP RIESEN Ludwigsburg gegen Science City Jena am 16.01.2027",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/5x2-karten-mhp-riesen-gegen-jena-7698/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "5x2 Karten für das Heimspiel MHP RIESEN Ludwigsburg gegen Science City Jena am 16.01.2027. Von VVS, Teilnahme bis 07.01.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2027-01-07",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "missio magazin Rätsel: Buch Alte Bräuche neu entdecken",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/5-buecher-alte-braeuche-neu-entdecken-7704/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "missio magazin Rätsel: Buch Alte Bräuche neu entdecken. Von missio - Internationales Katholisches Missionswerk, Teilnahme bis 08.01.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2027-01-08",
+   "excluded": null,
+   "dup_of": null,
+   "flags": [],
+   "topic_drop": "Romane, Krimis & Sachbücher"
+  },
+  {
+   "title": "Kakao-Box Juice Plus+ im Wert von 79 Euro (Nachhaltig Leben)",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/kakao-box-juice-plus-7674/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "Kakao-Box Juice Plus+ im Wert von 79 Euro (Nachhaltig Leben). Von Nachhaltig Leben, Teilnahme bis 10.01.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2027-01-10",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "Traumreise Sansibar fuer 2 Personen",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/traumreise-sansibar-fuer-2-7694/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "Traumreise Sansibar fuer 2 Personen. Von Condor Holidays Reisen GmbH, Teilnahme bis 10.01.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2027-01-10",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "3x Delinat Rotweinabo (je 1 Jahr, Gesamtwert 480 Euro)",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/3-delinat-rotweinabos-7699/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "3x Delinat Rotweinabo (je 1 Jahr, Gesamtwert 480 Euro). Von nachhaltig leben Magazin, Teilnahme bis 10.01.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2027-01-10",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "heine Wellness-Gewinnspiel: 5 Nächte im Hotel Deimann",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/5-naechte-fuer-2-im-hotel-deimann-4-000-euro-7706/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "heine Wellness-Gewinnspiel: 5 Nächte im Hotel Deimann. Von heine.at, Teilnahme bis 10.01.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2027-01-10",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "10 x 2 Tagestickets für die Boot Düsseldorf 2027 (REISEMOBIL CARAVAN)",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/10x2-tagestickets-boot-duesseldorf-2027-7661/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "10 x 2 Tagestickets für die Boot Düsseldorf 2027 (REISEMOBIL CARAVAN). Von REISEMOBIL CARAVAN, Teilnahme bis 12.01.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2027-01-12",
+   "excluded": null,
+   "dup_of": null,
+   "flags": [],
+   "topic_drop": "Camping, Caravan & Wohnmobil"
+  },
+  {
+   "title": "Chalet-Auszeit von Nutchel + 300 Euro Cabaia-Gutschein",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/chalet-fuer-2-300-euro-gutschein-7692/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "Chalet-Auszeit von Nutchel + 300 Euro Cabaia-Gutschein. Von Cabaia x Nutchel, Teilnahme bis 14.01.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2027-01-14",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "1x DVD und 1x Blu-ray \"Spaziergang nach Syrakus\"",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/dvd-blu-ray-spaziergang-nach-syrakus-7682/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "1x DVD und 1x Blu-ray \"Spaziergang nach Syrakus\". Von event-magazin (promi-eventfotos.de), Teilnahme bis 20.01.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2027-01-20",
+   "excluded": null,
+   "dup_of": null,
+   "flags": [],
+   "topic_drop": "DVD, Blu-ray & Serien"
+  },
+  {
+   "title": "1x Blu-ray \"Twins - Zwillinge\" (MUCKE UND MEHR)",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/blu-ray-twins-zwillinge-7680/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "1x Blu-ray \"Twins - Zwillinge\" (MUCKE UND MEHR). Von Mucke und mehr, Teilnahme bis 26.01.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2027-01-26",
+   "excluded": null,
+   "dup_of": null,
+   "flags": [],
+   "topic_drop": "DVD, Blu-ray & Serien"
+  },
+  {
+   "title": "Stockholm Bloodbath auf DVD",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/dvd-stockholm-bloodbath-7687/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "Stockholm Bloodbath auf DVD. Von hitchecker, Teilnahme bis 27.01.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2027-01-27",
+   "excluded": null,
+   "dup_of": null,
+   "flags": [],
+   "topic_drop": "DVD, Blu-ray & Serien"
+  },
+  {
+   "title": "Babyschlafsack aus der Kollektion „Christmas Wishes“ von molis&co (babyclub.de)",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/schlafsack-christmas-wishes-molis-co-7662/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "Babyschlafsack aus der Kollektion „Christmas Wishes“ von molis&co (babyclub.de). Von babyclub.de, Teilnahme bis 31.01.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2027-01-31",
+   "excluded": null,
+   "dup_of": null,
+   "flags": [],
+   "topic_drop": "Baby & Kleinkind"
+  },
+  {
+   "title": "Gutschein über 30 € für das Digitalisieren von CDs, DVDs und Blu-rays (Digitaldisc)",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/30-gutschein-digitaldisc-7663/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "Gutschein über 30 € für das Digitalisieren von CDs, DVDs und Blu-rays (Digitaldisc). Von Digitaldisc, Teilnahme bis 31.01.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2027-01-31",
+   "excluded": null,
+   "dup_of": null,
+   "flags": [
+    "thema_konflikt"
+   ]
+  },
+  {
+   "title": "10 OMRON Oberarm-Blutdruckmessgeräte M2 Comfort, je 46,95 Euro (Sanivita)",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/sanivita-10-omron-blutdruckmessgeraete-7671/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "10 OMRON Oberarm-Blutdruckmessgeräte M2 Comfort, je 46,95 Euro (Sanivita). Von Sanivita, Teilnahme bis 31.01.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2027-01-31",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "NVV Gewinnspiel Magazin: Erlebe unvergessliche Momente mit dem NVV",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/abendessen-schloss-spangenberg-gutscheine-7705/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "NVV Gewinnspiel Magazin: Erlebe unvergessliche Momente mit dem NVV. Von Nordhessischer VerkehrsVerbund, Teilnahme bis 31.01.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2027-01-31",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "Ferrero Monatsverlosung für Newsletter-Empfänger (Januar 2027)",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/monatsverlosung-wechselnde-sachpreise-7708/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "Ferrero Monatsverlosung für Newsletter-Empfänger (Januar 2027). Von Ferrero, Teilnahme bis 31.01.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2027-01-31",
+   "excluded": null,
+   "dup_of": null,
+   "flags": [
+    "newsletter"
+   ]
+  },
+  {
+   "title": "Roman „Blutbuße“ von Viveca Sten, Taschenbuch (hitchecker.de)",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/roman-blutbusse-taschenbuch-7657/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "Roman „Blutbuße“ von Viveca Sten, Taschenbuch (hitchecker.de). Von hitchecker, Teilnahme bis 03.02.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2027-02-03",
+   "excluded": null,
+   "dup_of": null,
+   "flags": [
+    "thema_konflikt"
+   ]
+  },
+  {
+   "title": "1 Roman „Hell strahlt die Dunkelheit“ von Ethan Hawke, Taschenbuch (hitchecker.de)",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/hitchecker-roman-von-ethan-hawke-7667/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "1 Roman „Hell strahlt die Dunkelheit“ von Ethan Hawke, Taschenbuch (hitchecker.de). Von hitchecker, Teilnahme bis 03.02.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2027-02-03",
+   "excluded": null,
+   "dup_of": null,
+   "flags": [
+    "thema_konflikt"
+   ]
+  },
+  {
+   "title": "Reiseführer „Slowakei: Reisen mit Insider-Tipps“ (Marco Polo)",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/slowakei-reisefuehrer-hitchecker-de-7697/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "Reiseführer „Slowakei: Reisen mit Insider-Tipps“ (Marco Polo). Von hitchecker, Teilnahme bis 04.02.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2027-02-04",
+   "excluded": null,
+   "dup_of": "https://gewinnspielchecker.de/gewinnspiel/reisefuehrer-koeln-reisen-mit-insider-tipps-2418/",
+   "flags": [],
+   "topic_drop": "Reiseführer & Bildbände"
+  },
+  {
+   "title": "1x Quizspiel zu \"Wer weiß denn sowas?\" (hitchecker.de)",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/quizspiel-wer-weiss-denn-sowas-7679/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "1x Quizspiel zu \"Wer weiß denn sowas?\" (hitchecker.de). Von hitchecker, Teilnahme bis 05.02.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2027-02-05",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "DVD-Box Staffel 2 „Harter Brocken“ (Filme 5 bis 8) (hitchecker.de)",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/dvd-box-harter-brocken-staffel-2-7656/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "DVD-Box Staffel 2 „Harter Brocken“ (Filme 5 bis 8) (hitchecker.de). Von hitchecker, Teilnahme bis 06.02.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2027-02-06",
+   "excluded": null,
+   "dup_of": null,
+   "flags": [],
+   "topic_drop": "DVD, Blu-ray & Serien"
+  },
+  {
+   "title": "2 DVDs „Conjuring: Die Heimsuchung“ (hitchecker.de)",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/hitchecker-2-dvds-conjuring-die-heimsuchung-7666/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "2 DVDs „Conjuring: Die Heimsuchung“ (hitchecker.de). Von hitchecker, Teilnahme bis 06.02.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2027-02-06",
+   "excluded": null,
+   "dup_of": null,
+   "flags": [],
+   "topic_drop": "DVD, Blu-ray & Serien"
+  },
+  {
+   "title": "Dinner For One - Das Kochbuch",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/kochbuch-dinner-for-one-7686/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "Dinner For One - Das Kochbuch. Von hitchecker, Teilnahme bis 07.02.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2027-02-07",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "Reiseführer „Bodensee: Reisen mit Insider-Tipps“ (Marco Polo)",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/bodensee-reisefuehrer-hitchecker-de-7696/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "Reiseführer „Bodensee: Reisen mit Insider-Tipps“ (Marco Polo). Von hitchecker, Teilnahme bis 07.02.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2027-02-07",
+   "excluded": null,
+   "dup_of": "https://gewinnspielchecker.de/gewinnspiel/reisefuehrer-koeln-reisen-mit-insider-tipps-2418/",
+   "flags": [],
+   "topic_drop": "Reiseführer & Bildbände"
+  },
+  {
+   "title": "5 Reisepakete Duisburg inkl. 1 Nacht im 4-Sterne-Hotel für 2 und IGA-Eintritt",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/5-reisepakete-duisburg-mit-iga-besuch-7683/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "5 Reisepakete Duisburg inkl. 1 Nacht im 4-Sterne-Hotel für 2 und IGA-Eintritt. Von Clever reisen! CLUB, Teilnahme bis 15.03.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2027-03-15",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "5 Übernachtungen im Mühl Vital Resort",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/5-naechte-muehl-vital-resort-7689/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "5 Übernachtungen im Mühl Vital Resort. Von Markt Control Multimedia Verlag, Teilnahme bis 15.03.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2027-03-15",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "DK Gewinnspiel Durchblick 2026 (Bücher nach Wahl)",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/15-gewinner-buecher-nach-wahl-7703/",
+   "published": "2026-12-29T23:00:00Z",
+   "summary": "DK Gewinnspiel Durchblick 2026 (Bücher nach Wahl). Von Dorling Kindersley Verlag GmbH, Teilnahme bis 31.03.. Kein Kauf nötig.",
+   "source": "gewinnspielchecker.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": "2027-03-31",
+   "excluded": null,
+   "dup_of": null,
+   "flags": [],
+   "topic_drop": "Romane, Krimis & Sachbücher"
+  },
+  {
+   "title": "F.A.Z. Adventskalender 2026 – 10.000 € Reisegutschein und hochwertige Sachpreise gewinnen",
+   "link": "https://www.gewinnspielwelt.de/gewinnspiel/f-a-z-adventskalender-2026-10-000-e-reisegutschein-und-hochwertige-sachpreise-gewinnen/",
+   "published": "2026-12-23T22:50:41Z",
+   "summary": "Beim F.A.Z. Adventskalender 2026 erwarten dich 24 Türchen mit hochwertigen Sachpreisen und traumhaften Reisen. Außerdem verlost die Frankfurter Allgemeine Zeitung einen Reisegutschein im Wert von 10.000 Euro. Besonders…",
+   "source": "gewinnspielwelt.de",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": null,
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "Events in Rüsselsheim: Opelvillen-Ausstellung von Armin Mueller-Stahl",
+   "link": "https://sensor-magazin.de/events-in-ruesselsheim-ausstellung-zu-olga-oppenheimer/",
+   "published": "2026-12-08T10:21:17Z",
+   "summary": "Das Schicksal der jüdischen Künstlerin Olga Oppenheimer inspirierte Armin Mueller-Stahl dazu, für seine Ausstellung in den Opelvillen, Rüsselsheim ein Porträt von ihr anzufertigen. Das Bild ist erstmals in der Schau „Ar…",
+   "source": "Region: sensor Mainz/Wiesbaden",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": null,
+   "excluded": "kein Gewinnspiel",
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "„So ist er halt“ – ja, dann bitte erst recht",
+   "link": "https://sensor-magazin.de/so-ist-er-halt-ja-dann-bitte-erst-recht/",
+   "published": "2026-12-06T10:43:37Z",
+   "summary": "Von subtilen Grenzüberschreitungen, Macht und sexueller Belästigung im Job: Wie Verharmlosung, Einschüchterung und Manipulation übergriffiges Verhalten verschleiern Es ist schon bestürzend, wenn man mitbekommt, dass ein…",
+   "source": "Region: sensor Mainz/Wiesbaden",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": null,
+   "excluded": "kein Gewinnspiel",
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "Von der Hauptschule zum Medizinstudium",
+   "link": "https://sensor-magazin.de/von-der-hauptschule-zum-medizinstudium/",
+   "published": "2026-12-05T10:46:01Z",
+   "summary": "Der Weg von Steve Hardt an die JGU Mainz war alles andere als gewöhnlich Du studierst Medizin? Herzlichen Glückwunsch: Du hast es, gemeinsam mit den Juristen, in die stereotypische Königsklasse der Studiengänge geschaff…",
+   "source": "Region: sensor Mainz/Wiesbaden",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": null,
+   "excluded": "kein Gewinnspiel",
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "Yoga im Alter",
+   "link": "https://sensor-magazin.de/yoga-im-alter/",
+   "published": "2026-12-04T10:37:00Z",
+   "summary": "„Ich fühle mich nach dem Yoga immer, als würde ich auf Wolken laufen“ „Ihr beugt mal alle die Knie, streckt die Zunge aus und macht ganz laut ein Geräusch wie ein Löwe!“ Daraufhin ertönt ein lautes „BÄH“, das durch den…",
+   "source": "Region: sensor Mainz/Wiesbaden",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": null,
+   "excluded": "kein Gewinnspiel",
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "Events in Mainz: UNGEBROCHEN – Aktionstage „Orange Days“",
+   "link": "https://sensor-magazin.de/events-in-mainz-ungebrochen-aktionstage-orange-days/",
+   "published": "2026-12-04T09:56:09Z",
+   "summary": "UNGEBROCHEN. Im Zeichen der „Orange Days“ findet am 10. Dezember im Institut français Mainz ein Salonabend mit Claudia Wuttke und Sarah Schwegler statt. Im Juni 2025 erfährt die Autorin Claudia Wuttke von der Kriminalpo…",
+   "source": "Region: sensor Mainz/Wiesbaden",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": null,
+   "excluded": "kein Gewinnspiel",
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "Events in Mainz: Kabinettausstellung zum Geburtstag von Daniel Nikolaus Chodowiecki",
+   "link": "https://sensor-magazin.de/events-in-mainz-kabinettausstellung-zum-geburtstag-von-daniel-nikolaus-chodowiecki/",
+   "published": "2026-11-26T10:44:34Z",
+   "summary": "Obwohl er nie eine Kunstakademie besucht hatte, zählte Daniel Nikolaus Chodowiecki (1726-1801) zu den erfolgreichsten Illustratoren des 18. Jahrhunderts. Anlässlich seines 300. Geburtstages widmet ihm das Landesmuseum M…",
+   "source": "Region: sensor Mainz/Wiesbaden",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": null,
+   "excluded": "kein Gewinnspiel",
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "Bild im Bild",
+   "link": "https://sensor-magazin.de/bild-im-bild/",
+   "published": "2026-11-23T12:44:32Z",
+   "summary": "Ein Maler macht seine Bilder spielbar und stellt damit die Frage, wo Kunst aufhört und Videospiele anfangen. Museumsbesuche außerhalb meiner persönlichen Rabbit-Holes – Film und schwarze Löcher – haben für mich immer et…",
+   "source": "Region: sensor Mainz/Wiesbaden",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": null,
+   "excluded": "kein Gewinnspiel",
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "Was lange währt",
+   "link": "https://sensor-magazin.de/was-lange-waehrt/",
+   "published": "2026-11-23T12:35:11Z",
+   "summary": "Überraschung – erst am Vortag, im Laufe des Nachmittags, verbreitete sich die Nachricht in Windeseile: Am Samstag, 10. Oktober, ist ab 9 Uhr das Sport- und Familienbad am Taubertsberg geöffnet. Juhu, jubelten die Unermü…",
+   "source": "Region: sensor Mainz/Wiesbaden",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": null,
+   "excluded": "kein Gewinnspiel",
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "HARIBO x OTTO Code-Gewinnspiel",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/haribo-x-otto-code-gewinnspiel-1794/",
+   "published": null,
+   "summary": "",
+   "source": "gewinnspielchecker.de Listen",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": null,
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "DVD zur Reihe „Der Usedom-Krimi“",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/dvd-zur-reihe-der-usedom-krimi-2394/",
+   "published": null,
+   "summary": "",
+   "source": "gewinnspielchecker.de Listen",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": null,
+   "excluded": null,
+   "dup_of": "https://gewinnspielchecker.de/gewinnspiel/dvd-zur-ard-reihe-der-usedom-krimi-2414/",
+   "flags": [],
+   "topic_drop": "DVD, Blu-ray & Serien"
+  },
+  {
+   "title": "„Blood & Sinners“ auf DVD",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/blood-sinners-auf-dvd-2395/",
+   "published": null,
+   "summary": "",
+   "source": "gewinnspielchecker.de Listen",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": null,
+   "excluded": null,
+   "dup_of": null,
+   "flags": [],
+   "topic_drop": "DVD, Blu-ray & Serien"
+  },
+  {
+   "title": "Staffel 14 von „Criminal Minds“ auf DVD",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/staffel-14-von-criminal-minds-auf-dvd-4935/",
+   "published": null,
+   "summary": "",
+   "source": "gewinnspielchecker.de Listen",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": null,
+   "excluded": null,
+   "dup_of": null,
+   "flags": [],
+   "topic_drop": "DVD, Blu-ray & Serien"
+  },
+  {
+   "title": "Wiha-Werkzeug-Set (wöchentlich)",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/wiha-werkzeug-set-woechentlich-6431/",
+   "published": null,
+   "summary": "",
+   "source": "gewinnspielchecker.de Listen",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": null,
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "Öffnen : sifa-sibe →",
+   "link": "https://gewinnspielchecker.de/gewinnspiel/tagespreise-im-sifa-sibe-adventskalender-5591/",
+   "published": null,
+   "summary": "",
+   "source": "gewinnspielchecker.de Listen",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": null,
+   "excluded": null,
+   "dup_of": null,
+   "flags": [],
+   "topic_drop": "Firmen-/B2B-Angebote"
+  },
+  {
+   "title": "💰 79 Mio € im EuroJackpot: 2 Felder für 0,20€ bei Lotto24",
+   "link": "https://www.kostenlos.de/eurojackpot-lotto24",
+   "published": null,
+   "summary": "",
+   "source": "kostenlos.de Liste",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": null,
+   "excluded": "kein Gewinnspiel",
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "GfK Digital Trends Gewinnspiel: Wir verlosen einen 50€ Amazon.de-Gutschein",
+   "link": "https://www.kostenlos.de/gfk-digital-trends-gewinnspiel",
+   "published": null,
+   "summary": "",
+   "source": "kostenlos.de Liste",
+   "first_seen": "2026-12-30T06:19:39Z",
+   "deadline": null,
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
   {
    "title": "Möbel Martin Gewinnspiel: Runden Esstisch „Athens“ von nilla gewinnen",
    "link": "https://www.4kleeblatt.de/moebel-martin-gewinnspiel-esstisch-athens-gewinnen-2/",
@@ -1858,7 +2642,7 @@
    "source": "4kleeblatt.de",
    "first_seen": "2026-12-26T01:09:34Z",
    "deadline": "2026-12-29",
-   "excluded": null,
+   "excluded": "abgelaufen",
    "dup_of": null,
    "flags": []
   },
@@ -2336,10 +3120,9 @@
    "source": "gewinnspielchecker.de",
    "first_seen": "2026-12-25T10:27:09Z",
    "deadline": "2026-12-29",
-   "excluded": null,
+   "excluded": "abgelaufen",
    "dup_of": null,
-   "flags": [],
-   "topic_drop": "Konzerte Pop/Rock & Festivals"
+   "flags": []
   },
   {
    "title": "2x je eine DVD-Box Dutton Ranch Staffel 1 (Entertainment Base)",
@@ -10370,7 +11153,13 @@
    "excluded": null,
    "dup_of": null,
    "flags": [],
-   "topic_drop": "DVD, Blu-ray & Serien"
+   "topic_drop": "DVD, Blu-ray & Serien",
+   "also": [
+    {
+     "source": "gewinnspielchecker.de Listen",
+     "link": "https://gewinnspielchecker.de/gewinnspiel/dvd-zur-reihe-der-usedom-krimi-2394/"
+    }
+   ]
   },
   {
    "title": "2 Tickets BOPPIN‘ B ROCKABILLY X-MAS WIPE-OUT",
@@ -10744,7 +11533,7 @@
    "source": "4kleeblatt.de",
    "first_seen": "2026-12-19T19:06:36Z",
    "deadline": "2026-12-29",
-   "excluded": null,
+   "excluded": "abgelaufen",
    "dup_of": null,
    "flags": []
   },
@@ -15290,11 +16079,9 @@
    "source": "gewinnspielchecker.de",
    "first_seen": "2026-12-18T12:41:07Z",
    "deadline": "2026-12-29",
-   "excluded": null,
+   "excluded": "abgelaufen",
    "dup_of": null,
-   "flags": [
-    "thema_konflikt"
-   ]
+   "flags": []
   },
   {
    "title": "Goldmünze, Goldbarren und Silbermünze beim Weihnachtsgewinnspiel (Moroder Scheideanstalt)",
@@ -29480,7 +30267,7 @@
    "summary": "",
    "source": "gewinnspielchecker.de Listen",
    "first_seen": "2026-12-16T19:26:58Z",
-   "deadline": null,
+   "deadline": "2027-02-07",
    "excluded": null,
    "dup_of": null,
    "flags": [],
@@ -29489,6 +30276,14 @@
     {
      "source": "gewinnspielchecker.de Listen",
      "link": "https://gewinnspielchecker.de/gewinnspiel/reisefuehrer-marokko-reisen-mit-insider-tipps-4925/"
+    },
+    {
+     "source": "gewinnspielchecker.de",
+     "link": "https://gewinnspielchecker.de/gewinnspiel/bodensee-reisefuehrer-hitchecker-de-7696/"
+    },
+    {
+     "source": "gewinnspielchecker.de",
+     "link": "https://gewinnspielchecker.de/gewinnspiel/slowakei-reisefuehrer-hitchecker-de-7697/"
     }
    ]
   },
@@ -35992,10 +36787,16 @@
    "summary": "",
    "source": "gewinnspielchecker.de Listen",
    "first_seen": "2026-12-16T10:03:41Z",
-   "deadline": null,
+   "deadline": "2027-01-06",
    "excluded": null,
    "dup_of": null,
-   "flags": []
+   "flags": [],
+   "also": [
+    {
+     "source": "gewinnspielchecker.de",
+     "link": "https://gewinnspielchecker.de/gewinnspiel/zelda-ocarina-of-time-switch-2-paket-7684/"
+    }
+   ]
   },
   {
    "title": "1.000-€-EDEKA-Gutschein beim WDR 4 Weihnachtsbonus",
