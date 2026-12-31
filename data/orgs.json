@@ -1,10 +1,19 @@
 {
- "updated": "2026-12-31T13:24:46Z",
+ "updated": "2026-12-31T14:38:47Z",
  "orgs": {
+  "marieclaire.de": {
+   "name": "Marie Claire Deutschland",
+   "seen": 30,
+   "ok": 2,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 30
+  },
   "funke.fun": {
-   "name": "4P.de",
-   "seen": 213,
-   "ok": 136,
+   "name": "futurezone",
+   "seen": 268,
+   "ok": 190,
    "raus": 7,
    "gruende": {
     "abgelaufen": 7,
@@ -12,7 +21,16 @@
     "Konto nötig": 1
    },
    "terms": 0,
-   "imprint": 213
+   "imprint": 268
+  },
+  "beyondpixels.de": {
+   "name": null,
+   "seen": 4,
+   "ok": 0,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 4
   },
   "1000thingsmagazine.com": {
    "name": "1000things",
@@ -529,15 +547,6 @@
    },
    "terms": 3,
    "imprint": 3
-  },
-  "marieclaire.de": {
-   "name": "Marie Claire Deutschland",
-   "seen": 28,
-   "ok": 2,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 28
   },
   "bleib-gesund.de": {
    "name": "AOK Rheinland/Hamburg",
@@ -1553,15 +1562,6 @@
    },
    "terms": 1,
    "imprint": 13
-  },
-  "beyondpixels.de": {
-   "name": null,
-   "seen": 3,
-   "ok": 0,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 3
   },
   "playboy.de": {
    "name": "PLAYBOY",
