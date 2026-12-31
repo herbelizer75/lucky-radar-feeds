@@ -1,19 +1,10 @@
 {
- "updated": "2026-12-31T14:38:47Z",
+ "updated": "2026-12-31T21:23:30Z",
  "orgs": {
-  "marieclaire.de": {
-   "name": "Marie Claire Deutschland",
-   "seen": 30,
-   "ok": 2,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 30
-  },
   "funke.fun": {
-   "name": "futurezone",
-   "seen": 268,
-   "ok": 190,
+   "name": "FUNKE FUN",
+   "seen": 297,
+   "ok": 215,
    "raus": 7,
    "gruende": {
     "abgelaufen": 7,
@@ -21,7 +12,58 @@
     "Konto nötig": 1
    },
    "terms": 0,
-   "imprint": 268
+   "imprint": 297
+  },
+  "hamburg-magazin.de": {
+   "name": "hamburg-magazin.de",
+   "seen": 17,
+   "ok": 0,
+   "raus": 17,
+   "gruende": {
+    "Aufwand zu groß": 17
+   },
+   "terms": 17,
+   "imprint": 17
+  },
+  "kosmos.de": {
+   "name": "CATAN GmbH",
+   "seen": 6,
+   "ok": 4,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
+   "terms": 5,
+   "imprint": 6
+  },
+  "green-lifestyle-magazin.de": {
+   "name": "green Lifestyle (mit Plant-for-the-Planet)",
+   "seen": 13,
+   "ok": 2,
+   "raus": 8,
+   "gruende": {
+    "abgelaufen": 8
+   },
+   "terms": 0,
+   "imprint": 13
+  },
+  "weihnachtsbaeckerei-musical.de": {
+   "name": "Weihnachtsbäckerei Musical (Zuckowski)",
+   "seen": 2,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 2,
+   "imprint": 2
+  },
+  "marieclaire.de": {
+   "name": "Marie Claire Deutschland",
+   "seen": 23,
+   "ok": 2,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 23
   },
   "beyondpixels.de": {
    "name": null,
@@ -54,17 +96,6 @@
    },
    "terms": 10,
    "imprint": 10
-  },
-  "hamburg-magazin.de": {
-   "name": "hamburg-magazin.de",
-   "seen": 16,
-   "ok": 0,
-   "raus": 16,
-   "gruende": {
-    "Aufwand zu groß": 16
-   },
-   "terms": 16,
-   "imprint": 16
   },
   "guema-caravan.de": {
    "name": null,
@@ -146,17 +177,6 @@
    "gruende": {},
    "terms": 1,
    "imprint": 1
-  },
-  "kosmos.de": {
-   "name": "KOSMOS",
-   "seen": 5,
-   "ok": 4,
-   "raus": 1,
-   "gruende": {
-    "abgelaufen": 1
-   },
-   "terms": 4,
-   "imprint": 5
   },
   "kuestennebel.de": {
    "name": "Küstennebel",
@@ -851,7 +871,7 @@
   },
   "wochenblatt-reporter.de": {
    "name": "OIE",
-   "seen": 16,
+   "seen": 15,
    "ok": 2,
    "raus": 7,
    "gruende": {
@@ -859,7 +879,7 @@
     "Kauf nötig": 1
    },
    "terms": 0,
-   "imprint": 16
+   "imprint": 15
   },
   "bergwelten.com": {
    "name": "Bergwelten",
@@ -1028,15 +1048,14 @@
   },
   "schweizerkaese.de": {
    "name": "Switzerland Cheese Marketing",
-   "seen": 4,
+   "seen": 3,
    "ok": 1,
-   "raus": 2,
+   "raus": 1,
    "gruende": {
-    "Kauf nötig": 1,
-    "abgelaufen": 1
+    "Kauf nötig": 1
    },
-   "terms": 3,
-   "imprint": 4
+   "terms": 2,
+   "imprint": 3
   },
   "agravis.de": {
    "name": "AGRAVIS Raiffeisen AG",
@@ -1089,12 +1108,12 @@
   },
   "reiseplaza.de": {
    "name": "Reiseplaza",
-   "seen": 10,
+   "seen": 9,
    "ok": 6,
    "raus": 0,
    "gruende": {},
    "terms": 0,
-   "imprint": 10
+   "imprint": 9
   },
   "lzo.com": {
    "name": null,
@@ -1269,7 +1288,7 @@
    "raus": 5,
    "gruende": {
     "beendet": 4,
-    "abgelaufen": 1
+    "abgelaufen": 3
    },
    "terms": 6,
    "imprint": 9
@@ -1520,17 +1539,6 @@
    },
    "terms": 0,
    "imprint": 1
-  },
-  "green-lifestyle-magazin.de": {
-   "name": "green Lifestyle (mit Plant-for-the-Planet)",
-   "seen": 12,
-   "ok": 2,
-   "raus": 8,
-   "gruende": {
-    "abgelaufen": 8
-   },
-   "terms": 0,
-   "imprint": 12
   },
   "zuhausewohnen.de": {
    "name": "zuhausewohnen.de (GeraNova Bruckmann)",
@@ -4704,15 +4712,6 @@
    "gruende": {
     "abgelaufen": 1
    },
-   "terms": 1,
-   "imprint": 1
-  },
-  "weihnachtsbaeckerei-musical.de": {
-   "name": "Weihnachtsbäckerei Musical (Zuckowski)",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
    "terms": 1,
    "imprint": 1
   },
@@ -8874,12 +8873,12 @@
   },
   "hl-cruises.de": {
    "name": "Hapag-Lloyd Cruises",
-   "seen": 3,
+   "seen": 2,
    "ok": 2,
    "raus": 0,
    "gruende": {},
    "terms": 0,
-   "imprint": 3
+   "imprint": 2
   },
   "hotel-apollo.de": {
    "name": "Hotel Apollo",
@@ -13450,24 +13449,6 @@
    "raus": 0,
    "gruende": {},
    "terms": 1,
-   "imprint": 1
-  },
-  "mordkaestchen.de": {
-   "name": "Mordkästchen (Tim Klewin)",
-   "seen": 1,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 1,
-   "imprint": 1
-  },
-  "linda.de": {
-   "name": null,
-   "seen": 1,
-   "ok": 0,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
    "imprint": 1
   }
  }
