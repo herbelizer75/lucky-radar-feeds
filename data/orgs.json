@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-31T06:16:10Z",
+ "updated": "2026-12-31T13:24:46Z",
  "orgs": {
+  "funke.fun": {
+   "name": "4P.de",
+   "seen": 213,
+   "ok": 136,
+   "raus": 7,
+   "gruende": {
+    "abgelaufen": 7,
+    "beendet": 1,
+    "Konto nötig": 1
+   },
+   "terms": 0,
+   "imprint": 213
+  },
+  "1000thingsmagazine.com": {
+   "name": "1000things",
+   "seen": 7,
+   "ok": 3,
+   "raus": 2,
+   "gruende": {
+    "abgelaufen": 2
+   },
+   "terms": 5,
+   "imprint": 7
+  },
   "urlaub-tipps.reise": {
    "name": "urlaub-tipps.reise",
    "seen": 10,
@@ -66,15 +90,6 @@
    },
    "terms": 0,
    "imprint": 1
-  },
-  "1000thingsmagazine.com": {
-   "name": "1000things",
-   "seen": 3,
-   "ok": 3,
-   "raus": 0,
-   "gruende": {},
-   "terms": 2,
-   "imprint": 3
   },
   "express.de": {
    "name": "Kölner Stadt-Anzeiger",
@@ -452,19 +467,6 @@
    },
    "terms": 0,
    "imprint": 26
-  },
-  "funke.fun": {
-   "name": "FUNKE FUN",
-   "seen": 129,
-   "ok": 52,
-   "raus": 7,
-   "gruende": {
-    "abgelaufen": 7,
-    "beendet": 1,
-    "Konto nötig": 1
-   },
-   "terms": 0,
-   "imprint": 129
   },
   "genussmaenner.de": {
    "name": "Genussmänner",
