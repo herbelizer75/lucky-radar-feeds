@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-01T17:22:36Z",
+ "updated": "2027-01-01T23:35:05Z",
  "orgs": {
   "funke.fun": {
    "name": "FUNKE FUN",
-   "seen": 292,
+   "seen": 293,
    "ok": 212,
    "raus": 8,
    "gruende": {
@@ -12,16 +12,38 @@
     "Konto nötig": 1
    },
    "terms": 0,
-   "imprint": 292
+   "imprint": 293
+  },
+  "game7days.de": {
+   "name": null,
+   "seen": 30,
+   "ok": 27,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
+   "terms": 30,
+   "imprint": 30
+  },
+  "marieclaire.de": {
+   "name": "Marie Claire Deutschland",
+   "seen": 20,
+   "ok": 1,
+   "raus": 1,
+   "gruende": {
+    "abgelaufen": 1
+   },
+   "terms": 0,
+   "imprint": 20
   },
   "interliving.com": {
    "name": "Interliving",
-   "seen": 3,
-   "ok": 3,
+   "seen": 5,
+   "ok": 4,
    "raus": 0,
    "gruende": {},
-   "terms": 3,
-   "imprint": 3
+   "terms": 5,
+   "imprint": 5
   },
   "weihnachtsbaeckerei-musical.de": {
    "name": "Weihnachtsbäckerei Musical (Zuckowski)",
@@ -401,17 +423,6 @@
    },
    "terms": 0,
    "imprint": 13
-  },
-  "marieclaire.de": {
-   "name": "Marie Claire Deutschland",
-   "seen": 19,
-   "ok": 1,
-   "raus": 1,
-   "gruende": {
-    "abgelaufen": 1
-   },
-   "terms": 0,
-   "imprint": 19
   },
   "beyondpixels.de": {
    "name": null,
@@ -1104,17 +1115,6 @@
    },
    "terms": 0,
    "imprint": 1
-  },
-  "game7days.de": {
-   "name": null,
-   "seen": 29,
-   "ok": 26,
-   "raus": 1,
-   "gruende": {
-    "abgelaufen": 1
-   },
-   "terms": 29,
-   "imprint": 29
   },
   "e-roller.com": {
    "name": "e-roller.com",

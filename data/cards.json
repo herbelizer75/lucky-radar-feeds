@@ -1,13 +1,379 @@
 {
 "schema": 1,
-"updated": "2027-01-01T17:22:36Z",
-"count": 2784,
+"updated": "2027-01-01T23:35:05Z",
+"count": 2789,
 "urteile": {
-"unklar": 240,
-"ok": 945,
+"unklar": 242,
+"ok": 948,
 "raus": 1599
 },
 "cards": [
+{
+"link": "https://www.4kleeblatt.de/hoerzu-gewinnspiel-nintendo-switch-2-zelda-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2027-01-01T23:35:05Z",
+"title": "HÖRZU Gewinnspiel: Nintendo Switch 2 und Zelda-Klassiker im Wert von 559,98 Euro gewinnen",
+"summary": "Teilnahmeschluss 27.01.2027 · 1 × Nintendo Switch 2 + Zelda (559,98 €).",
+"also": [],
+"flags": [],
+"topic_drop": "Klassik, Jazz & Neujahrskonzerte",
+"verdict": "unklar",
+"why": [
+"Teilnahme aus Deutschland nicht belegt",
+"Kostenfreiheit nicht belegt"
+],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://www.funke.fun/gewinnspiele/hoerzu/spiel-123",
+"terms_url": null,
+"domain": "funke.fun",
+"page_title": "Gewinne eine Nintendo Switch 2 mit The Legend of Zelda: Ocarina of Time | HÖRZU",
+"prize": "Nintendo Switch 2 und Zelda-Klassiker im Wert von 559,98 Euro – 1 × Nintendo Switch 2 + Zelda (559,98 €)",
+"cat": "Technik & Elektronik",
+"value": 559,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-01-27",
+"method": "webformular",
+"minAge": 18,
+"de": "unbekannt",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmebedingungen Teilnahmeschluss: 27.01.2027, 23:59 Uhr ."
+],
+"read": [
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-nintendo-switch-2-zelda-gewinnen/",
+"https://www.funke.fun/gewinnspiele/hoerzu/spiel-123"
+],
+"errors": [],
+"checked": "2027-01-01T23:36Z",
+"org_memory": {
+"gesehen": 293,
+"ok": 212,
+"raus": 8
+}
+},
+{
+"link": "https://www.4kleeblatt.de/game7days-gewinnspiel-permafrost-fuer-pc-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2027-01-01T23:35:05Z",
+"title": "GAME7DAYS Gewinnspiel: Permafrost Ultimate Edition für PC gewinnen",
+"summary": "Teilnahmeschluss 03.01.2027 · 3 × Permafrost – Ultimate Edition (PC, digital).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://game7days.de/2026/12/10/adventskalender-2026-tuerchen-10-permafrost-ultimate-edition/",
+"terms_url": "https://game7days.de/2026/12/10/adventskalender-2026-tuerchen-10-permafrost-ultimate-edition/",
+"domain": "game7days.de",
+"page_title": "Adventskalender 2026 Tag 10 – Permafrost Ultimate Edition gewinnen",
+"prize": "Permafrost Ultimate Edition für PC – 3 × Permafrost – Ultimate Edition (PC, digital)",
+"cat": "Familienerlebnisse",
+"value": null,
+"count": 3,
+"about": null,
+"ort": null,
+"deadline": "2027-01-03",
+"method": null,
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Das Gewinnspiel beginnt am 10. Dezember 2026 um 00:01 Uhr und endet am 03. Januar 2027 um 23:59 Uhr."
+],
+"read": [
+"https://www.4kleeblatt.de/game7days-gewinnspiel-permafrost-fuer-pc-gewinnen/",
+"https://game7days.de/2026/12/10/adventskalender-2026-tuerchen-10-permafrost-ultimate-edition/"
+],
+"errors": [],
+"checked": "2027-01-01T23:36Z",
+"org_memory": {
+"gesehen": 30,
+"ok": 27,
+"raus": 1
+}
+},
+{
+"link": "https://www.4kleeblatt.de/marie-claire-gewinnspiel-nordictrack-laufband-gewinnen/",
+"source": "4kleeblatt.de",
+"first_seen": "2027-01-01T23:35:05Z",
+"title": "Marie Claire Gewinnspiel: NordicTrack-Laufband im Wert von 3.067 Euro gewinnen",
+"summary": "Teilnahmeschluss 15.01.2027 · 1 × NordicTrack Commercial 1750 mit iFIT Pro (3.067 €).",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://marieclaire.de/life/fitness/nordictrack-commercial-1750-laufband-gewinnen/",
+"terms_url": null,
+"domain": "marieclaire.de",
+"page_title": "NordicTrack Commercial 1750 Laufband gewinnen",
+"prize": "NordicTrack-Laufband im Wert von 3.067 Euro – 1 × NordicTrack Commercial 1750 mit iFIT Pro (3.067 €)",
+"cat": "Familienerlebnisse",
+"value": 3067,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-01-15",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"text",
+"vorname",
+"nachname",
+"email"
+],
+"pflicht": 5,
+"checkboxen": [
+{
+"text": "Ich habe die Allgemeinen Bedingungen und AGB gelesen und stimme zu.",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "Am Gewinnspiel dürfen nur volljährige Nutzerinnen mit Postadresse in D/AT/CH teilnehmen. Eine Barauszahlung ist nicht möglich. Die Gewinner ",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://marieclaire.de/wp-json/mc/v1/gewinnspiel",
+"aufwand": "mittel"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Das Marie Claire-Gewinnspiel läuft vom 1. bis 15. Januar 2027."
+],
+"read": [
+"https://www.4kleeblatt.de/marie-claire-gewinnspiel-nordictrack-laufband-gewinnen/",
+"https://marieclaire.de/life/fitness/nordictrack-commercial-1750-laufband-gewinnen/"
+],
+"errors": [],
+"checked": "2027-01-01T23:36Z",
+"org_memory": {
+"gesehen": 20,
+"ok": 1,
+"raus": 1
+}
+},
+{
+"link": "https://www.interliving.com/gewinnspiel-teilnahmebedingungen",
+"source": "Veranstalter-Beobachtung",
+"first_seen": "2027-01-01T23:35:05Z",
+"title": "www.interliving.com/gewinnspiel-teilnahmebedingungen",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Hinweise prüfen"
+],
+"warn": [
+"Link führt nur zu den Teilnahmebedingungen"
+],
+"schwach": false,
+"org": null,
+"org_url": "https://www.interliving.com/gewinnspiel-teilnahmebedingungen",
+"terms_url": "https://www.interliving.com/gewinnspiel-teilnahmebedingungen",
+"domain": "interliving.com",
+"page_title": "Gewinnspiel Teilnahmebedingungen",
+"prize": "www.interliving.com/gewinnspiel-teilnahmebedingungen",
+"cat": "Familienerlebnisse",
+"value": 10000,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2027-05-28",
+"method": null,
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "einmalig",
+"freq_satz": "Jeder Teilnehmer nimmt je Runde insgesamt nur einmal an der Verlosung teil, unabhängig davon, ob er auf Facebook, Instagram oder auf beiden Plattformen teilnimmt.",
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": "nur_bedingungen",
+"belege": [
+"social (Bedingungen): Die Teilnahme an einer Runde erfolgt, indem der Teilnehmer innerhalb des im jeweiligen Aktionsbeitrag genannten Zeitraums den Aktionsbeitrag mit „Gefällt mir“ markiert, ihn kommentiert und dem jeweiligen Interliving-Kan…",
+"social_alt (Bedingungen): Die Teilnahme erfolgt, indem die Teilnahmeberechtigten ihre Teilnahmedaten (Vor- und Nachname, Geburtsdatum, Postadresse, E-Mail-Adresse sowie optional Telefonnummer) elektronisch über das Registrierungsformular auf int…",
+"Frist: Das Gewinnspiel läuft im Zeitraum vom 24.09.2026, 8:00 Uhr, bis zum 28.05.2027, 23:59 Uhr (Teilnahmeschluss)."
+],
+"read": [
+"https://www.interliving.com/gewinnspiel-teilnahmebedingungen"
+],
+"errors": [],
+"checked": "2027-01-01T23:36Z",
+"org_memory": {
+"gesehen": 5,
+"ok": 4,
+"raus": 0
+}
+},
+{
+"link": "https://www.interliving.com/gewinnspiel-datenschutz",
+"source": "Veranstalter-Beobachtung",
+"first_seen": "2027-01-01T23:35:05Z",
+"title": "www.interliving.com/gewinnspiel-datenschutz",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": null,
+"org_url": "https://www.interliving.com/gewinnspiel",
+"terms_url": "https://www.interliving.com/gewinnspiel-teilnahmebedingungen",
+"domain": "interliving.com",
+"page_title": "Gewinnspiel",
+"prize": "www.interliving.com/gewinnspiel-datenschutz",
+"cat": "Familienerlebnisse",
+"value": 10000,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2027-05-28",
+"method": null,
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "einmalig",
+"freq_satz": "Jeder Teilnehmer nimmt je Runde insgesamt nur einmal an der Verlosung teil, unabhängig davon, ob er auf Facebook, Instagram oder auf beiden Plattformen teilnimmt.",
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": "gefunden",
+"belege": [
+"social (Bedingungen): Die Teilnahme an einer Runde erfolgt, indem der Teilnehmer innerhalb des im jeweiligen Aktionsbeitrag genannten Zeitraums den Aktionsbeitrag mit „Gefällt mir“ markiert, ihn kommentiert und dem jeweiligen Interliving-Kan…",
+"social_alt (Bedingungen): Die Teilnahme erfolgt, indem die Teilnahmeberechtigten ihre Teilnahmedaten (Vor- und Nachname, Geburtsdatum, Postadresse, E-Mail-Adresse sowie optional Telefonnummer) elektronisch über das Registrierungsformular auf int…",
+"Frist: Das Gewinnspiel läuft im Zeitraum vom 24.09.2026, 8:00 Uhr, bis zum 28.05.2027, 23:59 Uhr (Teilnahmeschluss)."
+],
+"read": [
+"https://www.interliving.com/gewinnspiel-datenschutz",
+"https://www.interliving.com/gewinnspiel",
+"https://www.interliving.com/gewinnspiel-teilnahmebedingungen"
+],
+"errors": [],
+"checked": "2027-01-01T23:36Z",
+"org_memory": {
+"gesehen": 5,
+"ok": 4,
+"raus": 0
+}
+},
 {
 "link": "https://www.4kleeblatt.de/landidee-gewinnspiel-100-euro-tchibo-gutschein-gewinnen/",
 "source": "4kleeblatt.de",
@@ -87,7 +453,7 @@
 "errors": [],
 "checked": "2027-01-01T17:24Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -151,8 +517,8 @@
 "errors": [],
 "checked": "2027-01-01T17:24Z",
 "org_memory": {
-"gesehen": 3,
-"ok": 3,
+"gesehen": 5,
+"ok": 4,
 "raus": 0
 }
 },
@@ -235,7 +601,7 @@
 "errors": [],
 "checked": "2027-01-01T17:24Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -3862,7 +4228,7 @@
 "errors": [],
 "checked": "2026-12-31T21:25Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -4094,7 +4460,7 @@
 "errors": [],
 "checked": "2026-12-31T21:25Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -4520,7 +4886,7 @@
 "errors": [],
 "checked": "2026-12-31T21:25Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -4604,7 +4970,7 @@
 "errors": [],
 "checked": "2026-12-31T21:25Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -4688,7 +5054,7 @@
 "errors": [],
 "checked": "2026-12-31T21:25Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -4833,7 +5199,7 @@
 "errors": [],
 "checked": "2026-12-31T21:25Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -4915,7 +5281,7 @@
 "errors": [],
 "checked": "2026-12-31T21:25Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -4996,7 +5362,7 @@
 "errors": [],
 "checked": "2026-12-31T21:25Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -5077,7 +5443,7 @@
 "errors": [],
 "checked": "2026-12-31T21:25Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -5159,7 +5525,7 @@
 "errors": [],
 "checked": "2026-12-31T21:25Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -5241,7 +5607,7 @@
 "errors": [],
 "checked": "2026-12-31T21:25Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -5323,7 +5689,7 @@
 "errors": [],
 "checked": "2026-12-31T21:25Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -5405,7 +5771,7 @@
 "errors": [],
 "checked": "2026-12-31T21:25Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -5487,7 +5853,7 @@
 "errors": [],
 "checked": "2026-12-31T21:25Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -5569,7 +5935,7 @@
 "errors": [],
 "checked": "2026-12-31T21:25Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -5651,7 +6017,7 @@
 "errors": [],
 "checked": "2026-12-31T21:25Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -5733,7 +6099,7 @@
 "errors": [],
 "checked": "2026-12-31T21:25Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -5815,7 +6181,7 @@
 "errors": [],
 "checked": "2026-12-31T21:25Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -5897,7 +6263,7 @@
 "errors": [],
 "checked": "2026-12-31T21:25Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -5979,7 +6345,7 @@
 "errors": [],
 "checked": "2026-12-31T21:25Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -6061,7 +6427,7 @@
 "errors": [],
 "checked": "2026-12-31T21:25Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -6143,7 +6509,7 @@
 "errors": [],
 "checked": "2026-12-31T21:25Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -6225,7 +6591,7 @@
 "errors": [],
 "checked": "2026-12-31T21:25Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -6307,7 +6673,7 @@
 "errors": [],
 "checked": "2026-12-31T21:25Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -6389,7 +6755,7 @@
 "errors": [],
 "checked": "2026-12-31T21:25Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -6471,7 +6837,7 @@
 "errors": [],
 "checked": "2026-12-31T21:25Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -6553,7 +6919,7 @@
 "errors": [],
 "checked": "2026-12-31T21:26Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -6635,7 +7001,7 @@
 "errors": [],
 "checked": "2026-12-31T21:26Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -6717,7 +7083,7 @@
 "errors": [],
 "checked": "2026-12-31T21:26Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -6799,7 +7165,7 @@
 "errors": [],
 "checked": "2026-12-31T21:26Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -6890,7 +7256,7 @@
 "errors": [],
 "checked": "2026-12-31T14:40Z",
 "org_memory": {
-"gesehen": 19,
+"gesehen": 20,
 "ok": 1,
 "raus": 1
 }
@@ -6981,7 +7347,7 @@
 "errors": [],
 "checked": "2026-12-31T14:40Z",
 "org_memory": {
-"gesehen": 19,
+"gesehen": 20,
 "ok": 1,
 "raus": 1
 }
@@ -7065,7 +7431,7 @@
 "errors": [],
 "checked": "2026-12-31T14:40Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -7300,7 +7666,7 @@
 "errors": [],
 "checked": "2026-12-31T14:40Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -7382,7 +7748,7 @@
 "errors": [],
 "checked": "2026-12-31T14:40Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -7464,7 +7830,7 @@
 "errors": [],
 "checked": "2026-12-31T14:40Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -7546,7 +7912,7 @@
 "errors": [],
 "checked": "2026-12-31T14:40Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -7628,7 +7994,7 @@
 "errors": [],
 "checked": "2026-12-31T14:40Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -7710,7 +8076,7 @@
 "errors": [],
 "checked": "2026-12-31T14:40Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -7792,7 +8158,7 @@
 "errors": [],
 "checked": "2026-12-31T14:40Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -7874,7 +8240,7 @@
 "errors": [],
 "checked": "2026-12-31T14:40Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -7956,7 +8322,7 @@
 "errors": [],
 "checked": "2026-12-31T14:40Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -8038,7 +8404,7 @@
 "errors": [],
 "checked": "2026-12-31T14:40Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -8120,7 +8486,7 @@
 "errors": [],
 "checked": "2026-12-31T14:40Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -8202,7 +8568,7 @@
 "errors": [],
 "checked": "2026-12-31T14:40Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -8284,7 +8650,7 @@
 "errors": [],
 "checked": "2026-12-31T14:40Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -8366,7 +8732,7 @@
 "errors": [],
 "checked": "2026-12-31T14:40Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -8448,7 +8814,7 @@
 "errors": [],
 "checked": "2026-12-31T14:40Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -8530,7 +8896,7 @@
 "errors": [],
 "checked": "2026-12-31T14:40Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -8612,7 +8978,7 @@
 "errors": [],
 "checked": "2026-12-31T14:40Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -8694,7 +9060,7 @@
 "errors": [],
 "checked": "2026-12-31T14:40Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -8776,7 +9142,7 @@
 "errors": [],
 "checked": "2026-12-31T14:41Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -8858,7 +9224,7 @@
 "errors": [],
 "checked": "2026-12-31T14:41Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -8940,7 +9306,7 @@
 "errors": [],
 "checked": "2026-12-31T14:41Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -9088,7 +9454,7 @@
 "errors": [],
 "checked": "2026-12-31T14:41Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -9170,7 +9536,7 @@
 "errors": [],
 "checked": "2026-12-31T14:41Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -9251,7 +9617,7 @@
 "errors": [],
 "checked": "2026-12-31T14:41Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -9332,7 +9698,7 @@
 "errors": [],
 "checked": "2026-12-31T14:41Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -9413,7 +9779,7 @@
 "errors": [],
 "checked": "2026-12-31T14:41Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -9495,7 +9861,7 @@
 "errors": [],
 "checked": "2026-12-31T14:41Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -9577,7 +9943,7 @@
 "errors": [],
 "checked": "2026-12-31T14:41Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -9659,7 +10025,7 @@
 "errors": [],
 "checked": "2026-12-31T14:41Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -9741,7 +10107,7 @@
 "errors": [],
 "checked": "2026-12-31T14:41Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -9823,7 +10189,7 @@
 "errors": [],
 "checked": "2026-12-31T14:41Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -9905,7 +10271,7 @@
 "errors": [],
 "checked": "2026-12-31T14:41Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -9987,7 +10353,7 @@
 "errors": [],
 "checked": "2026-12-31T14:41Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -10069,7 +10435,7 @@
 "errors": [],
 "checked": "2026-12-31T14:41Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -10151,7 +10517,7 @@
 "errors": [],
 "checked": "2026-12-31T14:41Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -10233,7 +10599,7 @@
 "errors": [],
 "checked": "2026-12-31T14:41Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -10315,7 +10681,7 @@
 "errors": [],
 "checked": "2026-12-31T14:41Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -10397,7 +10763,7 @@
 "errors": [],
 "checked": "2026-12-31T14:41Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -10479,7 +10845,7 @@
 "errors": [],
 "checked": "2026-12-31T14:41Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -10561,7 +10927,7 @@
 "errors": [],
 "checked": "2026-12-31T14:41Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -10643,7 +11009,7 @@
 "errors": [],
 "checked": "2026-12-31T14:42Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -10725,7 +11091,7 @@
 "errors": [],
 "checked": "2026-12-31T14:42Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -10807,7 +11173,7 @@
 "errors": [],
 "checked": "2026-12-31T14:42Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -10889,7 +11255,7 @@
 "errors": [],
 "checked": "2026-12-31T14:42Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -10971,7 +11337,7 @@
 "errors": [],
 "checked": "2026-12-31T14:42Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -11053,7 +11419,7 @@
 "errors": [],
 "checked": "2026-12-31T14:42Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -11135,7 +11501,7 @@
 "errors": [],
 "checked": "2026-12-31T14:42Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -11216,7 +11582,7 @@
 "errors": [],
 "checked": "2026-12-31T14:42Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -11298,7 +11664,7 @@
 "errors": [],
 "checked": "2026-12-31T14:42Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -11380,7 +11746,7 @@
 "errors": [],
 "checked": "2026-12-31T14:42Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -11462,7 +11828,7 @@
 "errors": [],
 "checked": "2026-12-31T14:42Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -11546,7 +11912,7 @@
 "errors": [],
 "checked": "2026-12-31T14:42Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -11628,7 +11994,7 @@
 "errors": [],
 "checked": "2026-12-31T14:42Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -11710,7 +12076,7 @@
 "errors": [],
 "checked": "2026-12-31T14:42Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -11802,7 +12168,7 @@
 "errors": [],
 "checked": "2026-12-31T13:26Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -11884,7 +12250,7 @@
 "errors": [],
 "checked": "2026-12-31T13:26Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -11980,7 +12346,7 @@
 "errors": [],
 "checked": "2026-12-31T13:26Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -12062,7 +12428,7 @@
 "errors": [],
 "checked": "2026-12-31T13:26Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -12146,7 +12512,7 @@
 "errors": [],
 "checked": "2026-12-31T13:26Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -12228,7 +12594,7 @@
 "errors": [],
 "checked": "2026-12-31T13:26Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -12310,7 +12676,7 @@
 "errors": [],
 "checked": "2026-12-31T13:26Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -12394,7 +12760,7 @@
 "errors": [],
 "checked": "2026-12-31T13:26Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -12476,7 +12842,7 @@
 "errors": [],
 "checked": "2026-12-31T13:26Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -12558,7 +12924,7 @@
 "errors": [],
 "checked": "2026-12-31T13:26Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -12639,7 +13005,7 @@
 "errors": [],
 "checked": "2026-12-31T13:26Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -12720,7 +13086,7 @@
 "errors": [],
 "checked": "2026-12-31T13:26Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -12801,7 +13167,7 @@
 "errors": [],
 "checked": "2026-12-31T13:26Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -12882,7 +13248,7 @@
 "errors": [],
 "checked": "2026-12-31T13:26Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -12963,7 +13329,7 @@
 "errors": [],
 "checked": "2026-12-31T13:26Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -13634,7 +14000,7 @@
 "errors": [],
 "checked": "2026-12-31T13:27Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -13716,7 +14082,7 @@
 "errors": [],
 "checked": "2026-12-31T13:27Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -13798,7 +14164,7 @@
 "errors": [],
 "checked": "2026-12-31T13:27Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -13882,7 +14248,7 @@
 "errors": [],
 "checked": "2026-12-31T13:27Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -13964,7 +14330,7 @@
 "errors": [],
 "checked": "2026-12-31T13:27Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -14057,7 +14423,7 @@
 "errors": [],
 "checked": "2026-12-31T13:27Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -14139,7 +14505,7 @@
 "errors": [],
 "checked": "2026-12-31T13:27Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -14221,7 +14587,7 @@
 "errors": [],
 "checked": "2026-12-31T13:27Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -14321,7 +14687,7 @@
 "errors": [],
 "checked": "2026-12-31T13:27Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -14421,7 +14787,7 @@
 "errors": [],
 "checked": "2026-12-31T13:27Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -14521,7 +14887,7 @@
 "errors": [],
 "checked": "2026-12-31T13:27Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -14609,7 +14975,7 @@
 "errors": [],
 "checked": "2026-12-31T13:27Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -14691,7 +15057,7 @@
 "errors": [],
 "checked": "2026-12-31T13:27Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -14777,7 +15143,7 @@
 "errors": [],
 "checked": "2026-12-31T13:27Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -14877,7 +15243,7 @@
 "errors": [],
 "checked": "2026-12-31T13:27Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -14964,7 +15330,7 @@
 "errors": [],
 "checked": "2026-12-31T13:27Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -15065,7 +15431,7 @@
 "errors": [],
 "checked": "2026-12-31T13:27Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -15152,7 +15518,7 @@
 "errors": [],
 "checked": "2026-12-31T13:27Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -15234,7 +15600,7 @@
 "errors": [],
 "checked": "2026-12-31T13:27Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -15316,7 +15682,7 @@
 "errors": [],
 "checked": "2026-12-31T13:27Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -15398,7 +15764,7 @@
 "errors": [],
 "checked": "2026-12-31T13:27Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -15498,7 +15864,7 @@
 "errors": [],
 "checked": "2026-12-31T13:27Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -15598,7 +15964,7 @@
 "errors": [],
 "checked": "2026-12-31T13:27Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -15698,7 +16064,7 @@
 "errors": [],
 "checked": "2026-12-31T13:28Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -15785,7 +16151,7 @@
 "errors": [],
 "checked": "2026-12-31T13:28Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -15867,7 +16233,7 @@
 "errors": [],
 "checked": "2026-12-31T13:28Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -15954,7 +16320,7 @@
 "errors": [],
 "checked": "2026-12-31T13:28Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -16049,7 +16415,7 @@
 "errors": [],
 "checked": "2026-12-31T13:28Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -16131,7 +16497,7 @@
 "errors": [],
 "checked": "2026-12-31T13:28Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -16213,7 +16579,7 @@
 "errors": [],
 "checked": "2026-12-31T13:28Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -16307,7 +16673,7 @@
 "errors": [],
 "checked": "2026-12-31T13:28Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -16401,7 +16767,7 @@
 "errors": [],
 "checked": "2026-12-31T13:28Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -16489,7 +16855,7 @@
 "errors": [],
 "checked": "2026-12-31T13:28Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -16570,7 +16936,7 @@
 "errors": [],
 "checked": "2026-12-31T13:28Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -16658,7 +17024,7 @@
 "errors": [],
 "checked": "2026-12-31T13:28Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -16739,7 +17105,7 @@
 "errors": [],
 "checked": "2026-12-31T13:28Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -16820,7 +17186,7 @@
 "errors": [],
 "checked": "2026-12-31T13:28Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -16901,7 +17267,7 @@
 "errors": [],
 "checked": "2026-12-31T13:28Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -16995,7 +17361,7 @@
 "errors": [],
 "checked": "2026-12-31T13:28Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -17076,7 +17442,7 @@
 "errors": [],
 "checked": "2026-12-31T13:28Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -17168,7 +17534,7 @@
 "errors": [],
 "checked": "2026-12-31T13:28Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -17267,7 +17633,7 @@
 "errors": [],
 "checked": "2026-12-31T13:28Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -17349,7 +17715,7 @@
 "errors": [],
 "checked": "2026-12-31T13:28Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -17436,7 +17802,7 @@
 "errors": [],
 "checked": "2026-12-31T13:28Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -17523,7 +17889,7 @@
 "errors": [],
 "checked": "2026-12-31T13:28Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -17605,7 +17971,7 @@
 "errors": [],
 "checked": "2026-12-31T13:28Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -17687,7 +18053,7 @@
 "errors": [],
 "checked": "2026-12-31T13:29Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -17769,7 +18135,7 @@
 "errors": [],
 "checked": "2026-12-31T13:29Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -17851,7 +18217,7 @@
 "errors": [],
 "checked": "2026-12-31T13:29Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -17933,7 +18299,7 @@
 "errors": [],
 "checked": "2026-12-31T13:29Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -18015,7 +18381,7 @@
 "errors": [],
 "checked": "2026-12-31T13:29Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -18097,7 +18463,7 @@
 "errors": [],
 "checked": "2026-12-31T13:29Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -18179,7 +18545,7 @@
 "errors": [],
 "checked": "2026-12-31T13:29Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -18261,7 +18627,7 @@
 "errors": [],
 "checked": "2026-12-31T13:29Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -18343,7 +18709,7 @@
 "errors": [],
 "checked": "2026-12-31T13:29Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -18425,7 +18791,7 @@
 "errors": [],
 "checked": "2026-12-31T13:29Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -18507,7 +18873,7 @@
 "errors": [],
 "checked": "2026-12-31T13:29Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -18589,7 +18955,7 @@
 "errors": [],
 "checked": "2026-12-31T13:29Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -18671,7 +19037,7 @@
 "errors": [],
 "checked": "2026-12-31T13:29Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -18753,7 +19119,7 @@
 "errors": [],
 "checked": "2026-12-31T13:29Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -18835,7 +19201,7 @@
 "errors": [],
 "checked": "2026-12-31T13:29Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -18917,7 +19283,7 @@
 "errors": [],
 "checked": "2026-12-31T13:29Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -18999,7 +19365,7 @@
 "errors": [],
 "checked": "2026-12-31T13:29Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -19081,7 +19447,7 @@
 "errors": [],
 "checked": "2026-12-31T13:29Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -19163,7 +19529,7 @@
 "errors": [],
 "checked": "2026-12-31T13:29Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -19245,7 +19611,7 @@
 "errors": [],
 "checked": "2026-12-31T13:29Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -19327,7 +19693,7 @@
 "errors": [],
 "checked": "2026-12-31T13:29Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -19409,7 +19775,7 @@
 "errors": [],
 "checked": "2026-12-31T13:29Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -19491,7 +19857,7 @@
 "errors": [],
 "checked": "2026-12-31T13:30Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -24437,7 +24803,7 @@
 "errors": [],
 "checked": "2026-12-30T23:38Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -24520,7 +24886,7 @@
 "errors": [],
 "checked": "2026-12-30T23:38Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -25562,7 +25928,7 @@
 "errors": [],
 "checked": "2026-12-30T13:06Z",
 "org_memory": {
-"gesehen": 19,
+"gesehen": 20,
 "ok": 1,
 "raus": 1
 }
@@ -29210,8 +29576,8 @@
 "errors": [],
 "checked": "2026-12-29T23:37Z",
 "org_memory": {
-"gesehen": 29,
-"ok": 26,
+"gesehen": 30,
+"ok": 27,
 "raus": 1
 }
 },
@@ -29647,7 +30013,7 @@
 "errors": [],
 "checked": "2026-12-29T13:53Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -29860,7 +30226,7 @@
 "errors": [],
 "checked": "2026-12-29T07:03Z",
 "org_memory": {
-"gesehen": 19,
+"gesehen": 20,
 "ok": 1,
 "raus": 1
 }
@@ -30600,7 +30966,7 @@
 "errors": [],
 "checked": "2026-12-28T22:26Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -31146,7 +31512,7 @@
 "errors": [],
 "checked": "2026-12-28T11:27Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -32294,8 +32660,8 @@
 "errors": [],
 "checked": "2026-12-27T19:46Z",
 "org_memory": {
-"gesehen": 29,
-"ok": 26,
+"gesehen": 30,
+"ok": 27,
 "raus": 1
 }
 },
@@ -32510,7 +32876,7 @@
 "errors": [],
 "checked": "2026-12-27T19:47Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -32856,7 +33222,7 @@
 "errors": [],
 "checked": "2026-12-27T19:46Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -32940,7 +33306,7 @@
 "errors": [],
 "checked": "2026-12-27T19:46Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -33023,7 +33389,7 @@
 "errors": [],
 "checked": "2026-12-27T19:46Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -33106,7 +33472,7 @@
 "errors": [],
 "checked": "2026-12-27T19:46Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -33192,7 +33558,7 @@
 "errors": [],
 "checked": "2026-12-27T19:47Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -33628,7 +33994,7 @@
 "errors": [],
 "checked": "2026-12-27T12:00Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -33712,7 +34078,7 @@
 "errors": [],
 "checked": "2026-12-27T12:00Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -34032,7 +34398,7 @@
 "errors": [],
 "checked": "2026-12-27T12:00Z",
 "org_memory": {
-"gesehen": 19,
+"gesehen": 20,
 "ok": 1,
 "raus": 1
 }
@@ -34178,7 +34544,7 @@
 "errors": [],
 "checked": "2026-12-27T05:43Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -34242,8 +34608,8 @@
 "errors": [],
 "checked": "2026-12-27T05:43Z",
 "org_memory": {
-"gesehen": 3,
-"ok": 3,
+"gesehen": 5,
+"ok": 4,
 "raus": 0
 }
 },
@@ -34327,7 +34693,7 @@
 "errors": [],
 "checked": "2026-12-27T05:43Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -35551,7 +35917,7 @@
 "errors": [],
 "checked": "2026-12-26T17:41Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -35642,7 +36008,7 @@
 "errors": [],
 "checked": "2026-12-26T17:41Z",
 "org_memory": {
-"gesehen": 19,
+"gesehen": 20,
 "ok": 1,
 "raus": 1
 }
@@ -36632,7 +36998,7 @@
 "errors": [],
 "checked": "2026-12-26T01:10Z",
 "org_memory": {
-"gesehen": 19,
+"gesehen": 20,
 "ok": 1,
 "raus": 1
 }
@@ -37130,7 +37496,7 @@
 "errors": [],
 "checked": "2026-12-25T18:43Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -37425,7 +37791,7 @@
 "errors": [],
 "checked": "2026-12-25T12:33Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -38081,7 +38447,7 @@
 "errors": [],
 "checked": "2026-12-25T10:28Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -42462,7 +42828,7 @@
 "errors": [],
 "checked": "2026-12-25T01:19Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -43430,8 +43796,8 @@
 "errors": [],
 "checked": "2026-12-24T18:45Z",
 "org_memory": {
-"gesehen": 29,
-"ok": 26,
+"gesehen": 30,
+"ok": 27,
 "raus": 1
 }
 },
@@ -43491,8 +43857,8 @@
 "errors": [],
 "checked": "2026-12-24T18:45Z",
 "org_memory": {
-"gesehen": 29,
-"ok": 26,
+"gesehen": 30,
+"ok": 27,
 "raus": 1
 }
 },
@@ -43820,7 +44186,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 19,
+"gesehen": 20,
 "ok": 1,
 "raus": 1
 }
@@ -43912,7 +44278,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 19,
+"gesehen": 20,
 "ok": 1,
 "raus": 1
 }
@@ -44004,7 +44370,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 19,
+"gesehen": 20,
 "ok": 1,
 "raus": 1
 }
@@ -44087,7 +44453,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -44170,7 +44536,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -44253,7 +44619,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -44336,7 +44702,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -44420,7 +44786,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -44503,7 +44869,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -44586,7 +44952,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -44669,7 +45035,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -44752,7 +45118,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -44835,7 +45201,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -44918,7 +45284,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -45001,7 +45367,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -45084,7 +45450,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -45167,7 +45533,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -45250,7 +45616,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -45333,7 +45699,7 @@
 "errors": [],
 "checked": "2026-12-24T12:45Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -49928,7 +50294,7 @@
 "errors": [],
 "checked": "2026-12-23T20:41Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -49990,8 +50356,8 @@
 "errors": [],
 "checked": "2026-12-23T20:41Z",
 "org_memory": {
-"gesehen": 29,
-"ok": 26,
+"gesehen": 30,
+"ok": 27,
 "raus": 1
 }
 },
@@ -50073,7 +50439,7 @@
 "errors": [],
 "checked": "2026-12-23T20:41Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -50156,7 +50522,7 @@
 "errors": [],
 "checked": "2026-12-23T20:41Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -50239,7 +50605,7 @@
 "errors": [],
 "checked": "2026-12-23T20:41Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -50323,7 +50689,7 @@
 "errors": [],
 "checked": "2026-12-23T20:41Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -50406,7 +50772,7 @@
 "errors": [],
 "checked": "2026-12-23T20:41Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -50490,7 +50856,7 @@
 "errors": [],
 "checked": "2026-12-23T20:41Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -51513,7 +51879,7 @@
 "errors": [],
 "checked": "2026-12-23T06:00Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -51600,7 +51966,7 @@
 "errors": [],
 "checked": "2026-12-23T06:00Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -51683,7 +52049,7 @@
 "errors": [],
 "checked": "2026-12-23T06:00Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -51844,7 +52210,7 @@
 "errors": [],
 "checked": "2026-12-23T06:00Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -52519,7 +52885,7 @@
 "errors": [],
 "checked": "2026-12-23T06:00Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -52858,7 +53224,7 @@
 "errors": [],
 "checked": "2026-12-23T06:00Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -54837,7 +55203,7 @@
 "errors": [],
 "checked": "2026-12-22T23:04Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -54996,8 +55362,8 @@
 "errors": [],
 "checked": "2026-12-22T12:56Z",
 "org_memory": {
-"gesehen": 29,
-"ok": 26,
+"gesehen": 30,
+"ok": 27,
 "raus": 1
 }
 },
@@ -55260,7 +55626,7 @@
 "errors": [],
 "checked": "2026-12-22T12:56Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -55582,7 +55948,7 @@
 "errors": [],
 "checked": "2026-12-22T12:56Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -56173,7 +56539,7 @@
 "errors": [],
 "checked": "2026-12-21T22:39Z",
 "org_memory": {
-"gesehen": 19,
+"gesehen": 20,
 "ok": 1,
 "raus": 1
 }
@@ -56317,7 +56683,7 @@
 "errors": [],
 "checked": "2026-12-21T15:14Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -56473,8 +56839,8 @@
 "errors": [],
 "checked": "2026-12-21T13:28Z",
 "org_memory": {
-"gesehen": 29,
-"ok": 26,
+"gesehen": 30,
+"ok": 27,
 "raus": 1
 }
 },
@@ -56535,8 +56901,8 @@
 "errors": [],
 "checked": "2026-12-21T13:28Z",
 "org_memory": {
-"gesehen": 29,
-"ok": 26,
+"gesehen": 30,
+"ok": 27,
 "raus": 1
 }
 },
@@ -56596,8 +56962,8 @@
 "errors": [],
 "checked": "2026-12-21T13:28Z",
 "org_memory": {
-"gesehen": 29,
-"ok": 26,
+"gesehen": 30,
+"ok": 27,
 "raus": 1
 }
 },
@@ -56657,8 +57023,8 @@
 "errors": [],
 "checked": "2026-12-21T13:28Z",
 "org_memory": {
-"gesehen": 29,
-"ok": 26,
+"gesehen": 30,
+"ok": 27,
 "raus": 1
 }
 },
@@ -56718,8 +57084,8 @@
 "errors": [],
 "checked": "2026-12-21T13:28Z",
 "org_memory": {
-"gesehen": 29,
-"ok": 26,
+"gesehen": 30,
+"ok": 27,
 "raus": 1
 }
 },
@@ -57576,7 +57942,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -57991,7 +58357,7 @@
 "errors": [],
 "checked": "2026-12-22T06:43Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -58073,7 +58439,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -58157,7 +58523,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -58239,7 +58605,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -58323,7 +58689,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -58405,7 +58771,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -58491,7 +58857,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -58573,7 +58939,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -58655,7 +59021,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -58737,7 +59103,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -58819,7 +59185,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -58903,7 +59269,7 @@
 "errors": [],
 "checked": "2026-12-21T05:39Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -58988,7 +59354,7 @@
 "errors": [],
 "checked": "2026-12-21T05:40Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -59072,7 +59438,7 @@
 "errors": [],
 "checked": "2026-12-21T05:40Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -59156,7 +59522,7 @@
 "errors": [],
 "checked": "2026-12-21T05:40Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -63181,7 +63547,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -63265,7 +63631,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -63349,7 +63715,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -63433,7 +63799,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -63517,7 +63883,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -63603,7 +63969,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -63687,7 +64053,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -63771,7 +64137,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -63855,7 +64221,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -63939,7 +64305,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -64023,7 +64389,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -64109,7 +64475,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -64193,7 +64559,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -64277,7 +64643,7 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -65075,7 +65441,7 @@
 "errors": [],
 "checked": "2026-12-20T21:35Z",
 "org_memory": {
-"gesehen": 19,
+"gesehen": 20,
 "ok": 1,
 "raus": 1
 }
@@ -65370,7 +65736,7 @@
 "errors": [],
 "checked": "2026-12-20T21:35Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -65799,7 +66165,7 @@
 "errors": [],
 "checked": "2026-12-20T17:21Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -66166,8 +66532,8 @@
 "errors": [],
 "checked": "2026-12-29T23:37Z",
 "org_memory": {
-"gesehen": 29,
-"ok": 26,
+"gesehen": 30,
+"ok": 27,
 "raus": 1
 }
 },
@@ -66228,8 +66594,8 @@
 "errors": [],
 "checked": "2026-12-20T12:12Z",
 "org_memory": {
-"gesehen": 29,
-"ok": 26,
+"gesehen": 30,
+"ok": 27,
 "raus": 1
 }
 },
@@ -69026,8 +69392,8 @@
 "errors": [],
 "checked": "2026-12-19T23:53Z",
 "org_memory": {
-"gesehen": 29,
-"ok": 26,
+"gesehen": 30,
+"ok": 27,
 "raus": 1
 }
 },
@@ -69090,8 +69456,8 @@
 "errors": [],
 "checked": "2026-12-19T23:53Z",
 "org_memory": {
-"gesehen": 29,
-"ok": 26,
+"gesehen": 30,
+"ok": 27,
 "raus": 1
 }
 },
@@ -69151,8 +69517,8 @@
 "errors": [],
 "checked": "2026-12-19T23:53Z",
 "org_memory": {
-"gesehen": 29,
-"ok": 26,
+"gesehen": 30,
+"ok": 27,
 "raus": 1
 }
 },
@@ -69468,7 +69834,7 @@
 "errors": [],
 "checked": "2026-12-19T19:07Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -70139,7 +70505,7 @@
 "errors": [],
 "checked": "2026-12-19T15:01Z",
 "org_memory": {
-"gesehen": 19,
+"gesehen": 20,
 "ok": 1,
 "raus": 1
 }
@@ -70423,7 +70789,7 @@
 "errors": [],
 "checked": "2026-12-19T09:13Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -77011,7 +77377,7 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 19,
+"gesehen": 20,
 "ok": 1,
 "raus": 1
 }
@@ -77102,7 +77468,7 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 19,
+"gesehen": 20,
 "ok": 1,
 "raus": 1
 }
@@ -77193,7 +77559,7 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 19,
+"gesehen": 20,
 "ok": 1,
 "raus": 1
 }
@@ -77288,7 +77654,7 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 19,
+"gesehen": 20,
 "ok": 1,
 "raus": 1
 }
@@ -85165,7 +85531,7 @@
 "errors": [],
 "checked": "2026-12-18T19:52Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -85248,7 +85614,7 @@
 "errors": [],
 "checked": "2026-12-18T19:52Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -86000,8 +86366,8 @@
 "errors": [],
 "checked": "2026-12-18T19:52Z",
 "org_memory": {
-"gesehen": 3,
-"ok": 3,
+"gesehen": 5,
+"ok": 4,
 "raus": 0
 }
 },
@@ -90003,7 +90369,7 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -91467,7 +91833,7 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -99792,7 +100158,7 @@
 "errors": [],
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -99944,7 +100310,7 @@
 "errors": [],
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
-"gesehen": 19,
+"gesehen": 20,
 "ok": 1,
 "raus": 1
 }
@@ -109165,7 +109531,7 @@
 "errors": [],
 "checked": "2026-12-18T05:25Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -110552,7 +110918,7 @@
 "errors": [],
 "checked": "2026-12-18T05:26Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -111157,7 +111523,7 @@
 "errors": [],
 "checked": "2026-12-18T05:26Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -111867,7 +112233,7 @@
 "errors": [],
 "checked": "2026-12-18T05:26Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -111949,7 +112315,7 @@
 "errors": [],
 "checked": "2026-12-18T05:26Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -112648,7 +113014,7 @@
 "errors": [],
 "checked": "2026-12-18T05:27Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -112955,8 +113321,8 @@
 "errors": [],
 "checked": "2026-12-17T22:06Z",
 "org_memory": {
-"gesehen": 29,
-"ok": 26,
+"gesehen": 30,
+"ok": 27,
 "raus": 1
 }
 },
@@ -113231,7 +113597,7 @@
 "errors": [],
 "checked": "2026-12-17T22:06Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -115630,7 +115996,7 @@
 "errors": [],
 "checked": "2026-12-17T22:07Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -120167,7 +120533,7 @@
 "errors": [],
 "checked": "2026-12-17T22:12Z",
 "org_memory": {
-"gesehen": 19,
+"gesehen": 20,
 "ok": 1,
 "raus": 1
 }
@@ -125996,7 +126362,7 @@
 "errors": [],
 "checked": "2026-12-17T17:57Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -134949,8 +135315,8 @@
 "errors": [],
 "checked": "2026-12-17T18:05Z",
 "org_memory": {
-"gesehen": 29,
-"ok": 26,
+"gesehen": 30,
+"ok": 27,
 "raus": 1
 }
 },
@@ -136952,7 +137318,7 @@
 "errors": [],
 "checked": "2026-12-18T05:27Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -146854,8 +147220,8 @@
 "errors": [],
 "checked": "2026-12-17T09:54Z",
 "org_memory": {
-"gesehen": 29,
-"ok": 26,
+"gesehen": 30,
+"ok": 27,
 "raus": 1
 }
 },
@@ -146914,8 +147280,8 @@
 "errors": [],
 "checked": "2026-12-17T09:54Z",
 "org_memory": {
-"gesehen": 29,
-"ok": 26,
+"gesehen": 30,
+"ok": 27,
 "raus": 1
 }
 },
@@ -146974,8 +147340,8 @@
 "errors": [],
 "checked": "2026-12-17T09:54Z",
 "org_memory": {
-"gesehen": 29,
-"ok": 26,
+"gesehen": 30,
+"ok": 27,
 "raus": 1
 }
 },
@@ -147034,8 +147400,8 @@
 "errors": [],
 "checked": "2026-12-17T09:54Z",
 "org_memory": {
-"gesehen": 29,
-"ok": 26,
+"gesehen": 30,
+"ok": 27,
 "raus": 1
 }
 },
@@ -158868,8 +159234,8 @@
 "errors": [],
 "checked": "2026-12-17T01:57Z",
 "org_memory": {
-"gesehen": 29,
-"ok": 26,
+"gesehen": 30,
+"ok": 27,
 "raus": 1
 }
 },
@@ -158933,8 +159299,8 @@
 "errors": [],
 "checked": "2026-12-17T01:57Z",
 "org_memory": {
-"gesehen": 29,
-"ok": 26,
+"gesehen": 30,
+"ok": 27,
 "raus": 1
 }
 },
@@ -158993,8 +159359,8 @@
 "errors": [],
 "checked": "2026-12-17T01:57Z",
 "org_memory": {
-"gesehen": 29,
-"ok": 26,
+"gesehen": 30,
+"ok": 27,
 "raus": 1
 }
 },
@@ -159053,8 +159419,8 @@
 "errors": [],
 "checked": "2026-12-17T01:57Z",
 "org_memory": {
-"gesehen": 29,
-"ok": 26,
+"gesehen": 30,
+"ok": 27,
 "raus": 1
 }
 },
@@ -162582,7 +162948,7 @@
 "errors": [],
 "checked": "2026-12-16T19:30Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -164359,7 +164725,7 @@
 "errors": [],
 "checked": "2026-12-16T19:31Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -182941,7 +183307,7 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -183497,7 +183863,7 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -184009,8 +184375,8 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 29,
-"ok": 26,
+"gesehen": 30,
+"ok": 27,
 "raus": 1
 }
 },
@@ -184069,8 +184435,8 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 29,
-"ok": 26,
+"gesehen": 30,
+"ok": 27,
 "raus": 1
 }
 },
@@ -184129,8 +184495,8 @@
 "errors": [],
 "checked": "2026-12-16T11:10Z",
 "org_memory": {
-"gesehen": 29,
-"ok": 26,
+"gesehen": 30,
+"ok": 27,
 "raus": 1
 }
 },
@@ -207365,7 +207731,7 @@
 "errors": [],
 "checked": "2026-12-16T08:32Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -207449,7 +207815,7 @@
 "errors": [],
 "checked": "2026-12-16T08:32Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -207535,7 +207901,7 @@
 "errors": [],
 "checked": "2026-12-16T08:32Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -209187,7 +209553,7 @@
 "errors": [],
 "checked": "2026-12-15T15:26Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -210656,7 +211022,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -210740,7 +211106,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -210824,7 +211190,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -210908,7 +211274,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -210992,7 +211358,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -211076,7 +211442,7 @@
 "errors": [],
 "checked": "2026-12-15T15:28Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -211284,7 +211650,7 @@
 "errors": [],
 "checked": "2026-12-14T19:09Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -212404,7 +212770,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -212488,7 +212854,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -212572,7 +212938,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }
@@ -212656,7 +213022,7 @@
 "errors": [],
 "checked": "2026-12-13T10:57Z",
 "org_memory": {
-"gesehen": 292,
+"gesehen": 293,
 "ok": 212,
 "raus": 8
 }

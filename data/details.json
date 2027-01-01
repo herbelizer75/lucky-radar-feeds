@@ -193799,5 +193799,257 @@
 "aufwand": "hoch"
 },
 "bf": 9
+},
+"https://www.4kleeblatt.de/game7days-gewinnspiel-permafrost-fuer-pc-gewinnen/": {
+"checked": "2027-01-01T23:36Z",
+"read": [
+"https://www.4kleeblatt.de/game7days-gewinnspiel-permafrost-fuer-pc-gewinnen/",
+"https://game7days.de/2026/12/10/adventskalender-2026-tuerchen-10-permafrost-ultimate-edition/"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://game7days.de/2026/12/10/adventskalender-2026-tuerchen-10-permafrost-ultimate-edition/",
+"terms_url": "https://game7days.de/2026/12/10/adventskalender-2026-tuerchen-10-permafrost-ultimate-edition/",
+"ev": {
+"free": {
+"satz": "Pro Person ist eine Teilnahme an diesem Türchen zulässig; die Teilnahme ist kostenlos.",
+"aus": "Bedingungen"
+},
+"de": {
+"satz": "Lebensjahr vollendet haben und ihren Wohnsitz in Deutschland haben.",
+"aus": "Bedingungen"
+},
+"age": {
+"satz": "Wer darf mitmachen ab 18 Jahren, Wohnsitz in Deutschland .",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-01-03",
+"deadline_satz": "Das Gewinnspiel beginnt am 10. Dezember 2026 um 00:01 Uhr und endet am 03. Januar 2027 um 23:59 Uhr.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Adventskalender 2026 Tag 10 – Permafrost Ultimate Edition gewinnen",
+"formular": null,
+"bf": 9
+},
+"https://www.4kleeblatt.de/marie-claire-gewinnspiel-nordictrack-laufband-gewinnen/": {
+"checked": "2027-01-01T23:36Z",
+"read": [
+"https://www.4kleeblatt.de/marie-claire-gewinnspiel-nordictrack-laufband-gewinnen/",
+"https://marieclaire.de/life/fitness/nordictrack-commercial-1750-laufband-gewinnen/"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://marieclaire.de/life/fitness/nordictrack-commercial-1750-laufband-gewinnen/",
+"terms_url": null,
+"ev": {
+"de": {
+"satz": "Teilnehmen können alle mit Wohnsitz in Deutschland.",
+"aus": "Aktionsseite"
+},
+"age": {
+"satz": "Am Gewinnspiel dürfen nur volljährige Nutzerinnen mit Postadresse in D/AT/CH teilnehmen.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-01-15",
+"deadline_satz": "Das Marie Claire-Gewinnspiel läuft vom 1. bis 15. Januar 2027.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "NordicTrack Commercial 1750 Laufband gewinnen",
+"formular": {
+"felder": [
+"text",
+"vorname",
+"nachname",
+"email"
+],
+"pflicht": 5,
+"checkboxen": [
+{
+"text": "Ich habe die Allgemeinen Bedingungen und AGB gelesen und stimme zu.",
+"pflicht": true,
+"werbung": false
+},
+{
+"text": "Am Gewinnspiel dürfen nur volljährige Nutzerinnen mit Postadresse in D/AT/CH teilnehmen. Eine Barauszahlung ist nicht möglich. Die Gewinner ",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://marieclaire.de/wp-json/mc/v1/gewinnspiel",
+"aufwand": "mittel"
+},
+"bf": 9
+},
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-nintendo-switch-2-zelda-gewinnen/": {
+"checked": "2027-01-01T23:36Z",
+"read": [
+"https://www.4kleeblatt.de/hoerzu-gewinnspiel-nintendo-switch-2-zelda-gewinnen/",
+"https://www.funke.fun/gewinnspiele/hoerzu/spiel-123"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": 559,
+"org_url": "https://www.funke.fun/gewinnspiele/hoerzu/spiel-123",
+"terms_url": null,
+"ev": {
+"age": {
+"satz": "Die Teilnahme ist nur aus Deutschland und für Teilnehmer ab 18 Jahren möglich.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-01-27",
+"deadline_satz": "Teilnahmebedingungen Teilnahmeschluss: 27.01.2027, 23:59 Uhr .",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Gewinne eine Nintendo Switch 2 mit The Legend of Zelda: Ocarina of Time | HÖRZU",
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Mit meiner Anmeldung zum Newsletter stimme ich der Werbevereinbarung zu.",
+"pflicht": true,
+"werbung": true
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.funke.fun/gewinnspiele/newsletter-register",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://www.interliving.com/gewinnspiel-teilnahmebedingungen": {
+"checked": "2027-01-01T23:36Z",
+"read": [
+"https://www.interliving.com/gewinnspiel-teilnahmebedingungen"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": "nur_bedingungen",
+"value_page": 10000,
+"org_url": "https://www.interliving.com/gewinnspiel-teilnahmebedingungen",
+"terms_url": "https://www.interliving.com/gewinnspiel-teilnahmebedingungen",
+"ev": {
+"social": {
+"satz": "Die Teilnahme an einer Runde erfolgt, indem der Teilnehmer innerhalb des im jeweiligen Aktionsbeitrag genannten Zeitraums den Aktionsbeitrag mit „Gefällt mir“ markiert, ihn kommentiert und dem jeweiligen Interliving-Kan…",
+"aus": "Bedingungen"
+},
+"social_alt": {
+"satz": "Die Teilnahme erfolgt, indem die Teilnahmeberechtigten ihre Teilnahmedaten (Vor- und Nachname, Geburtsdatum, Postadresse, E-Mail-Adresse sowie optional Telefonnummer) elektronisch über das Registrierungsformular auf int…",
+"aus": "Bedingungen"
+},
+"free": {
+"satz": "Kostenlose Teilnahme am Gewinnspiel.",
+"aus": "Bedingungen"
+},
+"de": {
+"satz": "Teilnahmeberechtigt sind alle mindestens 18-jährigen natürlichen Personen mit ständigem Wohnsitz in Deutschland, Österreich oder der Schweiz.",
+"aus": "Bedingungen"
+},
+"freq_once": {
+"satz": "Jeder Teilnehmer nimmt je Runde insgesamt nur einmal an der Verlosung teil, unabhängig davon, ob er auf Facebook, Instagram oder auf beiden Plattformen teilnimmt.",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2027-05-28",
+"deadline_satz": "Das Gewinnspiel läuft im Zeitraum vom 24.09.2026, 8:00 Uhr, bis zum 28.05.2027, 23:59 Uhr (Teilnahmeschluss).",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Gewinnspiel Teilnahmebedingungen",
+"formular": null,
+"bf": 9
+},
+"https://www.interliving.com/gewinnspiel-datenschutz": {
+"checked": "2027-01-01T23:36Z",
+"read": [
+"https://www.interliving.com/gewinnspiel-datenschutz",
+"https://www.interliving.com/gewinnspiel",
+"https://www.interliving.com/gewinnspiel-teilnahmebedingungen"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": "gefunden",
+"terms_page": "https://www.interliving.com/gewinnspiel-datenschutz",
+"value_page": 10000,
+"org_url": "https://www.interliving.com/gewinnspiel",
+"terms_url": "https://www.interliving.com/gewinnspiel-teilnahmebedingungen",
+"ev": {
+"social": {
+"satz": "Die Teilnahme an einer Runde erfolgt, indem der Teilnehmer innerhalb des im jeweiligen Aktionsbeitrag genannten Zeitraums den Aktionsbeitrag mit „Gefällt mir“ markiert, ihn kommentiert und dem jeweiligen Interliving-Kan…",
+"aus": "Bedingungen"
+},
+"social_alt": {
+"satz": "Die Teilnahme erfolgt, indem die Teilnahmeberechtigten ihre Teilnahmedaten (Vor- und Nachname, Geburtsdatum, Postadresse, E-Mail-Adresse sowie optional Telefonnummer) elektronisch über das Registrierungsformular auf int…",
+"aus": "Bedingungen"
+},
+"free": {
+"satz": "Kostenlose Teilnahme am Gewinnspiel.",
+"aus": "Bedingungen"
+},
+"de": {
+"satz": "Teilnahmeberechtigt sind alle mindestens 18-jährigen natürlichen Personen mit ständigem Wohnsitz in Deutschland, Österreich oder der Schweiz.",
+"aus": "Bedingungen"
+},
+"age": {
+"satz": "Teilnahmeberechtigt sind natürliche Personen ab 18 Jahren mit ständigem Wohnsitz in Deutschland, Österreich oder der Schweiz.",
+"aus": "Aktionsseite"
+},
+"freq_once": {
+"satz": "Jeder Teilnehmer nimmt je Runde insgesamt nur einmal an der Verlosung teil, unabhängig davon, ob er auf Facebook, Instagram oder auf beiden Plattformen teilnimmt.",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2027-05-28",
+"deadline_satz": "Das Gewinnspiel läuft im Zeitraum vom 24.09.2026, 8:00 Uhr, bis zum 28.05.2027, 23:59 Uhr (Teilnahmeschluss).",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Gewinnspiel",
+"formular": null,
+"bf": 9
 }
 }
