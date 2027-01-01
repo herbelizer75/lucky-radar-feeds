@@ -1,14 +1,45 @@
 {
- "updated": "2027-01-01T13:53:39Z",
+ "updated": "2027-01-01T17:22:36Z",
  "orgs": {
+  "funke.fun": {
+   "name": "FUNKE FUN",
+   "seen": 292,
+   "ok": 212,
+   "raus": 8,
+   "gruende": {
+    "abgelaufen": 8,
+    "beendet": 1,
+    "Konto nötig": 1
+   },
+   "terms": 0,
+   "imprint": 292
+  },
+  "interliving.com": {
+   "name": "Interliving",
+   "seen": 3,
+   "ok": 3,
+   "raus": 0,
+   "gruende": {},
+   "terms": 3,
+   "imprint": 3
+  },
+  "weihnachtsbaeckerei-musical.de": {
+   "name": "Weihnachtsbäckerei Musical (Zuckowski)",
+   "seen": 3,
+   "ok": 1,
+   "raus": 0,
+   "gruende": {},
+   "terms": 2,
+   "imprint": 3
+  },
   "uelzener-presse.de": {
    "name": "Celler Presse",
-   "seen": 6,
+   "seen": 7,
    "ok": 3,
    "raus": 0,
    "gruende": {},
    "terms": 0,
-   "imprint": 6
+   "imprint": 7
   },
   "heine.de": {
    "name": "heine.at",
@@ -338,19 +369,6 @@
    "terms": 0,
    "imprint": 0
   },
-  "funke.fun": {
-   "name": "FUNKE FUN",
-   "seen": 290,
-   "ok": 212,
-   "raus": 8,
-   "gruende": {
-    "abgelaufen": 8,
-    "beendet": 1,
-    "Konto nötig": 1
-   },
-   "terms": 0,
-   "imprint": 290
-  },
   "hamburg-magazin.de": {
    "name": "hamburg-magazin.de",
    "seen": 17,
@@ -383,15 +401,6 @@
    },
    "terms": 0,
    "imprint": 13
-  },
-  "weihnachtsbaeckerei-musical.de": {
-   "name": "Weihnachtsbäckerei Musical (Zuckowski)",
-   "seen": 2,
-   "ok": 1,
-   "raus": 0,
-   "gruende": {},
-   "terms": 2,
-   "imprint": 2
   },
   "marieclaire.de": {
    "name": "Marie Claire Deutschland",
@@ -1211,15 +1220,6 @@
    },
    "terms": 33,
    "imprint": 33
-  },
-  "interliving.com": {
-   "name": "Interliving",
-   "seen": 2,
-   "ok": 2,
-   "raus": 0,
-   "gruende": {},
-   "terms": 2,
-   "imprint": 2
   },
   "autobild.de": {
    "name": "AUTO BILD",

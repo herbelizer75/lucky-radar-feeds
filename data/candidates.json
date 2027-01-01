@@ -1,7 +1,70 @@
 {
- "updated": "2027-01-01T13:53:39Z",
- "count": 2779,
+ "updated": "2027-01-01T17:22:36Z",
+ "count": 2784,
  "items": [
+  {
+   "title": "LandIDEE Gewinnspiel: Tchibo-Gutschein über 100 Euro gewinnen (bis 11. Januar)",
+   "link": "https://www.4kleeblatt.de/landidee-gewinnspiel-100-euro-tchibo-gutschein-gewinnen/",
+   "published": "2027-01-01T14:59:49Z",
+   "summary": "Teilnahmeschluss 11.01.2027 · 1 × Tchibo-Gutschein (100 €).",
+   "source": "4kleeblatt.de",
+   "first_seen": "2027-01-01T17:22:36Z",
+   "deadline": "2027-01-11",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "Interliving Gewinnspiel: Einkaufsgutschein über 10.000 Euro für Möbel gewinnen",
+   "link": "https://www.4kleeblatt.de/interliving-gewinnspiel-10-000-euro-moebelgutschein-gewinnen/",
+   "published": "2027-01-01T14:59:48Z",
+   "summary": "Teilnahmeschluss 28.05.2027 · 1 × Gutschein (10.000 €), 10 × Gutschein (je 1.000 €).",
+   "source": "4kleeblatt.de",
+   "first_seen": "2027-01-01T17:22:36Z",
+   "deadline": "2027-05-28",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "myself Gewinnspiel: Gutschein von Tchibo im Wert von 100 Euro gewinnen",
+   "link": "https://www.4kleeblatt.de/myself-gewinnspiel-100-tchibo-gutschein-gewinnen-2/",
+   "published": "2027-01-01T13:53:57Z",
+   "summary": "Teilnahmeschluss 05.01.2027 · 1 × Tchibo-Gutschein (100 €).",
+   "source": "4kleeblatt.de",
+   "first_seen": "2027-01-01T17:22:36Z",
+   "deadline": "2027-01-05",
+   "excluded": null,
+   "dup_of": null,
+   "flags": []
+  },
+  {
+   "title": "Schmidts Tivoli Gewinnspiel: Familienwochenende in Hamburg mit Musical gewinnen",
+   "link": "https://www.4kleeblatt.de/schmidts-tivoli-gewinnspiel-familienwochenende-in-hamburg-2/",
+   "published": "2027-01-01T13:53:57Z",
+   "summary": "Teilnahmeschluss 03.01.2027 · 1 × Hamburg-Wochenende für 4 Personen mit Hafenrundfahrt und Theaterkarten.",
+   "source": "4kleeblatt.de",
+   "first_seen": "2027-01-01T17:22:36Z",
+   "deadline": "2027-01-03",
+   "excluded": null,
+   "dup_of": null,
+   "flags": [
+    "thema_konflikt"
+   ]
+  },
+  {
+   "title": "Buchverlosung: „Von Liebe und Kummer“ von Andrea Lauer",
+   "link": "https://uelzener-presse.de/2026/12/20/buchverlosung-von-liebe-und-kummer-von-andrea-lauer/",
+   "published": null,
+   "summary": "",
+   "source": "Veranstalter-Beobachtung",
+   "first_seen": "2027-01-01T17:22:36Z",
+   "deadline": null,
+   "excluded": null,
+   "dup_of": null,
+   "flags": [],
+   "topic_drop": "Romane, Krimis & Sachbücher"
+  },
   {
    "title": "Kieler Woche Gewinnspiel: 18 Preise von AIDA bis Ballonfahrt",
    "link": "https://www.kostenlos.de/kieler-woche-gewinnspiel",
@@ -10505,10 +10568,16 @@
    "summary": "",
    "source": "gewinnspielchecker.de Listen",
    "first_seen": "2026-12-21T05:36:23Z",
-   "deadline": null,
+   "deadline": "2027-01-05",
    "excluded": null,
    "dup_of": null,
-   "flags": []
+   "flags": [],
+   "also": [
+    {
+     "source": "4kleeblatt.de",
+     "link": "https://www.4kleeblatt.de/klack-gewinnspiel-100-tchibo-gutschein-gewinnen/"
+    }
+   ]
   },
   {
    "title": "DONNA: Tchibo-Gutschein 100 €",
@@ -10529,10 +10598,16 @@
    "summary": "",
    "source": "gewinnspielchecker.de Listen",
    "first_seen": "2026-12-21T05:36:23Z",
-   "deadline": null,
+   "deadline": "2027-01-05",
    "excluded": null,
    "dup_of": null,
-   "flags": []
+   "flags": [],
+   "also": [
+    {
+     "source": "4kleeblatt.de",
+     "link": "https://www.4kleeblatt.de/lifeline-gewinnspiel-100-tchibo-gutschein-gewinnen/"
+    }
+   ]
   },
   {
    "title": "9monate: Tchibo-Gutschein 100 €",
