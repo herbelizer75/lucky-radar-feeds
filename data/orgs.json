@@ -1,6 +1,15 @@
 {
- "updated": "2027-01-01T06:50:29Z",
+ "updated": "2027-01-01T13:53:39Z",
  "orgs": {
+  "uelzener-presse.de": {
+   "name": "Celler Presse",
+   "seen": 6,
+   "ok": 3,
+   "raus": 0,
+   "gruende": {},
+   "terms": 0,
+   "imprint": 6
+  },
   "heine.de": {
    "name": "heine.at",
    "seen": 2,
@@ -29,15 +38,6 @@
    "gruende": {},
    "terms": 1,
    "imprint": 1
-  },
-  "uelzener-presse.de": {
-   "name": "Celler Presse",
-   "seen": 3,
-   "ok": 3,
-   "raus": 0,
-   "gruende": {},
-   "terms": 0,
-   "imprint": 3
   },
   "moviebreak.de": {
    "name": "Moviebreak",
@@ -305,7 +305,7 @@
   },
   "einfach-sparsam.de": {
    "name": null,
-   "seen": 10,
+   "seen": 11,
    "ok": 0,
    "raus": 6,
    "gruende": {
@@ -313,7 +313,7 @@
     "abgelaufen": 6
    },
    "terms": 0,
-   "imprint": 10
+   "imprint": 11
   },
   "europapark.de": {
    "name": "Europa-Park",
@@ -1786,15 +1786,15 @@
   },
   "kaufland.de": {
    "name": "Kaufland",
-   "seen": 8,
+   "seen": 7,
    "ok": 0,
-   "raus": 4,
+   "raus": 3,
    "gruende": {
     "Aufwand zu groß": 1,
-    "abgelaufen": 3
+    "abgelaufen": 2
    },
    "terms": 6,
-   "imprint": 8
+   "imprint": 7
   },
   "schwaebisch-hall.de": {
    "name": "Wohnglück",
@@ -3230,14 +3230,14 @@
   },
   "homeplaza.de": {
    "name": "homeplaza",
-   "seen": 14,
+   "seen": 13,
    "ok": 8,
-   "raus": 2,
+   "raus": 1,
    "gruende": {
-    "abgelaufen": 2
+    "abgelaufen": 1
    },
    "terms": 0,
-   "imprint": 14
+   "imprint": 13
   },
   "odenwaelder-marzipan.de": {
    "name": "Odenwälder Marzipan",
@@ -13611,37 +13611,6 @@
     "abgelaufen": 1
    },
    "terms": 0,
-   "imprint": 1
-  },
-  "focus.de": {
-   "name": null,
-   "seen": 1,
-   "ok": 0,
-   "raus": 1,
-   "gruende": {
-    "abgelaufen": 1
-   },
-   "terms": 0,
-   "imprint": 1
-  },
-  "foerde-sparkasse.de": {
-   "name": null,
-   "seen": 1,
-   "ok": 0,
-   "raus": 1,
-   "gruende": {
-    "abgelaufen": 1
-   },
-   "terms": 0,
-   "imprint": 1
-  },
-  "gewinnspiel-gratis.com": {
-   "name": null,
-   "seen": 1,
-   "ok": 0,
-   "raus": 0,
-   "gruende": {},
-   "terms": 1,
    "imprint": 1
   }
  }
