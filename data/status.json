@@ -4,28 +4,28 @@
    "url": "https://gewinnspielchecker.de/feed.xml",
    "ok": true,
    "error": null,
-   "last_ok": "2027-01-01T23:35:05Z",
+   "last_ok": "2027-01-02T06:06:30Z",
    "in_feed": 50,
-   "new_last_run": 0,
+   "new_last_run": 20,
    "fails": 0,
    "urteile": {
-    "ok": 133,
-    "raus": 41,
-    "unklar": 13
+    "ok": 144,
+    "raus": 46,
+    "unklar": 15
    },
-   "ok_anteil": 0.71
+   "ok_anteil": 0.7
   },
   "4kleeblatt.de": {
    "url": "https://www.4kleeblatt.de/feed/",
    "ok": true,
    "error": null,
-   "last_ok": "2027-01-01T23:35:05Z",
+   "last_ok": "2027-01-02T06:06:30Z",
    "in_feed": 30,
-   "new_last_run": 3,
+   "new_last_run": 0,
    "fails": 0,
    "urteile": {
     "unklar": 68,
-    "ok": 131,
+    "ok": 128,
     "raus": 18
    },
    "ok_anteil": 0.6
@@ -34,40 +34,40 @@
    "url": "https://www.gewinnspielwelt.de/feed/",
    "ok": true,
    "error": null,
-   "last_ok": "2027-01-01T23:35:05Z",
+   "last_ok": "2027-01-02T06:06:30Z",
    "in_feed": 20,
-   "new_last_run": 0,
+   "new_last_run": 1,
    "fails": 0,
    "urteile": {
-    "ok": 5,
-    "unklar": 21,
-    "raus": 33
+    "ok": 6,
+    "unklar": 20,
+    "raus": 32
    },
-   "ok_anteil": 0.08
+   "ok_anteil": 0.1
   },
   "gewinnspiellotse.de": {
    "url": "https://gewinnspiellotse.de/feed/",
    "ok": true,
    "error": null,
-   "last_ok": "2027-01-01T23:35:05Z",
+   "last_ok": "2027-01-02T06:06:30Z",
    "in_feed": 10,
    "new_last_run": 0,
    "fails": 0,
    "urteile": {
     "unklar": 9,
-    "raus": 3,
+    "raus": 1,
     "ok": 1
    },
-   "ok_anteil": 0.08
+   "ok_anteil": 0.09
   },
   "gewinnguide Adventskalender": {
    "url": "https://gewinnguide.de/gewinnspielkategorie/adventskalender/feed/",
-   "ok": false,
-   "error": "ParseError: mismatched tag: line 93, column 2",
-   "last_ok": "2027-01-01T13:53:39Z",
+   "ok": true,
+   "error": null,
+   "last_ok": "2027-01-02T06:06:30Z",
    "in_feed": 10,
    "new_last_run": 0,
-   "fails": 2,
+   "fails": 0,
    "urteile": {
     "raus": 1
    },
@@ -77,7 +77,7 @@
    "url": "https://www.mydealz.de/rss/gruppe/gewinnspiele",
    "ok": true,
    "error": null,
-   "last_ok": "2027-01-01T23:35:05Z",
+   "last_ok": "2027-01-02T06:06:30Z",
    "in_feed": 30,
    "new_last_run": 0,
    "fails": 0,
@@ -90,13 +90,13 @@
    "url": "https://www.kostenlos.de/feed",
    "ok": true,
    "error": null,
-   "last_ok": "2027-01-01T23:35:05Z",
+   "last_ok": "2027-01-02T06:06:30Z",
    "in_feed": 9,
    "new_last_run": 0,
    "fails": 0,
    "urteile": {
-    "unklar": 33,
-    "raus": 22
+    "unklar": 32,
+    "raus": 20
    },
    "ok_anteil": 0.0
   },
@@ -104,7 +104,7 @@
    "url": "https://frizzgehtaus.de/verlosung/index.rss",
    "ok": true,
    "error": null,
-   "last_ok": "2027-01-01T23:35:05Z",
+   "last_ok": "2027-01-02T06:06:30Z",
    "in_feed": 2,
    "new_last_run": 0,
    "fails": 0,
@@ -117,7 +117,7 @@
    "url": "https://sensor-magazin.de/feed/",
    "ok": true,
    "error": null,
-   "last_ok": "2027-01-01T23:35:05Z",
+   "last_ok": "2027-01-02T06:06:30Z",
    "in_feed": 10,
    "new_last_run": 0,
    "fails": 0,
@@ -128,13 +128,13 @@
    "url": "https://gewinnspielchecker.de/neueste-gewinnspiele/",
    "ok": true,
    "error": null,
-   "last_ok": "2027-01-01T23:35:05Z",
-   "in_feed": 916,
-   "new_last_run": 0,
+   "last_ok": "2027-01-02T06:06:30Z",
+   "in_feed": 922,
+   "new_last_run": 2,
    "fails": 0,
    "urteile": {
-    "ok": 599,
-    "raus": 1403,
+    "ok": 592,
+    "raus": 1411,
     "unklar": 69
    },
    "ok_anteil": 0.29
@@ -143,7 +143,7 @@
    "url": "https://www.kostenlos.de/gewinnspiele/page/{n}",
    "ok": true,
    "error": null,
-   "last_ok": "2027-01-01T23:35:05Z",
+   "last_ok": "2027-01-02T06:06:30Z",
    "in_feed": 44,
    "new_last_run": 0,
    "fails": 0,
@@ -157,9 +157,9 @@
    "url": "Übersichtsseiten bewährter Veranstalter",
    "ok": true,
    "error": null,
-   "last_ok": "2027-01-01T23:35:05Z",
+   "last_ok": "2027-01-02T06:06:30Z",
    "in_feed": 39,
-   "new_last_run": 2,
+   "new_last_run": 0,
    "fails": 0,
    "besucht": 18,
    "ohne_antwort": 2,
@@ -171,13 +171,13 @@
    "ok_anteil": 0.49
   }
  },
- "updated": "2027-01-01T23:35:05Z",
+ "updated": "2027-01-02T06:06:30Z",
  "prefilter": {
-  "kept": 2789,
-  "duplicates": 498,
+  "kept": 2799,
+  "duplicates": 500,
   "excluded": {
-   "abgelaufen": 516,
-   "kein Gewinnspiel": 162,
+   "abgelaufen": 510,
+   "kein Gewinnspiel": 157,
    "Konto/Registrierung nötig": 13,
    "nur Kunden/Mitglieder": 7,
    "Kauf/Kassenbon nötig": 9,
@@ -187,17 +187,17 @@
   "topics": {
    "mode": "dry",
    "drop": {
-    "Autos & Probefahrten": 33,
+    "Autos & Probefahrten": 32,
     "Rasierer, Haarpflege & Bartpflege": 40,
     "Sport-Tickets (live)": 1,
-    "DVD, Blu-ray & Serien": 110,
-    "Romane, Krimis & Sachbücher": 79,
+    "DVD, Blu-ray & Serien": 114,
+    "Romane, Krimis & Sachbücher": 80,
     "Reiseführer & Bildbände": 25,
     "Yoga, Meditation & Esoterik": 2,
     "Smartwatch & Wearables": 7,
     "Kinder- & Bilderbücher, Hörspiele": 9,
     "Konzerte Pop/Rock & Festivals": 15,
-    "Kino & Filmevents": 73,
+    "Kino & Filmevents": 74,
     "Spielzeug, LEGO & Fanpakete": 53,
     "Fitness & Sportnahrung": 3,
     "Theater, Musical & Revue": 7,
@@ -222,22 +222,22 @@
     "E-Scooter": 1,
     "Jagd & Waffen": 1,
     "Geocaching, Windsurfen & Sport-Nische": 4,
-    "Kosmetik, Parfum & Pflege": 11,
+    "Kosmetik, Parfum & Pflege": 12,
     "Baby & Kleinkind": 7,
     "Uhren & Schmuck": 5,
     "Zirkus, Shows & Eisshows": 3
    },
-   "konflikt": 176,
-   "kalender": 63
+   "konflikt": 177,
+   "kalender": 62
   }
  },
  "enrich": {
-  "neu_geprueft": 5,
-  "geplant": 5,
+  "neu_geprueft": 21,
+  "geplant": 21,
   "urteile": {
-   "unklar": 242,
-   "ok": 948,
-   "raus": 1599
+   "ok": 950,
+   "raus": 1607,
+   "unklar": 242
   },
   "nachgetragen": 0,
   "nachzutragen": 0

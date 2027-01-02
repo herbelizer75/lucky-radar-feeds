@@ -5233,486 +5233,6 @@
 "phone_field": false,
 "title_org": null
 },
-"https://www.gewinnspielwelt.de/gewinnspiel/netzwelt-adventskalender-2026-taeglich-attraktive-technikpreise-gewinnen/": {
-"checked": "2026-12-13T11:00Z",
-"read": [
-"https://www.gewinnspielwelt.de/gewinnspiel/netzwelt-adventskalender-2026-taeglich-attraktive-technikpreise-gewinnen/",
-"https://www.netzwelt.de/adventskalender-2026.html"
-],
-"errors": [],
-"struct": {},
-"org_url": "https://www.netzwelt.de/adventskalender-2026.html",
-"terms_url": null,
-"ev": {},
-"deadline": "2026-12-24",
-"deadline_satz": "Dezember 2026 | von: Gewinnspielwelt-Team | läuft bis 24.12.2026 | verfügbar.",
-"org_name": null,
-"imprint": true,
-"privacy": true,
-"https": true,
-"form": false,
-"phone_field": false,
-"title_org": "Adventskalender 2026: Preise im Gesamtwert von 10.000 Euro zu gewinnen | NETZWELT",
-"bf": 9,
-"formular": null,
-"value_page": null
-},
-"https://www.gewinnspielwelt.de/gewinnspiel/energiehaus-gewinnspiel-solaranlage-stromspeicher-und-waermepumpe-im-wert-von-50-000-e-gewinnen/": {
-"checked": "2026-12-13T11:00Z",
-"read": [
-"https://www.gewinnspielwelt.de/gewinnspiel/energiehaus-gewinnspiel-solaranlage-stromspeicher-und-waermepumpe-im-wert-von-50-000-e-gewinnen/"
-],
-"errors": [],
-"struct": {},
-"org_url": null,
-"terms_url": null,
-"ev": {
-"free": {
-"satz": "Anschließend sendest du deine kostenlose Teilnahme ab und sicherst dir die Chance auf den Hauptgewinn.",
-"aus": "Fundstelle"
-}
-},
-"deadline": "2027-03-31",
-"deadline_satz": "Dezember 2026 | von: Gewinnspielwelt-Team | läuft bis 31.03.2027 | verfügbar.",
-"org_name": null,
-"imprint": false,
-"privacy": false,
-"https": false,
-"form": false,
-"phone_field": false,
-"title_org": null
-},
-"https://www.kostenlos.de/adventskalender-tuerchen-12": {
-"checked": "2026-12-13T11:00Z",
-"read": [
-"https://www.kostenlos.de/adventskalender-tuerchen-12"
-],
-"errors": [],
-"struct": {},
-"org_url": null,
-"terms_url": null,
-"ev": {
-"ended": {
-"satz": "Update Diese Aktion ist leider abgelaufen.",
-"aus": "Fundstelle"
-},
-"age": {
-"satz": "Teilnahme ab 18 Jahren, heute bis 23:59 Uhr.",
-"aus": "Fundstelle"
-}
-},
-"deadline": null,
-"deadline_satz": null,
-"org_name": null,
-"imprint": false,
-"privacy": false,
-"https": false,
-"form": false,
-"phone_field": false,
-"title_org": null
-},
-"https://www.kostenlos.de/niimbot-gewinnspiel": {
-"checked": "2026-12-13T11:00Z",
-"read": [
-"https://www.kostenlos.de/niimbot-gewinnspiel"
-],
-"errors": [],
-"struct": {},
-"org_url": null,
-"terms_url": null,
-"ev": {
-"de": {
-"satz": "Teilnahme ab 18 Jahren mit Wohnsitz in Deutschland.",
-"aus": "Fundstelle"
-},
-"age": {
-"satz": "Teilnahme ab 18 Jahren mit Wohnsitz in Deutschland.",
-"aus": "Fundstelle"
-}
-},
-"deadline": "2026-12-16",
-"deadline_satz": "Teilnahmezeitraum: bis 16.12.2026.",
-"org_name": null,
-"imprint": false,
-"privacy": false,
-"https": false,
-"form": false,
-"phone_field": false,
-"title_org": null
-},
-"https://gewinnspiellotse.de/lidl-favorina-adventskalender-gewinnspiel-2026-bmw-520d/": {
-"checked": "2026-12-13T11:00Z",
-"read": [
-"https://gewinnspiellotse.de/lidl-favorina-adventskalender-gewinnspiel-2026-bmw-520d/",
-"https://www.lidl.de/c/gewinnspiel-adventskalender-filiale-2026/s10089674",
-"https://www.lidl.de/c/gewinnspiel-adventskalender-filiale-2026/s10089674"
-],
-"errors": [],
-"struct": {},
-"org_url": "https://www.lidl.de/c/gewinnspiel-adventskalender-filiale-2026/s10089674",
-"terms_url": "https://www.lidl.de/c/gewinnspiel-adventskalender-filiale-2026/s10089674",
-"ev": {
-"de": {
-"satz": "Teilnahmeberechtigt sind natürliche Personen mit Wohnsitz in Deutschland, die das 18.",
-"aus": "Bedingungen"
-}
-},
-"deadline": "2026-12-31",
-"deadline_satz": "Das Gewinnspiel findet im Aktionszeitraum vom 01.12.2026 bis einschließlich 31.12.2026 (Teilnahmeschluss) statt.",
-"org_name": null,
-"imprint": true,
-"privacy": true,
-"https": true,
-"form": false,
-"phone_field": false,
-"title_org": "Gewinnspiel Adventskalender Filiale 2026",
-"bf": 9,
-"formular": null,
-"value_page": null
-},
-"https://gewinnspiellotse.de/ab-in-den-urlaub-gewinnspiel-porsche-cayenne-2026-2027/": {
-"checked": "2026-12-13T11:00Z",
-"read": [
-"https://gewinnspiellotse.de/ab-in-den-urlaub-gewinnspiel-porsche-cayenne-2026-2027/",
-"https://www.ab-in-den-urlaub.de/ab-ins-glueck"
-],
-"errors": [
-"Bedingungen: kein HTML (application/pdf)"
-],
-"struct": {},
-"org_url": "https://www.ab-in-den-urlaub.de/ab-ins-glueck",
-"terms_url": null,
-"ev": {},
-"deadline": "2026-12-31",
-"deadline_satz": "Buche bis 31.12.2026 und sichere dir deine Gewinnchance.",
-"org_name": null,
-"imprint": true,
-"privacy": true,
-"https": true,
-"form": false,
-"phone_field": false,
-"title_org": "ab! ins Glück - Das sensationelle Gewinnspiel bei ab in den urlaub",
-"bf": 9,
-"formular": null,
-"value_page": null
-},
-"https://gewinnspiellotse.de/leftlane-gewinnspiel-ferrari-488-gtb-2026/": {
-"checked": "2026-12-13T11:00Z",
-"read": [
-"https://gewinnspiellotse.de/leftlane-gewinnspiel-ferrari-488-gtb-2026/",
-"https://leftlane-shop.de/pages/win-a-ferrari",
-"https://leftlane-shop.de/pages/teilnahmebedingungen"
-],
-"errors": [],
-"struct": {},
-"org_url": "https://leftlane-shop.de/pages/win-a-ferrari",
-"terms_url": "https://leftlane-shop.de/pages/teilnahmebedingungen",
-"ev": {
-"free": {
-"satz": "Der Gewinn wird innerhalb Deutschlands kostenfrei übergeben.",
-"aus": "Bedingungen"
-},
-"de": {
-"satz": "Teilnahmeberechtigt sind natürliche Personen über 18 Jahre, die ihren Wohnsitz in Deutschland haben.",
-"aus": "Bedingungen"
-},
-"age": {
-"satz": "Alle ab 18 Jahren mit Wohnsitz in Deutschland.",
-"aus": "Aktionsseite"
-},
-"freq_once": {
-"satz": "Jeder Teilnehmer kann während des Aktionszeitraums nur einmal am Gewinnspiel teilnehmen.",
-"aus": "Bedingungen"
-}
-},
-"deadline": "2026-12-13",
-"deadline_satz": "Das Gewinnspiel beginnt mit dem Veröffentlichungsdatum am Donnerstag, den 19.11.2026 um 18:00 Uhr und endet am Sonntag, den 13.12.2026 um 23:59 Uhr (nachfolgend »Aktionszeitraum« genannt).",
-"org_name": null,
-"imprint": true,
-"privacy": true,
-"https": true,
-"form": false,
-"phone_field": false,
-"title_org": "Win a Ferrari",
-"bf": 9,
-"formular": null,
-"value_page": null
-},
-"https://gewinnspiellotse.de/playstation-adventskalender-2026/": {
-"checked": "2026-12-13T11:00Z",
-"read": [
-"https://gewinnspiellotse.de/playstation-adventskalender-2026/",
-"https://blog.de.playstation.com/2026/11/30/das-grosse-playstation-weihnachtsgewinnspiel-2026-taeglich-mitmachen-gewinnen/#advent-calendar"
-],
-"errors": [
-"Bedingungen: kein HTML (application/pdf)"
-],
-"struct": {},
-"org_url": "https://blog.de.playstation.com/2026/11/30/das-grosse-playstation-weihnachtsgewinnspiel-2026-taeglich-mitmachen-gewinnen/#advent-calendar",
-"terms_url": null,
-"ev": {
-"freq_daily": {
-"satz": "Das große PlayStation-Weihnachtsgewinnspiel 2026: Täglich mitmachen & gewinnen – Der deutschsprachige PlayStation Blog Zum Inhalt springen. playstation.com PlayStation .Blog .",
-"aus": "Bedingungen"
-}
-},
-"deadline": "2026-12-24",
-"deadline_satz": null,
-"org_name": null,
-"imprint": false,
-"privacy": true,
-"https": true,
-"form": false,
-"phone_field": false,
-"title_org": "Das große PlayStation-Weihnachtsgewinnspiel 2026: Täglich mitmachen & gewinnen – Der deutschsprachige PlayStation Blog",
-"bf": 9,
-"formular": {
-"felder": [],
-"pflicht": 0,
-"checkboxen": [],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": "PlayStationBlogModeration@sony.com",
-"aufwand": "gering"
-},
-"value_page": null
-},
-"https://gewinnspiellotse.de/casio-adventskalender-2026/": {
-"checked": "2026-12-13T11:00Z",
-"read": [
-"https://gewinnspiellotse.de/casio-adventskalender-2026/"
-],
-"errors": [
-"Aktion: HTTP 403"
-],
-"struct": {},
-"org_url": null,
-"terms_url": null,
-"ev": {},
-"deadline": "2026-12-24",
-"deadline_satz": null,
-"org_name": null,
-"imprint": false,
-"privacy": false,
-"https": false,
-"form": false,
-"phone_field": false,
-"title_org": null
-},
-"https://www.4kleeblatt.de/suppligator-gewinnspiel-sportnahrung-gewinnen-2/": {
-"checked": "2026-12-13T11:00Z",
-"read": [
-"https://www.4kleeblatt.de/suppligator-gewinnspiel-sportnahrung-gewinnen-2/",
-"https://suppligator.de/adventskalender/",
-"https://suppligator.de/teilnahmebedingungen-support-verlosung/"
-],
-"errors": [],
-"struct": {},
-"org_url": "https://suppligator.de/adventskalender/",
-"terms_url": "https://suppligator.de/teilnahmebedingungen-support-verlosung/",
-"ev": {
-"login": {
-"satz": "Teilnahme über die App: Wir nennen dich mit deinem Anzeigenamen in der Suppligator App und benachrichtigen dich per E-Mail an die Adresse deines Suppligator-Kontos oder in der App.",
-"aus": "Bedingungen"
-},
-"social": {
-"satz": "WhatsApp-Anzeigenamen oder, bei Teilnahme über Instagram oder das Formular, mit dem Instagram-Namen.",
-"aus": "Bedingungen"
-},
-"social_alt": {
-"satz": "WhatsApp-Anzeigenamen oder, bei Teilnahme über Instagram oder das Formular, mit dem Instagram-Namen.",
-"aus": "Bedingungen"
-},
-"de": {
-"satz": "Teilnehmen dürfen natürliche Personen ab 18 Jahren mit Wohnsitz in Deutschland oder Österreich.",
-"aus": "Bedingungen"
-},
-"age": {
-"satz": "Teilnehmen dürfen natürliche Personen ab 18 Jahren mit Wohnsitz in Deutschland oder Österreich.",
-"aus": "Bedingungen"
-},
-"freq_once": {
-"satz": "Dieselbe Bestellung zählt auch über verschiedene Teilnahmewege nur einmal.",
-"aus": "Bedingungen"
-},
-"app_only": {
-"satz": "Adventskalender Mitmachen nur in der App.",
-"aus": "Aktionsseite"
-}
-},
-"deadline": "2026-12-24",
-"deadline_satz": "Teilnahmeschluss 24.12.2026 · täglich wechselnde Produkte von More oder ESN.",
-"org_name": null,
-"imprint": true,
-"privacy": true,
-"https": true,
-"form": true,
-"phone_field": false,
-"title_org": "Adventskalender | Suppligator",
-"bf": 9,
-"formular": {
-"felder": [
-"text"
-],
-"pflicht": 0,
-"checkboxen": [],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"aufwand": "gering"
-},
-"value_page": null
-},
-"https://www.4kleeblatt.de/daddyhero-gewinnspiel-spielzeug-gewinnen/": {
-"checked": "2026-12-13T11:00Z",
-"read": [
-"https://www.4kleeblatt.de/daddyhero-gewinnspiel-spielzeug-gewinnen/",
-"https://www.daddyhero.de/adventskalender/adventskalender-2026/",
-"https://www.daddyhero.de/gewinnspiel-teilnahmebedingungen/"
-],
-"errors": [],
-"struct": {},
-"org_url": "https://www.daddyhero.de/adventskalender/adventskalender-2026/",
-"terms_url": "https://www.daddyhero.de/gewinnspiel-teilnahmebedingungen/",
-"ev": {
-"free": {
-"satz": "Die Teilnahme ist kostenlos und nicht an einen Kauf gebunden.",
-"aus": "Bedingungen"
-},
-"de": {
-"satz": "Teilnahmeberechtigt sind natürliche Personen mit Wohnsitz in Deutschland, die zum Zeitpunkt der Teilnahme mindestens 14 Jahre alt sind.",
-"aus": "Bedingungen"
-},
-"age": {
-"satz": "Teilnahmeberechtigt sind natürliche Personen mit Wohnsitz in Deutschland, die zum Zeitpunkt der Teilnahme mindestens 14 Jahre alt sind.",
-"aus": "Bedingungen"
-},
-"freq_daily": {
-"satz": "An alle, die jeden Tag mitmachen, Beiträge teilen, Freunden vom Kalender erzählen, die DADDYHERO App nutzen und den Adventskalender Jahr für Jahr zu etwas Besonderem machen.",
-"aus": "Aktionsseite"
-}
-},
-"deadline": "2026-12-24",
-"deadline_satz": "Teilnahmeschluss 24.12.2026 · 24 Tagesgewinne, dazu einzelne Direktgewinne.",
-"org_name": null,
-"imprint": true,
-"privacy": true,
-"https": true,
-"form": true,
-"phone_field": false,
-"title_org": "Adventskalender 2026 - DADDYHERO.de",
-"bf": 9,
-"formular": null,
-"value_page": null
-},
-"https://www.4kleeblatt.de/marie-claire-gewinnspiel-caremare-pflegeset-gewinnen/": {
-"checked": "2026-12-13T11:00Z",
-"read": [
-"https://www.4kleeblatt.de/marie-claire-gewinnspiel-caremare-pflegeset-gewinnen/",
-"https://marieclaire.de/beauty/hautpflege/caremare-ocean-glow-ritual-adventskalender/"
-],
-"errors": [],
-"struct": {},
-"org_url": "https://marieclaire.de/beauty/hautpflege/caremare-ocean-glow-ritual-adventskalender/",
-"terms_url": null,
-"ev": {
-"age": {
-"satz": "Am Gewinnspiel dürfen nur volljährige Nutzerinnen mit Postadresse in D/AT/CH teilnehmen.",
-"aus": "Aktionsseite"
-}
-},
-"deadline": "2026-12-31",
-"deadline_satz": "Teilnahmeschluss 31.12.2026 · 3 × caremare Ocean Glow Ritual (4 Produkte).",
-"org_name": null,
-"imprint": true,
-"privacy": true,
-"https": true,
-"form": true,
-"phone_field": false,
-"title_org": "caremare Ocean Glow Ritual: Meerespflege + Gewinnspiel",
-"bf": 9,
-"formular": {
-"felder": [
-"text",
-"vorname",
-"nachname",
-"email"
-],
-"pflicht": 5,
-"checkboxen": [
-{
-"text": "Ich habe die Allgemeinen Bedingungen und AGB gelesen und stimme zu.",
-"pflicht": true,
-"werbung": false
-},
-{
-"text": "Am Gewinnspiel dürfen nur volljährige Nutzerinnen mit Postadresse in D/AT/CH teilnehmen. Eine Barauszahlung ist nicht möglich. Die Gewinner ",
-"pflicht": true,
-"werbung": false
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://marieclaire.de/wp-json/mc/v1/gewinnspiel",
-"aufwand": "mittel"
-},
-"value_page": null
-},
-"https://gewinnguide.de/gewinnspiele/strohhut-welt-adventskalender-gewinnspiel/": {
-"checked": "2026-12-13T11:00Z",
-"read": [
-"https://gewinnguide.de/gewinnspiele/strohhut-welt-adventskalender-gewinnspiel/"
-],
-"errors": [],
-"struct": {},
-"org_url": null,
-"terms_url": null,
-"ev": {},
-"deadline": "2026-12-24",
-"deadline_satz": null,
-"org_name": null,
-"imprint": false,
-"privacy": false,
-"https": false,
-"form": false,
-"phone_field": false,
-"title_org": null
-},
-"https://www.kostenlos.de/burda-reisegutschein-gewinnen": {
-"checked": "2026-12-13T11:00Z",
-"read": [
-"https://www.kostenlos.de/burda-reisegutschein-gewinnen"
-],
-"errors": [],
-"struct": {},
-"org_url": null,
-"terms_url": null,
-"ev": {
-"news_req": {
-"satz": "Teilnahmezeitraum : bis 31.12.2026. ⚠️ Werbeeinwilligung erforderlich.",
-"aus": "Fundstelle"
-}
-},
-"deadline": "2026-12-31",
-"deadline_satz": "Teilnahmezeitraum : bis 31.12.2026. ⚠️ Werbeeinwilligung erforderlich.",
-"org_name": null,
-"imprint": false,
-"privacy": false,
-"https": false,
-"form": false,
-"phone_field": false,
-"title_org": null
-},
 "https://www.kostenlos.de/adventskalender-tuerchen-14": {
 "checked": "2026-12-14T00:53Z",
 "read": [
@@ -163567,42 +163087,6 @@
 },
 "bf": 9
 },
-"https://gewinnspiellotse.de/vedes-adventskalender-2026/": {
-"checked": "2026-12-26T01:10Z",
-"read": [
-"https://gewinnspiellotse.de/vedes-adventskalender-2026/",
-"https://adventskalender.vedes.com/",
-"https://adventskalender.vedes.com/teilnahmebedingungen-datenschutz"
-],
-"errors": [],
-"gz": 1,
-"struct": {},
-"link_hinweis": null,
-"value_page": null,
-"org_url": "https://adventskalender.vedes.com/",
-"terms_url": "https://adventskalender.vedes.com/teilnahmebedingungen-datenschutz",
-"ev": {
-"de": {
-"satz": "Lebensjahr vollendet haben und ihren Wohnsitz in Deutschland oder Österreich haben.",
-"aus": "Bedingungen"
-},
-"post": {
-"satz": "Der Gewinn wird per Post zugeschickt.",
-"aus": "Bedingungen"
-}
-},
-"deadline": "2026-12-25",
-"deadline_satz": "Die Teilnahmemöglichkeit beginnt am jeweiligen Tag um 0:00 Uhr und endet am 25.12.2026 um 24:00 Uhr.",
-"org_name": null,
-"imprint": true,
-"privacy": true,
-"https": true,
-"form": false,
-"phone_field": false,
-"title_org": "VEDES Adventskalender",
-"formular": null,
-"bf": 9
-},
 "https://gewinnspielchecker.de/gewinnspiel/24-tagesgewinne-im-online-adventskalender-843/": {
 "checked": "2026-12-26T09:55Z",
 "read": [
@@ -194050,6 +193534,1333 @@
 "phone_field": false,
 "title_org": "Gewinnspiel",
 "formular": null,
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/5-barrier-repair-sets-niche-beauty-lab-8585/": {
+"checked": "2027-01-02T06:08Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/5-barrier-repair-sets-niche-beauty-lab-8585/",
+"https://www.instyle.de/beauty/gewinne-barrier-repair-set-von-niche-beauty-lab"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-04",
+"org": "InStyle",
+"prize": "5 Barrier Repair Sets Niche Beauty Lab",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.instyle.de/beauty/gewinne-barrier-repair-set-von-niche-beauty-lab",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Preis 5x „Barrier Repair Set“ von Niche Beauty Lab (InStyle) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig nein Konto nötig nein .",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-01-04",
+"deadline_satz": "Teilnahmezeitraum: 08.12.2026 bis 04.01.2027.",
+"org_name": "InStyle",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Gewinne ein „Barrier Repair Set“ von Niche Beauty Lab",
+"formular": null,
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/5x2-tickets-filmwochenende-wuerzburg-8587/": {
+"checked": "2027-01-02T06:08Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/5x2-tickets-filmwochenende-wuerzburg-8587/",
+"https://aktion.mainpost.de/aktion/filmwochenende",
+"https://aktion.mainpost.de/aktion/filmwochenende/teilnahmebedingungen/?uid="
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-05",
+"org": "Main-Post",
+"prize": "5x2 Tickets Filmwochenende Würzburg",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "ja",
+"konto": "nein",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://aktion.mainpost.de/aktion/filmwochenende",
+"terms_url": "https://aktion.mainpost.de/aktion/filmwochenende/teilnahmebedingungen/?uid=",
+"ev": {
+"free": {
+"satz": "Preis 5x2 Tickets für einen Film beim Internationalen Filmwochenende Würzburg (Main-Post) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig…",
+"aus": "Fundstelle"
+},
+"email": {
+"satz": "Die Einwilligung kann jederzeit, z.B. per E-Mail an datenschutz@mainpost.de oder per Nachricht an die im Impressum angegebenen Kontaktmöglichkeiten, widerrufen werden.",
+"aus": "Aktionsseite"
+},
+"age": {
+"satz": "2.2 Teilnahmeberechtigt sind Personen ab 18 Jahren.",
+"aus": "Bedingungen"
+},
+"freq_once": {
+"satz": "Preis 5x2 Tickets für einen Film beim Internationalen Filmwochenende Würzburg (Main-Post) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig…",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-01-05",
+"deadline_satz": "2.1 Das Gewinnspiel findet in dem Zeitraum von 20.12.26 bis 05.01.2027 statt.",
+"org_name": "Main-Post",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Filmwochenende Gewinnspiel",
+"formular": null,
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/3x2-tickets-gala-nacht-fussball-muenchen-8613/": {
+"checked": "2027-01-02T06:08Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/3x2-tickets-gala-nacht-fussball-muenchen-8613/",
+"https://www.t-online.de/sport/fussball/bundesliga/id_101544150/gala-nacht-des-deutschen-fussballs-waehlen-sie-die-besten-des-jahres-2026.html",
+"https://www.t-online.de/id_100084716/teilnahmebedingungen-fuer-gewinnspiele.html"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-07",
+"org": "t-online",
+"prize": "3x2 Tickets Gala-Nacht Fußball München",
+"free": true,
+"de": "ja",
+"weg": "Mail",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.t-online.de/sport/fussball/bundesliga/id_101544150/gala-nacht-des-deutschen-fussballs-waehlen-sie-die-besten-des-jahres-2026.html",
+"terms_url": "https://www.t-online.de/id_100084716/teilnahmebedingungen-fuer-gewinnspiele.html",
+"ev": {
+"social_alt": {
+"satz": "Zur Teilnahme an Gewinnspielen ist es erforderlich, dass die persönlichen Daten des Teilnehmers in das entsprechende elektronische Formular eingegeben werden oder per E-Mail eintreffen.",
+"aus": "Bedingungen"
+},
+"free": {
+"satz": "Preis 3x2 Tickets Gala-Nacht des deutschen Fußballs, München 30.01.2027 (t-online) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Mail Kauf Ohne Kauf bestätigt Newsletter nötig nein Konto…",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Das T Online Portal steht grundsätzlich jedem Internetnutzer zur Verfügung, der seinen Wohnsitz in Deutschland hat.",
+"aus": "Bedingungen"
+},
+"phone_call": {
+"satz": "Gala-Nacht des deutschen Fußballs: Wählen Sie die Besten des Jahres 2026 Zum Inhalt springen .",
+"aus": "Aktionsseite"
+},
+"email": {
+"satz": "So nehmen Sie teil: Schreiben Sie eine E-Mail an lesermeinung@stroeer-publishing.de mit Ihrem vollständigen Namen und Ihrer Adresse.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-01-07",
+"deadline_satz": "Einsendeschluss ist der 7.1.2027 um 23.59 Uhr.",
+"org_name": "t-online",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Gala-Nacht des deutschen Fußballs: Wählen Sie die Besten des Jahres 2026",
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "lesermeinung@stroeer-publishing.de",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/verbatim-gan-charger-65w-8596/": {
+"checked": "2027-01-02T06:08Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/verbatim-gan-charger-65w-8596/",
+"https://dietestfamilie.de/gewinnspiel-verbatim-mini-gan-charger-65w-mit-display/"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-08",
+"org": "Die Test Familie",
+"prize": "Verbatim GaN Charger 65W",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": 140,
+"org_url": "https://dietestfamilie.de/gewinnspiel-verbatim-mini-gan-charger-65w-mit-display/",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "35 €) (Die Test Familie) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig nein Konto nötig nein .",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Die Teilnahme ist ab 18 Jahren möglich.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-01-08",
+"deadline_satz": null,
+"org_name": "Die Test Familie",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Gewinnspiel: Verbatim Mini GaN Charger 65W mit Display – familös-DieTestfamilie",
+"formular": null,
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/krimi-winterasche-8583/": {
+"checked": "2027-01-02T06:08Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/krimi-winterasche-8583/",
+"https://www.geniesserinnen.de/winterasche/"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-12",
+"org": "geniesserinnen.de",
+"prize": "Krimi „Winterasche“",
+"free": true,
+"de": "ja",
+"weg": "Mail",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.geniesserinnen.de/winterasche/",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Preis 1 Krimi „Winterasche“ von Lena Sundström und Jens Mikkelsen (Geniesserinnen.de) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Mail Kauf Ohne Kauf bestätigt Newsletter nötig nein Ko…",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "Teil­nahme ab 18 Jahren.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-01-12",
+"deadline_satz": "Die Ver­losung endet am 12.01.2027, die Aus­lo­sung der Gewin­ner­in erfol­gt am Fol­ge­tag.",
+"org_name": "geniesserinnen.de",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Winterasche - geniesserinnen.de",
+"formular": null,
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/sonos-ace-klipsch-detroit-modernhifi-8612/": {
+"checked": "2027-01-02T06:08Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/sonos-ace-klipsch-detroit-modernhifi-8612/",
+"https://modernhifi.de/gewinnspiel-neujahr-2027/"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-17",
+"org": "Modernhifi",
+"prize": "Sonos Ace + Klipsch Detroit, Modernhifi",
+"free": true,
+"de": "ja",
+"weg": "Quiz",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Gelb",
+"zitat": "Die Lieferadresse geben wir nur an den Versanddienstleister weiter."
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://modernhifi.de/gewinnspiel-neujahr-2027/",
+"terms_url": "https://modernhifi.de/gewinnspiel-neujahr-2027/",
+"ev": {
+"free": {
+"satz": "Die Teilnahme ist kostenlos und von keinem Kauf abhängig.",
+"aus": "Bedingungen"
+},
+"de": {
+"satz": "Teilnehmen dürfen natürliche Personen ab 18 Jahren mit Wohnsitz und Lieferadresse in Deutschland.",
+"aus": "Bedingungen"
+},
+"age": {
+"satz": "Ich bin mindestens 18 Jahre alt und habe die Teilnahmebedingungen und den Datenschutzhinweis gelesen.",
+"aus": "Bedingungen"
+},
+"freq_once": {
+"satz": "Preis Kopfhörer Sonos Ace und Lautsprecher Klipsch Detroit (Testgeräte, Modernhifi) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Quiz Kauf Ohne Kauf bestätigt Newsletter nötig nein Kont…",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-01-17",
+"deadline_satz": "Das Gewinnspiel läuft bis 17. Januar.",
+"org_name": "Modernhifi",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Gewinnspiel: Sonos Ace und Klipsch Detroit gewinnen | Modernhifi",
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"email",
+"antwort",
+"text"
+],
+"pflicht": 3,
+"checkboxen": [
+{
+"text": "Ich bin mindestens 18 Jahre alt und habe die Teilnahmebedingungen und den Datenschutzhinweis gelesen.",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": "Welches Gerät sollen wir als Nächstes testen? (freiwillig)",
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://modernhifi.de/gewinnspiel-neujahr-2027/#wpcf7-f45391-o1",
+"aufwand": "mittel"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/leserwahl-hauptpreis-rennsimulator-8619/": {
+"checked": "2027-01-02T06:08Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/leserwahl-hauptpreis-rennsimulator-8619/",
+"https://www.motorradonline.de/szene-motorsport/leserwahl-motorsport-aktuell-racer-des-jahres-2026/"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-25",
+"org": "Motor Presse Stuttgart",
+"prize": "Leserwahl, Hauptpreis Rennsimulator",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Kein Kauf erwähnt",
+"news": "unklar",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": 20000,
+"org_url": "https://www.motorradonline.de/szene-motorsport/leserwahl-motorsport-aktuell-racer-des-jahres-2026/",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Preis MOTORSPORT aktuell Leserwahl: TrackTime SERIES ONE Rennsimulator Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Kein Kauf erwähnt Newsletter nötig unklar .",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-01-25",
+"deadline_satz": "Jetzt mitmachen: Hier geht es zur Abstimmung der MOTORSPORT aktuell-Leserwahl (Teilnahmeschluss: 25. Januar 2027).",
+"org_name": "Motor Presse Stuttgart",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Leserwahl MOTORSPORT aktuell: Racer des Jahres 2026",
+"formular": null,
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/traumkueche-10-000-euro-radio-dresden-8611/": {
+"checked": "2027-01-02T06:08Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/traumkueche-10-000-euro-radio-dresden-8611/",
+"https://www.radiodresden.de/beitrag/neues-jahr-neue-kueche-895744/",
+"https://www.radiodresden.de/allgemeine-teilnahmebedingungen/"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-29",
+"org": "Radio Dresden",
+"prize": "Traumküche 10.000 Euro, Radio Dresden",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": 10000,
+"org_url": "https://www.radiodresden.de/beitrag/neues-jahr-neue-kueche-895744/",
+"terms_url": "https://www.radiodresden.de/allgemeine-teilnahmebedingungen/",
+"ev": {
+"free": {
+"satz": "Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig nein Konto nötig nein Mehrfach teilnehmen nein, nur einmal .",
+"aus": "Fundstelle"
+},
+"email": {
+"satz": "Die Zustimmung kann jederzeit per Mail an datenschutz@radiodresden.de widerrufen werden.",
+"aus": "Aktionsseite"
+},
+"freq_once": {
+"satz": "Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig nein Konto nötig nein Mehrfach teilnehmen nein, nur einmal .",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-01-29",
+"deadline_satz": null,
+"org_name": "Radio Dresden",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Traumküchen im Wert von 10.000 € gewinnen - Radio Dresden",
+"formular": {
+"felder": [
+"antwort",
+"vorname",
+"name",
+"plz",
+"ort",
+"telefon",
+"email",
+"text"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Ich bin mit den Teilnahmebedingungen einverstanden und habe die Informationen zum Datenschutz gelesen. Insbesondere meine Betroffenenrechte ",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ich bin damit einverstanden, dass ich bequem per E-Mail über orts- und interessenspezifische Aktionen, Gewinnspiele und Veranstaltungen von ",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ich erlaube freiwillig die Weitergabe meines Namens und meiner Postanschrift an ratiomat Einbauküchen GmbH für Postwerbung zu Einbauküchen. ",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": "Warum benötigen Sie eine neue Küche? *",
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.radiodresden.de/beitrag/neues-jahr-neue-kueche-895744/#form_802",
+"aufwand": "mittel"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/blu-ray-robin-hood-1938-8584/": {
+"checked": "2027-01-02T06:08Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/blu-ray-robin-hood-1938-8584/",
+"https://www.mucke-und-mehr.de/film/film-stories/robin-hood-koenig-der-vagabunden-2026/",
+"https://www.mucke-und-mehr.de/verlosungen-teilnahmebedingungen/"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-29",
+"org": "Mucke und mehr",
+"prize": "Blu-ray Robin Hood (1938)",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.mucke-und-mehr.de/film/film-stories/robin-hood-koenig-der-vagabunden-2026/",
+"terms_url": "https://www.mucke-und-mehr.de/verlosungen-teilnahmebedingungen/",
+"ev": {
+"free": {
+"satz": "Preis 1 Blu-ray „Robin Hood – König der Vagabunden“ (Special Edition mit Bonus-Disc) (MUCKE UND MEHR) Teilnahme aus Deutschland ja · Österreich ja · Schweiz ja So machst du mit Formular Kauf Ohne Kauf bestätigt Newslett…",
+"aus": "Fundstelle"
+},
+"post": {
+"satz": "Der Gewinn wird dem Gewinner per Post zugeschickt, es sei denn, eine Mitteilung per E-Mail (z.B. bei Gästelisten für Konzerte oder bei Zusendung digitaler Freikarten) reicht aus, dann wird der Gewinner elektronisch bena…",
+"aus": "Bedingungen"
+},
+"age": {
+"satz": "Teilnahmeberechtigt am Gewinnspiel ist jeder ab 14 Jahren, der in Deutschland, Österreich oder der Schweiz lebt und bei dem die Versandadresse für den Gewinn in diesen Ländern liegt.",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2027-01-29",
+"deadline_satz": null,
+"org_name": "Mucke und mehr",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "\"Robin Hood - König der Vagabunden\" – der Klassiker aus dem Jahr 1938 jetzt in HD auf Blu-ray mit Bonus-Disc (mit Gewinn",
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"strasse",
+"plz",
+"ort",
+"email"
+],
+"pflicht": 7,
+"checkboxen": [
+{
+"text": "Hiermit bestätige ich, dass ich die Teilnahmebedingungen für Gewinnspiele auf MUCKE UND MEHR gelesen habe und diesen zustimme. Mit der Nutzu",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.mucke-und-mehr.de/film/film-stories/robin-hood-koenig-der-vagabunden-2026/#wpcf7-f4899-p46577-o1",
+"aufwand": "hoch"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/2-dvds-resident-evil-2026-8599/": {
+"checked": "2027-01-02T06:08Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/2-dvds-resident-evil-2026-8599/",
+"https://cityguide-rhein-neckar.de/resident-evil-2026-2/"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-30",
+"org": "CityGuide Rhein-Neckar",
+"prize": "2 DVDs Resident Evil (2026)",
+"free": true,
+"de": "ja",
+"weg": "Mail",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://cityguide-rhein-neckar.de/resident-evil-2026-2/",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Preis 2x DVD Resident Evil (2026) (CityGuide Rhein-Neckar) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Mail Kauf Ohne Kauf bestätigt Newsletter nötig nein Konto nötig nein .",
+"aus": "Fundstelle"
+},
+"age": {
+"satz": "FSK: Freigegeben ab 16 Jahren.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-01-30",
+"deadline_satz": "Teilnahmeschluss ist der 30.01.2027.",
+"org_name": "CityGuide Rhein-Neckar",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Wir verlosen: 2 x DVD Resident Evil (2026) | CityGuide",
+"formular": {
+"felder": [
+"name",
+"ort",
+"geburtsdatum",
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cg-news-test-form",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/10x-playstation-5-robby-bubble-8601/": {
+"checked": "2027-01-02T06:08Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/10x-playstation-5-robby-bubble-8601/",
+"https://www.robby-bubble.de/cgi-bin/cms?_aktion=detail&_bereich=artikel&_sprache=de&_template_variant=&idartikel=193353",
+"https://www.robby-bubble.de/eo/cms?_bereich=artikel&_aktion=detail&idartikel=184271"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-31",
+"org": "Robby Bubble",
+"prize": "10x PlayStation 5 (Robby Bubble)",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Gelb",
+"zitat": "zur Abwicklung des Gewinnspiels (durch den Veranstalter und allen mit der Durchführung beauftragten Unternehmen)"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.robby-bubble.de/cgi-bin/cms?_aktion=detail&_bereich=artikel&_sprache=de&_template_variant=&idartikel=193353",
+"terms_url": "https://www.robby-bubble.de/eo/cms?_bereich=artikel&_aktion=detail&idartikel=184271",
+"ev": {
+"social_alt": {
+"satz": "27, 54294 Trier oder per E-Mail an info@robby-bubble.de zu richten.",
+"aus": "Bedingungen"
+},
+"free": {
+"satz": "27, 54294 Trier (nachfolgend „Veranstalter“ genannt), ist kostenlos, nicht vom Erwerb einer Ware oder Dienstleistung abhängig und richtet sich nach diesen Teilnahmebedingungen.",
+"aus": "Bedingungen"
+},
+"de": {
+"satz": "Teilnahmeberechtigt sind erziehungsberechtigte Personen des angegebenen Kindes mit Wohnsitz in Deutschland, die bei der Teilnahme mindestens 18 Jahre alt sind.",
+"aus": "Bedingungen"
+},
+"email": {
+"satz": "27, 54294 Trier oder per E-Mail an info@robby-bubble.de zu richten.",
+"aus": "Bedingungen"
+},
+"age": {
+"satz": "Teilnahmeberechtigt sind erziehungsberechtigte Personen des angegebenen Kindes mit Wohnsitz in Deutschland, die bei der Teilnahme mindestens 18 Jahre alt sind.",
+"aus": "Bedingungen"
+},
+"freq_once": {
+"satz": "Spiel und Robby-Bubble-Flaschen (Robby Bubble „Spiel dich schlau“) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig nein Konto nötig nein…",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-01-31",
+"deadline_satz": "Das Gewinnspiel endet am 31.01.2027 (Teilnahmeschluss).",
+"org_name": "Robby Bubble",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Gewinnspiel - Spiel dich schlau | Robby-Bubble",
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"geburtsdatum",
+"strasse",
+"plz",
+"email",
+"telefon"
+],
+"pflicht": 9,
+"checkboxen": [
+{
+"text": "Datenschutzhinweise zur Kenntnis genommen.",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "* = Pflichtfeld: Diese Felder müssen unbedingt ausgefüllt werden.",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.robby-bubble.de/eo/cms",
+"form_id": "competiton",
+"aufwand": "hoch"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/6x3-tickets-palazzo-nuernberg-8609/": {
+"checked": "2027-01-02T06:08Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/6x3-tickets-palazzo-nuernberg-8609/",
+"https://www.nn.de/region/ein-abend-voller-genuss-und-magie-gewinnen-sie-tickets-fur-palazzo-in-nurnberg-1.15408583"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-31",
+"org": "Nürnberger Nachrichten",
+"prize": "6x3 Tickets PALAZZO Nürnberg",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.nn.de/region/ein-abend-voller-genuss-und-magie-gewinnen-sie-tickets-fur-palazzo-in-nurnberg-1.15408583",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Preis 6x3 Tickets PALAZZO Nürnberg, Vorstellung 7. März 2027 (Nürnberger Nachrichten) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig nei…",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-01-31",
+"deadline_satz": null,
+"org_name": "Nürnberger Nachrichten",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Ein Abend voller Genuss und Magie: Gewinnen Sie Tickets für PALAZZO in Nürnberg!",
+"formular": null,
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/2-fanbank-plaetze-1-fc-nuernberg-8610/": {
+"checked": "2027-01-02T06:08Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/2-fanbank-plaetze-1-fc-nuernberg-8610/",
+"https://www.nn.de/region/mittendrin-statt-nur-dabei-gewinnen-sie-platze-auf-der-fanbank-des-1-fc-nurnberg-1.15408585"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-31",
+"org": "Nürnberger Nachrichten",
+"prize": "2 Fanbank-Plätze 1. FC Nürnberg",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.nn.de/region/mittendrin-statt-nur-dabei-gewinnen-sie-platze-auf-der-fanbank-des-1-fc-nurnberg-1.15408585",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "FC Nürnberg, Heimspiele März/April 2027 (Nürnberger Nachrichten) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig nein Konto nötig nein .",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-01-31",
+"deadline_satz": null,
+"org_name": "Nürnberger Nachrichten",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "Mittendrin statt nur dabei: Gewinnen Sie Plätze auf der Fanbank des 1. FC Nürnberg!",
+"formular": null,
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/250-bar-und-5-50-amazon-gutschein-8621/": {
+"checked": "2027-01-02T06:08Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/250-bar-und-5-50-amazon-gutschein-8621/"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-31",
+"org": "12Gewinn",
+"prize": "250 € bar und 5 × 50 € Amazon-Gutschein",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Grün",
+"zitat": "Wir geben sie nicht an Dritte weiter und verkaufen sie nicht."
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": null,
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Preis 12Gewinn Monatsgewinnspiel Januar 2027: 250 € Bargeld und 5 × 50 € Amazon-Gutschein Wert 250 € Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsl…",
+"aus": "Fundstelle"
+},
+"freq_once": {
+"satz": "Preis 12Gewinn Monatsgewinnspiel Januar 2027: 250 € Bargeld und 5 × 50 € Amazon-Gutschein Wert 250 € Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsl…",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-01-31",
+"deadline_satz": null,
+"org_name": "12Gewinn",
+"imprint": false,
+"privacy": false,
+"https": false,
+"form": false,
+"phone_field": false,
+"title_org": null,
+"formular": null,
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/2x2-tickets-bobo-siebenschlaefer-marbach-8589/": {
+"checked": "2027-01-02T06:08Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/2x2-tickets-bobo-siebenschlaefer-marbach-8589/",
+"https://www2.moritz.de/verlosungen/?participateLottery=2356",
+"https://www2.moritz.de/teilnahmebedingungen/"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-02-05",
+"org": "MORITZ Verlags GmbH",
+"prize": "2x2 Tickets Bobo Siebenschläfer Marbach",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www2.moritz.de/verlosungen/?participateLottery=2356",
+"terms_url": "https://www2.moritz.de/teilnahmebedingungen/",
+"ev": {
+"free": {
+"satz": "Preis 2x2 Tickets Bobo Siebenschläfer hat Langeweile, 13.2.2027, Martin Luther Haus, Marbach (MORITZ) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt News…",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Teilnahmeberechtigt sind alle Personen ab 18 Jahren, die ihren Wohnsitz in Deutschland haben.",
+"aus": "Bedingungen"
+},
+"age": {
+"satz": "Teilnahmeberechtigt sind alle Personen ab 18 Jahren, die ihren Wohnsitz in Deutschland haben.",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2027-02-05",
+"deadline_satz": "Teilnahmeschluss 05.02.2027 08:30 Uhr.",
+"org_name": "MORITZ Verlags GmbH",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": true,
+"title_org": "moritz.de | Verlosungen",
+"formular": {
+"felder": [
+"text",
+"anrede",
+"vorname",
+"nachname",
+"strasse",
+"plz",
+"ort",
+"telefon",
+"email",
+"land"
+],
+"pflicht": 10,
+"checkboxen": [
+{
+"text": "Ich akzeptiere die Teilnahmebedingungen und habe die Datenschutzhinweise gelesen.",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www2.moritz.de/wp-admin/admin-post.php",
+"aufwand": "hoch"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/2x2-tickets-bobo-siebenschlaefer-boeblingen-8588/": {
+"checked": "2027-01-02T06:08Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/2x2-tickets-bobo-siebenschlaefer-boeblingen-8588/",
+"https://www2.moritz.de/verlosungen/?participateLottery=2357",
+"https://www2.moritz.de/teilnahmebedingungen/"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-02-18",
+"org": "MORITZ Verlags GmbH",
+"prize": "2x2 Tickets Bobo Siebenschläfer Böblingen",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www2.moritz.de/verlosungen/?participateLottery=2357",
+"terms_url": "https://www2.moritz.de/teilnahmebedingungen/",
+"ev": {
+"free": {
+"satz": "Preis 2x2 Tickets Bobo Siebenschläfer hat Langeweile, 28.2.2027, Filmcentrum Bären, Böblingen (MORITZ) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt New…",
+"aus": "Fundstelle"
+},
+"de": {
+"satz": "Teilnahmeberechtigt sind alle Personen ab 18 Jahren, die ihren Wohnsitz in Deutschland haben.",
+"aus": "Bedingungen"
+},
+"age": {
+"satz": "Teilnahmeberechtigt sind alle Personen ab 18 Jahren, die ihren Wohnsitz in Deutschland haben.",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2027-02-18",
+"deadline_satz": "Teilnahmeschluss 18.02.2027 08:30 Uhr.",
+"org_name": "MORITZ Verlags GmbH",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": true,
+"title_org": "moritz.de | Verlosungen",
+"formular": {
+"felder": [
+"text",
+"anrede",
+"vorname",
+"nachname",
+"strasse",
+"plz",
+"ort",
+"telefon",
+"email",
+"land"
+],
+"pflicht": 10,
+"checkboxen": [
+{
+"text": "Ich akzeptiere die Teilnahmebedingungen und habe die Datenschutzhinweise gelesen.",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www2.moritz.de/wp-admin/admin-post.php",
+"aufwand": "hoch"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/hotelurlaub-burg-schwarzenstein-fressnapf-8594/": {
+"checked": "2027-01-02T06:08Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/hotelurlaub-burg-schwarzenstein-fressnapf-8594/",
+"https://www.fressnapf.de/aktionen-angebote/gewinnspiele/burgschwarzenstein/",
+"https://www.fressnapf.de/aktionen-angebote/gewinnspiele/burgschwarzenstein/teilnahmebedingung/"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-02-28",
+"org": "Fressnapf",
+"prize": "Hotelurlaub Burg Schwarzenstein (Fressnapf)",
+"free": true,
+"de": "ja",
+"weg": "Quiz",
+"kauf": "Ohne Kauf bestätigt",
+"news": "nein",
+"konto": "nein",
+"ampel": "Gelb",
+"zitat": "Der Teilnehmer bestätigt, dass er damit einverstanden ist, dass die Daten an den zuvor genannten Dienstleister weitergegeben werden"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.fressnapf.de/aktionen-angebote/gewinnspiele/burgschwarzenstein/",
+"terms_url": "https://www.fressnapf.de/aktionen-angebote/gewinnspiele/burgschwarzenstein/teilnahmebedingung/",
+"ev": {
+"login": {
+"satz": "Um den Friends Preis zu erhalten, sind eine Friends Mitgliedschaft und ein Kundenkonto erforderlich.",
+"aus": "Bedingungen"
+},
+"social_alt": {
+"satz": "Der Widerruf und der Widerspruch sind zu richten an: Fressnapf Tiernahrungs GmbH, Stichwort: „Urlaubsgewinnspiel Burg Schwarzenstein“ , Westpreußenstraße 32-38, 47809 Krefeld oder per Email an: privacy@fressnapf.com .",
+"aus": "Bedingungen"
+},
+"free": {
+"satz": "Versandkostenfrei: Click & Collect . -12% auf die erste Bestellung .",
+"aus": "Bedingungen"
+},
+"de": {
+"satz": "Teilnahmeberechtigt ist jede natürliche Person im Alter von mindestens 18 Jahren, die ihren Wohnsitz in Deutschland oder Luxemburg hat.",
+"aus": "Bedingungen"
+},
+"captcha": {
+"satz": "Diese Seite wird geschützt durch reCAPTCHA Enterprise.",
+"aus": "Bedingungen"
+},
+"age": {
+"satz": "Teilnahmeberechtigt ist jede natürliche Person im Alter von mindestens 18 Jahren, die ihren Wohnsitz in Deutschland oder Luxemburg hat.",
+"aus": "Bedingungen"
+},
+"freq_once": {
+"satz": "Jeder Teilnehmer kommt nur einmal pro Verlosung in die Auswertung;",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2027-02-28",
+"deadline_satz": "Das Gewinnspiel läuft vom 01.01. bis einschließlich 28.02.2027.",
+"org_name": "Fressnapf",
+"imprint": false,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Jetzt mitmachen! | FRESSNAPF",
+"formular": {
+"felder": [
+"nachricht",
+"vorname",
+"nachname",
+"email",
+"geburtsdatum",
+"plz",
+"ort",
+"strasse",
+"text"
+],
+"pflicht": 7,
+"checkboxen": [
+{
+"text": "Ich habe die Teilnahmebedingungen und die Datenschutzhinweise gelesen und akzeptiert.*",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ich bin damit einverstanden, dass Fressnapf und seine Partner meine personenbezogenen Daten und Informationen nutzen, um mir einen individua",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "hoch"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/12-ueberraschungspakete-familotel-8620/": {
+"checked": "2027-01-02T06:08Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/12-ueberraschungspakete-familotel-8620/",
+"https://www.familotel.com/de/gewinnspiel-teilnahmebedingungen/familienkalender-2027-gewinnspiel/"
+],
+"errors": [
+"Bedingungen: HTTP 404"
+],
+"gz": 1,
+"struct": {
+"deadline": "2027-12-31",
+"org": "Familotel AG",
+"prize": "12 Überraschungspakete (Familotel)",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "unklar",
+"konto": "nein",
+"ampel": "Gelb",
+"zitat": "sie an mit der Veranstaltung des Gewinnspiels befassten Unternehmen für den Versand des gestellten Gewinns weiterzugeben"
+},
+"link_hinweis": "nur_bedingungen",
+"value_page": null,
+"org_url": "https://www.familotel.com/de/gewinnspiel-teilnahmebedingungen/familienkalender-2027-gewinnspiel/",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Preis 12x Überraschungspaket (Familotel Familienkalender-2027-Gewinnspiel) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig unklar Konto n…",
+"aus": "Fundstelle"
+},
+"post": {
+"satz": "4.3 Nach Bestätigung des Gewinns wird dem Gewinner der Gewinn per Post zugeschickt.",
+"aus": "Aktionsseite"
+},
+"age": {
+"satz": "Ja, ich akzeptiere hiermit die Teilnahmebedingungen und bestätige, dass ich mindestens 18 Jahre alt bin.",
+"aus": "Aktionsseite"
+}
+},
+"deadline": "2027-12-31",
+"deadline_satz": "Das Gewinnspiel endet automatisch am 31.12.2027 um 23:59 Uhr.",
+"org_name": "Familotel AG",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Familienkalender 2027 Gewinnspiel",
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.familotel.com/de/newsletter/",
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/kinotickets-die-venus-von-paris-8603/": {
+"checked": "2027-01-02T06:09Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/kinotickets-die-venus-von-paris-8603/",
+"https://www.grazia-magazin.de/gewinne/die-venus-von-paris-5-x-2-kinogutscheine-und-6-x-und-den-raumduft-von-i-want-you-naked-zu-gewinnen-62521.html"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"org": "Grazia",
+"prize": "Kinotickets Die Venus von Paris",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Ohne Kauf bestätigt",
+"news": "unklar",
+"konto": "nein",
+"ampel": "Offen"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.grazia-magazin.de/gewinne/die-venus-von-paris-5-x-2-kinogutscheine-und-6-x-und-den-raumduft-von-i-want-you-naked-zu-gewinnen-62521.html",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Preis 5x2 Kinotickets „Die Venus von Paris“ und 6x Raumduft Good Karma von I Want You Naked (GRAZIA) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsl…",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-12-31",
+"deadline_satz": null,
+"org_name": "Grazia",
+"imprint": false,
+"privacy": false,
+"https": true,
+"form": false,
+"phone_field": false,
+"title_org": "DIE VENUS VON PARIS 5 x 2 Kinogutscheine und 6 x und den Raumduft von I WANT YOU NAKED zu gewinnen!",
+"formular": null,
+"bf": 9
+},
+"https://www.gewinnspielwelt.de/gewinnspiel/reise-nach-sansibar-gewinnen-5-sterne-luxusurlaub-inklusive-flug/": {
+"checked": "2027-01-02T06:09Z",
+"read": [
+"https://www.gewinnspielwelt.de/gewinnspiel/reise-nach-sansibar-gewinnen-5-sterne-luxusurlaub-inklusive-flug/",
+"https://www.condorholidays.com/de/gewinnspiel-sansibar",
+"https://www.condorholidays.com/de/teilnahmebedingungen"
+],
+"errors": [],
+"gz": 1,
+"struct": {},
+"link_hinweis": null,
+"value_page": 100,
+"org_url": "https://www.condorholidays.com/de/gewinnspiel-sansibar",
+"terms_url": "https://www.condorholidays.com/de/teilnahmebedingungen",
+"ev": {
+"de": {
+"satz": "Teilnahmeberechtigt sind Personen ab 18 Jahren mit Wohnsitz in Deutschland.",
+"aus": "Bedingungen"
+},
+"email": {
+"satz": "Im nächsten Schritt erhalten Sie von uns eine Bestätigungs-E-Mail mit dem Betreff „Bitte bestätigen Sie Ihre Anmeldung\", die Sie noch bestätigen müssen, um Ihre Anmeldung für das Gewinnspiel abzuschließen.",
+"aus": "Bedingungen"
+},
+"age": {
+"satz": "Teilnahmeberechtigt sind Personen ab 18 Jahren mit Wohnsitz in Deutschland.",
+"aus": "Bedingungen"
+},
+"freq_once": {
+"satz": "Pro Person ist nur eine Teilnahme zulässig.",
+"aus": "Bedingungen"
+}
+},
+"deadline": "2027-01-10",
+"deadline_satz": "Die Anmeldung zur Verlosung findet vom 25.12.2026 bis 10.01.2027 (23:59 Uhr MESZ) über die Newsletter-Anmeldung statt.",
+"org_name": null,
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Traumreise nach Sansibar gewinnen 🎁 | Condor Holidays | Flug & Hotel im Paket buchen | Condor Holidays",
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Jetzt mitmachen",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "gering"
+},
+"bf": 9
+},
+"https://gewinnspielchecker.de/gewinnspiel/2x-notizbuch-mein-filmplaner-4420/": {
+"checked": "2027-01-02T06:09Z",
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/2x-notizbuch-mein-filmplaner-4420/",
+"https://www.hitchecker.de/tv-film/neuigkeiten/chamaeleon-neuer-tv-film-im-ersten.html"
+],
+"errors": [],
+"gz": 1,
+"struct": {
+"deadline": "2027-01-02",
+"org": "hitchecker",
+"prize": "2x Notizbuch „Mein Filmplaner“",
+"free": true,
+"de": "ja",
+"weg": "Formular",
+"kauf": "Kein Kauf erwähnt",
+"news": "nein",
+"ampel": "Gelb",
+"zitat": "hitchecker.de sammelt die abgefragten Daten der Gewinnspielteilnehmer und speichert sie über die Dauer des Gewinnspiels auf einem Server. hitchecker.de ist berechtigt, die Daten des Gewinners an Kooperationspartner / Pr…"
+},
+"link_hinweis": null,
+"value_page": null,
+"org_url": "https://www.hitchecker.de/tv-film/neuigkeiten/chamaeleon-neuer-tv-film-im-ersten.html",
+"terms_url": null,
+"ev": {
+"free": {
+"satz": "Preis 2x Notizbuch „Mein Filmplaner“ (Chamäleon) Wert Geschätzter Wert: 10 € Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Kein Kauf erwähnt Newsletter nötig nein .",
+"aus": "Fundstelle"
+}
+},
+"deadline": "2027-01-02",
+"deadline_satz": "Teilnahmeschluss: 02.01.2027.",
+"org_name": "hitchecker",
+"imprint": true,
+"privacy": true,
+"https": true,
+"form": true,
+"phone_field": false,
+"title_org": "Coming-of-Age-Krimi „Chamäleon“: Zwei Teenager suchen im Ersten nach der Wahrheit",
+"formular": {
+"felder": [
+"email",
+"text",
+"name"
+],
+"pflicht": 3,
+"checkboxen": [
+{
+"text": "Abschicken",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cf13",
+"aufwand": "gering"
+},
 "bf": 9
 }
 }

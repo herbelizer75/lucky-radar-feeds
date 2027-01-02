@@ -1,13 +1,1628 @@
 {
 "schema": 1,
-"updated": "2027-01-01T23:35:05Z",
-"count": 2789,
+"updated": "2027-01-02T06:06:30Z",
+"count": 2799,
 "urteile": {
-"unklar": 242,
-"ok": 948,
-"raus": 1599
+"ok": 950,
+"raus": 1607,
+"unklar": 242
 },
 "cards": [
+{
+"link": "https://www.gewinnspielwelt.de/gewinnspiel/reise-nach-sansibar-gewinnen-5-sterne-luxusurlaub-inklusive-flug/",
+"source": "gewinnspielwelt.de",
+"first_seen": "2027-01-02T06:06:30Z",
+"title": "Reise nach Sansibar gewinnen – 5-Sterne-Luxusurlaub inklusive Flug",
+"summary": "Du möchtest eine Reise nach Sansibar gewinnen? Beim aktuellen Gewinnspiel von Condor Holidays hast du die Chance auf einen luxuriösen Urlaub für zwei Personen im 5-Sterne-Hotel Iberostar Selection Zanzíbar. Neben fünf Ü…",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [
+"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
+],
+"warn": [],
+"schwach": true,
+"org": null,
+"org_url": "https://www.condorholidays.com/de/gewinnspiel-sansibar",
+"terms_url": "https://www.condorholidays.com/de/teilnahmebedingungen",
+"domain": "condorholidays.com",
+"page_title": "Traumreise nach Sansibar gewinnen 🎁 | Condor Holidays | Flug & Hotel im Paket buchen | Condor Holidays",
+"prize": "Reise nach Sansibar gewinnen – 5-Sterne-Luxusurlaub inklusive Flug",
+"cat": "Reisen, Urlaub & Hotel",
+"value": 100,
+"count": null,
+"about": "Du möchtest eine Reise nach Sansibar gewinnen? Beim aktuellen Gewinnspiel von Condor Holidays hast du die Chance auf einen luxuriösen Urlaub für zwei Personen im 5-Sterne-Hotel Iberostar Selection Zanzíbar. Neben fünf Ü…",
+"ort": null,
+"deadline": "2027-01-10",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "unbekannt",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": null,
+"mehrfach": null,
+"freq": "einmalig",
+"freq_satz": "Pro Person ist nur eine Teilnahme zulässig.",
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 1,
+"checkboxen": [
+{
+"text": "Jetzt mitmachen",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"email (Bedingungen): Im nächsten Schritt erhalten Sie von uns eine Bestätigungs-E-Mail mit dem Betreff „Bitte bestätigen Sie Ihre Anmeldung\", die Sie noch bestätigen müssen, um Ihre Anmeldung für das Gewinnspiel abzuschließen.",
+"Frist: Die Anmeldung zur Verlosung findet vom 25.12.2026 bis 10.01.2027 (23:59 Uhr MESZ) über die Newsletter-Anmeldung statt."
+],
+"read": [
+"https://www.gewinnspielwelt.de/gewinnspiel/reise-nach-sansibar-gewinnen-5-sterne-luxusurlaub-inklusive-flug/",
+"https://www.condorholidays.com/de/gewinnspiel-sansibar",
+"https://www.condorholidays.com/de/teilnahmebedingungen"
+],
+"errors": [],
+"checked": "2027-01-02T06:09Z",
+"org_memory": {
+"gesehen": 3,
+"ok": 0,
+"raus": 1
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/5-barrier-repair-sets-niche-beauty-lab-8585/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2027-01-02T06:06:30Z",
+"title": "5x „Barrier Repair Set“ von Niche Beauty Lab (InStyle)",
+"summary": "5x „Barrier Repair Set“ von Niche Beauty Lab (InStyle). Von InStyle, Teilnahme bis 04.01.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": "Kosmetik, Parfum & Pflege",
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "InStyle",
+"org_url": "https://www.instyle.de/beauty/gewinne-barrier-repair-set-von-niche-beauty-lab",
+"terms_url": null,
+"domain": "instyle.de",
+"page_title": "Gewinne ein „Barrier Repair Set“ von Niche Beauty Lab",
+"prize": "5 Barrier Repair Sets Niche Beauty Lab",
+"cat": "Kosmetik & Pflege",
+"value": null,
+"count": 5,
+"about": null,
+"ort": null,
+"deadline": "2027-01-04",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "nein",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmezeitraum: 08.12.2026 bis 04.01.2027."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/5-barrier-repair-sets-niche-beauty-lab-8585/",
+"https://www.instyle.de/beauty/gewinne-barrier-repair-set-von-niche-beauty-lab"
+],
+"errors": [],
+"checked": "2027-01-02T06:08Z",
+"org_memory": {
+"gesehen": 1,
+"ok": 1,
+"raus": 0
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/5x2-tickets-filmwochenende-wuerzburg-8587/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2027-01-02T06:06:30Z",
+"title": "5x2 Tickets für einen Film beim Internationalen Filmwochenende Würzburg (Main-Post)",
+"summary": "5x2 Tickets für einen Film beim Internationalen Filmwochenende Würzburg (Main-Post). Von Main-Post, Teilnahme bis 05.01.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "raus",
+"why": [
+"Aufwand zu groß"
+],
+"warn": [
+"Newsletter/Werbeeinwilligung evtl. Pflicht"
+],
+"schwach": false,
+"org": "Main-Post",
+"org_url": "https://aktion.mainpost.de/aktion/filmwochenende",
+"terms_url": "https://aktion.mainpost.de/aktion/filmwochenende/teilnahmebedingungen/?uid=",
+"domain": "mainpost.de",
+"page_title": "Filmwochenende Gewinnspiel",
+"prize": "5x2 Tickets Filmwochenende Würzburg",
+"cat": "Kultur & Events",
+"value": null,
+"count": 5,
+"about": null,
+"ort": null,
+"deadline": "2027-01-05",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "ja",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "einmalig",
+"freq_satz": "Preis 5x2 Tickets für einen Film beim Internationalen Filmwochenende Würzburg (Main-Post) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig…",
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"email (Aktionsseite): Die Einwilligung kann jederzeit, z.B. per E-Mail an datenschutz@mainpost.de oder per Nachricht an die im Impressum angegebenen Kontaktmöglichkeiten, widerrufen werden.",
+"Frist: 2.1 Das Gewinnspiel findet in dem Zeitraum von 20.12.26 bis 05.01.2027 statt."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/5x2-tickets-filmwochenende-wuerzburg-8587/",
+"https://aktion.mainpost.de/aktion/filmwochenende",
+"https://aktion.mainpost.de/aktion/filmwochenende/teilnahmebedingungen/?uid="
+],
+"errors": [],
+"checked": "2027-01-02T06:08Z",
+"org_memory": {
+"gesehen": 1,
+"ok": 0,
+"raus": 1
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/3x2-tickets-gala-nacht-fussball-muenchen-8613/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2027-01-02T06:06:30Z",
+"title": "3x2 Tickets Gala-Nacht des deutschen Fußballs, München 30.01.2027 (t-online)",
+"summary": "3x2 Tickets Gala-Nacht des deutschen Fußballs, München 30.01.2027 (t-online). Von t-online, Teilnahme bis 07.01.. Kein Kauf nötig.",
+"also": [],
+"flags": [
+"thema_konflikt"
+],
+"topic_drop": null,
+"verdict": "raus",
+"why": [
+"Aufwand zu groß"
+],
+"warn": [],
+"schwach": false,
+"org": "t-online",
+"org_url": "https://www.t-online.de/sport/fussball/bundesliga/id_101544150/gala-nacht-des-deutschen-fussballs-waehlen-sie-die-besten-des-jahres-2026.html",
+"terms_url": "https://www.t-online.de/id_100084716/teilnahmebedingungen-fuer-gewinnspiele.html",
+"domain": "t-online.de",
+"page_title": "Gala-Nacht des deutschen Fußballs: Wählen Sie die Besten des Jahres 2026",
+"prize": "3x2 Tickets Gala-Nacht Fußball München",
+"cat": "Kultur & Events",
+"value": null,
+"count": 3,
+"about": null,
+"ort": null,
+"deadline": "2027-01-07",
+"method": "email",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "nein",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": "lesermeinung@stroeer-publishing.de",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"social_alt (Bedingungen): Zur Teilnahme an Gewinnspielen ist es erforderlich, dass die persönlichen Daten des Teilnehmers in das entsprechende elektronische Formular eingegeben werden oder per E-Mail eintreffen.",
+"phone_call (Aktionsseite): Gala-Nacht des deutschen Fußballs: Wählen Sie die Besten des Jahres 2026 Zum Inhalt springen .",
+"email (Aktionsseite): So nehmen Sie teil: Schreiben Sie eine E-Mail an lesermeinung@stroeer-publishing.de mit Ihrem vollständigen Namen und Ihrer Adresse.",
+"Frist: Einsendeschluss ist der 7.1.2027 um 23.59 Uhr."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/3x2-tickets-gala-nacht-fussball-muenchen-8613/",
+"https://www.t-online.de/sport/fussball/bundesliga/id_101544150/gala-nacht-des-deutschen-fussballs-waehlen-sie-die-besten-des-jahres-2026.html",
+"https://www.t-online.de/id_100084716/teilnahmebedingungen-fuer-gewinnspiele.html"
+],
+"errors": [],
+"checked": "2027-01-02T06:08Z",
+"org_memory": {
+"gesehen": 9,
+"ok": 4,
+"raus": 3
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/verbatim-gan-charger-65w-8596/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2027-01-02T06:06:30Z",
+"title": "1x Verbatim Mini GaN Charger 65W mit Display inkl. USB-C-Kabel (ca. 35 €) (Die Test Familie)",
+"summary": "1x Verbatim Mini GaN Charger 65W mit Display inkl. USB-C-Kabel (ca. 35 €) (Die Test Familie). Von Die Test Familie, Teilnahme bis 08.01.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "Die Test Familie",
+"org_url": "https://dietestfamilie.de/gewinnspiel-verbatim-mini-gan-charger-65w-mit-display/",
+"terms_url": null,
+"domain": "dietestfamilie.de",
+"page_title": "Gewinnspiel: Verbatim Mini GaN Charger 65W mit Display – familös-DieTestfamilie",
+"prize": "Verbatim GaN Charger 65W",
+"cat": "Familienerlebnisse",
+"value": 35,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-01-08",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "nein",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/verbatim-gan-charger-65w-8596/",
+"https://dietestfamilie.de/gewinnspiel-verbatim-mini-gan-charger-65w-mit-display/"
+],
+"errors": [],
+"checked": "2027-01-02T06:08Z",
+"org_memory": {
+"gesehen": 1,
+"ok": 1,
+"raus": 0
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/krimi-winterasche-8583/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2027-01-02T06:06:30Z",
+"title": "1 Krimi „Winterasche“ von Lena Sundström und Jens Mikkelsen (Geniesserinnen.de)",
+"summary": "1 Krimi „Winterasche“ von Lena Sundström und Jens Mikkelsen (Geniesserinnen.de). Von geniesserinnen.de, Teilnahme bis 12.01.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": "Romane, Krimis & Sachbücher",
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "geniesserinnen.de",
+"org_url": "https://www.geniesserinnen.de/winterasche/",
+"terms_url": null,
+"domain": "geniesserinnen.de",
+"page_title": "Winterasche - geniesserinnen.de",
+"prize": "Krimi „Winterasche“",
+"cat": "Sonstiges",
+"value": null,
+"count": null,
+"about": "1 Krimi „Winterasche“ von Lena Sundström und Jens Mikkelsen (Geniesserinnen.de). Von geniesserinnen.de, Teilnahme bis 12.01.. Kein Kauf nötig.",
+"ort": null,
+"deadline": "2027-01-12",
+"method": "email",
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "nein",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Die Ver­losung endet am 12.01.2027, die Aus­lo­sung der Gewin­ner­in erfol­gt am Fol­ge­tag."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/krimi-winterasche-8583/",
+"https://www.geniesserinnen.de/winterasche/"
+],
+"errors": [],
+"checked": "2027-01-02T06:08Z",
+"org_memory": {
+"gesehen": 4,
+"ok": 2,
+"raus": 2
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/sonos-ace-klipsch-detroit-modernhifi-8612/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2027-01-02T06:06:30Z",
+"title": "Kopfhörer Sonos Ace und Lautsprecher Klipsch Detroit (Testgeräte, Modernhifi)",
+"summary": "Kopfhörer Sonos Ace und Lautsprecher Klipsch Detroit (Testgeräte, Modernhifi). Von Modernhifi, Teilnahme bis 17.01.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "Modernhifi",
+"org_url": "https://modernhifi.de/gewinnspiel-neujahr-2027/",
+"terms_url": "https://modernhifi.de/gewinnspiel-neujahr-2027/",
+"domain": "modernhifi.de",
+"page_title": "Gewinnspiel: Sonos Ace und Klipsch Detroit gewinnen | Modernhifi",
+"prize": "Sonos Ace + Klipsch Detroit, Modernhifi",
+"cat": "Technik & Elektronik",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2027-01-17",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "nein",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": "Gelb",
+"mehrfach": null,
+"freq": "einmalig",
+"freq_satz": "Preis Kopfhörer Sonos Ace und Lautsprecher Klipsch Detroit (Testgeräte, Modernhifi) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Quiz Kauf Ohne Kauf bestätigt Newsletter nötig nein Kont…",
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"email",
+"antwort",
+"text"
+],
+"pflicht": 3,
+"checkboxen": [
+{
+"text": "Ich bin mindestens 18 Jahre alt und habe die Teilnahmebedingungen und den Datenschutzhinweis gelesen.",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": "Welches Gerät sollen wir als Nächstes testen? (freiwillig)",
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://modernhifi.de/gewinnspiel-neujahr-2027/#wpcf7-f45391-o1",
+"aufwand": "mittel"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Verzeichnis: Die Lieferadresse geben wir nur an den Versanddienstleister weiter.",
+"Frist: Das Gewinnspiel läuft bis 17. Januar."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/sonos-ace-klipsch-detroit-modernhifi-8612/",
+"https://modernhifi.de/gewinnspiel-neujahr-2027/"
+],
+"errors": [],
+"checked": "2027-01-02T06:08Z",
+"org_memory": {
+"gesehen": 1,
+"ok": 1,
+"raus": 0
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/leserwahl-hauptpreis-rennsimulator-8619/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2027-01-02T06:06:30Z",
+"title": "MOTORSPORT aktuell Leserwahl: TrackTime SERIES ONE Rennsimulator",
+"summary": "MOTORSPORT aktuell Leserwahl: TrackTime SERIES ONE Rennsimulator. Von Motor Presse Stuttgart, Teilnahme bis 25.01.. Kauf nicht erwähnt.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "Motor Presse Stuttgart",
+"org_url": "https://www.motorradonline.de/szene-motorsport/leserwahl-motorsport-aktuell-racer-des-jahres-2026/",
+"terms_url": null,
+"domain": "motorradonline.de",
+"page_title": "Leserwahl MOTORSPORT aktuell: Racer des Jahres 2026",
+"prize": "Leserwahl, Hauptpreis Rennsimulator",
+"cat": "Sonstiges",
+"value": 20000,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2027-01-25",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Jetzt mitmachen: Hier geht es zur Abstimmung der MOTORSPORT aktuell-Leserwahl (Teilnahmeschluss: 25. Januar 2027)."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/leserwahl-hauptpreis-rennsimulator-8619/",
+"https://www.motorradonline.de/szene-motorsport/leserwahl-motorsport-aktuell-racer-des-jahres-2026/"
+],
+"errors": [],
+"checked": "2027-01-02T06:08Z",
+"org_memory": {
+"gesehen": 4,
+"ok": 2,
+"raus": 1
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/traumkueche-10-000-euro-radio-dresden-8611/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2027-01-02T06:06:30Z",
+"title": "3x Traumküche AEG im Wert von 10.000 Euro + Tagespreise (Radio Dresden, ratiomat)",
+"summary": "3x Traumküche AEG im Wert von 10.000 Euro + Tagespreise (Radio Dresden, ratiomat). Von Radio Dresden, Teilnahme bis 29.01.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "Radio Dresden",
+"org_url": "https://www.radiodresden.de/beitrag/neues-jahr-neue-kueche-895744/",
+"terms_url": "https://www.radiodresden.de/allgemeine-teilnahmebedingungen/",
+"domain": "radiodresden.de",
+"page_title": "Traumküchen im Wert von 10.000 € gewinnen - Radio Dresden",
+"prize": "Traumküche 10.000 Euro, Radio Dresden",
+"cat": "Reisen, Urlaub & Hotel",
+"value": 10000,
+"count": 3,
+"about": null,
+"ort": null,
+"deadline": "2027-01-29",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "nein",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "einmalig",
+"freq_satz": "Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig nein Konto nötig nein Mehrfach teilnehmen nein, nur einmal .",
+"formular": {
+"felder": [
+"antwort",
+"vorname",
+"name",
+"plz",
+"ort",
+"telefon",
+"email",
+"text"
+],
+"pflicht": 0,
+"checkboxen": [
+{
+"text": "Ich bin mit den Teilnahmebedingungen einverstanden und habe die Informationen zum Datenschutz gelesen. Insbesondere meine Betroffenenrechte ",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ich bin damit einverstanden, dass ich bequem per E-Mail über orts- und interessenspezifische Aktionen, Gewinnspiele und Veranstaltungen von ",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ich erlaube freiwillig die Weitergabe meines Namens und meiner Postanschrift an ratiomat Einbauküchen GmbH für Postwerbung zu Einbauküchen. ",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": "Warum benötigen Sie eine neue Küche? *",
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.radiodresden.de/beitrag/neues-jahr-neue-kueche-895744/#form_802",
+"aufwand": "mittel"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"email (Aktionsseite): Die Zustimmung kann jederzeit per Mail an datenschutz@radiodresden.de widerrufen werden."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/traumkueche-10-000-euro-radio-dresden-8611/",
+"https://www.radiodresden.de/beitrag/neues-jahr-neue-kueche-895744/",
+"https://www.radiodresden.de/allgemeine-teilnahmebedingungen/"
+],
+"errors": [],
+"checked": "2027-01-02T06:08Z",
+"org_memory": {
+"gesehen": 1,
+"ok": 1,
+"raus": 0
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/blu-ray-robin-hood-1938-8584/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2027-01-02T06:06:30Z",
+"title": "1 Blu-ray „Robin Hood – König der Vagabunden“ (Special Edition mit Bonus-Disc) (MUCKE UND MEHR)",
+"summary": "1 Blu-ray „Robin Hood – König der Vagabunden“ (Special Edition mit Bonus-Disc) (MUCKE UND MEHR). Von Mucke und mehr, Teilnahme bis 29.01.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": "DVD, Blu-ray & Serien",
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "Mucke und mehr",
+"org_url": "https://www.mucke-und-mehr.de/film/film-stories/robin-hood-koenig-der-vagabunden-2026/",
+"terms_url": "https://www.mucke-und-mehr.de/verlosungen-teilnahmebedingungen/",
+"domain": "mucke-und-mehr.de",
+"page_title": "\"Robin Hood - König der Vagabunden\" – der Klassiker aus dem Jahr 1938 jetzt in HD auf Blu-ray mit Bonus-Disc (mit Gewinn",
+"prize": "Blu-ray Robin Hood (1938)",
+"cat": "Bücher & Medien",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2027-01-29",
+"method": "webformular",
+"minAge": 14,
+"de": "ja",
+"kauf": "nein",
+"news": "nein",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"strasse",
+"plz",
+"ort",
+"email"
+],
+"pflicht": 7,
+"checkboxen": [
+{
+"text": "Hiermit bestätige ich, dass ich die Teilnahmebedingungen für Gewinnspiele auf MUCKE UND MEHR gelesen habe und diesen zustimme. Mit der Nutzu",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.mucke-und-mehr.de/film/film-stories/robin-hood-koenig-der-vagabunden-2026/#wpcf7-f4899-p46577-o1",
+"aufwand": "hoch"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"post (Bedingungen): Der Gewinn wird dem Gewinner per Post zugeschickt, es sei denn, eine Mitteilung per E-Mail (z.B. bei Gästelisten für Konzerte oder bei Zusendung digitaler Freikarten) reicht aus, dann wird der Gewinner elektronisch bena…"
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/blu-ray-robin-hood-1938-8584/",
+"https://www.mucke-und-mehr.de/film/film-stories/robin-hood-koenig-der-vagabunden-2026/",
+"https://www.mucke-und-mehr.de/verlosungen-teilnahmebedingungen/"
+],
+"errors": [],
+"checked": "2027-01-02T06:08Z",
+"org_memory": {
+"gesehen": 13,
+"ok": 7,
+"raus": 1
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/2-dvds-resident-evil-2026-8599/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2027-01-02T06:06:30Z",
+"title": "2x DVD Resident Evil (2026) (CityGuide Rhein-Neckar)",
+"summary": "2x DVD Resident Evil (2026) (CityGuide Rhein-Neckar). Von CityGuide Rhein-Neckar, Teilnahme bis 30.01.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": "DVD, Blu-ray & Serien",
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "CityGuide Rhein-Neckar",
+"org_url": "https://cityguide-rhein-neckar.de/resident-evil-2026-2/",
+"terms_url": null,
+"domain": "cityguide-rhein-neckar.de",
+"page_title": "Wir verlosen: 2 x DVD Resident Evil (2026) | CityGuide",
+"prize": "2 DVDs Resident Evil (2026)",
+"cat": "Bücher & Medien",
+"value": null,
+"count": 2,
+"about": null,
+"ort": null,
+"deadline": "2027-01-30",
+"method": "email",
+"minAge": 16,
+"de": "ja",
+"kauf": "nein",
+"news": "nein",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"name",
+"ort",
+"geburtsdatum",
+"text"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cg-news-test-form",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss ist der 30.01.2027."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/2-dvds-resident-evil-2026-8599/",
+"https://cityguide-rhein-neckar.de/resident-evil-2026-2/"
+],
+"errors": [],
+"checked": "2027-01-02T06:08Z",
+"org_memory": {
+"gesehen": 10,
+"ok": 1,
+"raus": 9
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/10x-playstation-5-robby-bubble-8601/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2027-01-02T06:06:30Z",
+"title": "10x PlayStation 5 inkl. Spiel und Robby-Bubble-Flaschen (Robby Bubble „Spiel dich schlau“)",
+"summary": "10x PlayStation 5 inkl. Spiel und Robby-Bubble-Flaschen (Robby Bubble „Spiel dich schlau“). Von Robby Bubble, Teilnahme bis 31.01.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "Robby Bubble",
+"org_url": "https://www.robby-bubble.de/cgi-bin/cms?_aktion=detail&_bereich=artikel&_sprache=de&_template_variant=&idartikel=193353",
+"terms_url": "https://www.robby-bubble.de/eo/cms?_bereich=artikel&_aktion=detail&idartikel=184271",
+"domain": "robby-bubble.de",
+"page_title": "Gewinnspiel - Spiel dich schlau | Robby-Bubble",
+"prize": "10x PlayStation 5 (Robby Bubble)",
+"cat": "Technik & Elektronik",
+"value": null,
+"count": 10,
+"about": null,
+"ort": null,
+"deadline": "2027-01-31",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "nein",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": "Gelb",
+"mehrfach": null,
+"freq": "einmalig",
+"freq_satz": "Spiel und Robby-Bubble-Flaschen (Robby Bubble „Spiel dich schlau“) Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsletter nötig nein Konto nötig nein…",
+"formular": {
+"felder": [
+"vorname",
+"nachname",
+"geburtsdatum",
+"strasse",
+"plz",
+"email",
+"telefon"
+],
+"pflicht": 9,
+"checkboxen": [
+{
+"text": "Datenschutzhinweise zur Kenntnis genommen.",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "* = Pflichtfeld: Diese Felder müssen unbedingt ausgefüllt werden.",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.robby-bubble.de/eo/cms",
+"form_id": "competiton",
+"aufwand": "hoch"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Verzeichnis: zur Abwicklung des Gewinnspiels (durch den Veranstalter und allen mit der Durchführung beauftragten Unternehmen)",
+"social_alt (Bedingungen): 27, 54294 Trier oder per E-Mail an info@robby-bubble.de zu richten.",
+"email (Bedingungen): 27, 54294 Trier oder per E-Mail an info@robby-bubble.de zu richten.",
+"Frist: Das Gewinnspiel endet am 31.01.2027 (Teilnahmeschluss)."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/10x-playstation-5-robby-bubble-8601/",
+"https://www.robby-bubble.de/cgi-bin/cms?_aktion=detail&_bereich=artikel&_sprache=de&_template_variant=&idartikel=193353",
+"https://www.robby-bubble.de/eo/cms?_bereich=artikel&_aktion=detail&idartikel=184271"
+],
+"errors": [],
+"checked": "2027-01-02T06:08Z",
+"org_memory": {
+"gesehen": 2,
+"ok": 1,
+"raus": 1
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/6x3-tickets-palazzo-nuernberg-8609/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2027-01-02T06:06:30Z",
+"title": "6x3 Tickets PALAZZO Nürnberg, Vorstellung 7. März 2027 (Nürnberger Nachrichten)",
+"summary": "6x3 Tickets PALAZZO Nürnberg, Vorstellung 7. März 2027 (Nürnberger Nachrichten). Von Nürnberger Nachrichten, Teilnahme bis 31.01.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "Nürnberger Nachrichten",
+"org_url": "https://www.nn.de/region/ein-abend-voller-genuss-und-magie-gewinnen-sie-tickets-fur-palazzo-in-nurnberg-1.15408583",
+"terms_url": null,
+"domain": "nn.de",
+"page_title": "Ein Abend voller Genuss und Magie: Gewinnen Sie Tickets für PALAZZO in Nürnberg!",
+"prize": "6x3 Tickets PALAZZO Nürnberg",
+"cat": "Kultur & Events",
+"value": null,
+"count": 6,
+"about": null,
+"ort": null,
+"deadline": "2027-01-31",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "nein",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/6x3-tickets-palazzo-nuernberg-8609/",
+"https://www.nn.de/region/ein-abend-voller-genuss-und-magie-gewinnen-sie-tickets-fur-palazzo-in-nurnberg-1.15408583"
+],
+"errors": [],
+"checked": "2027-01-02T06:08Z",
+"org_memory": {
+"gesehen": 3,
+"ok": 2,
+"raus": 1
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/2-fanbank-plaetze-1-fc-nuernberg-8610/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2027-01-02T06:06:30Z",
+"title": "1x2 Fanbank-Plätze 1. FC Nürnberg, Heimspiele März/April 2027 (Nürnberger Nachrichten)",
+"summary": "1x2 Fanbank-Plätze 1. FC Nürnberg, Heimspiele März/April 2027 (Nürnberger Nachrichten). Von Nürnberger Nachrichten, Teilnahme bis 31.01.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "Nürnberger Nachrichten",
+"org_url": "https://www.nn.de/region/mittendrin-statt-nur-dabei-gewinnen-sie-platze-auf-der-fanbank-des-1-fc-nurnberg-1.15408585",
+"terms_url": null,
+"domain": "nn.de",
+"page_title": "Mittendrin statt nur dabei: Gewinnen Sie Plätze auf der Fanbank des 1. FC Nürnberg!",
+"prize": "2 Fanbank-Plätze 1. FC Nürnberg",
+"cat": "Outdoor & Wandern",
+"value": null,
+"count": 1,
+"about": null,
+"ort": null,
+"deadline": "2027-01-31",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "nein",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/2-fanbank-plaetze-1-fc-nuernberg-8610/",
+"https://www.nn.de/region/mittendrin-statt-nur-dabei-gewinnen-sie-platze-auf-der-fanbank-des-1-fc-nurnberg-1.15408585"
+],
+"errors": [],
+"checked": "2027-01-02T06:08Z",
+"org_memory": {
+"gesehen": 3,
+"ok": 2,
+"raus": 1
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/250-bar-und-5-50-amazon-gutschein-8621/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2027-01-02T06:06:30Z",
+"title": "12Gewinn Monatsgewinnspiel Januar 2027: 250 € Bargeld und 5 × 50 € Amazon-Gutschein",
+"summary": "12Gewinn Monatsgewinnspiel Januar 2027: 250 € Bargeld und 5 × 50 € Amazon-Gutschein. Von 12Gewinn, Teilnahme bis 31.01.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Veranstalterseite nicht gelesen"
+],
+"warn": [],
+"schwach": false,
+"org": "12Gewinn",
+"org_url": null,
+"terms_url": null,
+"domain": null,
+"page_title": null,
+"prize": "250 € bar und 5 × 50 € Amazon-Gutschein",
+"cat": "Bargeld",
+"value": 250,
+"count": 5,
+"about": null,
+"ort": null,
+"deadline": "2027-01-31",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "nein",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": false,
+"terms": false
+},
+"ampel": "Grün",
+"mehrfach": null,
+"freq": "einmalig",
+"freq_satz": "Preis 12Gewinn Monatsgewinnspiel Januar 2027: 250 € Bargeld und 5 × 50 € Amazon-Gutschein Wert 250 € Teilnahme aus Deutschland ja · Österreich nein · Schweiz nein So machst du mit Formular Kauf Ohne Kauf bestätigt Newsl…",
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Verzeichnis: Wir geben sie nicht an Dritte weiter und verkaufen sie nicht."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/250-bar-und-5-50-amazon-gutschein-8621/"
+],
+"errors": [],
+"checked": "2027-01-02T06:08Z",
+"org_memory": null
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/2x2-tickets-bobo-siebenschlaefer-marbach-8589/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2027-01-02T06:06:30Z",
+"title": "2x2 Tickets Bobo Siebenschläfer hat Langeweile, 13.2.2027, Martin Luther Haus, Marbach (MORITZ)",
+"summary": "2x2 Tickets Bobo Siebenschläfer hat Langeweile, 13.2.2027, Martin Luther Haus, Marbach (MORITZ). Von MORITZ Verlags GmbH, Teilnahme bis 05.02.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "raus",
+"why": [
+"Veranstalter bekannt: abgelaufen (4 von 10 Aktionen)"
+],
+"warn": [
+"Telefonnummer evtl. Pflicht"
+],
+"schwach": false,
+"org": "MORITZ Verlags GmbH",
+"org_url": "https://www2.moritz.de/verlosungen/?participateLottery=2356",
+"terms_url": "https://www2.moritz.de/teilnahmebedingungen/",
+"domain": "moritz.de",
+"page_title": "moritz.de | Verlosungen",
+"prize": "2x2 Tickets Bobo Siebenschläfer Marbach",
+"cat": "Kultur & Events",
+"value": null,
+"count": 2,
+"about": null,
+"ort": null,
+"deadline": "2027-02-05",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "nein",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"text",
+"anrede",
+"vorname",
+"nachname",
+"strasse",
+"plz",
+"ort",
+"telefon",
+"email",
+"land"
+],
+"pflicht": 10,
+"checkboxen": [
+{
+"text": "Ich akzeptiere die Teilnahmebedingungen und habe die Datenschutzhinweise gelesen.",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www2.moritz.de/wp-admin/admin-post.php",
+"aufwand": "hoch"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss 05.02.2027 08:30 Uhr."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/2x2-tickets-bobo-siebenschlaefer-marbach-8589/",
+"https://www2.moritz.de/verlosungen/?participateLottery=2356",
+"https://www2.moritz.de/teilnahmebedingungen/"
+],
+"errors": [],
+"checked": "2027-01-02T06:08Z",
+"org_memory": {
+"gesehen": 10,
+"ok": 0,
+"raus": 4
+},
+"aus_gedaechtnis": true
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/2x2-tickets-bobo-siebenschlaefer-boeblingen-8588/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2027-01-02T06:06:30Z",
+"title": "2x2 Tickets Bobo Siebenschläfer hat Langeweile, 28.2.2027, Filmcentrum Bären, Böblingen (MORITZ)",
+"summary": "2x2 Tickets Bobo Siebenschläfer hat Langeweile, 28.2.2027, Filmcentrum Bären, Böblingen (MORITZ). Von MORITZ Verlags GmbH, Teilnahme bis 18.02.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "raus",
+"why": [
+"Veranstalter bekannt: abgelaufen (4 von 10 Aktionen)"
+],
+"warn": [
+"Telefonnummer evtl. Pflicht"
+],
+"schwach": false,
+"org": "MORITZ Verlags GmbH",
+"org_url": "https://www2.moritz.de/verlosungen/?participateLottery=2357",
+"terms_url": "https://www2.moritz.de/teilnahmebedingungen/",
+"domain": "moritz.de",
+"page_title": "moritz.de | Verlosungen",
+"prize": "2x2 Tickets Bobo Siebenschläfer Böblingen",
+"cat": "Kultur & Events",
+"value": null,
+"count": 2,
+"about": null,
+"ort": null,
+"deadline": "2027-02-18",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "nein",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"text",
+"anrede",
+"vorname",
+"nachname",
+"strasse",
+"plz",
+"ort",
+"telefon",
+"email",
+"land"
+],
+"pflicht": 10,
+"checkboxen": [
+{
+"text": "Ich akzeptiere die Teilnahmebedingungen und habe die Datenschutzhinweise gelesen.",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www2.moritz.de/wp-admin/admin-post.php",
+"aufwand": "hoch"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Frist: Teilnahmeschluss 18.02.2027 08:30 Uhr."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/2x2-tickets-bobo-siebenschlaefer-boeblingen-8588/",
+"https://www2.moritz.de/verlosungen/?participateLottery=2357",
+"https://www2.moritz.de/teilnahmebedingungen/"
+],
+"errors": [],
+"checked": "2027-01-02T06:08Z",
+"org_memory": {
+"gesehen": 10,
+"ok": 0,
+"raus": 4
+},
+"aus_gedaechtnis": true
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/hotelurlaub-burg-schwarzenstein-fressnapf-8594/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2027-01-02T06:06:30Z",
+"title": "3 Übernachtungen mit Frühstück für 2 Personen und einen Hund, Hotel Burg Schwarzenstein (Fressnapf)",
+"summary": "3 Übernachtungen mit Frühstück für 2 Personen und einen Hund, Hotel Burg Schwarzenstein (Fressnapf). Von Fressnapf, Teilnahme bis 28.02.. Kein Kauf nötig.",
+"also": [],
+"flags": [
+"thema_konflikt"
+],
+"topic_drop": null,
+"verdict": "raus",
+"why": [
+"Konto nötig"
+],
+"warn": [],
+"schwach": false,
+"org": "Fressnapf",
+"org_url": "https://www.fressnapf.de/aktionen-angebote/gewinnspiele/burgschwarzenstein/",
+"terms_url": "https://www.fressnapf.de/aktionen-angebote/gewinnspiele/burgschwarzenstein/teilnahmebedingung/",
+"domain": "fressnapf.de",
+"page_title": "Jetzt mitmachen! | FRESSNAPF",
+"prize": "Hotelurlaub Burg Schwarzenstein (Fressnapf)",
+"cat": "Reisen, Urlaub & Hotel",
+"value": null,
+"count": null,
+"about": null,
+"ort": null,
+"deadline": "2027-02-28",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "nein",
+"konto": "ja",
+"captcha": "ja",
+"checks": {
+"imprint": false,
+"privacy": true,
+"https": true,
+"terms": true
+},
+"ampel": "Gelb",
+"mehrfach": null,
+"freq": "einmalig",
+"freq_satz": "Jeder Teilnehmer kommt nur einmal pro Verlosung in die Auswertung;",
+"formular": {
+"felder": [
+"nachricht",
+"vorname",
+"nachname",
+"email",
+"geburtsdatum",
+"plz",
+"ort",
+"strasse",
+"text"
+],
+"pflicht": 7,
+"checkboxen": [
+{
+"text": "Ich habe die Teilnahmebedingungen und die Datenschutzhinweise gelesen und akzeptiert.*",
+"pflicht": false,
+"werbung": false
+},
+{
+"text": "Ich bin damit einverstanden, dass Fressnapf und seine Partner meine personenbezogenen Daten und Informationen nutzen, um mir einen individua",
+"pflicht": false,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"aufwand": "hoch"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Verzeichnis: Der Teilnehmer bestätigt, dass er damit einverstanden ist, dass die Daten an den zuvor genannten Dienstleister weitergegeben werden",
+"login (Bedingungen): Um den Friends Preis zu erhalten, sind eine Friends Mitgliedschaft und ein Kundenkonto erforderlich.",
+"social_alt (Bedingungen): Der Widerruf und der Widerspruch sind zu richten an: Fressnapf Tiernahrungs GmbH, Stichwort: „Urlaubsgewinnspiel Burg Schwarzenstein“ , Westpreußenstraße 32-38, 47809 Krefeld oder per Email an: privacy@fressnapf.com .",
+"Frist: Das Gewinnspiel läuft vom 01.01. bis einschließlich 28.02.2027."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/hotelurlaub-burg-schwarzenstein-fressnapf-8594/",
+"https://www.fressnapf.de/aktionen-angebote/gewinnspiele/burgschwarzenstein/",
+"https://www.fressnapf.de/aktionen-angebote/gewinnspiele/burgschwarzenstein/teilnahmebedingung/"
+],
+"errors": [],
+"checked": "2027-01-02T06:08Z",
+"org_memory": {
+"gesehen": 3,
+"ok": 0,
+"raus": 3
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/12-ueberraschungspakete-familotel-8620/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2027-01-02T06:06:30Z",
+"title": "12x Überraschungspaket (Familotel Familienkalender-2027-Gewinnspiel)",
+"summary": "12x Überraschungspaket (Familotel Familienkalender-2027-Gewinnspiel). Von Familotel AG, Teilnahme bis 31.12.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "unklar",
+"why": [
+"Hinweise prüfen"
+],
+"warn": [
+"Link führt nur zu den Teilnahmebedingungen"
+],
+"schwach": false,
+"org": "Familotel AG",
+"org_url": "https://www.familotel.com/de/gewinnspiel-teilnahmebedingungen/familienkalender-2027-gewinnspiel/",
+"terms_url": null,
+"domain": "familotel.com",
+"page_title": "Familienkalender 2027 Gewinnspiel",
+"prize": "12 Überraschungspakete (Familotel)",
+"cat": "Familienerlebnisse",
+"value": null,
+"count": 12,
+"about": null,
+"ort": null,
+"deadline": "2027-12-31",
+"method": "webformular",
+"minAge": 18,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Gelb",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email"
+],
+"pflicht": 0,
+"checkboxen": [],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"action": "https://www.familotel.com/de/newsletter/",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": "nur_bedingungen",
+"belege": [
+"Verzeichnis: sie an mit der Veranstaltung des Gewinnspiels befassten Unternehmen für den Versand des gestellten Gewinns weiterzugeben",
+"post (Aktionsseite): 4.3 Nach Bestätigung des Gewinns wird dem Gewinner der Gewinn per Post zugeschickt.",
+"Frist: Das Gewinnspiel endet automatisch am 31.12.2027 um 23:59 Uhr."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/12-ueberraschungspakete-familotel-8620/",
+"https://www.familotel.com/de/gewinnspiel-teilnahmebedingungen/familienkalender-2027-gewinnspiel/"
+],
+"errors": [
+"Bedingungen: HTTP 404"
+],
+"checked": "2027-01-02T06:08Z",
+"org_memory": {
+"gesehen": 3,
+"ok": 0,
+"raus": 2
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/kinotickets-die-venus-von-paris-8603/",
+"source": "gewinnspielchecker.de",
+"first_seen": "2027-01-02T06:06:30Z",
+"title": "5x2 Kinotickets „Die Venus von Paris“ und 6x Raumduft Good Karma von I Want You Naked (GRAZIA)",
+"summary": "5x2 Kinotickets „Die Venus von Paris“ und 6x Raumduft Good Karma von I Want You Naked (GRAZIA). Von Grazia, Teilnahme bis 31.12.. Kein Kauf nötig.",
+"also": [],
+"flags": [],
+"topic_drop": "Kino & Filmevents",
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "Grazia",
+"org_url": "https://www.grazia-magazin.de/gewinne/die-venus-von-paris-5-x-2-kinogutscheine-und-6-x-und-den-raumduft-von-i-want-you-naked-zu-gewinnen-62521.html",
+"terms_url": null,
+"domain": "grazia-magazin.de",
+"page_title": "DIE VENUS VON PARIS 5 x 2 Kinogutscheine und 6 x und den Raumduft von I WANT YOU NAKED zu gewinnen!",
+"prize": "Kinotickets Die Venus von Paris",
+"cat": "Kultur & Events",
+"value": null,
+"count": 5,
+"about": null,
+"ort": null,
+"deadline": "2027-12-31",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "unbekannt",
+"konto": "nein",
+"captcha": "unbekannt",
+"checks": {
+"imprint": false,
+"privacy": false,
+"https": true,
+"terms": false
+},
+"ampel": "Offen",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": null,
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/kinotickets-die-venus-von-paris-8603/",
+"https://www.grazia-magazin.de/gewinne/die-venus-von-paris-5-x-2-kinogutscheine-und-6-x-und-den-raumduft-von-i-want-you-naked-zu-gewinnen-62521.html"
+],
+"errors": [],
+"checked": "2027-01-02T06:09Z",
+"org_memory": {
+"gesehen": 2,
+"ok": 2,
+"raus": 0
+}
+},
+{
+"link": "https://gewinnspielchecker.de/gewinnspiel/2x-notizbuch-mein-filmplaner-4420/",
+"source": "gewinnspielchecker.de Listen",
+"first_seen": "2027-01-02T06:06:30Z",
+"title": "2x Notizbuch „Mein Filmplaner“",
+"summary": "",
+"also": [],
+"flags": [],
+"topic_drop": null,
+"verdict": "ok",
+"why": [],
+"warn": [],
+"schwach": false,
+"org": "hitchecker",
+"org_url": "https://www.hitchecker.de/tv-film/neuigkeiten/chamaeleon-neuer-tv-film-im-ersten.html",
+"terms_url": null,
+"domain": "hitchecker.de",
+"page_title": "Coming-of-Age-Krimi „Chamäleon“: Zwei Teenager suchen im Ersten nach der Wahrheit",
+"prize": "2x Notizbuch „Mein Filmplaner“",
+"cat": "Sonstiges",
+"value": null,
+"count": 2,
+"about": null,
+"ort": null,
+"deadline": "2027-01-02",
+"method": "webformular",
+"minAge": null,
+"de": "ja",
+"kauf": "nein",
+"news": "nein",
+"konto": "unbekannt",
+"captcha": "unbekannt",
+"checks": {
+"imprint": true,
+"privacy": true,
+"https": true,
+"terms": false
+},
+"ampel": "Gelb",
+"mehrfach": null,
+"freq": "unbekannt",
+"freq_satz": null,
+"formular": {
+"felder": [
+"email",
+"text",
+"name"
+],
+"pflicht": 3,
+"checkboxen": [
+{
+"text": "Abschicken",
+"pflicht": true,
+"werbung": false
+}
+],
+"upload": false,
+"frage": null,
+"optionen": [],
+"embed": null,
+"embed_url": null,
+"mailto": null,
+"form_id": "cf13",
+"aufwand": "gering"
+},
+"form_read": true,
+"lokal": false,
+"link_hinweis": null,
+"belege": [
+"Verzeichnis: hitchecker.de sammelt die abgefragten Daten der Gewinnspielteilnehmer und speichert sie über die Dauer des Gewinnspiels auf einem Server. hitchecker.de ist berechtigt, die Daten des Gewinners an Kooperationspartner / Pr…",
+"Frist: Teilnahmeschluss: 02.01.2027."
+],
+"read": [
+"https://gewinnspielchecker.de/gewinnspiel/2x-notizbuch-mein-filmplaner-4420/",
+"https://www.hitchecker.de/tv-film/neuigkeiten/chamaeleon-neuer-tv-film-im-ersten.html"
+],
+"errors": [],
+"checked": "2027-01-02T06:09Z",
+"org_memory": {
+"gesehen": 122,
+"ok": 63,
+"raus": 59
+}
+},
 {
 "link": "https://www.4kleeblatt.de/hoerzu-gewinnspiel-nintendo-switch-2-zelda-gewinnen/",
 "source": "4kleeblatt.de",
@@ -2353,8 +3968,8 @@
 "errors": [],
 "checked": "2027-01-01T06:52Z",
 "org_memory": {
-"gesehen": 3,
-"ok": 1,
+"gesehen": 4,
+"ok": 2,
 "raus": 1
 }
 },
@@ -2704,9 +4319,9 @@
 "errors": [],
 "checked": "2027-01-01T06:53Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -2787,9 +4402,9 @@
 "errors": [],
 "checked": "2027-01-01T06:53Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -2798,7 +4413,9 @@
 "first_seen": "2027-01-01T06:50:29Z",
 "title": "1x DVD-Box Staffel 1 „Inspector Lynley & Sergeant Havers“",
 "summary": "1x DVD-Box Staffel 1 „Inspector Lynley & Sergeant Havers“. Von hitchecker, Teilnahme bis 20.02.. Kein Kauf nötig.",
-"also": [],
+"also": [
+"https://gewinnspielchecker.de/gewinnspiel/1x-dvd-box-scrubs-staffel-1-bis-9-4418/"
+],
 "flags": [],
 "topic_drop": "DVD, Blu-ray & Serien",
 "verdict": "ok",
@@ -2869,9 +4486,9 @@
 "errors": [],
 "checked": "2027-01-01T06:53Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -2936,8 +4553,8 @@
 "checked": "2027-01-01T06:53Z",
 "org_memory": {
 "gesehen": 12,
-"ok": 5,
-"raus": 7
+"ok": 2,
+"raus": 10
 }
 },
 {
@@ -3259,8 +4876,10 @@
 "also": [],
 "flags": [],
 "topic_drop": "DVD, Blu-ray & Serien",
-"verdict": "ok",
-"why": [],
+"verdict": "raus",
+"why": [
+"abgelaufen"
+],
 "warn": [],
 "schwach": false,
 "org": "hitchecker",
@@ -3328,9 +4947,9 @@
 "errors": [],
 "checked": "2027-01-01T06:53Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -3344,7 +4963,8 @@
 "topic_drop": null,
 "verdict": "raus",
 "why": [
-"Konto nötig"
+"Konto nötig",
+"abgelaufen"
 ],
 "warn": [],
 "schwach": false,
@@ -3429,7 +5049,8 @@
 "topic_drop": null,
 "verdict": "raus",
 "why": [
-"Konto nötig"
+"Konto nötig",
+"abgelaufen"
 ],
 "warn": [],
 "schwach": false,
@@ -3514,7 +5135,8 @@
 "topic_drop": null,
 "verdict": "raus",
 "why": [
-"Konto nötig"
+"Konto nötig",
+"abgelaufen"
 ],
 "warn": [],
 "schwach": false,
@@ -3754,9 +5376,9 @@
 "errors": [],
 "checked": "2027-01-01T06:53Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -23399,9 +25021,9 @@
 "errors": [],
 "checked": "2026-12-31T06:19Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -23708,8 +25330,8 @@
 "errors": [],
 "checked": "2026-12-31T06:19Z",
 "org_memory": {
-"gesehen": 12,
-"ok": 6,
+"gesehen": 13,
+"ok": 7,
 "raus": 1
 }
 },
@@ -23907,7 +25529,7 @@
 "errors": [],
 "checked": "2026-12-30T23:39Z",
 "org_memory": {
-"gesehen": 36,
+"gesehen": 35,
 "ok": 18,
 "raus": 0
 }
@@ -23983,7 +25605,7 @@
 "errors": [],
 "checked": "2026-12-30T23:39Z",
 "org_memory": {
-"gesehen": 36,
+"gesehen": 35,
 "ok": 18,
 "raus": 0
 }
@@ -24059,7 +25681,7 @@
 "errors": [],
 "checked": "2026-12-30T23:39Z",
 "org_memory": {
-"gesehen": 36,
+"gesehen": 35,
 "ok": 18,
 "raus": 0
 }
@@ -24949,7 +26571,7 @@
 "errors": [],
 "checked": "2026-12-30T23:38Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 8,
 "ok": 4,
 "raus": 1
 }
@@ -25028,8 +26650,8 @@
 "checked": "2026-12-30T23:39Z",
 "org_memory": {
 "gesehen": 11,
-"ok": 5,
-"raus": 1
+"ok": 4,
+"raus": 2
 }
 },
 {
@@ -25106,8 +26728,8 @@
 "checked": "2026-12-30T23:39Z",
 "org_memory": {
 "gesehen": 11,
-"ok": 5,
-"raus": 1
+"ok": 4,
+"raus": 2
 }
 },
 {
@@ -25184,8 +26806,8 @@
 "checked": "2026-12-30T23:39Z",
 "org_memory": {
 "gesehen": 11,
-"ok": 5,
-"raus": 1
+"ok": 4,
+"raus": 2
 }
 },
 {
@@ -25262,8 +26884,8 @@
 "checked": "2026-12-30T23:39Z",
 "org_memory": {
 "gesehen": 11,
-"ok": 5,
-"raus": 1
+"ok": 4,
+"raus": 2
 }
 },
 {
@@ -26455,8 +28077,8 @@
 "errors": [],
 "checked": "2026-12-30T06:22Z",
 "org_memory": {
-"gesehen": 5,
-"ok": 3,
+"gesehen": 4,
+"ok": 2,
 "raus": 2
 }
 },
@@ -26699,8 +28321,8 @@
 "errors": [],
 "checked": "2026-12-30T06:23Z",
 "org_memory": {
-"gesehen": 12,
-"ok": 6,
+"gesehen": 13,
+"ok": 7,
 "raus": 1
 }
 },
@@ -26761,8 +28383,8 @@
 "errors": [],
 "checked": "2026-12-30T06:23Z",
 "org_memory": {
-"gesehen": 12,
-"ok": 6,
+"gesehen": 13,
+"ok": 7,
 "raus": 1
 }
 },
@@ -26842,8 +28464,8 @@
 "errors": [],
 "checked": "2026-12-30T06:23Z",
 "org_memory": {
-"gesehen": 5,
-"ok": 3,
+"gesehen": 4,
+"ok": 2,
 "raus": 2
 }
 },
@@ -27242,7 +28864,7 @@
 "errors": [],
 "checked": "2026-12-30T06:23Z",
 "org_memory": {
-"gesehen": 2,
+"gesehen": 3,
 "ok": 0,
 "raus": 1
 }
@@ -27711,8 +29333,8 @@
 "errors": [],
 "checked": "2026-12-30T06:24Z",
 "org_memory": {
-"gesehen": 12,
-"ok": 6,
+"gesehen": 13,
+"ok": 7,
 "raus": 1
 }
 },
@@ -27794,9 +29416,9 @@
 "errors": [],
 "checked": "2026-12-30T06:24Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -28328,9 +29950,9 @@
 "errors": [],
 "checked": "2026-12-30T06:24Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -28414,9 +30036,9 @@
 "errors": [],
 "checked": "2026-12-30T06:24Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -28497,9 +30119,9 @@
 "errors": [],
 "checked": "2026-12-30T06:24Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -28581,9 +30203,9 @@
 "errors": [],
 "checked": "2026-12-30T06:24Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -28664,9 +30286,9 @@
 "errors": [],
 "checked": "2026-12-30T06:24Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -28748,9 +30370,9 @@
 "errors": [],
 "checked": "2026-12-30T06:25Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -29212,9 +30834,9 @@
 "errors": [],
 "checked": "2026-12-30T06:25Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -29299,9 +30921,9 @@
 "errors": [],
 "checked": "2026-12-30T06:25Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -29797,7 +31419,7 @@
 "errors": [],
 "checked": "2026-12-29T17:16Z",
 "org_memory": {
-"gesehen": 36,
+"gesehen": 35,
 "ok": 18,
 "raus": 0
 }
@@ -30577,9 +32199,9 @@
 "errors": [],
 "checked": "2026-12-29T07:03Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -30661,9 +32283,9 @@
 "errors": [],
 "checked": "2026-12-29T07:03Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -30804,7 +32426,7 @@
 "errors": [],
 "checked": "2026-12-28T22:26Z",
 "org_memory": {
-"gesehen": 36,
+"gesehen": 35,
 "ok": 18,
 "raus": 0
 }
@@ -31426,8 +33048,8 @@
 "errors": [],
 "checked": "2026-12-28T14:46Z",
 "org_memory": {
-"gesehen": 12,
-"ok": 6,
+"gesehen": 13,
+"ok": 7,
 "raus": 1
 }
 },
@@ -31835,9 +33457,9 @@
 "errors": [],
 "checked": "2026-12-28T11:27Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -31921,9 +33543,9 @@
 "errors": [],
 "checked": "2026-12-28T11:27Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -32005,9 +33627,9 @@
 "errors": [],
 "checked": "2026-12-28T11:27Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -32169,9 +33791,9 @@
 "errors": [],
 "checked": "2026-12-28T11:27Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -32488,8 +34110,8 @@
 "errors": [],
 "checked": "2026-12-28T01:05Z",
 "org_memory": {
-"gesehen": 12,
-"ok": 6,
+"gesehen": 13,
+"ok": 7,
 "raus": 1
 }
 },
@@ -33756,7 +35378,7 @@
 "errors": [],
 "checked": "2026-12-27T13:15Z",
 "org_memory": {
-"gesehen": 36,
+"gesehen": 35,
 "ok": 18,
 "raus": 0
 }
@@ -33832,7 +35454,7 @@
 "errors": [],
 "checked": "2026-12-27T13:15Z",
 "org_memory": {
-"gesehen": 36,
+"gesehen": 35,
 "ok": 18,
 "raus": 0
 }
@@ -33908,7 +35530,7 @@
 "errors": [],
 "checked": "2026-12-27T13:15Z",
 "org_memory": {
-"gesehen": 36,
+"gesehen": 35,
 "ok": 18,
 "raus": 0
 }
@@ -34084,158 +35706,6 @@
 }
 },
 {
-"link": "https://www.4kleeblatt.de/tv-movie-gewinnspiel-mydays-erlebnisgutschein-gewinnen/",
-"source": "4kleeblatt.de",
-"first_seen": "2026-12-27T11:58:53Z",
-"title": "TV Movie Gewinnspiel: Erlebnisgutschein von mydays über 250 Euro gewinnen",
-"summary": "Teilnahmeschluss 01.01.2027 · 1 × mydays-Gutschein (250 €) mit Perwoll.",
-"also": [],
-"flags": [],
-"topic_drop": null,
-"verdict": "ok",
-"why": [
-"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
-],
-"warn": [],
-"schwach": true,
-"org": null,
-"org_url": "https://www.tvmovie.de/gewinnspiele/perwoll-renew-7-und-mydays-gutschein-gewinnen",
-"terms_url": "https://www.tvmovie.de/gewinnspiele/perwoll-renew-7-und-mydays-gutschein-gewinnen",
-"domain": "tvmovie.de",
-"page_title": "Perwoll Renew 7 und mydays-Gutschein gewinnen",
-"prize": "Erlebnisgutschein von mydays über 250 Euro – 1 × mydays-Gutschein (250 €) mit Perwoll",
-"cat": "Technik & Elektronik",
-"value": 250,
-"count": 1,
-"about": null,
-"ort": null,
-"deadline": "2027-01-01",
-"method": null,
-"minAge": null,
-"de": "ja",
-"kauf": "unbekannt",
-"news": "unbekannt",
-"konto": "unbekannt",
-"captcha": "unbekannt",
-"checks": {
-"imprint": true,
-"privacy": true,
-"https": true,
-"terms": true
-},
-"ampel": null,
-"mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": {
-"felder": [
-"text"
-],
-"pflicht": 0,
-"checkboxen": [],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"aufwand": "gering"
-},
-"form_read": true,
-"lokal": false,
-"link_hinweis": null,
-"belege": [
-"Frist: Endet am: 1. Januar 2027 um 23:59 Uhr."
-],
-"read": [
-"https://www.4kleeblatt.de/tv-movie-gewinnspiel-mydays-erlebnisgutschein-gewinnen/",
-"https://www.tvmovie.de/gewinnspiele/perwoll-renew-7-und-mydays-gutschein-gewinnen"
-],
-"errors": [],
-"checked": "2026-12-27T12:00Z",
-"org_memory": {
-"gesehen": 36,
-"ok": 18,
-"raus": 0
-}
-},
-{
-"link": "https://www.4kleeblatt.de/lecker-gewinnspiel-250-euro-mydays-gutschein-gewinnen/",
-"source": "4kleeblatt.de",
-"first_seen": "2026-12-27T11:58:53Z",
-"title": "LECKER Gewinnspiel: mydays-Gutschein im Wert von 250 Euro gewinnen",
-"summary": "Teilnahmeschluss 01.01.2027 · 1 × mydays-Gutschein (250 €) mit Perwoll.",
-"also": [],
-"flags": [],
-"topic_drop": null,
-"verdict": "ok",
-"why": [
-"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
-],
-"warn": [],
-"schwach": true,
-"org": null,
-"org_url": "https://www.lecker.de/gewinnspiele/perwoll-renew-7-und-mydays-gutschein-gewinnen",
-"terms_url": "https://www.lecker.de/gewinnspiele/perwoll-renew-7-und-mydays-gutschein-gewinnen",
-"domain": "lecker.de",
-"page_title": "Perwoll Renew 7 und mydays-Gutschein gewinnen | LECKER",
-"prize": "mydays-Gutschein im Wert von 250 Euro – 1 × mydays-Gutschein (250 €) mit Perwoll",
-"cat": "Einkaufsgutscheine",
-"value": 250,
-"count": 1,
-"about": null,
-"ort": null,
-"deadline": "2027-01-01",
-"method": null,
-"minAge": null,
-"de": "ja",
-"kauf": "unbekannt",
-"news": "unbekannt",
-"konto": "unbekannt",
-"captcha": "unbekannt",
-"checks": {
-"imprint": true,
-"privacy": true,
-"https": true,
-"terms": true
-},
-"ampel": null,
-"mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": {
-"felder": [
-"antwort"
-],
-"pflicht": 0,
-"checkboxen": [],
-"upload": false,
-"frage": "Worauf hast du heute Lust?",
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"aufwand": "mittel"
-},
-"form_read": true,
-"lokal": false,
-"link_hinweis": null,
-"belege": [
-"Frist: Endet am: 1. Januar 2027 um 23:59 Uhr."
-],
-"read": [
-"https://www.4kleeblatt.de/lecker-gewinnspiel-250-euro-mydays-gutschein-gewinnen/",
-"https://www.lecker.de/gewinnspiele/perwoll-renew-7-und-mydays-gutschein-gewinnen"
-],
-"errors": [],
-"checked": "2026-12-27T12:00Z",
-"org_memory": {
-"gesehen": 33,
-"ok": 14,
-"raus": 2
-}
-},
-{
 "link": "https://www.4kleeblatt.de/tv-movie-gewinnspiel-3-naechte-im-allgaeu-gewinnen/",
 "source": "4kleeblatt.de",
 "first_seen": "2026-12-27T11:58:53Z",
@@ -34306,7 +35776,7 @@
 "errors": [],
 "checked": "2026-12-27T12:00Z",
 "org_memory": {
-"gesehen": 36,
+"gesehen": 35,
 "ok": 18,
 "raus": 0
 }
@@ -34781,9 +36251,9 @@
 "errors": [],
 "checked": "2026-12-27T05:43Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -34847,8 +36317,8 @@
 "checked": "2026-12-27T05:43Z",
 "org_memory": {
 "gesehen": 12,
-"ok": 5,
-"raus": 7
+"ok": 2,
+"raus": 10
 }
 },
 {
@@ -35166,7 +36636,7 @@
 "topic_drop": null,
 "verdict": "raus",
 "why": [
-"Veranstalter bekannt: abgelaufen (4 von 8 Aktionen)"
+"Veranstalter bekannt: abgelaufen (4 von 10 Aktionen)"
 ],
 "warn": [
 "Telefonnummer evtl. Pflicht"
@@ -35246,7 +36716,7 @@
 "errors": [],
 "checked": "2026-12-27T05:43Z",
 "org_memory": {
-"gesehen": 8,
+"gesehen": 10,
 "ok": 0,
 "raus": 4
 },
@@ -35558,7 +37028,7 @@
 "errors": [],
 "checked": "2026-12-26T21:48Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 8,
 "ok": 4,
 "raus": 1
 }
@@ -36231,9 +37701,9 @@
 "errors": [],
 "checked": "2026-12-26T17:41Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -36395,9 +37865,9 @@
 "errors": [],
 "checked": "2026-12-26T09:55Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -36480,9 +37950,9 @@
 "errors": [],
 "checked": "2026-12-26T09:55Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -36812,8 +38282,8 @@
 "checked": "2026-12-26T01:10Z",
 "org_memory": {
 "gesehen": 3,
-"ok": 1,
-"raus": 1
+"ok": 0,
+"raus": 2
 }
 },
 {
@@ -37077,7 +38547,7 @@
 "errors": [],
 "checked": "2026-12-25T18:43Z",
 "org_memory": {
-"gesehen": 36,
+"gesehen": 35,
 "ok": 18,
 "raus": 0
 }
@@ -37153,7 +38623,7 @@
 "errors": [],
 "checked": "2026-12-25T18:43Z",
 "org_memory": {
-"gesehen": 36,
+"gesehen": 35,
 "ok": 18,
 "raus": 0
 }
@@ -37575,7 +39045,7 @@
 "errors": [],
 "checked": "2026-12-25T18:43Z",
 "org_memory": {
-"gesehen": 36,
+"gesehen": 35,
 "ok": 18,
 "raus": 0
 }
@@ -37946,7 +39416,7 @@
 "errors": [],
 "checked": "2026-12-25T12:33Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 32,
 "ok": 14,
 "raus": 2
 }
@@ -38022,7 +39492,7 @@
 "errors": [],
 "checked": "2026-12-25T12:33Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 32,
 "ok": 14,
 "raus": 2
 }
@@ -38166,9 +39636,9 @@
 "errors": [],
 "checked": "2026-12-25T12:33Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -39201,9 +40671,9 @@
 "errors": [],
 "checked": "2026-12-25T10:29Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -39288,9 +40758,9 @@
 "errors": [],
 "checked": "2026-12-25T10:29Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -39440,9 +40910,9 @@
 "errors": [],
 "checked": "2026-12-25T10:29Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -39525,9 +40995,9 @@
 "errors": [],
 "checked": "2026-12-25T10:29Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -39735,7 +41205,7 @@
 "topic_drop": null,
 "verdict": "raus",
 "why": [
-"Veranstalter bekannt: abgelaufen (4 von 8 Aktionen)"
+"Veranstalter bekannt: abgelaufen (4 von 10 Aktionen)"
 ],
 "warn": [
 "Telefonnummer evtl. Pflicht"
@@ -39815,7 +41285,7 @@
 "errors": [],
 "checked": "2026-12-25T10:29Z",
 "org_memory": {
-"gesehen": 8,
+"gesehen": 10,
 "ok": 0,
 "raus": 4
 },
@@ -39832,7 +41302,7 @@
 "topic_drop": null,
 "verdict": "raus",
 "why": [
-"Veranstalter bekannt: abgelaufen (4 von 8 Aktionen)"
+"Veranstalter bekannt: abgelaufen (4 von 10 Aktionen)"
 ],
 "warn": [
 "Telefonnummer evtl. Pflicht"
@@ -39912,7 +41382,7 @@
 "errors": [],
 "checked": "2026-12-25T10:29Z",
 "org_memory": {
-"gesehen": 8,
+"gesehen": 10,
 "ok": 0,
 "raus": 4
 },
@@ -40081,9 +41551,9 @@
 "errors": [],
 "checked": "2026-12-25T10:29Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -41145,9 +42615,9 @@
 "errors": [],
 "checked": "2026-12-25T10:30Z",
 "org_memory": {
-"gesehen": 2,
+"gesehen": 3,
 "ok": 0,
-"raus": 2
+"raus": 3
 }
 },
 {
@@ -42904,7 +44374,7 @@
 "errors": [],
 "checked": "2026-12-25T01:19Z",
 "org_memory": {
-"gesehen": 36,
+"gesehen": 35,
 "ok": 18,
 "raus": 0
 }
@@ -42980,7 +44450,7 @@
 "errors": [],
 "checked": "2026-12-25T01:19Z",
 "org_memory": {
-"gesehen": 36,
+"gesehen": 35,
 "ok": 18,
 "raus": 0
 }
@@ -43043,7 +44513,7 @@
 "errors": [],
 "checked": "2026-12-25T01:19Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 8,
 "ok": 4,
 "raus": 1
 }
@@ -43269,7 +44739,7 @@
 "errors": [],
 "checked": "2026-12-24T18:45Z",
 "org_memory": {
-"gesehen": 36,
+"gesehen": 35,
 "ok": 18,
 "raus": 0
 }
@@ -43345,7 +44815,7 @@
 "errors": [],
 "checked": "2026-12-24T18:45Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 32,
 "ok": 14,
 "raus": 2
 }
@@ -46081,7 +47551,7 @@
 "errors": [],
 "checked": "2026-12-24T11:12Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 32,
 "ok": 14,
 "raus": 2
 }
@@ -46824,87 +48294,6 @@
 "gesehen": 23,
 "ok": 21,
 "raus": 1
-}
-},
-{
-"link": "https://gewinnspielchecker.de/gewinnspiel/2-kinogutscheine-fuer-carrie-7547/",
-"source": "gewinnspielchecker.de",
-"first_seen": "2026-12-24T09:57:02Z",
-"title": "2 Kinogutscheine für den Film Carrie – Des Satans jüngste Tochter (Best of Cinema, 5.1.2027) (film-rezensionen.de)",
-"summary": "2 Kinogutscheine für den Film Carrie – Des Satans jüngste Tochter (Best of Cinema, 5.1.2027) (film-rezensionen.de). Von film-rezensionen.de, Teilnahme bis 01.01.. Kein Kauf nötig.",
-"also": [],
-"flags": [
-"thema_konflikt"
-],
-"topic_drop": null,
-"verdict": "ok",
-"why": [],
-"warn": [],
-"schwach": false,
-"org": "film-rezensionen.de",
-"org_url": "https://www.film-rezensionen.de/2026/12/carrie-des-satans-juengste-tochter-gewinnspiel/",
-"terms_url": null,
-"domain": "film-rezensionen.de",
-"page_title": "Carrie – Des Satans jüngste Tochter [Gewinnspiel] | Film-Rezensionen.de",
-"prize": "2 Kinogutscheine für Carrie",
-"cat": "Einkaufsgutscheine",
-"value": null,
-"count": null,
-"about": "2 Kinogutscheine für den Film Carrie – Des Satans jüngste Tochter (Best of Cinema, 5.1.2027) (film-rezensionen.de). Von film-rezensionen.de, Teilnahme bis 01.01.. Kein Kauf nötig.",
-"ort": null,
-"deadline": "2027-01-01",
-"method": "webformular",
-"minAge": null,
-"de": "ja",
-"kauf": "nein",
-"news": "nein",
-"konto": "nein",
-"captcha": "unbekannt",
-"checks": {
-"imprint": true,
-"privacy": true,
-"https": true,
-"terms": false
-},
-"ampel": "Offen",
-"mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": {
-"felder": [
-"text"
-],
-"pflicht": 0,
-"checkboxen": [
-{
-"text": "Angemeldet bleiben",
-"pflicht": false,
-"werbung": false
-}
-],
-"upload": false,
-"frage": null,
-"optionen": [],
-"embed": null,
-"embed_url": null,
-"mailto": null,
-"action": "https://www.film-rezensionen.de/wp-login.php?template=default",
-"aufwand": "gering"
-},
-"form_read": true,
-"lokal": false,
-"link_hinweis": null,
-"belege": [],
-"read": [
-"https://gewinnspielchecker.de/gewinnspiel/2-kinogutscheine-fuer-carrie-7547/",
-"https://www.film-rezensionen.de/2026/12/carrie-des-satans-juengste-tochter-gewinnspiel/"
-],
-"errors": [],
-"checked": "2026-12-24T09:58Z",
-"org_memory": {
-"gesehen": 5,
-"ok": 3,
-"raus": 2
 }
 },
 {
@@ -48239,9 +49628,9 @@
 "errors": [],
 "checked": "2026-12-24T09:59Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -48321,9 +49710,9 @@
 "errors": [],
 "checked": "2026-12-24T09:59Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -48393,7 +49782,7 @@
 "errors": [],
 "checked": "2026-12-24T10:35Z",
 "org_memory": {
-"gesehen": 36,
+"gesehen": 35,
 "ok": 18,
 "raus": 0
 }
@@ -49082,9 +50471,9 @@
 "errors": [],
 "checked": "2026-12-24T09:59Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -49468,8 +50857,8 @@
 "errors": [],
 "checked": "2026-12-24T09:59Z",
 "org_memory": {
-"gesehen": 9,
-"ok": 0,
+"gesehen": 10,
+"ok": 1,
 "raus": 9
 }
 },
@@ -50990,7 +52379,7 @@
 "errors": [],
 "checked": "2026-12-24T10:35Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 32,
 "ok": 14,
 "raus": 2
 }
@@ -51068,7 +52457,7 @@
 "errors": [],
 "checked": "2026-12-24T10:35Z",
 "org_memory": {
-"gesehen": 36,
+"gesehen": 35,
 "ok": 18,
 "raus": 0
 }
@@ -51403,7 +52792,7 @@
 "errors": [],
 "checked": "2026-12-24T10:35Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 32,
 "ok": 14,
 "raus": 2
 }
@@ -51479,7 +52868,7 @@
 "errors": [],
 "checked": "2026-12-24T10:35Z",
 "org_memory": {
-"gesehen": 36,
+"gesehen": 35,
 "ok": 18,
 "raus": 0
 }
@@ -53307,9 +54696,9 @@
 "errors": [],
 "checked": "2026-12-23T06:01Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -53390,9 +54779,9 @@
 "errors": [],
 "checked": "2026-12-23T06:01Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -53705,9 +55094,9 @@
 "errors": [],
 "checked": "2026-12-23T06:01Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -53787,9 +55176,9 @@
 "errors": [],
 "checked": "2026-12-23T06:01Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -53870,9 +55259,9 @@
 "errors": [],
 "checked": "2026-12-23T06:01Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -53951,7 +55340,7 @@
 "errors": [],
 "checked": "2026-12-24T10:35Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 32,
 "ok": 14,
 "raus": 2
 }
@@ -54026,7 +55415,7 @@
 "errors": [],
 "checked": "2026-12-24T10:35Z",
 "org_memory": {
-"gesehen": 36,
+"gesehen": 35,
 "ok": 18,
 "raus": 0
 }
@@ -54384,9 +55773,9 @@
 "errors": [],
 "checked": "2026-12-23T06:01Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -54448,9 +55837,9 @@
 "errors": [],
 "checked": "2026-12-23T06:01Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -54459,7 +55848,9 @@
 "first_seen": "2026-12-23T05:58:11Z",
 "title": "DVD-Box zur ZDF-Reihe „Das Traumschiff“",
 "summary": "",
-"also": [],
+"also": [
+"https://gewinnspielchecker.de/gewinnspiel/dvd-box-ein-starkes-team-8595/"
+],
 "flags": [],
 "topic_drop": "DVD, Blu-ray & Serien",
 "verdict": "raus",
@@ -54512,9 +55903,9 @@
 "errors": [],
 "checked": "2026-12-23T06:01Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -54526,8 +55917,10 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "ok",
-"why": [],
+"verdict": "raus",
+"why": [
+"abgelaufen"
+],
 "warn": [],
 "schwach": false,
 "org": "COMPUTER BILD",
@@ -54572,8 +55965,8 @@
 "checked": "2026-12-23T06:01Z",
 "org_memory": {
 "gesehen": 12,
-"ok": 5,
-"raus": 7
+"ok": 2,
+"raus": 10
 }
 },
 {
@@ -54688,7 +56081,7 @@
 "topic_drop": null,
 "verdict": "raus",
 "why": [
-"Veranstalter bekannt: abgelaufen (4 von 8 Aktionen)"
+"Veranstalter bekannt: abgelaufen (4 von 10 Aktionen)"
 ],
 "warn": [
 "Telefonnummer evtl. Pflicht"
@@ -54768,7 +56161,7 @@
 "errors": [],
 "checked": "2026-12-23T06:02Z",
 "org_memory": {
-"gesehen": 8,
+"gesehen": 10,
 "ok": 0,
 "raus": 4
 },
@@ -56143,8 +57536,10 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "ok",
-"why": [],
+"verdict": "raus",
+"why": [
+"abgelaufen"
+],
 "warn": [],
 "schwach": false,
 "org": "COMPUTER BILD",
@@ -56189,8 +57584,8 @@
 "checked": "2026-12-22T06:43Z",
 "org_memory": {
 "gesehen": 12,
-"ok": 5,
-"raus": 7
+"ok": 2,
+"raus": 10
 }
 },
 {
@@ -59664,8 +61059,8 @@
 "checked": "2026-12-24T10:35Z",
 "org_memory": {
 "gesehen": 22,
-"ok": 20,
-"raus": 2
+"ok": 19,
+"raus": 3
 }
 },
 {
@@ -59863,7 +61258,7 @@
 "errors": [],
 "checked": "2026-12-24T10:36Z",
 "org_memory": {
-"gesehen": 36,
+"gesehen": 35,
 "ok": 18,
 "raus": 0
 }
@@ -60306,7 +61701,7 @@
 "errors": [],
 "checked": "2026-12-24T10:36Z",
 "org_memory": {
-"gesehen": 36,
+"gesehen": 35,
 "ok": 18,
 "raus": 0
 }
@@ -60369,8 +61764,8 @@
 "checked": "2026-12-24T10:36Z",
 "org_memory": {
 "gesehen": 22,
-"ok": 20,
-"raus": 2
+"ok": 19,
+"raus": 3
 }
 },
 {
@@ -60493,8 +61888,8 @@
 "checked": "2026-12-24T10:36Z",
 "org_memory": {
 "gesehen": 22,
-"ok": 20,
-"raus": 2
+"ok": 19,
+"raus": 3
 }
 },
 {
@@ -60678,8 +62073,8 @@
 "checked": "2026-12-24T10:36Z",
 "org_memory": {
 "gesehen": 22,
-"ok": 20,
-"raus": 2
+"ok": 19,
+"raus": 3
 }
 },
 {
@@ -60802,8 +62197,8 @@
 "checked": "2026-12-24T10:36Z",
 "org_memory": {
 "gesehen": 22,
-"ok": 20,
-"raus": 2
+"ok": 19,
+"raus": 3
 }
 },
 {
@@ -60926,8 +62321,8 @@
 "checked": "2026-12-24T10:36Z",
 "org_memory": {
 "gesehen": 22,
-"ok": 20,
-"raus": 2
+"ok": 19,
+"raus": 3
 }
 },
 {
@@ -61050,8 +62445,8 @@
 "checked": "2026-12-24T10:36Z",
 "org_memory": {
 "gesehen": 22,
-"ok": 20,
-"raus": 2
+"ok": 19,
+"raus": 3
 }
 },
 {
@@ -61174,8 +62569,8 @@
 "checked": "2026-12-24T10:36Z",
 "org_memory": {
 "gesehen": 22,
-"ok": 20,
-"raus": 2
+"ok": 19,
+"raus": 3
 }
 },
 {
@@ -61312,7 +62707,7 @@
 "errors": [],
 "checked": "2026-12-24T10:36Z",
 "org_memory": {
-"gesehen": 36,
+"gesehen": 35,
 "ok": 18,
 "raus": 0
 }
@@ -61830,8 +63225,8 @@
 "checked": "2026-12-24T10:37Z",
 "org_memory": {
 "gesehen": 22,
-"ok": 20,
-"raus": 2
+"ok": 19,
+"raus": 3
 }
 },
 {
@@ -61954,8 +63349,8 @@
 "checked": "2026-12-24T10:37Z",
 "org_memory": {
 "gesehen": 22,
-"ok": 20,
-"raus": 2
+"ok": 19,
+"raus": 3
 }
 },
 {
@@ -62092,7 +63487,7 @@
 "errors": [],
 "checked": "2026-12-24T10:37Z",
 "org_memory": {
-"gesehen": 36,
+"gesehen": 35,
 "ok": 18,
 "raus": 0
 }
@@ -62229,8 +63624,8 @@
 "checked": "2026-12-24T10:37Z",
 "org_memory": {
 "gesehen": 22,
-"ok": 20,
-"raus": 2
+"ok": 19,
+"raus": 3
 }
 },
 {
@@ -62449,9 +63844,9 @@
 "errors": [],
 "checked": "2026-12-21T05:42Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -62585,7 +63980,7 @@
 "errors": [],
 "checked": "2026-12-24T10:37Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 32,
 "ok": 14,
 "raus": 2
 }
@@ -62648,8 +64043,8 @@
 "checked": "2026-12-24T10:37Z",
 "org_memory": {
 "gesehen": 22,
-"ok": 20,
-"raus": 2
+"ok": 19,
+"raus": 3
 }
 },
 {
@@ -62784,7 +64179,7 @@
 "errors": [],
 "checked": "2026-12-24T10:37Z",
 "org_memory": {
-"gesehen": 36,
+"gesehen": 35,
 "ok": 18,
 "raus": 0
 }
@@ -62934,7 +64329,7 @@
 "errors": [],
 "checked": "2026-12-24T10:37Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 32,
 "ok": 14,
 "raus": 2
 }
@@ -63172,8 +64567,8 @@
 "checked": "2026-12-24T10:37Z",
 "org_memory": {
 "gesehen": 22,
-"ok": 20,
-"raus": 2
+"ok": 19,
+"raus": 3
 }
 },
 {
@@ -63311,7 +64706,7 @@
 "errors": [],
 "checked": "2026-12-24T10:37Z",
 "org_memory": {
-"gesehen": 36,
+"gesehen": 35,
 "ok": 18,
 "raus": 0
 }
@@ -63461,7 +64856,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 32,
 "ok": 14,
 "raus": 2
 }
@@ -64768,9 +66163,9 @@
 "errors": [],
 "checked": "2026-12-21T05:43Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -65305,8 +66700,10 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "ok",
-"why": [],
+"verdict": "raus",
+"why": [
+"abgelaufen"
+],
 "warn": [],
 "schwach": false,
 "org": "COMPUTER BILD",
@@ -65351,8 +66748,8 @@
 "checked": "2026-12-21T05:44Z",
 "org_memory": {
 "gesehen": 12,
-"ok": 5,
-"raus": 7
+"ok": 2,
+"raus": 10
 }
 },
 {
@@ -65802,69 +67199,6 @@
 "org_memory": null
 },
 {
-"link": "https://www.4kleeblatt.de/genussmaenner-de-gewinnspiel-klipsch-lautsprecher-gewinnen/",
-"source": "4kleeblatt.de",
-"first_seen": "2026-12-20T17:19:30Z",
-"title": "genussmaenner.de Gewinnspiel: Klipsch-Lautsprecher Nashville gewinnen",
-"summary": "Teilnahmeschluss 01.01.2027 · 1 × Klipsch Nashville (129 €).",
-"also": [],
-"flags": [],
-"topic_drop": null,
-"verdict": "ok",
-"why": [
-"Kostenfreiheit nicht ausdrücklich belegt (kein Kauf-Hinweis gefunden)"
-],
-"warn": [],
-"schwach": true,
-"org": null,
-"org_url": "https://genussmaenner.de/aid=93018.phtml",
-"terms_url": null,
-"domain": "genussmaenner.de",
-"page_title": "Weihnachtsgeschenke mit besonderem Sound von Klipsch und Onkyo | Gewinnspiele | genussmaenner.de",
-"prize": "Klipsch-Lautsprecher Nashville – 1 × Klipsch Nashville (129 €)",
-"cat": "Technik & Elektronik",
-"value": 129,
-"count": 1,
-"about": null,
-"ort": null,
-"deadline": "2027-01-01",
-"method": null,
-"minAge": null,
-"de": "unbekannt",
-"kauf": "unbekannt",
-"news": "unbekannt",
-"konto": "unbekannt",
-"captcha": "unbekannt",
-"checks": {
-"imprint": true,
-"privacy": true,
-"https": true,
-"terms": false
-},
-"ampel": null,
-"mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": null,
-"form_read": true,
-"lokal": false,
-"link_hinweis": null,
-"belege": [
-"Frist: Teilnahmeschluss 01.01.2027 · 1 × Klipsch Nashville (129 €)."
-],
-"read": [
-"https://www.4kleeblatt.de/genussmaenner-de-gewinnspiel-klipsch-lautsprecher-gewinnen/",
-"https://genussmaenner.de/aid=93018.phtml"
-],
-"errors": [],
-"checked": "2026-12-20T17:21Z",
-"org_memory": {
-"gesehen": 9,
-"ok": 4,
-"raus": 1
-}
-},
-{
 "link": "https://gewinnspiellotse.de/mastercard-gewinnspiel-mini-aceman-mediamarkt-saturn/",
 "source": "gewinnspiellotse.de",
 "first_seen": "2026-12-20T17:19:30Z",
@@ -66241,7 +67575,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 32,
 "ok": 14,
 "raus": 2
 }
@@ -66657,8 +67991,8 @@
 "errors": [],
 "checked": "2026-12-20T11:07Z",
 "org_memory": {
-"gesehen": 3,
-"ok": 1,
+"gesehen": 4,
+"ok": 2,
 "raus": 1
 }
 },
@@ -67062,8 +68396,8 @@
 "errors": [],
 "checked": "2026-12-20T11:07Z",
 "org_memory": {
-"gesehen": 12,
-"ok": 6,
+"gesehen": 13,
+"ok": 7,
 "raus": 1
 }
 },
@@ -67269,9 +68603,9 @@
 "errors": [],
 "checked": "2026-12-20T11:07Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -67439,9 +68773,9 @@
 "errors": [],
 "checked": "2026-12-20T11:07Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -67525,9 +68859,9 @@
 "errors": [],
 "checked": "2026-12-20T11:07Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -67610,9 +68944,9 @@
 "errors": [],
 "checked": "2026-12-20T11:07Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -67694,9 +69028,9 @@
 "errors": [],
 "checked": "2026-12-20T11:07Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -67781,9 +69115,9 @@
 "errors": [],
 "checked": "2026-12-20T11:07Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -67866,9 +69200,9 @@
 "errors": [],
 "checked": "2026-12-20T11:07Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -67944,8 +69278,8 @@
 "checked": "2026-12-20T11:07Z",
 "org_memory": {
 "gesehen": 11,
-"ok": 5,
-"raus": 1
+"ok": 4,
+"raus": 2
 }
 },
 {
@@ -68028,9 +69362,9 @@
 "errors": [],
 "checked": "2026-12-20T11:07Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -68201,8 +69535,8 @@
 "checked": "2026-12-20T11:07Z",
 "org_memory": {
 "gesehen": 11,
-"ok": 5,
-"raus": 1
+"ok": 4,
+"raus": 2
 }
 },
 {
@@ -68266,9 +69600,9 @@
 "errors": [],
 "checked": "2026-12-20T11:08Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -68348,8 +69682,8 @@
 "errors": [],
 "checked": "2026-12-20T11:08Z",
 "org_memory": {
-"gesehen": 9,
-"ok": 0,
+"gesehen": 10,
+"ok": 1,
 "raus": 9
 }
 },
@@ -68430,8 +69764,8 @@
 "errors": [],
 "checked": "2026-12-20T11:08Z",
 "org_memory": {
-"gesehen": 9,
-"ok": 0,
+"gesehen": 10,
+"ok": 1,
 "raus": 9
 }
 },
@@ -68512,8 +69846,8 @@
 "errors": [],
 "checked": "2026-12-20T11:08Z",
 "org_memory": {
-"gesehen": 9,
-"ok": 0,
+"gesehen": 10,
+"ok": 1,
 "raus": 9
 }
 },
@@ -68592,8 +69926,8 @@
 "errors": [],
 "checked": "2026-12-20T11:08Z",
 "org_memory": {
-"gesehen": 9,
-"ok": 0,
+"gesehen": 10,
+"ok": 1,
 "raus": 9
 }
 },
@@ -72422,8 +73756,8 @@
 "errors": [],
 "checked": "2026-12-19T09:14Z",
 "org_memory": {
-"gesehen": 1,
-"ok": 0,
+"gesehen": 3,
+"ok": 2,
 "raus": 1
 }
 },
@@ -74922,7 +76256,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 36,
+"gesehen": 35,
 "ok": 18,
 "raus": 0
 }
@@ -74996,7 +76330,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 36,
+"gesehen": 35,
 "ok": 18,
 "raus": 0
 }
@@ -75494,8 +76828,8 @@
 "checked": "2026-12-19T09:17Z",
 "org_memory": {
 "gesehen": 12,
-"ok": 5,
-"raus": 7
+"ok": 2,
+"raus": 10
 }
 },
 {
@@ -75556,8 +76890,8 @@
 "checked": "2026-12-19T09:17Z",
 "org_memory": {
 "gesehen": 12,
-"ok": 5,
-"raus": 7
+"ok": 2,
+"raus": 10
 }
 },
 {
@@ -76971,8 +78305,8 @@
 "errors": [],
 "checked": "2026-12-19T00:29Z",
 "org_memory": {
-"gesehen": 12,
-"ok": 6,
+"gesehen": 13,
+"ok": 7,
 "raus": 1
 }
 },
@@ -77047,8 +78381,8 @@
 "checked": "2026-12-19T00:30Z",
 "org_memory": {
 "gesehen": 11,
-"ok": 5,
-"raus": 1
+"ok": 4,
+"raus": 2
 }
 },
 {
@@ -77815,9 +79149,9 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -77901,9 +79235,9 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -77987,9 +79321,9 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -78503,9 +79837,9 @@
 "errors": [],
 "checked": "2026-12-18T19:46Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -79299,9 +80633,9 @@
 "errors": [],
 "checked": "2026-12-18T19:47Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -79384,9 +80718,9 @@
 "errors": [],
 "checked": "2026-12-18T19:47Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -79447,8 +80781,8 @@
 "errors": [],
 "checked": "2026-12-18T19:47Z",
 "org_memory": {
-"gesehen": 12,
-"ok": 6,
+"gesehen": 13,
+"ok": 7,
 "raus": 1
 }
 },
@@ -79533,9 +80867,9 @@
 "errors": [],
 "checked": "2026-12-18T19:47Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -79617,9 +80951,9 @@
 "errors": [],
 "checked": "2026-12-18T19:47Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -79701,9 +81035,9 @@
 "errors": [],
 "checked": "2026-12-18T19:47Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -79940,9 +81274,9 @@
 "errors": [],
 "checked": "2026-12-18T19:47Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -80023,9 +81357,9 @@
 "errors": [],
 "checked": "2026-12-18T19:47Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -80106,9 +81440,9 @@
 "errors": [],
 "checked": "2026-12-18T19:48Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -80248,9 +81582,9 @@
 "errors": [],
 "checked": "2026-12-18T19:48Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -80332,9 +81666,9 @@
 "errors": [],
 "checked": "2026-12-18T19:48Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -80415,9 +81749,9 @@
 "errors": [],
 "checked": "2026-12-18T19:48Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -80499,9 +81833,9 @@
 "errors": [],
 "checked": "2026-12-18T19:48Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -80583,9 +81917,9 @@
 "errors": [],
 "checked": "2026-12-18T19:48Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -80667,9 +82001,9 @@
 "errors": [],
 "checked": "2026-12-18T19:48Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -80751,9 +82085,9 @@
 "errors": [],
 "checked": "2026-12-18T19:48Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -82545,7 +83879,7 @@
 "errors": [],
 "checked": "2026-12-18T19:49Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 8,
 "ok": 4,
 "raus": 1
 }
@@ -84574,8 +85908,8 @@
 "checked": "2026-12-18T19:51Z",
 "org_memory": {
 "gesehen": 12,
-"ok": 5,
-"raus": 7
+"ok": 2,
+"raus": 10
 }
 },
 {
@@ -84638,8 +85972,8 @@
 "checked": "2026-12-18T19:51Z",
 "org_memory": {
 "gesehen": 12,
-"ok": 5,
-"raus": 7
+"ok": 2,
+"raus": 10
 }
 },
 {
@@ -85090,7 +86424,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 32,
 "ok": 14,
 "raus": 2
 }
@@ -85164,7 +86498,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 32,
 "ok": 14,
 "raus": 2
 }
@@ -85363,8 +86697,8 @@
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
 "gesehen": 22,
-"ok": 20,
-"raus": 2
+"ok": 19,
+"raus": 3
 }
 },
 {
@@ -87432,8 +88766,8 @@
 "checked": "2026-12-18T19:53Z",
 "org_memory": {
 "gesehen": 12,
-"ok": 5,
-"raus": 7
+"ok": 2,
+"raus": 10
 }
 },
 {
@@ -89875,7 +91209,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 32,
 "ok": 14,
 "raus": 2
 }
@@ -89953,7 +91287,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 32,
 "ok": 14,
 "raus": 2
 }
@@ -90444,7 +91778,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 36,
+"gesehen": 35,
 "ok": 18,
 "raus": 0
 }
@@ -90581,7 +91915,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 36,
+"gesehen": 35,
 "ok": 18,
 "raus": 0
 }
@@ -90744,8 +92078,8 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 12,
-"ok": 6,
+"gesehen": 13,
+"ok": 7,
 "raus": 1
 }
 },
@@ -90819,7 +92153,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 36,
+"gesehen": 35,
 "ok": 18,
 "raus": 0
 }
@@ -90894,7 +92228,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 32,
 "ok": 14,
 "raus": 2
 }
@@ -91050,7 +92384,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 36,
+"gesehen": 35,
 "ok": 18,
 "raus": 0
 }
@@ -91125,7 +92459,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 36,
+"gesehen": 35,
 "ok": 18,
 "raus": 0
 }
@@ -91200,7 +92534,7 @@
 "errors": [],
 "checked": "2026-12-24T10:38Z",
 "org_memory": {
-"gesehen": 36,
+"gesehen": 35,
 "ok": 18,
 "raus": 0
 }
@@ -91275,7 +92609,7 @@
 "errors": [],
 "checked": "2026-12-24T10:39Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 32,
 "ok": 14,
 "raus": 2
 }
@@ -91359,9 +92693,9 @@
 "errors": [],
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -91570,7 +92904,7 @@
 "errors": [],
 "checked": "2026-12-24T10:39Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 32,
 "ok": 14,
 "raus": 2
 }
@@ -91647,8 +92981,8 @@
 "checked": "2026-12-18T12:44Z",
 "org_memory": {
 "gesehen": 11,
-"ok": 5,
-"raus": 1
+"ok": 4,
+"raus": 2
 }
 },
 {
@@ -91988,9 +93322,9 @@
 "errors": [],
 "checked": "2026-12-18T12:45Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -92053,9 +93387,9 @@
 "errors": [],
 "checked": "2026-12-18T12:45Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -92117,9 +93451,9 @@
 "errors": [],
 "checked": "2026-12-18T12:45Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -92181,9 +93515,9 @@
 "errors": [],
 "checked": "2026-12-18T12:45Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -92245,8 +93579,8 @@
 "errors": [],
 "checked": "2026-12-18T12:45Z",
 "org_memory": {
-"gesehen": 3,
-"ok": 1,
+"gesehen": 4,
+"ok": 2,
 "raus": 2
 }
 },
@@ -94521,9 +95855,9 @@
 "errors": [],
 "checked": "2026-12-18T12:47Z",
 "org_memory": {
-"gesehen": 8,
+"gesehen": 9,
 "ok": 4,
-"raus": 2
+"raus": 3
 }
 },
 {
@@ -94874,9 +96208,9 @@
 "errors": [],
 "checked": "2026-12-18T12:47Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -95880,9 +97214,9 @@
 "errors": [],
 "checked": "2026-12-18T12:48Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -96061,8 +97395,8 @@
 "errors": [],
 "checked": "2026-12-18T12:48Z",
 "org_memory": {
-"gesehen": 1,
-"ok": 0,
+"gesehen": 2,
+"ok": 1,
 "raus": 1
 }
 },
@@ -97537,9 +98871,9 @@
 "errors": [],
 "checked": "2026-12-18T12:49Z",
 "org_memory": {
-"gesehen": 8,
+"gesehen": 9,
 "ok": 4,
-"raus": 2
+"raus": 3
 }
 },
 {
@@ -100014,8 +101348,8 @@
 "checked": "2026-12-24T10:39Z",
 "org_memory": {
 "gesehen": 22,
-"ok": 20,
-"raus": 2
+"ok": 19,
+"raus": 3
 }
 },
 {
@@ -100438,9 +101772,9 @@
 "errors": [],
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -100502,9 +101836,9 @@
 "errors": [],
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -100566,9 +101900,9 @@
 "errors": [],
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -100630,9 +101964,9 @@
 "errors": [],
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -100694,9 +102028,9 @@
 "errors": [],
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -100855,9 +102189,9 @@
 "errors": [],
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -100919,9 +102253,9 @@
 "errors": [],
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -100983,9 +102317,9 @@
 "errors": [],
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -101047,9 +102381,9 @@
 "errors": [],
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -101111,9 +102445,9 @@
 "errors": [],
 "checked": "2026-12-18T12:51Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -101175,9 +102509,9 @@
 "errors": [],
 "checked": "2026-12-18T12:52Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -101244,9 +102578,9 @@
 "errors": [],
 "checked": "2026-12-18T12:52Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -101308,9 +102642,9 @@
 "errors": [],
 "checked": "2026-12-18T12:52Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -101372,9 +102706,9 @@
 "errors": [],
 "checked": "2026-12-18T12:52Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -101436,9 +102770,9 @@
 "errors": [],
 "checked": "2026-12-18T12:52Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -101500,9 +102834,9 @@
 "errors": [],
 "checked": "2026-12-18T12:52Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -101564,9 +102898,9 @@
 "errors": [],
 "checked": "2026-12-18T12:52Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -101650,9 +102984,9 @@
 "errors": [],
 "checked": "2026-12-18T12:52Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -101736,9 +103070,9 @@
 "errors": [],
 "checked": "2026-12-18T12:52Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -101821,9 +103155,9 @@
 "errors": [],
 "checked": "2026-12-18T12:52Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -106044,9 +107378,9 @@
 "errors": [],
 "checked": "2026-12-18T05:22Z",
 "org_memory": {
-"gesehen": 2,
+"gesehen": 1,
 "ok": 0,
-"raus": 2
+"raus": 1
 }
 },
 {
@@ -108577,8 +109911,10 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "ok",
-"why": [],
+"verdict": "raus",
+"why": [
+"abgelaufen"
+],
 "warn": [],
 "schwach": false,
 "org": "EAT SMARTER",
@@ -108640,8 +109976,8 @@
 "checked": "2026-12-18T05:24Z",
 "org_memory": {
 "gesehen": 11,
-"ok": 5,
-"raus": 1
+"ok": 4,
+"raus": 2
 }
 },
 {
@@ -109252,8 +110588,8 @@
 "checked": "2026-12-24T10:39Z",
 "org_memory": {
 "gesehen": 22,
-"ok": 20,
-"raus": 2
+"ok": 19,
+"raus": 3
 }
 },
 {
@@ -109326,7 +110662,7 @@
 "errors": [],
 "checked": "2026-12-24T10:39Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 32,
 "ok": 14,
 "raus": 2
 }
@@ -110982,8 +112318,8 @@
 "checked": "2026-12-24T10:39Z",
 "org_memory": {
 "gesehen": 22,
-"ok": 20,
-"raus": 2
+"ok": 19,
+"raus": 3
 }
 },
 {
@@ -111969,7 +113305,7 @@
 "errors": [],
 "checked": "2026-12-18T05:26Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 8,
 "ok": 4,
 "raus": 1
 }
@@ -112376,8 +113712,8 @@
 "errors": [],
 "checked": "2026-12-18T05:27Z",
 "org_memory": {
-"gesehen": 3,
-"ok": 1,
+"gesehen": 4,
+"ok": 2,
 "raus": 2
 }
 },
@@ -112524,8 +113860,8 @@
 "checked": "2026-12-24T10:39Z",
 "org_memory": {
 "gesehen": 22,
-"ok": 20,
-"raus": 2
+"ok": 19,
+"raus": 3
 }
 },
 {
@@ -112597,7 +113933,7 @@
 "errors": [],
 "checked": "2026-12-24T10:39Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 32,
 "ok": 14,
 "raus": 2
 }
@@ -112748,7 +114084,7 @@
 "errors": [],
 "checked": "2026-12-24T10:39Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 32,
 "ok": 14,
 "raus": 2
 }
@@ -112932,7 +114268,7 @@
 "errors": [],
 "checked": "2026-12-24T10:39Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 32,
 "ok": 14,
 "raus": 2
 }
@@ -114889,7 +116225,7 @@
 "errors": [],
 "checked": "2026-12-17T22:07Z",
 "org_memory": {
-"gesehen": 2,
+"gesehen": 3,
 "ok": 0,
 "raus": 2
 }
@@ -119788,7 +121124,7 @@
 "errors": [],
 "checked": "2026-12-24T10:39Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 32,
 "ok": 14,
 "raus": 2
 }
@@ -125092,8 +126428,8 @@
 "checked": "2026-12-17T17:56Z",
 "org_memory": {
 "gesehen": 12,
-"ok": 5,
-"raus": 7
+"ok": 2,
+"raus": 10
 }
 },
 {
@@ -125156,8 +126492,8 @@
 "checked": "2026-12-17T17:56Z",
 "org_memory": {
 "gesehen": 12,
-"ok": 5,
-"raus": 7
+"ok": 2,
+"raus": 10
 }
 },
 {
@@ -128194,9 +129530,9 @@
 "errors": [],
 "checked": "2026-12-17T17:59Z",
 "org_memory": {
-"gesehen": 8,
+"gesehen": 9,
 "ok": 4,
-"raus": 2
+"raus": 3
 }
 },
 {
@@ -128253,7 +129589,7 @@
 "errors": [],
 "checked": "2026-12-17T17:59Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 8,
 "ok": 4,
 "raus": 1
 }
@@ -133543,8 +134879,8 @@
 "checked": "2026-12-24T10:39Z",
 "org_memory": {
 "gesehen": 22,
-"ok": 20,
-"raus": 2
+"ok": 19,
+"raus": 3
 }
 },
 {
@@ -135403,8 +136739,8 @@
 "errors": [],
 "checked": "2026-12-17T18:05Z",
 "org_memory": {
-"gesehen": 12,
-"ok": 6,
+"gesehen": 13,
+"ok": 7,
 "raus": 1
 }
 },
@@ -136249,9 +137585,9 @@
 "errors": [],
 "checked": "2026-12-17T09:46Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -136314,9 +137650,9 @@
 "errors": [],
 "checked": "2026-12-17T09:46Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -136660,9 +137996,9 @@
 "errors": [],
 "checked": "2026-12-17T09:46Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -136787,9 +138123,9 @@
 "errors": [],
 "checked": "2026-12-17T09:46Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -140290,8 +141626,8 @@
 "checked": "2026-12-17T09:49Z",
 "org_memory": {
 "gesehen": 3,
-"ok": 1,
-"raus": 1
+"ok": 0,
+"raus": 2
 }
 },
 {
@@ -140886,9 +142222,9 @@
 "errors": [],
 "checked": "2026-12-17T09:49Z",
 "org_memory": {
-"gesehen": 2,
+"gesehen": 1,
 "ok": 0,
-"raus": 2
+"raus": 1
 }
 },
 {
@@ -144716,9 +146052,9 @@
 "errors": [],
 "checked": "2026-12-17T09:53Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -146207,8 +147543,10 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "ok",
-"why": [],
+"verdict": "raus",
+"why": [
+"abgelaufen"
+],
 "warn": [],
 "schwach": false,
 "org": "Basic Tutorials",
@@ -146253,8 +147591,8 @@
 "checked": "2026-12-17T09:54Z",
 "org_memory": {
 "gesehen": 1,
-"ok": 1,
-"raus": 0
+"ok": 0,
+"raus": 1
 }
 },
 {
@@ -146266,8 +147604,10 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "ok",
-"why": [],
+"verdict": "raus",
+"why": [
+"abgelaufen"
+],
 "warn": [],
 "schwach": false,
 "org": "GQ Germany (Condé Nast)",
@@ -146314,8 +147654,8 @@
 "checked": "2026-12-17T09:54Z",
 "org_memory": {
 "gesehen": 3,
-"ok": 1,
-"raus": 1
+"ok": 0,
+"raus": 2
 }
 },
 {
@@ -146820,9 +148160,9 @@
 "errors": [],
 "checked": "2026-12-17T09:54Z",
 "org_memory": {
-"gesehen": 8,
+"gesehen": 9,
 "ok": 4,
-"raus": 2
+"raus": 3
 }
 },
 {
@@ -146908,8 +148248,8 @@
 "errors": [],
 "checked": "2026-12-17T09:54Z",
 "org_memory": {
-"gesehen": 12,
-"ok": 6,
+"gesehen": 13,
+"ok": 7,
 "raus": 1
 }
 },
@@ -150617,7 +151957,7 @@
 "errors": [],
 "checked": "2026-12-17T01:50Z",
 "org_memory": {
-"gesehen": 2,
+"gesehen": 3,
 "ok": 0,
 "raus": 1
 }
@@ -151270,9 +152610,9 @@
 "errors": [],
 "checked": "2026-12-17T01:51Z",
 "org_memory": {
-"gesehen": 8,
+"gesehen": 9,
 "ok": 4,
-"raus": 2
+"raus": 3
 }
 },
 {
@@ -152336,9 +153676,9 @@
 "errors": [],
 "checked": "2026-12-17T01:52Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -152914,7 +154254,7 @@
 "errors": [],
 "checked": "2026-12-17T01:52Z",
 "org_memory": {
-"gesehen": 2,
+"gesehen": 3,
 "ok": 0,
 "raus": 2
 }
@@ -153426,9 +154766,9 @@
 "errors": [],
 "checked": "2026-12-17T01:52Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -164394,7 +165734,8 @@
 "topic_drop": null,
 "verdict": "raus",
 "why": [
-"Konto nötig"
+"Konto nötig",
+"abgelaufen"
 ],
 "warn": [],
 "schwach": false,
@@ -164473,7 +165814,8 @@
 "topic_drop": null,
 "verdict": "raus",
 "why": [
-"Konto nötig"
+"Konto nötig",
+"abgelaufen"
 ],
 "warn": [],
 "schwach": false,
@@ -164535,8 +165877,10 @@
 "also": [],
 "flags": [],
 "topic_drop": null,
-"verdict": "ok",
-"why": [],
+"verdict": "raus",
+"why": [
+"abgelaufen"
+],
 "warn": [],
 "schwach": false,
 "org": "COSMOPOLITAN",
@@ -164583,8 +165927,8 @@
 "checked": "2026-12-24T10:40Z",
 "org_memory": {
 "gesehen": 22,
-"ok": 20,
-"raus": 2
+"ok": 19,
+"raus": 3
 }
 },
 {
@@ -167290,8 +168634,8 @@
 "errors": [],
 "checked": "2026-12-16T19:33Z",
 "org_memory": {
-"gesehen": 1,
-"ok": 1,
+"gesehen": 2,
+"ok": 2,
 "raus": 0
 }
 },
@@ -167408,9 +168752,9 @@
 "errors": [],
 "checked": "2026-12-16T19:33Z",
 "org_memory": {
-"gesehen": 8,
+"gesehen": 9,
 "ok": 4,
-"raus": 2
+"raus": 3
 }
 },
 {
@@ -167741,9 +169085,9 @@
 "errors": [],
 "checked": "2026-12-16T19:33Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -180239,8 +181583,8 @@
 "checked": "2026-12-16T11:08Z",
 "org_memory": {
 "gesehen": 11,
-"ok": 5,
-"raus": 1
+"ok": 4,
+"raus": 2
 }
 },
 {
@@ -188848,9 +190192,9 @@
 "errors": [],
 "checked": "2026-12-16T10:44Z",
 "org_memory": {
-"gesehen": 8,
+"gesehen": 9,
 "ok": 4,
-"raus": 2
+"raus": 3
 }
 },
 {
@@ -189845,7 +191189,7 @@
 "errors": [],
 "checked": "2026-12-24T10:40Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 32,
 "ok": 14,
 "raus": 2
 }
@@ -190002,8 +191346,8 @@
 "checked": "2026-12-16T10:45Z",
 "org_memory": {
 "gesehen": 11,
-"ok": 5,
-"raus": 1
+"ok": 4,
+"raus": 2
 }
 },
 {
@@ -190299,9 +191643,9 @@
 "errors": [],
 "checked": "2026-12-16T10:45Z",
 "org_memory": {
-"gesehen": 2,
+"gesehen": 3,
 "ok": 0,
-"raus": 2
+"raus": 3
 }
 },
 {
@@ -194461,7 +195805,7 @@
 "errors": [],
 "checked": "2026-12-16T10:48Z",
 "org_memory": {
-"gesehen": 8,
+"gesehen": 10,
 "ok": 0,
 "raus": 4
 }
@@ -194528,7 +195872,7 @@
 "errors": [],
 "checked": "2026-12-16T10:48Z",
 "org_memory": {
-"gesehen": 8,
+"gesehen": 10,
 "ok": 0,
 "raus": 4
 }
@@ -194595,7 +195939,7 @@
 "errors": [],
 "checked": "2026-12-16T10:48Z",
 "org_memory": {
-"gesehen": 8,
+"gesehen": 10,
 "ok": 0,
 "raus": 4
 }
@@ -198265,9 +199609,9 @@
 "errors": [],
 "checked": "2026-12-16T10:05Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -198349,9 +199693,9 @@
 "errors": [],
 "checked": "2026-12-16T10:05Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -198433,9 +199777,9 @@
 "errors": [],
 "checked": "2026-12-16T10:05Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -198508,7 +199852,7 @@
 "errors": [],
 "checked": "2026-12-24T10:40Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 32,
 "ok": 14,
 "raus": 2
 }
@@ -199721,9 +201065,9 @@
 "errors": [],
 "checked": "2026-12-16T10:06Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -199786,9 +201130,9 @@
 "errors": [],
 "checked": "2026-12-16T10:06Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -199855,9 +201199,9 @@
 "errors": [],
 "checked": "2026-12-16T10:06Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -199920,8 +201264,8 @@
 "errors": [],
 "checked": "2026-12-16T10:06Z",
 "org_memory": {
-"gesehen": 9,
-"ok": 0,
+"gesehen": 10,
+"ok": 1,
 "raus": 9
 }
 },
@@ -200244,9 +201588,9 @@
 "errors": [],
 "checked": "2026-12-16T10:06Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -200308,9 +201652,9 @@
 "errors": [],
 "checked": "2026-12-16T10:06Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -200997,8 +202341,8 @@
 "errors": [],
 "checked": "2026-12-16T10:07Z",
 "org_memory": {
-"gesehen": 5,
-"ok": 3,
+"gesehen": 4,
+"ok": 2,
 "raus": 2
 }
 },
@@ -201180,8 +202524,8 @@
 "errors": [],
 "checked": "2026-12-16T10:07Z",
 "org_memory": {
-"gesehen": 5,
-"ok": 3,
+"gesehen": 4,
+"ok": 2,
 "raus": 2
 }
 },
@@ -201551,8 +202895,8 @@
 "errors": [],
 "checked": "2026-12-16T10:08Z",
 "org_memory": {
-"gesehen": 3,
-"ok": 1,
+"gesehen": 4,
+"ok": 2,
 "raus": 2
 }
 },
@@ -203380,8 +204724,8 @@
 "errors": [],
 "checked": "2026-12-16T10:09Z",
 "org_memory": {
-"gesehen": 9,
-"ok": 0,
+"gesehen": 10,
+"ok": 1,
 "raus": 9
 }
 },
@@ -203461,8 +204805,8 @@
 "errors": [],
 "checked": "2026-12-16T10:09Z",
 "org_memory": {
-"gesehen": 9,
-"ok": 0,
+"gesehen": 10,
+"ok": 1,
 "raus": 9
 }
 },
@@ -203752,7 +205096,7 @@
 "errors": [],
 "checked": "2026-12-16T10:09Z",
 "org_memory": {
-"gesehen": 8,
+"gesehen": 10,
 "ok": 0,
 "raus": 4
 }
@@ -206298,8 +207642,8 @@
 "errors": [],
 "checked": "2026-12-16T10:11Z",
 "org_memory": {
-"gesehen": 3,
-"ok": 1,
+"gesehen": 4,
+"ok": 2,
 "raus": 1
 }
 },
@@ -207117,8 +208461,8 @@
 "errors": [],
 "checked": "2026-12-16T10:11Z",
 "org_memory": {
-"gesehen": 9,
-"ok": 0,
+"gesehen": 10,
+"ok": 1,
 "raus": 9
 }
 },
@@ -207647,7 +208991,7 @@
 "errors": [],
 "checked": "2026-12-24T10:40Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 32,
 "ok": 14,
 "raus": 2
 }
@@ -208569,9 +209913,9 @@
 "errors": [],
 "checked": "2026-12-15T15:25Z",
 "org_memory": {
-"gesehen": 8,
+"gesehen": 9,
 "ok": 4,
-"raus": 2
+"raus": 3
 }
 },
 {
@@ -209222,7 +210566,7 @@
 "errors": [],
 "checked": "2026-12-15T15:26Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 8,
 "ok": 4,
 "raus": 1
 }
@@ -209309,9 +210653,9 @@
 "errors": [],
 "checked": "2026-12-15T15:26Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -209718,7 +211062,7 @@
 "errors": [],
 "checked": "2026-12-15T15:26Z",
 "org_memory": {
-"gesehen": 9,
+"gesehen": 8,
 "ok": 4,
 "raus": 1
 }
@@ -209802,9 +211146,9 @@
 "errors": [],
 "checked": "2026-12-15T15:27Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -209886,9 +211230,9 @@
 "errors": [],
 "checked": "2026-12-15T15:27Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -210155,9 +211499,9 @@
 "errors": [],
 "checked": "2026-12-15T15:27Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -210243,9 +211587,9 @@
 "errors": [],
 "checked": "2026-12-15T15:27Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -210326,9 +211670,9 @@
 "errors": [],
 "checked": "2026-12-15T15:27Z",
 "org_memory": {
-"gesehen": 121,
+"gesehen": 122,
 "ok": 63,
-"raus": 58
+"raus": 59
 }
 },
 {
@@ -210400,7 +211744,7 @@
 "errors": [],
 "checked": "2026-12-24T10:40Z",
 "org_memory": {
-"gesehen": 36,
+"gesehen": 35,
 "ok": 18,
 "raus": 0
 }
@@ -210463,8 +211807,8 @@
 "checked": "2026-12-24T10:40Z",
 "org_memory": {
 "gesehen": 22,
-"ok": 20,
-"raus": 2
+"ok": 19,
+"raus": 3
 }
 },
 {
@@ -210538,7 +211882,7 @@
 "errors": [],
 "checked": "2026-12-24T10:40Z",
 "org_memory": {
-"gesehen": 36,
+"gesehen": 35,
 "ok": 18,
 "raus": 0
 }
@@ -210605,8 +211949,8 @@
 "checked": "2026-12-24T10:40Z",
 "org_memory": {
 "gesehen": 22,
-"ok": 20,
-"raus": 2
+"ok": 19,
+"raus": 3
 }
 },
 {
@@ -212238,7 +213582,7 @@
 "errors": [],
 "checked": "2026-12-24T10:40Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 32,
 "ok": 14,
 "raus": 2
 }
@@ -213098,7 +214442,7 @@
 "errors": [],
 "checked": "2026-12-24T10:40Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 32,
 "ok": 14,
 "raus": 2
 }
@@ -213177,7 +214521,7 @@
 "errors": [],
 "checked": "2026-12-24T10:40Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 32,
 "ok": 14,
 "raus": 2
 }
@@ -213256,7 +214600,7 @@
 "errors": [],
 "checked": "2026-12-24T10:40Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 32,
 "ok": 14,
 "raus": 2
 }
@@ -213332,7 +214676,7 @@
 "errors": [],
 "checked": "2026-12-24T10:40Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 32,
 "ok": 14,
 "raus": 2
 }
@@ -213408,7 +214752,7 @@
 "errors": [],
 "checked": "2026-12-24T10:40Z",
 "org_memory": {
-"gesehen": 33,
+"gesehen": 32,
 "ok": 14,
 "raus": 2
 }
@@ -213466,435 +214810,6 @@
 "belege": [],
 "read": [
 "https://www.kostenlos.de/kostenlos-de-alle-adventskalender-gewinnspiele-uebersicht"
-],
-"errors": [],
-"checked": "2026-12-13T11:00Z",
-"org_memory": null
-},
-{
-"link": "https://www.gewinnspielwelt.de/gewinnspiel/netzwelt-adventskalender-2026-taeglich-attraktive-technikpreise-gewinnen/",
-"source": "gewinnspielwelt.de",
-"first_seen": "2026-12-12T02:30:22Z",
-"title": "Netzwelt Adventskalender 2026 – Täglich attraktive Technikpreise gewinnen",
-"summary": "Beim Netzwelt Adventskalender 2026 erwarten dich gemeinsam mit MediaMarkt zahlreiche attraktive Technikgewinne im Gesamtwert von über 10.000 Euro. Hinter den 24 Türchen verbergen sich unter anderem Smartphones, Smartwat…",
-"also": [],
-"flags": [],
-"topic_drop": null,
-"verdict": "raus",
-"why": [
-"abgelaufen"
-],
-"warn": [],
-"schwach": false,
-"org": null,
-"org_url": "https://www.netzwelt.de/adventskalender-2026.html",
-"terms_url": null,
-"domain": "netzwelt.de",
-"page_title": "Adventskalender 2026: Preise im Gesamtwert von 10.000 Euro zu gewinnen | NETZWELT",
-"prize": "Netzwelt Adventskalender 2026 – Täglich attraktive Technikpreise",
-"cat": "Reisen, Urlaub & Hotel",
-"value": null,
-"count": null,
-"about": "Beim Netzwelt Adventskalender 2026 erwarten dich gemeinsam mit MediaMarkt zahlreiche attraktive Technikgewinne im Gesamtwert von über 10.000 Euro. Hinter den 24 Türchen verbergen sich unter anderem Smartphones, Smartwat…",
-"ort": null,
-"deadline": "2026-12-24",
-"method": null,
-"minAge": null,
-"de": "unbekannt",
-"kauf": "unbekannt",
-"news": "unbekannt",
-"konto": "unbekannt",
-"captcha": "unbekannt",
-"checks": {
-"imprint": true,
-"privacy": true,
-"https": true,
-"terms": false
-},
-"ampel": null,
-"mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": null,
-"form_read": true,
-"lokal": false,
-"link_hinweis": null,
-"belege": [
-"Frist: Dezember 2026 | von: Gewinnspielwelt-Team | läuft bis 24.12.2026 | verfügbar."
-],
-"read": [
-"https://www.gewinnspielwelt.de/gewinnspiel/netzwelt-adventskalender-2026-taeglich-attraktive-technikpreise-gewinnen/",
-"https://www.netzwelt.de/adventskalender-2026.html"
-],
-"errors": [],
-"checked": "2026-12-13T11:00Z",
-"org_memory": {
-"gesehen": 2,
-"ok": 0,
-"raus": 2
-}
-},
-{
-"link": "https://www.gewinnspielwelt.de/gewinnspiel/energiehaus-gewinnspiel-solaranlage-stromspeicher-und-waermepumpe-im-wert-von-50-000-e-gewinnen/",
-"source": "gewinnspielwelt.de",
-"first_seen": "2026-12-12T02:30:22Z",
-"title": "Energiehaus Gewinnspiel: Solaranlage, Stromspeicher und Wärmepumpe im Wert von 50.000 € gewinnen",
-"summary": "Beim Energiehaus Gewinnspiel hast du die Chance auf ein komplettes Energiepaket für dein Eigenheim im Gesamtwert von bis zu 50.000 Euro. Zum Hauptgewinn gehören eine hochwertige Photovoltaikanlage von AIKO, ein leistung…",
-"also": [],
-"flags": [],
-"topic_drop": null,
-"verdict": "unklar",
-"why": [
-"Veranstalterseite nicht gelesen",
-"Teilnahme aus Deutschland nicht belegt"
-],
-"warn": [],
-"schwach": false,
-"org": null,
-"org_url": null,
-"terms_url": null,
-"domain": null,
-"page_title": null,
-"prize": "Solaranlage, Stromspeicher und Wärmepumpe im Wert von 50.000 €",
-"cat": "Familienerlebnisse",
-"value": 50000,
-"count": null,
-"about": "Beim Energiehaus Gewinnspiel hast du die Chance auf ein komplettes Energiepaket für dein Eigenheim im Gesamtwert von bis zu 50.000 Euro. Zum Hauptgewinn gehören eine hochwertige Photovoltaikanlage von AIKO, ein leistung…",
-"ort": null,
-"deadline": "2027-03-31",
-"method": null,
-"minAge": null,
-"de": "unbekannt",
-"kauf": "nein",
-"news": "unbekannt",
-"konto": "unbekannt",
-"captcha": "unbekannt",
-"checks": {
-"imprint": false,
-"privacy": false,
-"https": false,
-"terms": false
-},
-"ampel": null,
-"mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": null,
-"form_read": false,
-"lokal": false,
-"link_hinweis": null,
-"belege": [
-"Frist: Dezember 2026 | von: Gewinnspielwelt-Team | läuft bis 31.03.2027 | verfügbar."
-],
-"read": [
-"https://www.gewinnspielwelt.de/gewinnspiel/energiehaus-gewinnspiel-solaranlage-stromspeicher-und-waermepumpe-im-wert-von-50-000-e-gewinnen/"
-],
-"errors": [],
-"checked": "2026-12-13T11:00Z",
-"org_memory": null
-},
-{
-"link": "https://www.kostenlos.de/adventskalender-tuerchen-12",
-"source": "kostenlos.de",
-"first_seen": "2026-12-12T02:30:22Z",
-"title": "SwitchBot KATA Friends Niko im Wert von 599€ beim Kostenlos.de-Adventskalender gewinnen",
-"summary": "Halbzeit im Adventskalender! Mit dem heutigen Türchen haben wir die Hälfte geschafft, und passend dazu wartet ein ganz besonderer Gewinn auf euch. Nur heute verlosen … weiterlesen>> Der Beitrag SwitchBot KATA Friends Ni…",
-"also": [],
-"flags": [],
-"topic_drop": null,
-"verdict": "unklar",
-"why": [
-"Veranstalterseite nicht gelesen",
-"Teilnahme aus Deutschland nicht belegt",
-"Kostenfreiheit nicht belegt"
-],
-"warn": [],
-"schwach": false,
-"org": null,
-"org_url": null,
-"terms_url": null,
-"domain": null,
-"page_title": null,
-"prize": "SwitchBot KATA Friends Niko im Wert von 599€ beim Kostenlos.de-Adventskalender",
-"cat": "Sonstiges",
-"value": 599,
-"count": null,
-"about": "Halbzeit im Adventskalender! Mit dem heutigen Türchen haben wir die Hälfte geschafft, und passend dazu wartet ein ganz besonderer Gewinn auf euch. Nur heute verlosen",
-"ort": null,
-"deadline": null,
-"method": null,
-"minAge": 18,
-"de": "unbekannt",
-"kauf": "unbekannt",
-"news": "unbekannt",
-"konto": "unbekannt",
-"captcha": "unbekannt",
-"checks": {
-"imprint": false,
-"privacy": false,
-"https": false,
-"terms": false
-},
-"ampel": null,
-"mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": null,
-"form_read": false,
-"lokal": false,
-"link_hinweis": null,
-"belege": [
-"ended (Fundstelle): Update Diese Aktion ist leider abgelaufen."
-],
-"read": [
-"https://www.kostenlos.de/adventskalender-tuerchen-12"
-],
-"errors": [],
-"checked": "2026-12-13T11:00Z",
-"org_memory": null
-},
-{
-"link": "https://www.kostenlos.de/niimbot-gewinnspiel",
-"source": "kostenlos.de",
-"first_seen": "2026-12-12T02:30:22Z",
-"title": "Etikettendrucker inkl. Weihnachtsetiketten gewinnen: Gewinnspiel von Kostenlos.de",
-"summary": "Wir haben den Niimbot D110M selbst getestet ( unseren Testbericht findet ihr hier ) – und jetzt verlosen wir ein Exemplar inklusive drei Etikettenrollen mit … weiterlesen>> Der Beitrag Etikettendrucker inkl. Weihnachtse…",
-"also": [],
-"flags": [],
-"topic_drop": null,
-"verdict": "raus",
-"why": [
-"abgelaufen"
-],
-"warn": [],
-"schwach": false,
-"org": null,
-"org_url": null,
-"terms_url": null,
-"domain": null,
-"page_title": null,
-"prize": "Etikettendrucker inkl. Weihnachtsetiketten gewinnen: Gewinnspiel von Kostenlos.de",
-"cat": "Technik & Elektronik",
-"value": null,
-"count": null,
-"about": "Wir haben den Niimbot D110M selbst getestet ( unseren Testbericht findet ihr hier ) – und jetzt verlosen wir ein Exemplar inklusive drei Etikettenrollen mit",
-"ort": null,
-"deadline": "2026-12-16",
-"method": null,
-"minAge": 18,
-"de": "ja",
-"kauf": "unbekannt",
-"news": "unbekannt",
-"konto": "unbekannt",
-"captcha": "unbekannt",
-"checks": {
-"imprint": false,
-"privacy": false,
-"https": false,
-"terms": false
-},
-"ampel": null,
-"mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": null,
-"form_read": false,
-"lokal": false,
-"link_hinweis": null,
-"belege": [
-"Frist: Teilnahmezeitraum: bis 16.12.2026."
-],
-"read": [
-"https://www.kostenlos.de/niimbot-gewinnspiel"
-],
-"errors": [],
-"checked": "2026-12-13T11:00Z",
-"org_memory": null
-},
-{
-"link": "https://gewinnspiellotse.de/ab-in-den-urlaub-gewinnspiel-porsche-cayenne-2026-2027/",
-"source": "gewinnspiellotse.de",
-"first_seen": "2026-12-12T02:30:22Z",
-"title": "ab in den urlaub Gewinnspiel – Porsche Cayenne und Reisegewinne",
-"summary": "Beim ab in den urlaub Gewinnspiel warten ein Porsche Cayenne und Reisegewinne. Mit berechtigter Buchung bis 30.6.2027 teilnehmen. Der Beitrag ab in den urlaub Gewinnspiel – Porsche Cayenne und Reisegewinne erschien zuer…",
-"also": [],
-"flags": [],
-"topic_drop": "Autos & Probefahrten",
-"verdict": "raus",
-"why": [
-"abgelaufen"
-],
-"warn": [],
-"schwach": false,
-"org": null,
-"org_url": "https://www.ab-in-den-urlaub.de/ab-ins-glueck",
-"terms_url": null,
-"domain": "ab-in-den-urlaub.de",
-"page_title": "ab! ins Glück - Das sensationelle Gewinnspiel bei ab in den urlaub",
-"prize": "ab in den urlaub Gewinnspiel – Porsche Cayenne und Reisegewinne",
-"cat": "Reisen, Urlaub & Hotel",
-"value": null,
-"count": null,
-"about": "Beim ab in den urlaub Gewinnspiel warten ein Porsche Cayenne und Reisegewinne. Mit berechtigter Buchung bis 30.6.2027 teilnehmen.",
-"ort": null,
-"deadline": "2026-12-31",
-"method": null,
-"minAge": null,
-"de": "unbekannt",
-"kauf": "unbekannt",
-"news": "unbekannt",
-"konto": "unbekannt",
-"captcha": "unbekannt",
-"checks": {
-"imprint": true,
-"privacy": true,
-"https": true,
-"terms": false
-},
-"ampel": null,
-"mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": null,
-"form_read": true,
-"lokal": false,
-"link_hinweis": null,
-"belege": [
-"Frist: Buche bis 31.12.2026 und sichere dir deine Gewinnchance."
-],
-"read": [
-"https://gewinnspiellotse.de/ab-in-den-urlaub-gewinnspiel-porsche-cayenne-2026-2027/",
-"https://www.ab-in-den-urlaub.de/ab-ins-glueck"
-],
-"errors": [
-"Bedingungen: kein HTML (application/pdf)"
-],
-"checked": "2026-12-13T11:00Z",
-"org_memory": {
-"gesehen": 1,
-"ok": 0,
-"raus": 1
-}
-},
-{
-"link": "https://gewinnspiellotse.de/vedes-adventskalender-2026/",
-"source": "gewinnspiellotse.de",
-"first_seen": "2026-12-12T02:30:22Z",
-"title": "VEDES Adventskalender 2026",
-"summary": "Aktionszeitraum VEDES Adventskalender 2026 verbindet tägliche Spielzeuggewinne mit einer fortlaufenden Geschichte rund um VEDI und seine Freunde. Der gesamte Teilnahmezeitraum läuft laut Teilnahmebedingungen vom 1. bis…",
-"also": [],
-"flags": [],
-"topic_drop": null,
-"verdict": "raus",
-"why": [
-"abgelaufen"
-],
-"warn": [],
-"schwach": false,
-"org": null,
-"org_url": "https://adventskalender.vedes.com/",
-"terms_url": "https://adventskalender.vedes.com/teilnahmebedingungen-datenschutz",
-"domain": "vedes.com",
-"page_title": "VEDES Adventskalender",
-"prize": "VEDES Adventskalender 2026",
-"cat": "Familienerlebnisse",
-"value": null,
-"count": null,
-"about": "Aktionszeitraum VEDES Adventskalender 2026 verbindet tägliche Spielzeuggewinne mit einer fortlaufenden Geschichte rund um VEDI und seine Freunde. Der gesamte Teilnahmezeitraum läuft laut Teilnahmebedingungen vom 1. bis…",
-"ort": null,
-"deadline": "2026-12-25",
-"method": "post",
-"minAge": null,
-"de": "ja",
-"kauf": "unbekannt",
-"news": "unbekannt",
-"konto": "unbekannt",
-"captcha": "unbekannt",
-"checks": {
-"imprint": true,
-"privacy": true,
-"https": true,
-"terms": true
-},
-"ampel": null,
-"mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": null,
-"form_read": true,
-"lokal": false,
-"link_hinweis": null,
-"belege": [
-"post (Bedingungen): Der Gewinn wird per Post zugeschickt.",
-"Frist: Die Teilnahmemöglichkeit beginnt am jeweiligen Tag um 0:00 Uhr und endet am 25.12.2026 um 24:00 Uhr."
-],
-"read": [
-"https://gewinnspiellotse.de/vedes-adventskalender-2026/",
-"https://adventskalender.vedes.com/",
-"https://adventskalender.vedes.com/teilnahmebedingungen-datenschutz"
-],
-"errors": [],
-"checked": "2026-12-26T01:10Z",
-"org_memory": {
-"gesehen": 2,
-"ok": 0,
-"raus": 2
-}
-},
-{
-"link": "https://www.kostenlos.de/burda-reisegutschein-gewinnen",
-"source": "kostenlos.de",
-"first_seen": "2026-12-12T02:30:22Z",
-"title": "Reisegutschein gewinnen: BurdaDirect verlost Gutschein im Wert von 10.000€",
-"summary": "Das Unternehmen BurdaDirect veranstaltet derzeit ein Reise-Gewinnspiel, bei dem ihr einen Reise-Gutschein im Wert von 10.000€ gewinnen könnt. Beachtet bitte, dass diese Verlosung an eine … weiterlesen>> Der Beitrag Reis…",
-"also": [],
-"flags": [],
-"topic_drop": null,
-"verdict": "raus",
-"why": [
-"abgelaufen"
-],
-"warn": [],
-"schwach": false,
-"org": null,
-"org_url": null,
-"terms_url": null,
-"domain": null,
-"page_title": null,
-"prize": "Reisegutschein gewinnen: BurdaDirect verlost Gutschein im Wert von 10.000€",
-"cat": "Reisen, Urlaub & Hotel",
-"value": 10000,
-"count": null,
-"about": "Das Unternehmen BurdaDirect veranstaltet derzeit ein Reise-Gewinnspiel, bei dem ihr einen Reise-Gutschein im Wert von 10.000€ gewinnen könnt. Beachtet bitte, dass diese Verlosung an eine",
-"ort": null,
-"deadline": "2026-12-31",
-"method": null,
-"minAge": null,
-"de": "unbekannt",
-"kauf": "unbekannt",
-"news": "ja",
-"konto": "unbekannt",
-"captcha": "unbekannt",
-"checks": {
-"imprint": false,
-"privacy": false,
-"https": false,
-"terms": false
-},
-"ampel": null,
-"mehrfach": null,
-"freq": "unbekannt",
-"freq_satz": null,
-"formular": null,
-"form_read": false,
-"lokal": false,
-"link_hinweis": null,
-"belege": [
-"news_req (Fundstelle): Teilnahmezeitraum : bis 31.12.2026. ⚠️ Werbeeinwilligung erforderlich.",
-"Frist: Teilnahmezeitraum : bis 31.12.2026. ⚠️ Werbeeinwilligung erforderlich."
-],
-"read": [
-"https://www.kostenlos.de/burda-reisegutschein-gewinnen"
 ],
 "errors": [],
 "checked": "2026-12-13T11:00Z",
